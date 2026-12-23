@@ -159,6 +159,10 @@ window.HX_I18N["zh"] = {
     "footer.chinese": "完整中文站点",
     "footer.contact": "联系方式",
     "footer.address": "中国深圳市宝安区燕罗街道燕川社区红湖路168号",
-    "footer.rights": "版权所有。"
+    "footer.rights": "版权所有。",
+    "nav.about": "关于我们",
+    "footer.about": "关于我们",
+    "footer.contactPage": "联系我们",
+    "footer.terms": "条款与隐私"
   }
 };

@@ -159,6 +159,10 @@ window.HX_I18N["pt-br"] = {
     "footer.chinese": "Site em chinês",
     "footer.contact": "Contato",
     "footer.address": "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China",
-    "footer.rights": "Todos os direitos reservados."
+    "footer.rights": "Todos os direitos reservados.",
+    "nav.about": "Sobre",
+    "footer.about": "Sobre nós",
+    "footer.contactPage": "Página de contato",
+    "footer.terms": "Termos e privacidade"
   }
 };

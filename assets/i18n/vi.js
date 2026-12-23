@@ -159,6 +159,10 @@ window.HX_I18N["vi"] = {
     "footer.chinese": "Trang tiếng Trung",
     "footer.contact": "Liên hệ",
     "footer.address": "168 Honghu Road, Yanluo, Bao'an, Thâm Quyến, Trung Quốc",
-    "footer.rights": "Bảo lưu mọi quyền."
+    "footer.rights": "Bảo lưu mọi quyền.",
+    "nav.about": "Giới thiệu",
+    "footer.about": "Về chúng tôi",
+    "footer.contactPage": "Trang liên hệ",
+    "footer.terms": "Điều khoản và quyền riêng tư"
   }
 };

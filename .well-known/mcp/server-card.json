@@ -1,0 +1,92 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "name": "hx-ohm",
+  "title": "Xianyang Huaxing Resistor MCP Server",
+  "description": "Public tools for Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.: resistor products, company profile, contact information and RFQ preparation. Read-only except an RFQ preparation helper that never sends or stores messages.",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "hx-ohm",
+    "title": "Xianyang Huaxing Resistor MCP Server",
+    "version": "1.0.0"
+  },
+  "endpoint": "https://hx-ohm.com/mcp.php",
+  "serverUrl": "https://hx-ohm.com/mcp.php",
+  "websiteUrl": "https://hx-ohm.com/",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://hx-ohm.com/mcp.php",
+    "authentication": "none"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hx-ohm.com/mcp.php"
+    }
+  ],
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": false,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "list_resistor_products",
+      "description": "List resistor products, optionally filtered by category: wirewound, film or custom.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["all", "wirewound", "film", "custom"]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_company_information",
+      "description": "Get company identity, founding year, location, manufacturing capabilities and quality information.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_contact_information",
+      "description": "Get phone, email, production address and links to the contact page and RFQ form.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "prepare_rfq",
+      "description": "Prepare a resistor RFQ and return a mailto link and summary. Does not send or store anything.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "company": {"type": "string"},
+          "email": {"type": "string"},
+          "country": {"type": "string"},
+          "product": {
+            "type": "string",
+            "enum": ["", "nonInductive", "wirewound", "rxm", "carbon", "metal", "oxide", "forming", "highPower"]
+          },
+          "quantity": {"type": "string"},
+          "message": {"type": "string"}
+        },
+        "required": ["name", "email", "message"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

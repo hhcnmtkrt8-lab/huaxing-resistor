@@ -1,0 +1,56 @@
+# Xianyang Huaxing
+
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. We design and manufacture wirewound, carbon film, metal film, metal oxide film, high-power and custom resistors for power, industrial, automotive and energy applications.
+
+Company (English): Xianyang Huaxing
+Company (Chinese): 深圳市咸阳华星机电有限公司
+Website: https://hx-ohm.com/
+Founded: 2006
+Production address: 168 Honghu Road, Yanluo, Bao'an, Shenzhen, China
+Phone: +86 755 8178 5561
+Email: szxyhx@163.com
+
+## Key pages
+
+- [Homepage](https://hx-ohm.com/): Product overview, manufacturing capabilities, quality and RFQ entry point.
+- [About us](https://hx-ohm.com/about-us.html): Company profile, capabilities, certifications and facts for supplier evaluation.
+- [Contact](https://hx-ohm.com/contact-us.html): Direct contact details and the information needed for a resistor RFQ.
+- [Terms and privacy](https://hx-ohm.com/terms.html): Terms of use, quotation disclaimer and privacy notice.
+- [Chinese full site](https://hx-ohm.com/zh.html): Full Chinese-language version of the website.
+- [Product catalogue (Chinese)](https://hx-ohm.com/products.html): Searchable catalogue with specifications.
+- [Quality (Chinese)](https://hx-ohm.com/quality.html): Manufacturing process, certifications and RXM parameters.
+
+## Products
+
+- [Non-inductive wirewound resistor](https://hx-ohm.com/#products): Low-inductance winding for high-frequency, pulse and high-stability circuits.
+- [Wirewound resistor](https://hx-ohm.com/#products): Alloy wire on an insulated core for high power and industrial applications.
+- [RXM wirewound MELF resistor](https://hx-ohm.com/#products): 0207–0411, 1Ω–100Ω, UL1412.
+- [Carbon film resistor](https://hx-ohm.com/#products): Cost-efficient general-purpose through-hole resistors.
+- [Metal film resistor](https://hx-ohm.com/#products): Low-noise, stable precision resistors.
+- [Metal oxide film resistor](https://hx-ohm.com/#products): Heat-resistant, pulse-capable resistors.
+- [Lead forming and assembly](https://hx-ohm.com/#products): Custom lead bending, forming and taping.
+- [High-power resistor](https://hx-ohm.com/#products): Multiple body styles for power, braking and industrial control.
+
+## Capabilities
+
+- 8 automated resistor production lines.
+- 4 core resistor families: wirewound, carbon film, metal film, metal oxide film.
+- Custom resistance, power, tolerance, lead forming, taping and packaging.
+- Quality documentation on request; certification scope and validity are confirmed per product and model before ordering.
+- ISO 9001, UL, CQC and RoHS/SVHC compliance information is published on the website; always verify the certificate for the exact part number.
+
+## For agents
+
+- [Markdown homepage](https://hx-ohm.com/index.md): Token-efficient Markdown representation of the homepage.
+- [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json): Discovery metadata for the site MCP endpoint.
+- [MCP endpoint](https://hx-ohm.com/mcp.php): Streamable HTTP MCP server (JSON-RPC) exposing read-only company, product and contact tools plus an RFQ preparation tool.
+- Request Markdown with `Accept: text/markdown` on the homepage.
+- The homepage registers WebMCP tools in browsers that support `navigator.modelContext.registerTool()`.
+
+## Contact and quotations
+
+For a quotation, send the required resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity and target date to szxyhx@163.com, or use the RFQ form at https://hx-ohm.com/#rfq. Specification and certification details must be confirmed in writing before an order.
+
+## Terms
+
+Content is for general information. Product specifications, certification scope, pricing and delivery terms are subject to a written quotation and confirmed datasheet. See https://hx-ohm.com/terms.html.
