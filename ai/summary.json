@@ -35,11 +35,12 @@
   "updated": "2026-12-23",
   "pages": {
     "home": "https://hx-ohm.com/",
+    "englishHome": "https://hx-ohm.com/index.html",
     "about": "https://hx-ohm.com/about-us.html",
     "contact": "https://hx-ohm.com/contact-us.html",
     "technicalData": "https://hx-ohm.com/technical-data.html",
     "termsAndPrivacy": "https://hx-ohm.com/terms.html",
-    "chineseHome": "https://hx-ohm.com/zh.html",
+    "chineseHome": "https://hx-ohm.com/",
     "productsChinese": "https://hx-ohm.com/products.html",
     "qualityChinese": "https://hx-ohm.com/quality.html",
     "aboutChinese": "https://hx-ohm.com/about.html",

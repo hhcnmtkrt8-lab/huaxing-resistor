@@ -1,5 +1,5 @@
 # hx-ohm.com — Hostinger (LiteSpeed/Apache) agent-readiness configuration
-DirectoryIndex index.html
+DirectoryIndex zh.html index.html
 Options -Indexes
 
 AddType text/markdown .md

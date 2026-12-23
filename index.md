@@ -10,11 +10,11 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer
 
 ## Key pages
 
-- [Homepage](https://hx-ohm.com/)
+- [English homepage](https://hx-ohm.com/index.html)
 - [About us](https://hx-ohm.com/about-us.html)
 - [Contact](https://hx-ohm.com/contact-us.html)
 - [Terms and privacy](https://hx-ohm.com/terms.html)
-- [Chinese full site](https://hx-ohm.com/zh.html)
+- [Chinese homepage (default)](https://hx-ohm.com/)
 - [llms.txt](https://hx-ohm.com/llms.txt)
 - [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json)
 
@@ -38,7 +38,7 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer
 
 ## Contact and RFQ
 
-For a quotation, send name, company, work email, country, product interest, estimated quantity and requirement (resistance, power, tolerance, dimensions, target date) to szxyhx@163.com or use https://hx-ohm.com/#rfq. The website form is a static email form; it does not store submissions.
+For a quotation, send name, company, work email, country, product interest, estimated quantity and requirement (resistance, power, tolerance, dimensions, target date) to szxyhx@163.com or use https://hx-ohm.com/index.html#rfq. The website form is a static email form; it does not store submissions.
 
 ## Legal
 

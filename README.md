@@ -1,24 +1,24 @@
 # 咸阳华星官网
 
-深圳市咸阳华星机电有限公司的静态品牌官网，使用原生 HTML、CSS 与 JavaScript 构建，可直接部署到 GitHub Pages。当前版本采用外贸优先的双语站结构，以暖纸色、石墨黑和信号橙为主色，并将工厂影像、产品结构与技术参数作为主要视觉语言。
+深圳市咸阳华星机电有限公司的静态品牌官网，使用原生 HTML、CSS 与 JavaScript 构建，可直接部署到 Hostinger。2026 视觉刷新采用「日光精密」体系：浅纸色与薄荷绿为底，深松绿为文字和结构色，橙色仅作强调；工厂影像、产品结构与技术参数仍是主要信息语言。默认入口为中文站。
 
 ## 语言结构
 
-- `/`：英文首页，面向海外采购与工程客户
-- `/?lang=zh`：新版中文首页，与英文首页使用同一套视觉
-- `/zh.html`：中文完整多页官网入口
-- `/?lang=es-mx`：西班牙语（墨西哥）
-- `/?lang=vi`：越南语
-- `/?lang=pt-br`：葡萄牙语（巴西）
-- `/?lang=es-ar`：西班牙语（阿根廷）
-- `/?lang=fr`：法语
+- `/`：中文完整多页官网入口（默认首页，由 `DirectoryIndex zh.html index.html` 提供）
+- `/index.html`：英文首页，面向海外采购与工程客户
+- `/zh.html`：中文品牌首页源文件（默认首页 `/` 的提供文件）
+- `/index.html?lang=es-mx`：英文首页的西班牙语（墨西哥）版本
+- `/index.html?lang=vi`：越南语
+- `/index.html?lang=pt-br`：葡萄牙语（巴西）
+- `/index.html?lang=es-ar`：西班牙语（阿根廷）
+- `/index.html?lang=fr`：法语
 
-英文首页内置产品筛选、工艺能力、认证、应用场景和 RFQ 询价表单。所有语言通过前端语言包即时切换；中文完整多页官网仍保留在 `zh.html`。
+英文首页内置产品筛选、工艺能力、认证、应用场景和 RFQ 询价表单，除中文外的其他语言通过前端语言包即时切换；选择中文会进入根路径的完整中文站。
 
 ## 页面
 
 - `index.html`：英文外贸品牌首页、产品、制造、品质、应用与 RFQ
-- `zh.html`：中文品牌首页
+- `zh.html`：中文品牌首页源文件（默认首页 `/` 的提供文件）
 - `products.html`：可搜索、按类别筛选的产品目录与详情弹窗
 - `quality.html`：制造流程、认证信息与 RXM 系列关键参数
 - `about.html`：公司介绍、发展历程、理念与生产现场
@@ -73,6 +73,13 @@ DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指�
 - 中文多页站通过 `assets/css/v2-brand.css` 统一配色、字体与组件语言（深色顶栏、暖纸底、橙色强调、Archivo 标题）。
 - 新增字体：`archivo-latin/latin-ext/vietnamese.woff2`、`instrument-serif-latin/latin-ext-italic.woff2`；`global.js` 语言包加载逻辑不变。
 - 保留原有 i18n 键、RFQ 表单、产品筛选与 main.js 的滚动/移动导航行为。
+
+## 视觉刷新 v6 · 日光精密（2026-12）
+
+- 全站新增 `assets/css/refresh.css` 作为末层主题：浅纸色与薄荷绿底、深松绿文字、橙色克制强调；首屏改为浅色、圆角产品卡与清晰的数据条，移除大段衬线斜体和黑底网格带来的旧工业编辑感。
+- 所有中文、英文与多语言首页、产品、制造品质、关于、联系、技术数据、条款与 404 页面统一加载该主题；卡片、表格、按钮、表单、页头与页脚同步收敛为同一套圆角与层级。
+- **默认中文**：`/` 由 `.htaccess` 的 `DirectoryIndex zh.html index.html` 提供中文完整站；英文首页改为 `/index.html`，英文首页的多语言地址为 `/index.html?lang=…`。canonical / hreflang / JSON-LD / sitemap / feed / LLM 文档同步更新。
+- 英文首页语言菜单选择“中文”会进入根路径的完整中文站；英文首页的旧 `?lang=zh` 客户端翻译入口不再作为常规导航路径。
 
 ### 本地验证建议
 
