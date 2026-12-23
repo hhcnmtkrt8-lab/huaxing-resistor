@@ -169,7 +169,7 @@
   <meta property="og:locale:alternate" content="en_US">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -182,11 +182,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="主导航">
-          <a href="products.html">产品中心</a>
-          <a href="technical-data-zh.html">技术资料</a>
-          <a href="quality.html">制造与品质</a>
-          <a href="about.html">关于华星</a>
-          <a href="contact.html">联系我们</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/products.html">产品中心</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">膜式电阻系列</div>
+            <a href="/products/cf.html"><strong>CF / RT 碳膜电阻器</strong><span>1/8W–5W · 1Ω–10MΩ 通用批产</span></a>
+            <a href="/products/mf.html"><strong>MF / RJ 金属膜电阻器</strong><span>1/8W–3W · ±1% 低噪声精密</span></a>
+            <a href="/products/mof.html"><strong>MOF / RY 金属氧化膜</strong><span>1/4W–5W · 耐热抗脉冲阻燃</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">绕线与大功率</div>
+            <a href="/products/knp.html"><strong>KNP / RX21 阻燃绕线</strong><span>1/4W–5W · 350V/500V 绝缘</span></a>
+            <a href="/products/nknp.html"><strong>NKNP 无感绕线电阻</strong><span>1/2W–5W · 高频低寄生电感</span></a>
+            <a href="/products/rxm.html"><strong>RXM 晶圆 MELF 电阻</strong><span>0207–0411 · UL1412 贴片</span></a>
+            <a href="/products/cr.html"><strong>CR 水泥大功率电阻</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/products/forming.html"><strong>OEM 二次加工与包装</strong><span>M/F/FK 引脚成型、绝缘套管与自动编带 →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/technical-data-zh.html">技术资料</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/technical-data-zh.html#spec-table"><strong>七大系列选型总表</strong><span>全系列阻值、功率、精度与包装对照</span></a>
+          <a href="/technical-data-zh.html#knp-table"><strong>KNP 绝缘与 CR 环温规则</strong><span>绕线分档表与水泥大功率降额边界</span></a>
+          <a href="/technical-data-zh.html#derating"><strong>功率降额曲线与公差</strong><span>CF/MF 与 RXM 实测温度降额曲线</span></a>
+          <a href="/products/forming.html"><strong>成型与包装工艺规范</strong><span>24 台成型专机与料带编带参数</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/quality.html">制造与品质</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/quality.html#process"><strong>八步制造与品控流程</strong><span>IQC 来料至 OQC 批次全追溯</span></a>
+          <a href="/quality.html#equipment"><strong>核心产线与设备台账</strong><span>8 条全自动线 · 110 台绕线机</span></a>
+          <a href="/quality.html#lab"><strong>10 类内部检测实验室</strong><span>2.5× 过载、TCR、耐压与雷击浪涌</span></a>
+          <a href="/quality.html#certifications"><strong>质量与安规认证</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/about.html">关于华星</a>
+        <a href="/contact.html">联系我们</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -229,107 +274,43 @@
       <div class="fx-shell">
         <h2 class="sr-only">全部产品目录</h2>
         <div class="fx-product-toolbar">
-          <div class="fx-filter-row" role="group" aria-label="产品筛选"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">全部产品</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">绕线电阻</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">膜式电阻</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">成型与编带</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">其他产品</button></div>
+          <div class="fx-filter-row" role="group" aria-label="产品筛选"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">全部系列 (7)</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">膜式电阻</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">绕线电阻</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">MELF 与大功率</button></div>
           <div class="fx-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
-            <input id="fx-product-search" type="text" placeholder="搜索产品名称、阻值或应用...">
+            <input id="fx-product-search" type="text" placeholder="搜索系列、阻值或功率...">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">12</span> 个产品</p>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> 大核心系列</p>
         <div class="fx-product-grid" id="fx-product-grid">
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-nknp.webp" alt="NKNP 无感绕线电阻器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">NKNP 优势系列</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">绕线电阻器 · NKNP</div>
-              <h3>无感绕线电阻器</h3>
-              <p>采用无感绕制结构显著降低寄生电感，覆盖 1/2W–5W（含 5WS，3W 与 5WS 同为 Φ6.5×18 mm），适配高频脉冲电路。</p>
-              <div class="fx-product-tags"><span>1/2W–5W</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#series-nknp">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-knp.webp" alt="KNP / RX21 阻燃涂漆绕线电阻器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">KNP / RX21</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">绕线电阻器 · KNP / RX21</div>
-              <h3>绕线电阻器</h3>
-              <p>阻燃涂漆合金线绕制，按功率分档覆盖 0.1Ω–2.2kΩ，绝缘电压 350V（1/4W–2W）至 500V（3W–5W），耐热抗过载。</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–2.2kΩ</span><span>350V/500V</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#knp-table">分档参数</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media">
-              <img src="assets/images/factory-winding.webp" alt="无引线绕线电阻器绕线产线" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 台单头专机</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">绕线电阻器 · 紧凑装配</div>
-              <h3>无引线绕线电阻器</h3>
-              <p>面向紧凑安装与自动化贴装需求，依托 8 台无引线单头绕线专机提供编带包装与灵活端部结构选择。</p>
-              <div class="fx-product-tags"><span>无引线</span><span>卷盘编带</span><span>省空间</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#spec-table">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-rxm.webp" alt="RXM 双端帽线绕型晶圆电阻器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">RXM · UL1412</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">晶圆 MELF · RXM</div>
-              <h3>线绕型晶圆电阻器</h3>
-              <p>黑漆双金属端帽圆柱结构，覆盖 0207 / 0309 / 0410 / 0411，使用温度 −55℃~+275℃，通过 UL1412 不燃性测试。</p>
-              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275℃</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="quality.html#rxm-reference">封装尺寸</a>
-                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
               <img src="assets/images/series-cf.webp" alt="CF / RT 碳膜电阻器" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CF / RT</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">碳膜电阻器 · GB/T 5729-2003</div>
+              <div class="fx-product-meta">CF / RT</div>
               <h3>碳膜电阻器</h3>
-              <p>成熟通用型轴向碳膜电阻器，覆盖 1/8W–5W 全段功率，−55~+125℃（70℃ 基准降额），兼顾成本与大批量稳定供货。</p>
+              <p>覆盖 1/8W 至 5W 的成熟通用型轴向碳膜电阻器，参考 GB/T 5729-2003 规范，工作温度 −55°C 至 +125°C（70°C 基准降额），兼顾批量成本与长期一致性。</p>
               <div class="fx-product-tags"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±5% (J)</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#series-cf">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=carbon#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/products/cf.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=carbon#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-mf.webp" alt="MF / RJ 精密金属膜电阻器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">MF / RJ · ±1%</span>
+              <img src="assets/images/series-mf.webp" alt="MF / RJ 金属膜电阻器" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">MF / RJ</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">金属膜电阻器 · MF / RJ</div>
+              <div class="fx-product-meta">MF / RJ</div>
               <h3>金属膜电阻器</h3>
-              <p>钴蓝精密金属膜经 40 台刻槽机精密修调，±1% 精度与 ±100 ppm/℃ 温漂，支持 T 编带、散装与 FBT 立式编带。</p>
-              <div class="fx-product-tags"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/℃</span></div>
+              <p>钴蓝精密金属膜电阻器，由 40 台刻槽机精密修调，实现 ±1% 阻值精度、±100 ppm/°C 低温度系数与低电流噪声，支持 1/8W–3W 与 FBT 立式编带。</p>
+              <div class="fx-product-tags"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/°C</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#series-mf">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=metal#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/products/mf.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=metal#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
@@ -339,98 +320,96 @@
               <span class="fx-product-badge">MOF / RY</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">金属氧化膜电阻器 · MOF / RY</div>
+              <div class="fx-product-meta">MOF / RY</div>
               <h3>金属氧化膜电阻器</h3>
-              <p>灰白阻燃无机涂漆与耐高温氧化膜层，涵盖 1/4W–5W（含 WS 紧凑型），具备优良耐热、低噪声与抗脉冲能力。</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–560kΩ</span><span>±2%/±5%</span></div>
+              <p>灰白无机阻燃涂装金属氧化膜电阻器，覆盖 1/4W 至 5W（含小型化 WS 系列），阻值 0.1Ω–560kΩ，具备优异的耐高温、抗脉冲与过载耐受能力。</p>
+              <div class="fx-product-tags"><span>1/4W–5W (WS)</span><span>0.1Ω–560kΩ</span><span>±2% / ±5%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#series-mof">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=oxide#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/products/mof.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=oxide#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="assets/images/factory-welding.webp" alt="电阻成型与引线加工" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">24 台成型专机</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">电阻器二次加工 · M / F / FK</div>
-              <h3>电阻成型加工</h3>
-              <p>支持 M 卧式（M12.5–M22.5 参考）、F 立式、FK 立式内 K、内弯及青蛙腿成型，按 PCB 孔位与装配空间定制。</p>
-              <div class="fx-product-tags"><span>M / F / FK</span><span>青蛙腿/内弯</span><span>按图定制</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#forming-packaging">成型说明</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="assets/images/factory-taping.webp" alt="立式编带加工" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">FBT / T 编带</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">电阻器二次加工 · 自动插件</div>
-              <h3>立式编带加工</h3>
-              <p>提供 T 轴向编带、FBT 立式编带（覆盖 MF 1/2W(1WS)–3W(5WS) 等）与卷盘包装，适配高速自动插件连续作业。</p>
-              <div class="fx-product-tags"><span>FBT 立式</span><span>T 型轴向</span><span>自动插件</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#forming-packaging">包装说明</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="assets/images/hero-flagship.webp" alt="大功率电阻器" width="1344" height="756" loading="lazy" decoding="async">
-              <span class="fx-product-badge">1W–40W 高负载</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">功率电阻器 · 高热载</div>
-              <h3>大功率电阻器</h3>
-              <p>覆盖水泥壳与多种大功率封装结构，1–10W 按 70℃ 环温、15W 以上按 25℃ 环温评估散热与过载余量。</p>
-              <div class="fx-product-tags"><span>1W–40W</span><span>绕线/膜芯</span><span>高散热</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#cr-cement">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="assets/images/pillar-cement-forming.webp" alt="套管电阻器" width="1152" height="864" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 台套管专机</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">绝缘强化 · 散装 / T52 / F 型</div>
-              <h3>套管电阻器</h3>
-              <p>配备 8 台套管成型专机，提供散装套管、T52 编带套管与 F 型立式套管，增强爬电距离、绝缘与机械防护。</p>
-              <div class="fx-product-tags"><span>T52 套管</span><span>F 型套管</span><span>绝缘保护</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#forming-packaging">成型说明</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
+          <article class="fx-product-card" data-cat="wirewound">
             <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-cr.webp" alt="CR-L 轴向与 CR-M 立式水泥电阻器" width="655" height="491" loading="lazy" decoding="async">
+              <img src="assets/images/series-knp.webp" alt="KNP / RX21 阻燃涂装绕线电阻器" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">KNP / RX21</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">KNP / RX21</div>
+              <h3>阻燃涂装绕线电阻器</h3>
+              <p>优质电阻合金丝精密绕制并覆以阻燃绝缘漆，按功率分档覆盖 1/4W–5W（含 WS）与 0.1Ω–2.2kΩ，绝缘耐压 350V（1/4W–2W）至 500V（3W–5W）。</p>
+              <div class="fx-product-tags"><span>1/4W–5W (WS)</span><span>0.1Ω–2.2kΩ</span><span>350V / 500V</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/products/knp.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=wirewound#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="wirewound">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/series-nknp.webp" alt="NKNP 无感绕线电阻器" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">NKNP</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">NKNP</div>
+              <h3>无感绕线电阻器</h3>
+              <p>采用反向无感绕制工艺显著压低寄生电感，覆盖 1/2W 至 5W（含 5WS）共 6 档经核实规格，阻值 0.1Ω–43Ω，专为高频脉冲与开关电源吸收电路打造。</p>
+              <div class="fx-product-tags"><span>1/2W–5W (5WS)</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/products/nknp.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=nonInductive#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/series-rxm.webp" alt="RXM 线绕型晶圆 MELF 电阻器" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">RXM</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">RXM</div>
+              <h3>双端帽晶圆 MELF (UL1412)</h3>
+              <p>黑漆双金属端帽圆柱贴片（MELF）绕线结构，覆盖 0207 / 0309 / 0410 / 0411 四种封装，阻值 1Ω–100Ω，工作温度 −55°C 至 +275°C，通过 UL1412 不燃性测试。</p>
+              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/products/rxm.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=rxm#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/series-cr.webp" alt="CR 水泥大功率 / 无感水泥电阻器" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CR-L / CR-M</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">水泥电阻器 · 陶瓷水泥壳</div>
-              <h3>水泥大功率 / 无感水泥电阻器</h3>
-              <p>CR-L 轴向（1–40W）与 CR-M 立式（2–10W）陶瓷水泥壳封装，可选绕线芯（±300 ppm/℃）或膜芯（±700 ppm/℃），可按需无感绕制。</p>
-              <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>RoHS 合规</span></div>
+              <div class="fx-product-meta">CR</div>
+              <h3>水泥大功率电阻器</h3>
+              <p>符合 RoHS 的矩形陶瓷水泥外壳电阻器，提供 CR-L 轴向（1W–40W）与 CR-M 立式（2W–10W）两种形态，可选绕线芯（±300 ppm/°C）或膜芯（±700 ppm/°C）。</p>
+              <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>±5% / ±10%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data-zh.html#cr-cement">技术参数</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/products/cr.html">查看详情</a>
+                <a class="fx-product-link" href="/contact.html?product=highPower#inquiry"><span>询价此系列</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
         </div>
-        <div class="fx-product-empty" id="fx-product-empty" hidden>未找到匹配的产品，请调整筛选或搜索条件。</div>
+        <div class="fx-product-empty" id="fx-product-empty" hidden>未找到匹配的产品系列。</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">OEM SECONDARY PROCESSING</p>
+            <h2>引脚成型、绝缘套管与自动插件编带加工</h2>
+            <p>配备 24 台专业成型机（卧式 5、立式散装 5、立式编带 3、手摇 3、套管成型 8），按 PCB 孔距与产线工艺定制 M/F/FK 成型、青蛙腿、T52/F 型绝缘套管与 T/FBT 编带。</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="/products/forming.html"><span>进入 OEM 加工专页</span><span aria-hidden="true">→</span></a>
+              <a class="fx-btn fx-btn--ghost" href="/contact.html?product=forming#inquiry">咨询二次加工</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="assets/images/factory-taping.webp" alt="引脚成型、绝缘套管与自动插件编带加工" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
       </div>
     </section>
 
@@ -496,6 +475,6 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/flagship.js?v=7" defer></script>
+  <script src="assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>

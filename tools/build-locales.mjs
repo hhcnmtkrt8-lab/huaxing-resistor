@@ -2,14 +2,16 @@
 /**
  * Static 9-language generator & root page updater for hx-ohm.com.
  *
- * Generates 42 static HTML pages across:
- *   /pt/, /es/, /fr/, /ar/ (dir="rtl"), /ru/, /ko/, /ja/
- *   x { index.html, products.html, technical-data.html, quality.html, about.html, contact.html }
- *
- * Updates all 15 root ZH/EN HTML pages with:
- *   - 9-language context-preserving <details class="fx-lang-switch"> dropdown
- *   - 9-language <link rel="alternate" hreflang="..."> tags (on core 12 pages)
- *   - flagship.css?v=11 and flagship.js?v=7
+ * Generates:
+ *   - 42 localized core pages across /{pt,es,fr,ar,ru,ko,ja}/{index,products,technical-data,quality,about,contact}.html
+ *   - 72 dedicated product detail pages across:
+ *       /products/{cf,mf,mof,knp,nknp,rxm,cr,forming}.html (zh-CN)
+ *       /en/products/{cf,mf,mof,knp,nknp,rxm,cr,forming}.html (en)
+ *       /{pt,es,fr,ar,ru,ko,ja}/products/{cf,mf,mof,knp,nknp,rxm,cr,forming}.html
+ * Updates:
+ *   - All 15 root ZH/EN HTML pages with multi-level dropdown navigation, 9-language switcher,
+ *     de-cluttered Product Hub (7 studio series + dedicated OEM feature banner), and clickable homepage series links.
+ *   - sitemap.xml with all 128 multilingual indexable URLs.
  *
  * Usage: node tools/build-locales.mjs
  */
@@ -24,16 +26,19 @@ import ar from "./i18n-data/ar.mjs";
 import ru from "./i18n-data/ru.mjs";
 import ko from "./i18n-data/ko.mjs";
 import ja from "./i18n-data/ja.mjs";
+import { NAV_MENUS } from "./i18n-data/nav-menus.mjs";
+import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-pages.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "12";
-const JS_VER = "7";
+const CSS_VER = "13";
+const JS_VER = "8";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
 const DATE_MODIFIED = "2026-12-24";
 
 const NEW_LOCALES = [pt, es, fr, ar, ru, ko, ja];
+const LOCALE_BY_KEY = Object.fromEntries(NEW_LOCALES.map((l) => [l.slug, l]));
 
 const LANG_MENU = [
   { key: "zh", hreflang: "zh-CN", code: "中文", autonym: "简体中文", og: "zh_CN" },
@@ -48,95 +53,29 @@ const LANG_MENU = [
 ];
 
 const ROUTE_MAP = {
-  home: {
-    zh: "/",
-    en: "/index.html",
-    pt: "/pt/",
-    es: "/es/",
-    fr: "/fr/",
-    ar: "/ar/",
-    ru: "/ru/",
-    ko: "/ko/",
-    ja: "/ja/"
-  },
-  products: {
-    zh: "/products.html",
-    en: "/products-en.html",
-    pt: "/pt/products.html",
-    es: "/es/products.html",
-    fr: "/fr/products.html",
-    ar: "/ar/products.html",
-    ru: "/ru/products.html",
-    ko: "/ko/products.html",
-    ja: "/ja/products.html"
-  },
-  technical: {
-    zh: "/technical-data-zh.html",
-    en: "/technical-data.html",
-    pt: "/pt/technical-data.html",
-    es: "/es/technical-data.html",
-    fr: "/fr/technical-data.html",
-    ar: "/ar/technical-data.html",
-    ru: "/ru/technical-data.html",
-    ko: "/ko/technical-data.html",
-    ja: "/ja/technical-data.html"
-  },
-  quality: {
-    zh: "/quality.html",
-    en: "/quality-en.html",
-    pt: "/pt/quality.html",
-    es: "/es/quality.html",
-    fr: "/fr/quality.html",
-    ar: "/ar/quality.html",
-    ru: "/ru/quality.html",
-    ko: "/ko/quality.html",
-    ja: "/ja/quality.html"
-  },
-  about: {
-    zh: "/about.html",
-    en: "/about-us.html",
-    pt: "/pt/about.html",
-    es: "/es/about.html",
-    fr: "/fr/about.html",
-    ar: "/ar/about.html",
-    ru: "/ru/about.html",
-    ko: "/ko/about.html",
-    ja: "/ja/about.html"
-  },
-  contact: {
-    zh: "/contact.html",
-    en: "/contact-us.html",
-    pt: "/pt/contact.html",
-    es: "/es/contact.html",
-    fr: "/fr/contact.html",
-    ar: "/ar/contact.html",
-    ru: "/ru/contact.html",
-    ko: "/ko/contact.html",
-    ja: "/ja/contact.html"
-  },
-  terms: {
-    zh: "/terms-zh.html",
-    en: "/terms.html",
-    pt: "/pt/",
-    es: "/es/",
-    fr: "/fr/",
-    ar: "/ar/",
-    ru: "/ru/",
-    ko: "/ko/",
-    ja: "/ja/"
-  },
-  notfound: {
-    zh: "/",
-    en: "/index.html",
-    pt: "/pt/",
-    es: "/es/",
-    fr: "/fr/",
-    ar: "/ar/",
-    ru: "/ru/",
-    ko: "/ko/",
-    ja: "/ja/"
-  }
+  home: { zh: "/", en: "/index.html", pt: "/pt/", es: "/es/", fr: "/fr/", ar: "/ar/", ru: "/ru/", ko: "/ko/", ja: "/ja/" },
+  products: { zh: "/products.html", en: "/products-en.html", pt: "/pt/products.html", es: "/es/products.html", fr: "/fr/products.html", ar: "/ar/products.html", ru: "/ru/products.html", ko: "/ko/products.html", ja: "/ja/products.html" },
+  technical: { zh: "/technical-data-zh.html", en: "/technical-data.html", pt: "/pt/technical-data.html", es: "/es/technical-data.html", fr: "/fr/technical-data.html", ar: "/ar/technical-data.html", ru: "/ru/technical-data.html", ko: "/ko/technical-data.html", ja: "/ja/technical-data.html" },
+  quality: { zh: "/quality.html", en: "/quality-en.html", pt: "/pt/quality.html", es: "/es/quality.html", fr: "/fr/quality.html", ar: "/ar/quality.html", ru: "/ru/quality.html", ko: "/ko/quality.html", ja: "/ja/quality.html" },
+  about: { zh: "/about.html", en: "/about-us.html", pt: "/pt/about.html", es: "/es/about.html", fr: "/fr/about.html", ar: "/ar/about.html", ru: "/ru/about.html", ko: "/ko/about.html", ja: "/ja/about.html" },
+  contact: { zh: "/contact.html", en: "/contact-us.html", pt: "/pt/contact.html", es: "/es/contact.html", fr: "/fr/contact.html", ar: "/ar/contact.html", ru: "/ru/contact.html", ko: "/ko/contact.html", ja: "/ja/contact.html" },
+  terms: { zh: "/terms-zh.html", en: "/terms.html", pt: "/pt/", es: "/es/", fr: "/fr/", ar: "/ar/", ru: "/ru/", ko: "/ko/", ja: "/ja/" },
+  notfound: { zh: "/", en: "/index.html", pt: "/pt/", es: "/es/", fr: "/fr/", ar: "/ar/", ru: "/ru/", ko: "/ko/", ja: "/ja/" }
 };
+
+for (const slug of PRODUCT_SLUGS) {
+  ROUTE_MAP[`product-${slug}`] = {
+    zh: `/products/${slug}.html`,
+    en: `/en/products/${slug}.html`,
+    pt: `/pt/products/${slug}.html`,
+    es: `/es/products/${slug}.html`,
+    fr: `/fr/products/${slug}.html`,
+    ar: `/ar/products/${slug}.html`,
+    ru: `/ru/products/${slug}.html`,
+    ko: `/ko/products/${slug}.html`,
+    ja: `/ja/products/${slug}.html`
+  };
+}
 
 const RXM_ROWS = [
   ["RXM 0207", "1/4W, 1/2WS, 1WSS", "6.1 ± 0.3 mm", "2.5 mm", "2.6 mm", "2,000 / 6,500 pcs"],
@@ -151,6 +90,102 @@ const GALLERY_IMAGES = [
   "factory-taping.webp",
   "factory-welding.webp"
 ];
+
+const ZH_META = {
+  slug: "zh", lang: "zh-CN", ogLocale: "zh_CN", dir: "ltr", code: "中文",
+  brandName: "咸阳华星", brandSub: "HUAXING RESISTORS",
+  skipText: "跳至主要内容", navLabel: "主导航", menuOpenLabel: "打开导航菜单", langAria: "语言切换：中文",
+  nav: { home: "首页", products: "产品中心", technical: "技术资料", quality: "制造与品质", about: "关于华星", contact: "联系我们", cta: "获取报价" },
+  footer: { company: "深圳市咸阳华星机电有限公司 · Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.", icp: "粤ICP备07500667号", terms: "条款与隐私", privacy: "隐私政策" },
+  seriesRows: [
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "碳膜电阻器", construction: "碳膜，轴向引线", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J)；+350 至 −1000 ppm/°C", pack: "T 编带；B/P 散装" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属膜电阻器", construction: "金属膜，低噪声", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%；±100 ppm/°C", pack: "T 编带；B/P 散装；FBT 立式" },
+    { cat: "film", id: "series-mof", code: "MOF / RY", name: "金属氧化膜电阻器", construction: "金属氧化膜，阻燃涂装", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J)；±350 ppm/°C", pack: "T 编带；B/P 散装" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "阻燃涂装绕线电阻器", construction: "合金丝绕制，阻燃绝缘漆", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–2.2kΩ (按功率分档)", tol: "±5% (J)；±300 / ±500 ppm/°C", pack: "B/P 散装；T 编带" },
+    { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "无感绕线电阻器", construction: "反向无感绕制，低寄生电感", power: "1/2W–5W (含 5WS)", resistance: "0.1Ω–43Ω (按功率分档)", tol: "±5% (J)；以承认书为准", pack: "T 编带；B/P 散装" },
+    { cat: "power", id: "series-rxm", code: "RXM", name: "双端帽晶圆 MELF (UL1412)", construction: "双金属端帽圆柱贴片", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "压纹载带卷盘包装" },
+    { cat: "power", id: "series-cr", code: "CR", name: "水泥大功率电阻器", construction: "绕线芯或膜芯，陶瓷水泥壳", power: "CR-L 1–40W；CR-M 2–10W", resistance: "0.1Ω–56kΩ (按芯体)", tol: "J ±5% / K ±10%；±300/±700 ppm", pack: "按承认书确认" }
+  ],
+  knpHeads: ["额定功率", "阻值范围", "绝缘耐压", "精度与温漂"],
+  knpRows: [
+    ["1/4W", "0.1Ω–68Ω", "350V", "±5% (J) · 三段式 TCR"],
+    ["1/2W", "0.1Ω–300Ω", "350V", "R≥10Ω: ±300 ppm/°C"],
+    ["1W", "0.1Ω–470Ω", "350V", "5Ω<R<10Ω: ±500 ppm/°C"],
+    ["2W", "0.1Ω–820Ω", "350V", "R<5Ω: 未规定"],
+    ["3W", "0.1Ω–1.2kΩ", "500V", "B/P 散装 · T 编带"],
+    ["5W", "0.1Ω–2.2kΩ", "500V", "阻燃绝缘漆涂装"]
+  ],
+  rxmHeads: ["封装型号", "参考额定功率", "本体长度 L", "最大外径 D", "端帽高 D2", "典型包装"],
+  rxmNote: "其他关键数据：阻值范围 1Ω–100Ω；精度 F ±1%、G ±2%、J ±5%；工作温度 −55°C 至 +275°C；不燃性测试参考 UL1412。具体数量与功率以承认书为准。",
+  deratingCaption: "CF/RT 与 MF/RJ 在 −55°C 至 +70°C 保持 100% 额定功率，+70°C 至 +125°C 线性降额至 0%；RXM 晶圆 MELF 在 +70°C 以下满额输出，线性降额至 +275°C。",
+  formingCaption: "示意参考（非按比例）：样板涵盖 M 卧式（M12.5/M15/M20/M22.5 参考跨距）、F 立式、FK 立式内 K、内弯/青蛙腿立式编带及散装/T52/F 型绝缘套管；具体尺寸公差以承认书为准。",
+  crKicker: "CR 系列 · 水泥大功率 (A0)",
+  crTitle: "CR 水泥电阻选型与环温降额规则",
+  crIntro: "符合 RoHS 的矩形陶瓷水泥外壳电阻器，提供 CR-L 轴向与 CR-M 立式两种封装，按阻值需求匹配绕线芯或金属氧化膜芯。",
+  crBullets: [
+    "CR-L 轴向（10 档功率）：1W、2W、3W、5W、7W、10W、15W、20W、30W、40W。以 1W 为例：绕线芯 0.1Ω–22Ω；膜芯 25Ω–56kΩ。",
+    "CR-M 立式插装：2W、3W、5W、7W、10W（10W 提供窄壳与宽壳选项，按承认书确认）。",
+    "精度与芯体 TCR：J ±5% 或 K ±10%；绕线芯 ±300 ppm/°C；膜芯 ±700 ppm/°C。",
+    "额定环温分界规则：1W–10W 按 70°C 环境温度评估，15W 及以上按 25°C 环境温度评估，密闭机箱需留足散热余量。"
+  ],
+  equipHeads: ["成型类别", "设备数量", "工艺说明"],
+  formingEquipRows: [
+    ["卧式成型机", "5 台", "M 卧式跨距成型（参考 M12.5 / M15 / M20 / M22.5）"],
+    ["立式散装成型机", "5 台", "F 立式、FK 带内折防倾倒成型与青蛙腿成型"],
+    ["立式编带成型机", "3 台", "FBT 立式编带（含 MF/RJ 1/2W–3W）直配自动插件机"],
+    ["手摇成型机", "3 台", "打样、小批量与非标异形引脚快速制样"],
+    ["套管成型专机", "8 台", "散装套管、T52 编带套管与 F 型立式绝缘套管"]
+  ]
+};
+
+const EN_META = {
+  slug: "en", lang: "en", ogLocale: "en_US", dir: "ltr", code: "EN",
+  brandName: "XIANYANG HUAXING", brandSub: "HUAXING RESISTORS",
+  skipText: "Skip to content", navLabel: "Primary navigation", menuOpenLabel: "Open navigation menu", langAria: "Language: EN",
+  nav: { home: "Home", products: "Products", technical: "Technical Data", quality: "Quality", about: "About", contact: "Contact", cta: "Request a Quote" },
+  footer: { company: "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.", icp: "ICP 07500667", terms: "Terms & privacy", privacy: "Privacy Policy" },
+  seriesRows: [
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "Carbon Film Resistor", construction: "Carbon film, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J); +350 to −1000 ppm/°C", pack: "T taped; B/P bulk" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Metal Film Resistor", construction: "Metal film, low noise", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%; ±100 ppm/°C", pack: "T taped; B/P bulk; FBT radial" },
+    { cat: "film", id: "series-mof", code: "MOF / RY", name: "Metal Oxide Film Resistor", construction: "Metal oxide film, flame-retardant", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "T taped; B/P bulk" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Flame-Retardant Wirewound", construction: "Alloy wire, flame-retardant lacquer", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–2.2kΩ (by power)", tol: "±5% (J); ±300 / ±500 ppm/°C", pack: "B/P bulk; T taped" },
+    { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Non-Inductive Wirewound", construction: "Non-inductive winding, lacquer", power: "1/2W–5W (incl. 5WS)", resistance: "0.1Ω–43Ω (by power)", tol: "±5% (J); per acknowledgement", pack: "T taped; B/P bulk" },
+    { cat: "power", id: "series-rxm", code: "RXM", name: "Wirewound MELF (UL1412)", construction: "Dual end-cap cylindrical MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Embossed carrier tape; reel" },
+    { cat: "power", id: "series-cr", code: "CR", name: "Cement Power Resistor", construction: "Wirewound or film core, cement", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0.1Ω–56kΩ (by core)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "Per acknowledgement" }
+  ],
+  knpHeads: ["Power", "Resistance Range", "Insulation", "Tolerance & TCR"],
+  knpRows: [
+    ["1/4W", "0.1Ω–68Ω", "350V", "±5% (J) · 3-band TCR"],
+    ["1/2W", "0.1Ω–300Ω", "350V", "R≥10Ω: ±300 ppm/°C"],
+    ["1W", "0.1Ω–470Ω", "350V", "5Ω<R<10Ω: ±500 ppm/°C"],
+    ["2W", "0.1Ω–820Ω", "350V", "R<5Ω: unspecified"],
+    ["3W", "0.1Ω–1.2kΩ", "500V", "B/P bulk · T taped"],
+    ["5W", "0.1Ω–2.2kΩ", "500V", "Flame-retardant lacquer"]
+  ],
+  rxmHeads: ["Size / model", "Rated power reference", "Body length L", "Max diameter D", "Cap height D2", "Typical packaging"],
+  rxmNote: "Other key data: resistance range 1Ω–100Ω; tolerance F ±1%, G ±2%, J ±5%; operating temperature −55°C to +275°C; non-flammability tested to UL1412.",
+  deratingCaption: "CF/RT and MF/RJ hold 100% rated power from −55°C to +70°C and derate linearly to 0% at +125°C. RXM MELF holds 100% load to 70°C and derates linearly to 0% at +275°C.",
+  formingCaption: "Non-proportional schematic: M horizontal (M12.5/M15/M20/M22.5 pitch references), F vertical, FK inner-kink, frog-leg radial taping, and bulk/T52/F-type insulated sleeving.",
+  crKicker: "CR SERIES · CEMENT POWER (A0)",
+  crTitle: "CR Cement Power Ratings & Ambient Rules",
+  crIntro: "RoHS-compliant rectangular ceramic cement resistors offered in CR-L axial and CR-M vertical formats with wirewound or metal-oxide film cores.",
+  crBullets: [
+    "CR-L Axial (10 steps): 1W, 2W, 3W, 5W, 7W, 10W, 15W, 20W, 30W, 40W. Example at 1W: wirewound core 0.1Ω–22Ω; film core 25Ω–56kΩ.",
+    "CR-M Vertical Radial: 2W, 3W, 5W, 7W, 10W (10W available in narrow and wide body options confirmed per datasheet).",
+    "Tolerance & TCR by Core: J ±5% or K ±10%; wirewound core ±300 ppm/°C; film core ±700 ppm/°C.",
+    "Rated Ambient Temperature Split: 1W–10W rated at 70°C ambient, while 15W+ is rated at 25°C ambient — factor this into enclosed thermal budgets."
+  ],
+  equipHeads: ["Machine Category", "Units", "Process Capability"],
+  formingEquipRows: [
+    ["Horizontal Forming", "5 units", "M-type horizontal bends (M12.5 / M15 / M20 / M22.5 pitch references)"],
+    ["Vertical Bulk Forming", "5 units", "F vertical, FK inner-kink anti-tilt, and frog-leg bends"],
+    ["Vertical Taped Forming", "3 units", "FBT radial vertical taping (incl. MF/RJ 1/2W–3W) for auto-insertion"],
+    ["Manual Forming", "3 units", "Rapid prototyping, small batches, and non-standard lead profiles"],
+    ["Insulated Sleeving", "8 units", "Bulk sleeved, T52 taped sleeved, and F-type vertical sleeved builds"]
+  ]
+};
+
+const ALL_LANGS = [ZH_META, EN_META, ...NEW_LOCALES];
 
 function esc(value) {
   return String(value ?? "")
@@ -190,6 +225,77 @@ function renderLangSwitcher(pageKey, currentKey, summaryAria) {
   ].join("\n");
 }
 
+const CHEVRON_SVG = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+function renderMultiLevelNav(langKey, navLabels, navAria) {
+  const m = NAV_MENUS[langKey];
+  const arrow = langKey === "ar" ? "←" : "→";
+  const prodUrl = ROUTE_MAP.products[langKey];
+  const techUrl = ROUTE_MAP.technical[langKey];
+  const qualUrl = ROUTE_MAP.quality[langKey];
+  const aboutUrl = ROUTE_MAP.about[langKey];
+  const contactUrl = ROUTE_MAP.contact[langKey];
+  const formingUrl = ROUTE_MAP["product-forming"][langKey];
+
+  const filmLinks = ["cf", "mf", "mof"]
+    .map((s) => `            <a href="${ROUTE_MAP[`product-${s}`][langKey]}"><strong>${esc(m.productsItems[s][0])}</strong><span>${esc(m.productsItems[s][1])}</span></a>`)
+    .join("\n");
+  const powerLinks = ["knp", "nknp", "rxm", "cr"]
+    .map((s) => `            <a href="${ROUTE_MAP[`product-${s}`][langKey]}"><strong>${esc(m.productsItems[s][0])}</strong><span>${esc(m.productsItems[s][1])}</span></a>`)
+    .join("\n");
+  const techLinks = m.techItems
+    .map(([anchor, title, sub]) => {
+      const href = anchor === "FORMING" ? formingUrl : `${techUrl}${anchor}`;
+      return `          <a href="${href}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`;
+    })
+    .join("\n");
+  const qualLinks = m.qualityItems
+    .map(([anchor, title, sub]) => `          <a href="${qualUrl}${anchor}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
+    .join("\n");
+
+  return `      <nav class="fx-nav" id="primary-nav" aria-label="${esc(navAria)}">
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="${prodUrl}">${esc(navLabels.products)}</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="${esc(m.expandAria)}">${CHEVRON_SVG}</button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">${esc(m.filmGroup)}</div>
+${filmLinks}
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">${esc(m.powerGroup)}</div>
+${powerLinks}
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="${formingUrl}"><strong>${esc(m.oemFootTitle)}</strong><span>${esc(m.oemFootSub)} ${arrow}</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="${techUrl}">${esc(navLabels.technical)}</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="${esc(m.expandAria)}">${CHEVRON_SVG}</button>
+          </div>
+          <div class="fx-nav-drop">
+${techLinks}
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="${qualUrl}">${esc(navLabels.quality)}</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="${esc(m.expandAria)}">${CHEVRON_SVG}</button>
+          </div>
+          <div class="fx-nav-drop">
+${qualLinks}
+          </div>
+        </div>
+        <a href="${aboutUrl}">${esc(navLabels.about)}</a>
+        <a href="${contactUrl}">${esc(navLabels.contact)}</a>
+      </nav>`;
+}
+
 function renderOrgJsonLd() {
   return {
     "@type": "Organization",
@@ -218,7 +324,7 @@ function renderOrgJsonLd() {
   };
 }
 
-function renderHead(L, pageKey, { title, description, pageType = "WebPage", breadcrumbLabel = "", preloadHero = false }) {
+function renderHead(L, pageKey, { title, description, pageType = "WebPage", breadcrumbLabel = "", parentBreadcrumb = null, preloadHero = false, assetPrefix = "../", productSchema = null }) {
   const canonicalPath = ROUTE_MAP[pageKey][L.slug];
   const canonicalUrl = `${SITE}${canonicalPath}`;
   const homeUrl = `${SITE}${ROUTE_MAP.home[L.slug]}`;
@@ -247,20 +353,34 @@ function renderHead(L, pageKey, { title, description, pageType = "WebPage", brea
       dateModified: DATE_MODIFIED,
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: `${SITE}/assets/images/${preloadHero ? "hero-flagship.webp" : "og-cover.jpg"}`
+        url: `${SITE}/assets/images/${preloadHero ? "hero-flagship.webp" : (productSchema ? productSchema.image : "og-cover.jpg")}`
       },
       ...(breadcrumbLabel ? { breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` } } : {})
     }
   ];
 
   if (breadcrumbLabel) {
+    const items = [{ "@type": "ListItem", position: 1, name: L.nav.home, item: homeUrl }];
+    if (parentBreadcrumb) {
+      items.push({ "@type": "ListItem", position: 2, name: parentBreadcrumb.name, item: `${SITE}${parentBreadcrumb.url}` });
+      items.push({ "@type": "ListItem", position: 3, name: breadcrumbLabel, item: canonicalUrl });
+    } else {
+      items.push({ "@type": "ListItem", position: 2, name: breadcrumbLabel, item: canonicalUrl });
+    }
+    graph.push({ "@type": "BreadcrumbList", "@id": `${canonicalUrl}#breadcrumb`, itemListElement: items });
+  }
+
+  if (productSchema) {
     graph.push({
-      "@type": "BreadcrumbList",
-      "@id": `${canonicalUrl}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: L.nav.home, item: homeUrl },
-        { "@type": "ListItem", position: 2, name: breadcrumbLabel, item: canonicalUrl }
-      ]
+      "@type": "Product",
+      "@id": `${canonicalUrl}#product`,
+      name: productSchema.name,
+      description: productSchema.description,
+      image: `${SITE}/assets/images/${productSchema.image}`,
+      sku: productSchema.code,
+      brand: { "@id": `${SITE}/#organization` },
+      manufacturer: { "@id": `${SITE}/#organization` },
+      url: canonicalUrl
     });
   }
 
@@ -297,37 +417,33 @@ ${altOg}
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${SITE}/assets/images/og-cover.jpg?v=${OG_VER}">
-  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/images/logo-512.png">
+  <link rel="icon" href="${assetPrefix}assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="${assetPrefix}assets/images/logo-512.png">
   <script type="application/ld+json">
 ${ldJson}
   </script>
-${preloadHero ? '  <link rel="preload" href="../assets/images/hero-flagship.webp" as="image" type="image/webp">\n' : ""}  <link rel="preload" href="../assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=${CSS_VER}">
+${preloadHero ? `  <link rel="preload" href="${assetPrefix}assets/images/hero-flagship.webp" as="image" type="image/webp">\n` : ""}  <link rel="preload" href="${assetPrefix}assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${assetPrefix}assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="${assetPrefix}assets/css/flagship.css?v=${CSS_VER}">
 </head>`;
 }
 
-function renderHeader(L, pageKey) {
+function renderHeader(L, pageKey, brandHrefOverride = null) {
+  const brandHref = brandHrefOverride || ROUTE_MAP.home[L.slug];
+  const contactHref = `${ROUTE_MAP.contact[L.slug]}#inquiry`;
   return `  <a class="fx-skip" href="#main-content">${esc(L.skipText)}</a>
   <header class="fx-header">
     <div class="fx-shell fx-header-inner">
-      <a class="fx-brand" href="index.html">
+      <a class="fx-brand" href="${brandHref}">
         <span class="fx-brand-mark" aria-hidden="true">HX</span>
         <span class="fx-brand-copy">
           <strong>${esc(L.brandName)}</strong><span>${esc(L.brandSub)}</span>
         </span>
       </a>
-      <nav class="fx-nav" id="primary-nav" aria-label="${esc(L.navLabel)}">
-        <a href="products.html">${esc(L.nav.products)}</a>
-        <a href="technical-data.html">${esc(L.nav.technical)}</a>
-        <a href="quality.html">${esc(L.nav.quality)}</a>
-        <a href="about.html">${esc(L.nav.about)}</a>
-        <a href="contact.html">${esc(L.nav.contact)}</a>
-      </nav>
+${renderMultiLevelNav(L.slug, L.nav, L.navLabel)}
       <div class="fx-actions">
 ${renderLangSwitcher(pageKey, L.slug, L.langAria)}
-        <a class="fx-cta" href="contact.html#inquiry">${esc(L.nav.cta)}</a>
+        <a class="fx-cta" href="${contactHref}">${esc(L.nav.cta)}</a>
         <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="${esc(L.menuOpenLabel)}">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
@@ -336,22 +452,23 @@ ${renderLangSwitcher(pageKey, L.slug, L.langAria)}
   </header>`;
 }
 
-function renderFooter(L) {
+function renderFooter(L, assetPrefix = "../") {
+  const termsUrl = L.slug === "zh" ? "/terms-zh.html" : "/terms.html";
   return `  <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> ${esc(L.footer.company)}</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">${esc(L.footer.icp)}</a><span>·</span><a class="fx-shared-link" href="../terms.html">${esc(L.footer.terms)}</a><span>·</span><a class="fx-shared-link" href="../terms.html#privacy">${esc(L.footer.privacy)}</a><span>·</span><a href="../llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">${esc(L.footer.icp)}</a><span>·</span><a class="fx-shared-link" href="${termsUrl}">${esc(L.footer.terms)}</a><span>·</span><a class="fx-shared-link" href="${termsUrl}#privacy">${esc(L.footer.privacy)}</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
-      <a href="products.html">${esc(L.nav.products)}</a>
-      <a href="technical-data.html">${esc(L.nav.technical)}</a>
-      <a href="quality.html">${esc(L.nav.quality)}</a>
-      <a href="about.html">${esc(L.nav.about)}</a>
-      <a href="contact.html">${esc(L.nav.contact)}</a>
+      <a href="${ROUTE_MAP.products[L.slug]}">${esc(L.nav.products)}</a>
+      <a href="${ROUTE_MAP.technical[L.slug]}">${esc(L.nav.technical)}</a>
+      <a href="${ROUTE_MAP.quality[L.slug]}">${esc(L.nav.quality)}</a>
+      <a href="${ROUTE_MAP.about[L.slug]}">${esc(L.nav.about)}</a>
+      <a href="${ROUTE_MAP.contact[L.slug]}">${esc(L.nav.contact)}</a>
     </div>
   </footer>
-  <script src="../assets/js/main.js?v=${MAIN_JS_VER}" defer></script>
-  <script src="../assets/js/flagship.js?v=${JS_VER}" defer></script>
+  <script src="${assetPrefix}assets/js/main.js?v=${MAIN_JS_VER}" defer></script>
+  <script src="${assetPrefix}assets/js/flagship.js?v=${JS_VER}" defer></script>
 </body>
 </html>
 `;
@@ -400,6 +517,10 @@ function renderForm(L, isPageForm = false) {
         </form>`;
 }
 
+function seriesSlugFromId(id) {
+  return id.replace(/^series-/, "");
+}
+
 function renderHome(L) {
   const h = L.home;
   const arrow = L.dir === "rtl" ? "←" : "→";
@@ -426,17 +547,19 @@ function renderHome(L) {
 
   const th = h.tableHeads;
   const seriesRowsHtml = L.seriesRows
-    .map(
-      (r) => `            <tr data-cat="${esc(r.cat)}">
-              <td><div class="fx-code">${esc(r.code)}</div><span class="fx-row-name">${esc(r.name)}</span></td>
+    .map((r) => {
+      const pSlug = seriesSlugFromId(r.id);
+      const detailUrl = ROUTE_MAP[`product-${pSlug}`][L.slug];
+      return `            <tr data-cat="${esc(r.cat)}">
+              <td><a class="fx-series-link" href="${detailUrl}"><div class="fx-code">${esc(r.code)}</div><span class="fx-row-name">${esc(r.name)}</span></a></td>
               <td data-label="${esc(th[1])}">${esc(r.construction)}</td>
               <td class="fx-mono" data-label="${esc(th[2])}">${esc(r.power)}</td>
               <td class="fx-mono" data-label="${esc(th[3])}">${esc(r.resistance)}</td>
               <td class="fx-mono-muted" data-label="${esc(th[4])}">${esc(r.tol)}</td>
               <td data-label="${esc(th[5])}">${esc(r.pack)}</td>
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="${esc(r.code)}">${esc(h.quoteBtn)}</button></td>
-            </tr>`
-    )
+            </tr>`;
+    })
     .join("\n");
 
   const formingCardsHtml = h.formingCards
@@ -510,7 +633,7 @@ function renderHome(L) {
 
   return `${renderHead(L, "home", { title: h.title, description: h.description, preloadHero: true })}
 <body class="flagship-home">
-${renderHeader(L, "home")}
+${renderHeader(L, "home", "index.html")}
   <main id="main-content">
     <section class="fx-hero" id="top">
       <img class="fx-hero-bg" src="../assets/images/hero-flagship.webp" alt="${esc(h.title)}" width="1344" height="756" fetchpriority="high" decoding="async">
@@ -595,7 +718,7 @@ ${seriesRowsHtml}
         <div class="fx-four-grid">
 ${formingCardsHtml}
         </div>
-        <p class="fx-section-action"><a href="technical-data.html#forming-packaging"><span>${esc(h.formingAction)}</span><span aria-hidden="true">${arrow}</span></a></p>
+        <p class="fx-section-action"><a href="${ROUTE_MAP["product-forming"][L.slug]}"><span>${esc(h.formingAction)}</span><span aria-hidden="true">${arrow}</span></a></p>
       </div>
     </section>
     <section class="fx-mfg" id="manufacturing">
@@ -678,24 +801,32 @@ ${renderFooter(L)}`;
 
 function renderProducts(L) {
   const p = L.products;
+  const ui = NAV_MENUS[L.slug].ui;
   const arrow = L.dir === "rtl" ? "←" : "→";
-  const cardsHtml = p.cards
-    .map((c) => {
-      const mediaCls = c.render ? "fx-product-media fx-product-media--render" : "fx-product-media";
-      const tagsHtml = c.tags.map((t) => `<span>${esc(t)}</span>`).join("");
-      return `          <article class="fx-product-card" data-cat="${esc(c.cat)}">
-            <div class="${mediaCls}">
-              <img src="../assets/images/${esc(c.img)}" alt="${esc(c.title)}" width="${c.w}" height="${c.h}" loading="lazy" decoding="async">
-              <span class="fx-product-badge">${esc(c.badge)}</span>
+  const seriesSlugs = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr"];
+
+  const cardsHtml = seriesSlugs
+    .map((slug) => {
+      const meta = PRODUCT_META[slug];
+      const row = L.seriesRows.find((r) => r.id === `series-${slug}`);
+      const cardData = p.cards.find((c) => c.img === meta.img);
+      const detailHref = ROUTE_MAP[`product-${slug}`][L.slug];
+      const desc = cardData ? cardData.desc : `${row.construction} · ${row.power} · ${row.resistance}`;
+      const tags = cardData ? cardData.tags : [row.power, row.resistance, row.tol.split(";")[0]];
+      const tagsHtml = tags.map((t) => `<span>${esc(t)}</span>`).join("");
+      return `          <article class="fx-product-card" data-cat="${esc(meta.cat)}">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/${esc(meta.img)}" alt="${esc(row.name)}" width="${meta.w}" height="${meta.h}" loading="lazy" decoding="async">
+              <span class="fx-product-badge">${esc(meta.code)}</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">${esc(c.meta)}</div>
-              <h3>${esc(c.title)}</h3>
-              <p>${esc(c.desc)}</p>
+              <div class="fx-product-meta">${esc(row.code)}</div>
+              <h3>${esc(row.name)}</h3>
+              <p>${esc(desc)}</p>
               <div class="fx-product-tags">${tagsHtml}</div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="${esc(c.specHref)}">${esc(p.specBtn)}</a>
-                <a class="fx-product-link" href="contact.html?product=${esc(c.prod)}#inquiry"><span>${esc(p.quoteBtn)}</span><span aria-hidden="true">${arrow}</span></a>
+                <a class="fx-product-spec-link" href="${detailHref}">${esc(ui.viewDetail)}</a>
+                <a class="fx-product-link" href="contact.html?product=${esc(meta.prodQuery)}#inquiry"><span>${esc(p.quoteBtn)}</span><span aria-hidden="true">${arrow}</span></a>
               </div>
             </div>
           </article>`;
@@ -714,7 +845,7 @@ function renderProducts(L) {
 
   return `${renderHead(L, "products", { title: p.title, description: p.description, breadcrumbLabel: L.nav.products })}
 <body class="flagship-page">
-${renderHeader(L, "products")}
+${renderHeader(L, "products", "index.html")}
   <main id="main-content" class="fx-page-main">
     <section class="fx-page-hero">
       <div class="fx-shell">
@@ -734,17 +865,31 @@ ${renderHeader(L, "products")}
       <div class="fx-shell">
         <h2 class="sr-only">${esc(L.nav.products)}</h2>
         <div class="fx-product-toolbar">
-          <div class="fx-filter-row" role="group" aria-label="${esc(p.eyebrow)}"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">${esc(p.filters.all)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">${esc(p.filters.wirewound)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">${esc(p.filters.film)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">${esc(p.filters.processing)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">${esc(p.filters.other)}</button></div>
+          <div class="fx-filter-row" role="group" aria-label="${esc(p.eyebrow)}"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">${esc(ui.filterAll)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">${esc(p.filters.film)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">${esc(p.filters.wirewound)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">${esc(L.home.filters.power)}</button></div>
           <div class="fx-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
             <input id="fx-product-search" type="text" placeholder="${esc(p.searchPh)}" aria-label="${esc(p.searchPh)}">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">${p.cards.length}</span> ${esc(p.countSuffix)}</p>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> ${esc(p.countSuffix)}</p>
         <div class="fx-product-grid" id="fx-product-grid">
 ${cardsHtml}
         </div>
         <div class="fx-product-empty" id="fx-product-empty" hidden>${esc(p.empty)}</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">${esc(ui.oemEyebrow)}</p>
+            <h2>${esc(ui.oemTitle)}</h2>
+            <p>${esc(ui.oemDesc)}</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="${ROUTE_MAP["product-forming"][L.slug]}"><span>${esc(ui.oemCta)}</span><span aria-hidden="true">${arrow}</span></a>
+              <a class="fx-btn fx-btn--ghost" href="contact.html?product=forming#inquiry">${esc(p.quoteBtn)}</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="../assets/images/factory-taping.webp" alt="${esc(ui.oemTitle)}" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
       </div>
     </section>
     <section class="fx-section fx-section--subtle">
@@ -758,10 +903,6 @@ ${cardsHtml}
         </div>
         <div class="fx-card-grid">
 ${compareHtml}
-        </div>
-        <div class="fx-diagram-box">
-          <img src="../assets/images/forming-guide.svg" alt="${esc(L.home.formingTitle)}" width="960" height="260" loading="lazy" decoding="async">
-          <p class="fx-diagram-caption">${esc(L.home.formingCaption)}</p>
         </div>
       </div>
     </section>
@@ -791,16 +932,18 @@ function renderTechnical(L) {
   const th = h.tableHeads.slice(0, 6);
 
   const mainRowsHtml = L.seriesRows
-    .map(
-      (r) => `              <tr id="${esc(r.id)}">
-                <td><span class="fx-code">${esc(r.code)}</span><div class="fx-row-name">${esc(r.name)}</div></td>
+    .map((r) => {
+      const pSlug = seriesSlugFromId(r.id);
+      const detailHref = ROUTE_MAP[`product-${pSlug}`][L.slug];
+      return `              <tr id="${esc(r.id)}">
+                <td><a class="fx-series-link" href="${detailHref}"><span class="fx-code">${esc(r.code)}</span><div class="fx-row-name">${esc(r.name)}</div></a></td>
                 <td data-label="${esc(th[1])}">${esc(r.construction)}</td>
                 <td class="fx-mono" data-label="${esc(th[2])}">${esc(r.power)}</td>
                 <td class="fx-mono" data-label="${esc(th[3])}">${esc(r.resistance)}</td>
                 <td class="fx-mono-muted" data-label="${esc(th[4])}">${esc(r.tol)}</td>
                 <td data-label="${esc(th[5])}">${esc(r.pack)}</td>
-              </tr>`
-    )
+              </tr>`;
+    })
     .join("\n");
 
   const knpRowsHtml = t.knpRows
@@ -843,7 +986,7 @@ function renderTechnical(L) {
 
   return `${renderHead(L, "technical", { title: t.title, description: t.description, breadcrumbLabel: L.nav.technical })}
 <body class="flagship-page">
-${renderHeader(L, "technical")}
+${renderHeader(L, "technical", "index.html")}
   <main id="main-content" class="fx-page-main">
     <section class="fx-page-hero">
       <div class="fx-shell">
@@ -1085,7 +1228,7 @@ function renderQuality(L) {
 
   return `${renderHead(L, "quality", { title: q.title, description: q.description, breadcrumbLabel: L.nav.quality })}
 <body class="flagship-page">
-${renderHeader(L, "quality")}
+${renderHeader(L, "quality", "index.html")}
   <main id="main-content" class="fx-page-main">
     <section class="fx-page-hero">
       <div class="fx-shell">
@@ -1115,7 +1258,7 @@ ${principlesHtml}
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--subtle" id="process">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -1129,7 +1272,7 @@ ${stepsHtml}
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--white">
+    <section class="fx-section fx-section--white" id="equipment">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -1154,7 +1297,7 @@ ${equipRowsHtml}
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--subtle" id="lab">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -1286,7 +1429,7 @@ function renderAbout(L) {
 
   return `${renderHead(L, "about", { title: a.title, description: a.description, pageType: "AboutPage", breadcrumbLabel: L.nav.about })}
 <body class="flagship-page">
-${renderHeader(L, "about")}
+${renderHeader(L, "about", "index.html")}
   <main id="main-content" class="fx-page-main">
     <section class="fx-page-hero">
       <div class="fx-shell">
@@ -1427,7 +1570,7 @@ function renderContact(L) {
 
   return `${renderHead(L, "contact", { title: c.title, description: c.description, pageType: "ContactPage", breadcrumbLabel: L.nav.contact })}
 <body class="flagship-page">
-${renderHeader(L, "contact")}
+${renderHeader(L, "contact", "index.html")}
   <main id="main-content" class="fx-page-main">
     <section class="fx-page-hero">
       <div class="fx-shell">
@@ -1480,8 +1623,250 @@ ${checklistHtml}
 ${renderFooter(L)}`;
 }
 
+/**
+ * Render one dedicated product/service detail page for any of the 9 languages.
+ */
+function renderProductDetail(L, pSlug) {
+  const meta = PRODUCT_META[pSlug];
+  const m = NAV_MENUS[L.slug];
+  const ui = m.ui;
+  const arrow = L.dir === "rtl" ? "←" : "→";
+  const pageKey = `product-${pSlug}`;
+  const assetPrefix = L.slug === "zh" ? "../" : "../../";
+  const contactUrl = ROUTE_MAP.contact[L.slug];
+  const productsUrl = ROUTE_MAP.products[L.slug];
+  const techUrl = ROUTE_MAP.technical[L.slug];
+  const isZhEn = L.slug === "zh" || L.slug === "en";
+
+  const row = pSlug !== "forming" ? L.seriesRows.find((r) => r.id === `series-${pSlug}`) : null;
+  const customCopy = PRODUCT_COPY[L.slug]?.[pSlug];
+
+  let titleText;
+  let leadText;
+  let kpis;
+  let highlights;
+
+  if (customCopy) {
+    titleText = customCopy.title;
+    leadText = customCopy.lead;
+    highlights = customCopy.highlights;
+  } else {
+    titleText = pSlug === "forming" ? ui.oemTitle : m.productsItems[pSlug][0];
+    const cardMatch = pSlug === "forming"
+      ? { desc: ui.oemDesc }
+      : L.products.cards.find((c) => c.img === meta.img);
+    leadText = cardMatch ? cardMatch.desc : (row ? `${row.construction} · ${row.power} · ${row.resistance}` : ui.oemDesc);
+    highlights = pSlug === "forming"
+      ? L.home.formingCards.slice(0, 3)
+      : L.products.compareCards;
+  }
+
+  if (pSlug === "forming") {
+    kpis = ["24 Units", "M / F / FK", "T52 / F Sleeve", "B/P · T · FBT"];
+  } else {
+    kpis = [row.power, row.resistance, row.tol, row.pack];
+  }
+
+  const pageTitle = `${titleText} | ${L.brandName}`;
+  const kpiHtml = kpis
+    .map((val, i) => `            <div class="fx-pd-kpi"><span>${esc(ui.kpiLabels[i])}</span><strong>${esc(val)}</strong></div>`)
+    .join("\n");
+
+  const badgesHtml = meta.badges.map((b) => `<span>${esc(b)}</span>`).join("");
+
+  // Build focused series-specific technical detail section
+  let specSectionInner = "";
+  if (pSlug === "knp") {
+    const kh = isZhEn ? L.knpHeads : L.technical.knpHeads;
+    const kr = isZhEn ? L.knpRows : L.technical.knpRows;
+    specSectionInner = `        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>KNP / RX21</caption>
+              <thead><tr>${kh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${kr.map(([pw, res, ins, tol]) => `                <tr><td><span class="fx-code">${esc(pw)}</span></td><td class="fx-mono" data-label="${esc(kh[1])}">${esc(res)}</td><td class="fx-mono" data-label="${esc(kh[2])}">${esc(ins)}</td><td class="fx-mono-muted" data-label="${esc(kh[3])}">${esc(tol)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>`;
+  } else if (pSlug === "rxm") {
+    const rh = isZhEn ? L.rxmHeads : L.quality.rxmHeads;
+    const rnote = isZhEn ? L.rxmNote : L.quality.rxmNote;
+    const dcap = isZhEn ? L.deratingCaption : L.technical.deratingCaption;
+    specSectionInner = `        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>RXM 0207 / 0309 / 0410 / 0411</caption>
+              <thead><tr>${rh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${RXM_ROWS.map(([model, pw, len, dia, cap, pack]) => `                <tr><td><span class="fx-code">${esc(model)}</span></td><td class="fx-mono" data-label="${esc(rh[1])}">${esc(pw)}</td><td class="fx-mono" data-label="${esc(rh[2])}">${esc(len)}</td><td class="fx-mono" data-label="${esc(rh[3])}">${esc(dia)}</td><td class="fx-mono" data-label="${esc(rh[4])}">${esc(cap)}</td><td class="fx-mono" data-label="${esc(rh[5])}">${esc(pack)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="fx-table-note">${esc(rnote)}</p>
+        <div class="fx-diagram-box">
+          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="RXM MELF derating curve" width="960" height="320" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">${esc(dcap)}</p>
+        </div>`;
+  } else if (pSlug === "cr") {
+    const ck = isZhEn ? L.crKicker : L.technical.crKicker;
+    const ct = isZhEn ? L.crTitle : L.technical.crTitle;
+    const ci = isZhEn ? L.crIntro : L.technical.crIntro;
+    const cb = isZhEn ? L.crBullets : L.technical.crBullets;
+    specSectionInner = `        <div class="fx-card">
+          <div class="fx-card-kicker">${esc(ck)}</div>
+          <h3>${esc(ct)}</h3>
+          <p>${esc(ci)}</p>
+          <ul class="fx-check-list">
+${cb.map((b) => `            <li>${esc(b)}</li>`).join("\n")}
+          </ul>
+        </div>`;
+  } else if (pSlug === "forming") {
+    const fcap = isZhEn ? L.formingCaption : L.home.formingCaption;
+    const fcards = isZhEn
+      ? [
+          ["01 · M / F / FK", L.slug === "zh" ? "卧式与立式成型" : "Horizontal & Vertical Bends", L.slug === "zh" ? "M 卧式、F 立式、FK 带内折防倾倒立式成型与青蛙腿成型。" : "M horizontal, F vertical, FK inner-kink anti-tilt, and frog-leg radial profiles."],
+          ["02 · SLEEVING", L.slug === "zh" ? "绝缘套管专机 (8 台)" : "Insulated Sleeving (8 Units)", L.slug === "zh" ? "支持散装套管、T52 编带套管与 F 型立式套管，增强高压爬电防护。" : "Bulk sleeved, T52 taped sleeved, and F-type vertical sleeved builds."],
+          ["03 · AXIAL & BULK", L.slug === "zh" ? "B/P 散装与 T 轴向编带" : "B/P Bulk & T Axial Tape", L.slug === "zh" ? "B/P 盒装适配打样与灵活排产，T 型轴向编带适配自动卧式插件机。" : "B/P boxes for prototyping and flexible kitting; T axial ammo tape for auto-insertion."],
+          ["04 · FBT & REEL", L.slug === "zh" ? "FBT 立式编带与卷盘" : "FBT Radial & SMT Reel", L.slug === "zh" ? "FBT 立式编带覆盖 MF/RJ 1/2W–3W；RXM 晶圆采用压纹载带卷盘。" : "FBT radial tape for MF/RJ 1/2W–3W; embossed carrier reel for RXM MELF."]
+        ]
+      : L.home.formingCards;
+    specSectionInner = `        <div class="fx-diagram-box" style="margin-top:0">
+          <img src="${assetPrefix}assets/images/forming-guide.svg" alt="${esc(titleText)}" width="960" height="260" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">${esc(fcap)}</p>
+        </div>
+        <div class="fx-four-grid">
+${fcards.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>`;
+  } else {
+    // Focused single-series summary table (+ derating curve for CF/MF)
+    const dcap = isZhEn ? L.deratingCaption : L.technical.deratingCaption;
+    specSectionInner = `        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(row.code)} — ${esc(row.name)}</caption>
+              <thead><tr><th>${esc(ui.kpiLabels[0])}</th><th>${esc(ui.kpiLabels[1])}</th><th>${esc(ui.kpiLabels[2])}</th><th>${esc(ui.kpiLabels[3])}</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td class="fx-mono" data-label="${esc(ui.kpiLabels[0])}">${esc(row.power)}</td>
+                  <td class="fx-mono" data-label="${esc(ui.kpiLabels[1])}">${esc(row.resistance)}</td>
+                  <td class="fx-mono-muted" data-label="${esc(ui.kpiLabels[2])}">${esc(row.tol)}</td>
+                  <td data-label="${esc(ui.kpiLabels[3])}">${esc(row.pack)}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>${meta.diagram === "derating" ? `\n        <div class="fx-diagram-box">\n          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="${esc(titleText)}" width="960" height="320" loading="lazy" decoding="async">\n          <p class="fx-diagram-caption">${esc(dcap)}</p>\n        </div>` : ""}`;
+  }
+
+  const highlightsHtml = highlights
+    .map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`)
+    .join("\n");
+
+  const relatedHtml = meta.related
+    .map((relSlug) => {
+      const rm = PRODUCT_META[relSlug];
+      const relHref = ROUTE_MAP[`product-${relSlug}`][L.slug];
+      const relTitle = relSlug === "forming" ? m.oemFootTitle : m.productsItems[relSlug][0];
+      const relSub = relSlug === "forming" ? m.oemFootSub : m.productsItems[relSlug][1];
+      return `          <article class="fx-product-card">
+            <div class="fx-product-media ${rm.render ? "fx-product-media--render" : ""}">
+              <img src="${assetPrefix}assets/images/${esc(rm.img)}" alt="${esc(relTitle)}" width="${rm.w}" height="${rm.h}" loading="lazy" decoding="async">
+              <span class="fx-product-badge">${esc(rm.code)}</span>
+            </div>
+            <div class="fx-product-body">
+              <h3>${esc(relTitle)}</h3>
+              <p>${esc(relSub)}</p>
+              <div class="fx-product-actions">
+                <a class="fx-product-link" href="${relHref}"><span>${esc(ui.viewDetail)}</span><span aria-hidden="true">${arrow}</span></a>
+              </div>
+            </div>
+          </article>`;
+    })
+    .join("\n");
+
+  return `${renderHead(L, pageKey, {
+    title: pageTitle,
+    description: leadText,
+    breadcrumbLabel: meta.code,
+    parentBreadcrumb: { name: L.nav.products, url: productsUrl },
+    assetPrefix,
+    productSchema: { name: titleText, description: leadText, image: meta.img, code: meta.code }
+  })}
+<body class="flagship-page">
+${renderHeader(L, pageKey)}
+  <main id="main-content" class="fx-page-main">
+    <section class="fx-pd-hero">
+      <div class="fx-shell">
+        <nav class="fx-breadcrumbs" aria-label="Breadcrumb">
+          <a href="${ROUTE_MAP.home[L.slug]}">${esc(L.nav.home)}</a><span aria-hidden="true">/</span><a href="${productsUrl}">${esc(L.nav.products)}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(meta.code)}</span>
+        </nav>
+        <div class="fx-pd-grid">
+          <div class="fx-pd-stage ${meta.render ? "" : "fx-pd-stage--photo"}">
+            <img src="${assetPrefix}assets/images/${esc(meta.img)}" alt="${esc(titleText)}" width="${meta.w}" height="${meta.h}" fetchpriority="high" decoding="async">
+            <div class="fx-pd-badges">${badgesHtml}</div>
+          </div>
+          <div class="fx-pd-info">
+            <p class="fx-eyebrow">${esc(meta.code)}</p>
+            <h1>${esc(titleText)}</h1>
+            <p class="fx-pd-lead">${esc(leadText)}</p>
+            <div class="fx-pd-kpis">
+${kpiHtml}
+            </div>
+            <div class="fx-pd-actions">
+              <a class="fx-btn fx-btn--primary" href="${contactUrl}?product=${esc(meta.prodQuery)}#inquiry"><span>${esc(ui.quoteBtn)}</span><span aria-hidden="true">${arrow}</span></a>
+              <a class="fx-btn fx-btn--ghost" href="${techUrl}">${esc(ui.requestSheet)}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="specs">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(ui.specsEyebrow)}</p>
+            <h2 class="fx-h2">${esc(ui.specsTitle)}</h2>
+          </div>
+        </div>
+${specSectionInner}
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="highlights">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(ui.highlightsEyebrow)}</p>
+            <h2 class="fx-h2">${esc(ui.highlightsTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${highlightsHtml}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="related">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(ui.relatedEyebrow)}</p>
+            <h2 class="fx-h2">${esc(ui.relatedTitle)}</h2>
+          </div>
+          <p class="fx-section-action" style="margin-top:0"><a href="${productsUrl}"><span>${esc(ui.backCatalog)}</span><span aria-hidden="true">${arrow}</span></a></p>
+        </div>
+        <div class="fx-card-grid">
+${relatedHtml}
+        </div>
+      </div>
+    </section>
+  </main>
+${renderFooter(L, assetPrefix)}`;
+}
+
 function generateLocales() {
-  let count = 0;
+  let coreCount = 0;
   for (const L of NEW_LOCALES) {
     const outDir = path.join(ROOT, L.slug);
     fs.mkdirSync(outDir, { recursive: true });
@@ -1495,10 +1880,24 @@ function generateLocales() {
     ];
     for (const [name, content] of files) {
       fs.writeFileSync(path.join(outDir, name), content, "utf8");
-      count += 1;
+      coreCount += 1;
     }
   }
-  console.log(`Generated ${count} localized HTML pages across ${NEW_LOCALES.length} languages.`);
+  console.log(`Generated ${coreCount} localized core HTML pages across ${NEW_LOCALES.length} languages.`);
+}
+
+function generateProductPages() {
+  let prodCount = 0;
+  for (const L of ALL_LANGS) {
+    const subDir = L.slug === "zh" ? "products" : path.join(L.slug, "products");
+    const outDir = path.join(ROOT, subDir);
+    fs.mkdirSync(outDir, { recursive: true });
+    for (const pSlug of PRODUCT_SLUGS) {
+      fs.writeFileSync(path.join(outDir, `${pSlug}.html`), renderProductDetail(L, pSlug), "utf8");
+      prodCount += 1;
+    }
+  }
+  console.log(`Generated ${prodCount} dedicated product detail pages across ${ALL_LANGS.length} languages.`);
 }
 
 const ROOT_PAGES = [
@@ -1519,45 +1918,159 @@ const ROOT_PAGES = [
   { file: "404.html", lang: "en", pageKey: "notfound", updateHreflang: false }
 ];
 
+function renderRootProductHubSection(langKey) {
+  const L = langKey === "zh" ? ZH_META : EN_META;
+  const ui = NAV_MENUS[langKey].ui;
+  const isZh = langKey === "zh";
+  const seriesSlugs = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr"];
+  const cardsHtml = seriesSlugs
+    .map((slug) => {
+      const meta = PRODUCT_META[slug];
+      const row = L.seriesRows.find((r) => r.id === `series-${slug}`);
+      const copy = PRODUCT_COPY[langKey][slug];
+      const detailHref = ROUTE_MAP[`product-${slug}`][langKey];
+      const contactHref = `${ROUTE_MAP.contact[langKey]}?product=${meta.prodQuery}#inquiry`;
+      const tagsHtml = meta.badges.slice(0, 3).map((t) => `<span>${esc(t)}</span>`).join("");
+      return `          <article class="fx-product-card" data-cat="${esc(meta.cat)}">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/${esc(meta.img)}" alt="${esc(copy.title)}" width="${meta.w}" height="${meta.h}" loading="lazy" decoding="async">
+              <span class="fx-product-badge">${esc(meta.code)}</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">${esc(row.code)}</div>
+              <h3>${esc(row.name)}</h3>
+              <p>${esc(copy.lead)}</p>
+              <div class="fx-product-tags">${tagsHtml}</div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="${detailHref}">${esc(ui.viewDetail)}</a>
+                <a class="fx-product-link" href="${contactHref}"><span>${isZh ? "询价此系列" : "Request Quote"}</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>`;
+    })
+    .join("\n");
+
+  return `    <section class="fx-section fx-section--white" id="products">
+      <div class="fx-shell">
+        <h2 class="sr-only">${isZh ? "全部产品目录" : "Resistor product catalog"}</h2>
+        <div class="fx-product-toolbar">
+          <div class="fx-filter-row" role="group" aria-label="${isZh ? "产品筛选" : "Product filters"}"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">${esc(ui.filterAll)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">${isZh ? "膜式电阻" : "Film"}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">${isZh ? "绕线电阻" : "Wirewound"}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">${isZh ? "MELF 与大功率" : "MELF & Power"}</button></div>
+          <div class="fx-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+            <input id="fx-product-search" type="text" placeholder="${isZh ? "搜索系列、阻值或功率..." : "Search series, ohms, wattage..."}">
+          </div>
+        </div>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> ${isZh ? "大核心系列" : "core series"}</p>
+        <div class="fx-product-grid" id="fx-product-grid">
+${cardsHtml}
+        </div>
+        <div class="fx-product-empty" id="fx-product-empty" hidden>${isZh ? "未找到匹配的产品系列。" : "No matching resistor series found."}</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">${esc(ui.oemEyebrow)}</p>
+            <h2>${esc(ui.oemTitle)}</h2>
+            <p>${esc(ui.oemDesc)}</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="${ROUTE_MAP["product-forming"][langKey]}"><span>${esc(ui.oemCta)}</span><span aria-hidden="true">→</span></a>
+              <a class="fx-btn fx-btn--ghost" href="${ROUTE_MAP.contact[langKey]}?product=forming#inquiry">${isZh ? "咨询二次加工" : "Inquire Forming"}</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="assets/images/factory-taping.webp" alt="${esc(ui.oemTitle)}" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>`;
+}
+
 function patchRootPages() {
   for (const cfg of ROOT_PAGES) {
     const filePath = path.join(ROOT, cfg.file);
     let html = fs.readFileSync(filePath, "utf8");
+    const L = cfg.lang === "zh" ? ZH_META : EN_META;
 
-    // 1. Replace single .fx-lang-link or existing .fx-lang-switch with 9-language dropdown
-    const aria = cfg.lang === "zh" ? "语言切换：中文" : "Language: EN";
-    const switcher = renderLangSwitcher(cfg.pageKey, cfg.lang, aria);
+    // 1. Upgrade <nav id="primary-nav"> to multi-level dropdown navigation
+    const navRe = /[ \t]*<nav class="fx-nav" id="primary-nav"[\s\S]*?<\/nav>/;
+    if (!navRe.test(html)) throw new Error(`Could not find primary-nav in ${cfg.file}`);
+    html = html.replace(navRe, renderMultiLevelNav(cfg.lang, L.nav, L.navLabel));
+
+    // 2. Replace language switcher
+    const switcher = renderLangSwitcher(cfg.pageKey, cfg.lang, L.langAria);
     const detailsRe = /[ \t]*<details class="fx-lang-switch">[\s\S]*?<\/details>/;
     const singleLinkRe = /[ \t]*<a class="fx-lang-link"[^>]*>[\s\S]*?<\/a>/;
+    if (detailsRe.test(html)) html = html.replace(detailsRe, switcher);
+    else if (singleLinkRe.test(html)) html = html.replace(singleLinkRe, switcher);
+    else throw new Error(`Could not find language switch slot in ${cfg.file}`);
 
-    if (detailsRe.test(html)) {
-      html = html.replace(detailsRe, switcher);
-    } else if (singleLinkRe.test(html)) {
-      html = html.replace(singleLinkRe, switcher);
-    } else {
-      throw new Error(`Could not find language switch slot in ${cfg.file}`);
-    }
-
-    // 2. Replace hreflang block on the 12 core bilingual pages
+    // 3. Replace hreflang block on the 12 core bilingual pages
     if (cfg.updateHreflang) {
       const hreflangRe = /([ \t]*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\r?\n)+/;
-      if (!hreflangRe.test(html)) {
-        throw new Error(`Could not find hreflang block in ${cfg.file}`);
-      }
+      if (!hreflangRe.test(html)) throw new Error(`Could not find hreflang block in ${cfg.file}`);
       html = html.replace(hreflangRe, `${renderHreflangBlock(cfg.pageKey)}\n`);
     }
 
-    // 3. Bump CSS & flagship.js cache-busting query versions
+    // 4. Add section IDs on quality.html & quality-en.html for multi-level nav anchors
+    if (cfg.file === "quality.html" || cfg.file === "quality-en.html") {
+      if (!html.includes('id="process"')) {
+        html = html.replace(
+          /<section class="fx-section fx-section--subtle">([\s\S]*?PROCESS CONTROL)/,
+          '<section class="fx-section fx-section--subtle" id="process">$1'
+        );
+      }
+      if (!html.includes('id="equipment"')) {
+        html = html.replace(
+          /<section class="fx-section fx-section--white">([\s\S]*?MANUFACTURING FOOTPRINT)/,
+          '<section class="fx-section fx-section--white" id="equipment">$1'
+        );
+      }
+      if (!html.includes('id="lab"')) {
+        html = html.replace(
+          /<section class="fx-section fx-section--subtle">([\s\S]*?INSPECTION &amp; TESTING)/,
+          '<section class="fx-section fx-section--subtle" id="lab">$1'
+        );
+      }
+    }
+
+    // 5. De-clutter root products.html & products-en.html into 7 studio series + dedicated OEM banner
+    if (cfg.file === "products.html" || cfg.file === "products-en.html") {
+      const prodSecRe = /[ \t]*<section class="fx-section fx-section--white" id="products">[\s\S]*?<\/section>/;
+      if (prodSecRe.test(html)) {
+        html = html.replace(prodSecRe, renderRootProductHubSection(cfg.lang));
+      }
+    }
+
+    // 6. Link homepage 7-series selector rows directly to dedicated product pages
+    if (cfg.file === "zh.html" || cfg.file === "index.html") {
+      const codeMap = [
+        ["CF / RT", "cf"],
+        ["MF / RJ", "mf"],
+        ["MOF / RY", "mof"],
+        ["KNP / RX21", "knp"],
+        ["NKNP", "nknp"],
+        ["RXM", "rxm"],
+        ["CR", "cr"]
+      ];
+      for (const [code, slug] of codeMap) {
+        const href = ROUTE_MAP[`product-${slug}`][cfg.lang];
+        const re = new RegExp(`<td><div class="fx-code">${code.replace("/", "\\/")}</div>(<span class="fx-row-name"[^>]*>[^<]*</span>)</td>`, "g");
+        html = html.replace(re, `<td><a class="fx-series-link" href="${href}"><div class="fx-code">${code}</div>$1</a></td>`);
+      }
+    }
+
+    // 7. Bump CSS & flagship.js cache-busting query versions
     html = html.replace(/assets\/css\/flagship\.css(\?v=\d+)?/g, `assets/css/flagship.css?v=${CSS_VER}`);
     html = html.replace(/assets\/js\/flagship\.js(\?v=\d+)?/g, `assets/js/flagship.js?v=${JS_VER}`);
 
     fs.writeFileSync(filePath, html, "utf8");
   }
-  console.log(`Updated ${ROOT_PAGES.length} root ZH/EN HTML pages with 9-language switcher & hreflang.`);
+  console.log(`Updated ${ROOT_PAGES.length} root ZH/EN HTML pages with multi-level nav & product links.`);
 }
 
 function writeSitemap() {
-  const groups = ["home", "products", "technical", "quality", "about", "contact"];
+  const groups = [
+    "home", "products", "technical", "quality", "about", "contact",
+    ...PRODUCT_SLUGS.map((s) => `product-${s}`)
+  ];
   const blocks = [];
 
   for (const pageKey of groups) {
@@ -1569,7 +2082,7 @@ function writeSitemap() {
     ].join("\n");
 
     for (const m of LANG_MENU) {
-      const priority = pageKey === "home" ? "1.0" : "0.8";
+      const priority = pageKey === "home" ? "1.0" : pageKey.startsWith("product-") ? "0.85" : "0.8";
       blocks.push([
         "  <url>",
         `    <loc>${SITE}${routes[m.key]}</loc>`,
@@ -1602,5 +2115,6 @@ function writeSitemap() {
 }
 
 generateLocales();
+generateProductPages();
 patchRootPages();
 writeSitemap();

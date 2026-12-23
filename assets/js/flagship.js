@@ -440,6 +440,40 @@
     apply();
   }
 
+  function initNavDropdowns() {
+    const groups = Array.from(document.querySelectorAll(".fx-nav-group"));
+    if (!groups.length) return;
+
+    function closeAll(except) {
+      groups.forEach((group) => {
+        if (group === except) return;
+        group.classList.remove("is-open");
+        const btn = group.querySelector(".fx-sub-toggle");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
+    }
+
+    groups.forEach((group) => {
+      const btn = group.querySelector(".fx-sub-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        const willOpen = !group.classList.contains("is-open");
+        closeAll(willOpen ? group : null);
+        group.classList.toggle("is-open", willOpen);
+        btn.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest(".fx-nav-group")) closeAll(null);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeAll(null);
+    });
+  }
+
   function initYear() {
     document.querySelectorAll("[data-year]").forEach((node) => {
       node.textContent = String(new Date().getFullYear());
@@ -449,6 +483,7 @@
   function init() {
     initYear();
     initLangSwitcher();
+    initNavDropdowns();
     initSelector();
     initSelectorQuoteButtons();
     initStandaloneForm();

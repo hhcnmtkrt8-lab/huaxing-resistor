@@ -128,7 +128,7 @@
   <link rel="preload" href="../assets/images/hero-flagship.webp" as="image" type="image/webp">
   <link rel="preload" href="../assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-home">
   <a class="fx-skip" href="#main-content">Ir al contenido principal</a>
@@ -141,11 +141,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="Navegación principal">
-        <a href="products.html">Productos</a>
-        <a href="technical-data.html">Datos Técnicos</a>
-        <a href="quality.html">Calidad</a>
-        <a href="about.html">Nosotros</a>
-        <a href="contact.html">Contacto</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/es/products.html">Productos</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Desplegar submenú"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Series de Película</div>
+            <a href="/es/products/cf.html"><strong>CF / RT Película de Carbón</strong><span>1/8W–5W · 1Ω–10MΩ uso general</span></a>
+            <a href="/es/products/mf.html"><strong>MF / RJ Película Metálica</strong><span>1/8W–3W · ±1% bajo ruido</span></a>
+            <a href="/es/products/mof.html"><strong>MOF / RY Óxido Metálico</strong><span>1/4W–5W · ignífuga y pulsos</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Bobinadas y Potencia</div>
+            <a href="/es/products/knp.html"><strong>KNP / RX21 Bobinada</strong><span>1/4W–5W · aislamiento 350V/500V</span></a>
+            <a href="/es/products/nknp.html"><strong>NKNP No Inductiva</strong><span>1/2W–5W · baja inductancia</span></a>
+            <a href="/es/products/rxm.html"><strong>RXM MELF Bobinada</strong><span>0207–0411 · UL1412 doble casquillo</span></a>
+            <a href="/es/products/cr.html"><strong>CR Cementada Potencia</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/es/products/forming.html"><strong>Conformado OEM y Encintado</strong><span>Doblado M/F/FK, fundas aislantes y alimentación automática →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/es/technical-data.html">Datos Técnicos</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Desplegar submenú"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/es/technical-data.html#spec-table"><strong>Tabla de 7 Series</strong><span>Potencia, rango óhmico, TCR y empaque</span></a>
+          <a href="/es/technical-data.html#knp-table"><strong>Aislamiento KNP y Reglas CR</strong><span>Niveles KNP y temperatura ambiente CR</span></a>
+          <a href="/es/technical-data.html#derating"><strong>Curvas de Derating</strong><span>Curvas verificadas CF/MF y RXM</span></a>
+          <a href="/es/products/forming.html"><strong>Guía de Conformado</strong><span>24 conformadoras, fundas y encintado</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/es/quality.html">Calidad</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Desplegar submenú"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/es/quality.html#process"><strong>Proceso en 8 Etapas</strong><span>Trazabilidad completa de IQC a OQC</span></a>
+          <a href="/es/quality.html#equipment"><strong>Parque de Maquinaria</strong><span>8 líneas automáticas · 110 bobinadoras</span></a>
+          <a href="/es/quality.html#lab"><strong>10 Equipos de Laboratorio</strong><span>Sobrecarga 2,5×, TCR, impulso y soldadura</span></a>
+          <a href="/es/quality.html#certifications"><strong>Certificaciones y RoHS</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/es/about.html">Nosotros</a>
+        <a href="/es/contact.html">Contacto</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -162,7 +207,7 @@
             <a class="fx-lang-link" href="/ja/" hreflang="ja"><span>日本語</span><em>JA</em></a>
           </div>
         </details>
-        <a class="fx-cta" href="contact.html#inquiry">Cotizar</a>
+        <a class="fx-cta" href="/es/contact.html#inquiry">Cotizar</a>
         <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Abrir menú de navegación">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
@@ -257,7 +302,7 @@
               <thead><tr><th>Serie / Modelo</th><th>Construcción</th><th>Potencia / Formato</th><th>Rango Óhmico</th><th>Tolerancia y TCR</th><th>Empaque</th><th>Acción</th></tr></thead>
               <tbody id="series-tbody">
             <tr data-cat="film">
-              <td><div class="fx-code">CF / RT</div><span class="fx-row-name">Película de Carbón</span></td>
+              <td><a class="fx-series-link" href="/es/products/cf.html"><div class="fx-code">CF / RT</div><span class="fx-row-name">Película de Carbón</span></a></td>
               <td data-label="Construcción">Película de carbón, axial</td>
               <td class="fx-mono" data-label="Potencia / Formato">1/8W–5W</td>
               <td class="fx-mono" data-label="Rango Óhmico">1Ω–10MΩ</td>
@@ -266,7 +311,7 @@
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="CF / RT">Cotizar</button></td>
             </tr>
             <tr data-cat="film">
-              <td><div class="fx-code">MF / RJ</div><span class="fx-row-name">Película Metálica</span></td>
+              <td><a class="fx-series-link" href="/es/products/mf.html"><div class="fx-code">MF / RJ</div><span class="fx-row-name">Película Metálica</span></a></td>
               <td data-label="Construcción">Película metálica, bajo ruido</td>
               <td class="fx-mono" data-label="Potencia / Formato">1/8W–3W</td>
               <td class="fx-mono" data-label="Rango Óhmico">1Ω–1MΩ</td>
@@ -275,7 +320,7 @@
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="MF / RJ">Cotizar</button></td>
             </tr>
             <tr data-cat="film">
-              <td><div class="fx-code">MOF / RY</div><span class="fx-row-name">Óxido Metálico</span></td>
+              <td><a class="fx-series-link" href="/es/products/mof.html"><div class="fx-code">MOF / RY</div><span class="fx-row-name">Óxido Metálico</span></a></td>
               <td data-label="Construcción">Película de óxido, ignífuga</td>
               <td class="fx-mono" data-label="Potencia / Formato">1/4W–5W (incl. WS)</td>
               <td class="fx-mono" data-label="Rango Óhmico">0,1Ω–560kΩ</td>
@@ -284,7 +329,7 @@
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="MOF / RY">Cotizar</button></td>
             </tr>
             <tr data-cat="wirewound">
-              <td><div class="fx-code">KNP / RX21</div><span class="fx-row-name">Bobinada Ignífuga</span></td>
+              <td><a class="fx-series-link" href="/es/products/knp.html"><div class="fx-code">KNP / RX21</div><span class="fx-row-name">Bobinada Ignífuga</span></a></td>
               <td data-label="Construcción">Hilo de aleación, barniz ignífugo</td>
               <td class="fx-mono" data-label="Potencia / Formato">1/4W–5W (incl. WS)</td>
               <td class="fx-mono" data-label="Rango Óhmico">0,1Ω–2,2kΩ (por potencia)</td>
@@ -293,7 +338,7 @@
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="KNP / RX21">Cotizar</button></td>
             </tr>
             <tr data-cat="wirewound">
-              <td><div class="fx-code">NKNP</div><span class="fx-row-name">Bobinada No Inductiva</span></td>
+              <td><a class="fx-series-link" href="/es/products/nknp.html"><div class="fx-code">NKNP</div><span class="fx-row-name">Bobinada No Inductiva</span></a></td>
               <td data-label="Construcción">Devanado no inductivo</td>
               <td class="fx-mono" data-label="Potencia / Formato">1/2W–5W (incl. 5WS)</td>
               <td class="fx-mono" data-label="Rango Óhmico">0,1Ω–43Ω (por potencia)</td>
@@ -302,7 +347,7 @@
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="NKNP">Cotizar</button></td>
             </tr>
             <tr data-cat="power">
-              <td><div class="fx-code">RXM</div><span class="fx-row-name">MELF Bobinada (UL1412)</span></td>
+              <td><a class="fx-series-link" href="/es/products/rxm.html"><div class="fx-code">RXM</div><span class="fx-row-name">MELF Bobinada (UL1412)</span></a></td>
               <td data-label="Construcción">MELF cilíndrica doble casquillo</td>
               <td class="fx-mono" data-label="Potencia / Formato">0207 / 0309 / 0410 / 0411</td>
               <td class="fx-mono" data-label="Rango Óhmico">1Ω–100Ω</td>
@@ -311,7 +356,7 @@
               <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="RXM">Cotizar</button></td>
             </tr>
             <tr data-cat="power">
-              <td><div class="fx-code">CR</div><span class="fx-row-name">Cementada de Potencia</span></td>
+              <td><a class="fx-series-link" href="/es/products/cr.html"><div class="fx-code">CR</div><span class="fx-row-name">Cementada de Potencia</span></a></td>
               <td data-label="Construcción">Núcleo bobinado o película, cerámica</td>
               <td class="fx-mono" data-label="Potencia / Formato">CR-L 1–40W; CR-M 2–10W</td>
               <td class="fx-mono" data-label="Rango Óhmico">0,1Ω–56kΩ (por núcleo)</td>
@@ -363,7 +408,7 @@
             <p>Encintado vertical FBT en tamaños seleccionados MF/RJ (1/2W–3W); RXM MELF en cinta gofrada y carrete para SMT.</p>
           </article>
         </div>
-        <p class="fx-section-action"><a href="technical-data.html#forming-packaging"><span>Ver guía de conformado y empaque</span><span aria-hidden="true">→</span></a></p>
+        <p class="fx-section-action"><a href="/es/products/forming.html"><span>Ver guía de conformado y empaque</span><span aria-hidden="true">→</span></a></p>
       </div>
     </section>
     <section class="fx-mfg" id="manufacturing">
@@ -577,17 +622,17 @@
   <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="../terms.html">Términos y Privacidad</a><span>·</span><a class="fx-shared-link" href="../terms.html#privacy">Política de Privacidad</a><span>·</span><a href="../llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="/terms.html">Términos y Privacidad</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">Política de Privacidad</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
-      <a href="products.html">Productos</a>
-      <a href="technical-data.html">Datos Técnicos</a>
-      <a href="quality.html">Calidad</a>
-      <a href="about.html">Nosotros</a>
-      <a href="contact.html">Contacto</a>
+      <a href="/es/products.html">Productos</a>
+      <a href="/es/technical-data.html">Datos Técnicos</a>
+      <a href="/es/quality.html">Calidad</a>
+      <a href="/es/about.html">Nosotros</a>
+      <a href="/es/contact.html">Contacto</a>
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=7" defer></script>
+  <script src="../assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>

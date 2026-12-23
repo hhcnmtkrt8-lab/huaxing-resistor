@@ -148,7 +148,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Перейти к основному содержанию</a>
@@ -161,11 +161,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="Основная навигация">
-        <a href="products.html">Продукция</a>
-        <a href="technical-data.html">Техданные</a>
-        <a href="quality.html">Качество</a>
-        <a href="about.html">О заводе</a>
-        <a href="contact.html">Контакты</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/products.html">Продукция</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Плёночные серии</div>
+            <a href="/ru/products/cf.html"><strong>CF / RT Углеродистые</strong><span>1/8–5 Вт · 1 Ом–10 МОм общего назначения</span></a>
+            <a href="/ru/products/mf.html"><strong>MF / RJ Металлоплёночные</strong><span>1/8–3 Вт · ±1% прецизионные</span></a>
+            <a href="/ru/products/mof.html"><strong>MOF / RY Металлооксидные</strong><span>1/4–5 Вт · термо- и импульсостойкие</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Проволочные и силовые</div>
+            <a href="/ru/products/knp.html"><strong>KNP / RX21 Проволочные</strong><span>1/4–5 Вт · изоляция 350В/500В</span></a>
+            <a href="/ru/products/nknp.html"><strong>NKNP Безиндуктивные</strong><span>1/2–5 Вт · для ВЧ и импульсов</span></a>
+            <a href="/ru/products/rxm.html"><strong>RXM Проволочные MELF</strong><span>0207–0411 · UL1412 цилиндрические</span></a>
+            <a href="/ru/products/cr.html"><strong>CR Цементные мощные</strong><span>CR-L 1–40 Вт · CR-M 2–10 Вт</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/ru/products/forming.html"><strong>OEM-формовка и лентирование</strong><span>Гибка M/F/FK, изоляционные трубки и подача в ленте →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/technical-data.html">Техданные</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ru/technical-data.html#spec-table"><strong>Сводная таблица 7 серий</strong><span>Мощность, номиналы, допуск и упаковка</span></a>
+          <a href="/ru/technical-data.html#knp-table"><strong>Изоляция KNP и нормы CR</strong><span>Ступени KNP и правила 70°C / 25°C</span></a>
+          <a href="/ru/technical-data.html#derating"><strong>Кривые снижения мощности</strong><span>Подтверждённые кривые CF/MF и RXM</span></a>
+          <a href="/ru/products/forming.html"><strong>Формовка и упаковка</strong><span>24 станка формовки, трубки и ленты</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/quality.html">Качество</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ru/quality.html#process"><strong>8 этапов производства</strong><span>Прослеживаемость от IQC до OQC</span></a>
+          <a href="/ru/quality.html#equipment"><strong>Парк оборудования</strong><span>8 автолиний · 110 намоточных станков</span></a>
+          <a href="/ru/quality.html#lab"><strong>10 систем контроля</strong><span>Перегрузка 2,5×, ТКС, импульс и пайка</span></a>
+          <a href="/ru/quality.html#certifications"><strong>Сертификаты и RoHS</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/ru/about.html">О заводе</a>
+        <a href="/ru/contact.html">Контакты</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -182,7 +227,7 @@
             <a class="fx-lang-link" href="/ja/products.html" hreflang="ja"><span>日本語</span><em>JA</em></a>
           </div>
         </details>
-        <a class="fx-cta" href="contact.html#inquiry">Запрос КП</a>
+        <a class="fx-cta" href="/ru/contact.html#inquiry">Запрос КП</a>
         <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Открыть меню навигации">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
@@ -208,208 +253,142 @@
       <div class="fx-shell">
         <h2 class="sr-only">Продукция</h2>
         <div class="fx-product-toolbar">
-          <div class="fx-filter-row" role="group" aria-label="КАТАЛОГ ПРОДУКЦИИ"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">Все</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">Проволочные</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">Плёночные</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">Формовка и лента</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">Силовые и прочие</button></div>
+          <div class="fx-filter-row" role="group" aria-label="КАТАЛОГ ПРОДУКЦИИ"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">Все серии (7)</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">Плёночные</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">Проволочные</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">MELF и силовые</button></div>
           <div class="fx-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
             <input id="fx-product-search" type="text" placeholder="Поиск по серии, номиналу или задаче..." aria-label="Поиск по серии, номиналу или задаче...">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">12</span> позиций</p>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> позиций</p>
         <div class="fx-product-grid" id="fx-product-grid">
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-nknp.webp" alt="Безиндукционный проволочный резистор" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">Серия NKNP</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Проволочный · NKNP</div>
-              <h3>Безиндукционный проволочный резистор</h3>
-              <p>Безиндукционная намотка 1/2–5 Вт (3W и 5WS в компактном корпусе Φ6,5×18 мм) для ВЧ и импульсных цепей.</p>
-              <div class="fx-product-tags"><span>1/2W–5W</span><span>0,1Ω–43Ω</span><span>±5% (J)</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-nknp">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-knp.webp" alt="Проволочный резистор негорючий" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">KNP / RX21</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Проволочный · KNP / RX21</div>
-              <h3>Проволочный резистор негорючий</h3>
-              <p>Сплав на изоляционном основании под негорючим лаком, 0,1Ω–2,2kΩ, изоляция 350 В (1/4–2 Вт) и 500 В (3–5 Вт).</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0,1Ω–2,2kΩ</span><span>350V/500V</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#knp-table">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-winding.webp" alt="Безвыводной проволочный резистор" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 спецстанков</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Проволочный · Компактный</div>
-              <h3>Безвыводной проволочный резистор</h3>
-              <p>Компактное исполнение, изготавливаемое на 8 одношпиндельных станках с поставкой в ленте под автоматический монтаж.</p>
-              <div class="fx-product-tags"><span>Безвыводной</span><span>В ленте</span><span>Компактный</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#spec-table">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-rxm.webp" alt="Проволочный MELF-резистор (RXM)" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">RXM · UL1412</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">MELF · RXM</div>
-              <h3>Проволочный MELF-резистор (RXM)</h3>
-              <p>Чёрный цилиндр с двумя металлическими колпачками (0207–0411), диапазон −55…+275°C, негорючесть по UL1412.</p>
-              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="quality.html#rxm-reference">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-cf.webp" alt="Углеродистый плёночный резистор" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-cf.webp" alt="Углеродистый плёночный" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CF / RT</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Углеродистый · GB/T 5729</div>
-              <h3>Углеродистый плёночный резистор</h3>
+              <div class="fx-product-meta">CF / RT</div>
+              <h3>Углеродистый плёночный</h3>
               <p>Классическая аксиальная серия 1/8–5 Вт (−55…+125°C, снижение мощности с 70°C) для массовой электроники.</p>
               <div class="fx-product-tags"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±5% (J)</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-cf">Параметры</a>
+                <a class="fx-product-spec-link" href="/ru/products/cf.html">Подробнее</a>
                 <a class="fx-product-link" href="contact.html?product=carbon#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-mf.webp" alt="Металлоплёночный прецизионный резистор" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">MF / RJ · ±1%</span>
+              <img src="../assets/images/series-mf.webp" alt="Металлоплёночный" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">MF / RJ</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Металлоплёночный · MF / RJ</div>
-              <h3>Металлоплёночный прецизионный резистор</h3>
+              <div class="fx-product-meta">MF / RJ</div>
+              <h3>Металлоплёночный</h3>
               <p>Кобальтово-синий корпус, подгонка на 40 нарезных станках: ±1%, ±100 ppm/°C, малый шум и опция радиальной ленты FBT.</p>
               <div class="fx-product-tags"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/°C</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mf">Параметры</a>
+                <a class="fx-product-spec-link" href="/ru/products/mf.html">Подробнее</a>
                 <a class="fx-product-link" href="contact.html?product=metal#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-mof.webp" alt="Металлооксидный резистор" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-mof.webp" alt="Металлооксидный" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">MOF / RY</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Металлооксидный · MOF / RY</div>
-              <h3>Металлооксидный резистор</h3>
+              <div class="fx-product-meta">MOF / RY</div>
+              <h3>Металлооксидный</h3>
               <p>Неорганическое негорючее покрытие 1/4–5 Вт (включая компактные WS) с высокой термо- и импульсостойкостью.</p>
               <div class="fx-product-tags"><span>1/4W–5W</span><span>0,1Ω–560kΩ</span><span>±2%/±5%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mof">Параметры</a>
+                <a class="fx-product-spec-link" href="/ru/products/mof.html">Подробнее</a>
                 <a class="fx-product-link" href="contact.html?product=oxide#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-welding.webp" alt="Формовка выводов" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">24 станка</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Услуга OEM · M / F / FK</div>
-              <h3>Формовка выводов</h3>
-              <p>Горизонтальная M (ориентир M12.5–M22.5), вертикальная F, вертикальная FK с зигом и радиальные профили по чертежу платы.</p>
-              <div class="fx-product-tags"><span>M / F / FK</span><span>Радиальная</span><span>По чертежу</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-taping.webp" alt="Радиальное и аксиальное лентирование" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">Лента FBT / T</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Услуга OEM · Автомонтаж</div>
-              <h3>Радиальное и аксиальное лентирование</h3>
-              <p>Аксиальная лента T и вертикальная радиальная лента FBT (в т.ч. MF 1/2–3 Вт) для непрерывной работы автоустановщиков.</p>
-              <div class="fx-product-tags"><span>Радиал FBT</span><span>Аксиал T</span><span>Автолиния</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="../assets/images/hero-flagship.webp" alt="Силовые резисторы" width="1344" height="756" loading="lazy" decoding="async">
-              <span class="fx-product-badge">1W–40W Силовые</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Высокая мощность · Теплоотвод</div>
-              <h3>Силовые резисторы</h3>
-              <p>Исполнения высокой мощности с нормированием при 70°C (1–10 Вт) и 25°C (от 15 Вт и выше) для тяжёлых тепловых режимов.</p>
-              <div class="fx-product-tags"><span>1W–40W</span><span>Проволока/плёнка</span><span>Теплоотвод</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="../assets/images/pillar-cement-forming.webp" alt="Резистор в изоляционной трубке" width="1152" height="864" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 станков</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Усиленная изоляция · T52 / F</div>
-              <h3>Резистор в изоляционной трубке</h3>
-              <p>Выпускается на 8 профильных станках россыпью, в ленте T52 и в вертикальном исполнении F для дополнительной защиты.</p>
-              <div class="fx-product-tags"><span>Трубка T52</span><span>Тип F</span><span>Изоляция</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">Параметры</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
+          <article class="fx-product-card" data-cat="wirewound">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-cr.webp" alt="Цементный и безиндукционный цементный резистор" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-knp.webp" alt="Проволочный негорючий" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">KNP / RX21</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">KNP / RX21</div>
+              <h3>Проволочный негорючий</h3>
+              <p>Сплав на изоляционном основании под негорючим лаком, 0,1Ω–2,2kΩ, изоляция 350 В (1/4–2 Вт) и 500 В (3–5 Вт).</p>
+              <div class="fx-product-tags"><span>1/4W–5W</span><span>0,1Ω–2,2kΩ</span><span>350V/500V</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ru/products/knp.html">Подробнее</a>
+                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="wirewound">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-nknp.webp" alt="Безиндукционный проволочный" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">NKNP</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">NKNP</div>
+              <h3>Безиндукционный проволочный</h3>
+              <p>Безиндукционная намотка 1/2–5 Вт (3W и 5WS в компактном корпусе Φ6,5×18 мм) для ВЧ и импульсных цепей.</p>
+              <div class="fx-product-tags"><span>1/2W–5W</span><span>0,1Ω–43Ω</span><span>±5% (J)</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ru/products/nknp.html">Подробнее</a>
+                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-rxm.webp" alt="MELF проволочный (UL1412)" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">RXM</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">RXM</div>
+              <h3>MELF проволочный (UL1412)</h3>
+              <p>Чёрный цилиндр с двумя металлическими колпачками (0207–0411), диапазон −55…+275°C, негорючесть по UL1412.</p>
+              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ru/products/rxm.html">Подробнее</a>
+                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-cr.webp" alt="Цементный силовой" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CR-L / CR-M</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Цементный · Керамический корпус</div>
-              <h3>Цементный и безиндукционный цементный резистор</h3>
+              <div class="fx-product-meta">CR</div>
+              <h3>Цементный силовой</h3>
               <p>CR-L аксиальный (1–40 Вт) и CR-M вертикальный (2–10 Вт) с проволочным (±300 ppm/°C) или плёночным (±700 ppm/°C) элементом.</p>
               <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>RoHS</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">Параметры</a>
+                <a class="fx-product-spec-link" href="/ru/products/cr.html">Подробнее</a>
                 <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
         </div>
         <div class="fx-product-empty" id="fx-product-empty" hidden>По заданному фильтру позиций не найдено.</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">OEM-ФОРМОВКА И УПАКОВКА</p>
+            <h2>Формовка выводов, изоляционные трубки и лентирование</h2>
+            <p>24 станка формовки (5 горизонтальных, 5 вертикальных россыпью, 3 в ленту, 3 ручных, 8 для трубок): гибка M/F/FK, трубки T52/F и ленты T/FBT.</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="/ru/products/forming.html"><span>Страница OEM-формовки</span><span aria-hidden="true">→</span></a>
+              <a class="fx-btn fx-btn--ghost" href="contact.html?product=forming#inquiry">Запрос КП</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="../assets/images/factory-taping.webp" alt="Формовка выводов, изоляционные трубки и лентирование" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
       </div>
     </section>
     <section class="fx-section fx-section--subtle">
@@ -438,10 +417,6 @@
             <p>Для компактных зарядок и драйверов — RXM MELF (0207–0411, до 275°C, UL1412); для высокой мощности — CR (CR-L 1–40 Вт / CR-M 2–10 Вт).</p>
           </article>
         </div>
-        <div class="fx-diagram-box">
-          <img src="../assets/images/forming-guide.svg" alt="Формовка выводов, изоляционная трубка и подача на линию" width="960" height="260" loading="lazy" decoding="async">
-          <p class="fx-diagram-caption">Условная схема (без масштаба): горизонтальная формовка M (ориентир M12.5/M15/M20/M22.5), вертикальная F, вертикальная FK с внутренним зигом, радиальная FBT и изоляционные трубки россыпью / T52 / тип F. Допуски подтверждаются по чертежу.</p>
-        </div>
       </div>
     </section>
     <section class="fx-section fx-section--white">
@@ -462,17 +437,17 @@
   <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="../terms.html">Условия и конфиденциальность</a><span>·</span><a class="fx-shared-link" href="../terms.html#privacy">Конфиденциальность</a><span>·</span><a href="../llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="/terms.html">Условия и конфиденциальность</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">Конфиденциальность</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
-      <a href="products.html">Продукция</a>
-      <a href="technical-data.html">Техданные</a>
-      <a href="quality.html">Качество</a>
-      <a href="about.html">О заводе</a>
-      <a href="contact.html">Контакты</a>
+      <a href="/ru/products.html">Продукция</a>
+      <a href="/ru/technical-data.html">Техданные</a>
+      <a href="/ru/quality.html">Качество</a>
+      <a href="/ru/about.html">О заводе</a>
+      <a href="/ru/contact.html">Контакты</a>
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=7" defer></script>
+  <script src="../assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>

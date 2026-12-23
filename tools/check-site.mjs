@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SUB_LOCALES = ["pt", "es", "fr", "ar", "ru", "ko", "ja"];
 const SUB_FILES = ["index.html", "products.html", "technical-data.html", "quality.html", "about.html", "contact.html"];
+const PRODUCT_SLUGS = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr", "forming"];
 
 const ROOT_PAGES = [
   "index.html", "zh.html",
@@ -30,9 +31,16 @@ const ROOT_PAGES = [
   "404.html"
 ];
 
+const PRODUCT_PAGES = [
+  ...PRODUCT_SLUGS.map((s) => `products/${s}.html`),
+  ...PRODUCT_SLUGS.map((s) => `en/products/${s}.html`),
+  ...SUB_LOCALES.flatMap((lang) => PRODUCT_SLUGS.map((s) => `${lang}/products/${s}.html`))
+];
+
 const PAGES = [
   ...ROOT_PAGES,
-  ...SUB_LOCALES.flatMap((lang) => SUB_FILES.map((file) => `${lang}/${file}`))
+  ...SUB_LOCALES.flatMap((lang) => SUB_FILES.map((file) => `${lang}/${file}`)),
+  ...PRODUCT_PAGES
 ];
 
 let failures = 0;
@@ -147,7 +155,8 @@ function checkStatic() {
     if (brand) {
       const href = (brand[0].match(/\bhref="([^"]*)"/i) || [])[1] || "";
       if (sourceLang === "zh") assert(href === "/", `${name} Chinese logo returns to /`);
-      else assert(href === "index.html", `${name} logo returns to index.html`);
+      else if (sourceLang === "en") assert(href === "index.html" || href === "/index.html", `${name} English logo returns to index.html`);
+      else assert(href === "index.html" || href === `/${sourceLang}/`, `${name} logo returns to locale home`);
     }
   }
   console.log(`Static checks completed across ${pages.size} pages.`);

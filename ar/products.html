@@ -148,7 +148,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">الانتقال إلى المحتوى الرئيسي</a>
@@ -161,11 +161,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="التنقل الرئيسي">
-        <a href="products.html">المنتجات</a>
-        <a href="technical-data.html">البيانات الفنية</a>
-        <a href="quality.html">الجودة والتصنيع</a>
-        <a href="about.html">عن المصنع</a>
-        <a href="contact.html">تواصل معنا</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ar/products.html">المنتجات</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">سلاسل مقاومات الفيلم</div>
+            <a href="/ar/products/cf.html"><strong>CF / RT فيلم كربوني</strong><span>1/8W–5W · 1Ω–10MΩ استخدام عام</span></a>
+            <a href="/ar/products/mf.html"><strong>MF / RJ فيلم معدني</strong><span>1/8W–3W · دقة ±1% ضوضاء منخفضة</span></a>
+            <a href="/ar/products/mof.html"><strong>MOF / RY أكسيد معدني</strong><span>1/4W–5W · مقاوم للحرارة والنبضات</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">السلكية والقدرة العالية</div>
+            <a href="/ar/products/knp.html"><strong>KNP / RX21 سلكية مقاومة للاشتعال</strong><span>1/4W–5W · عزل 350V/500V</span></a>
+            <a href="/ar/products/nknp.html"><strong>NKNP سلكية غير حثية</strong><span>1/2W–5W · حث طفيلي منخفض</span></a>
+            <a href="/ar/products/rxm.html"><strong>RXM سلكية MELF</strong><span>0207–0411 · UL1412 ثنائية الغطاء</span></a>
+            <a href="/ar/products/cr.html"><strong>CR مقاومة إسمنتية</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/ar/products/forming.html"><strong>تشكيل الأطراف والتغليف OEM</strong><span>ثني M/F/FK، أنابيب عازلة وتغليف بالشريط الآلي ←</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ar/technical-data.html">البيانات الفنية</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ar/technical-data.html#spec-table"><strong>جدول السلاسل السبع</strong><span>مقارنة القدرة والمقاومة والتفاوت</span></a>
+          <a href="/ar/technical-data.html#knp-table"><strong>عزل KNP وقواعد CR</strong><span>شرائح القدرة وحرارة المحيط</span></a>
+          <a href="/ar/technical-data.html#derating"><strong>منحنيات خفض القدرة</strong><span>منحنيات CF/MF وRXM الموثقة</span></a>
+          <a href="/ar/products/forming.html"><strong>دليل التشكيل والتغليف</strong><span>24 ماكينة تشكيل وأنابيب وأشرطة</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ar/quality.html">الجودة والتصنيع</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ar/quality.html#process"><strong>التصنيع في 8 مراحل</strong><span>تتبع كامل من IQC حتى OQC</span></a>
+          <a href="/ar/quality.html#equipment"><strong>تجهيزات المصنع</strong><span>8 خطوط آلية · 110 ماكينات لفّ</span></a>
+          <a href="/ar/quality.html#lab"><strong>10 أجهزة فحص مخبرية</strong><span>زيادة حمل 2.5× وTCR والصدمات</span></a>
+          <a href="/ar/quality.html#certifications"><strong>الشهادات والامتثال</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/ar/about.html">عن المصنع</a>
+        <a href="/ar/contact.html">تواصل معنا</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -182,7 +227,7 @@
             <a class="fx-lang-link" href="/ja/products.html" hreflang="ja"><span>日本語</span><em>JA</em></a>
           </div>
         </details>
-        <a class="fx-cta" href="contact.html#inquiry">طلب سعر</a>
+        <a class="fx-cta" href="/ar/contact.html#inquiry">طلب سعر</a>
         <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="فتح قائمة التنقل">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
@@ -208,208 +253,142 @@
       <div class="fx-shell">
         <h2 class="sr-only">المنتجات</h2>
         <div class="fx-product-toolbar">
-          <div class="fx-filter-row" role="group" aria-label="مجموعات المنتجات"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">الكل</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">سلكية</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">فيلم</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">تشكيل وشريط</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">قدرة عالية وأخرى</button></div>
+          <div class="fx-filter-row" role="group" aria-label="مجموعات المنتجات"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">الكل (7)</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">فيلم</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">سلكية</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">MELF وقدرة عالية</button></div>
           <div class="fx-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
             <input id="fx-product-search" type="text" placeholder="ابحث بالسلسلة أو المقاومة أو التطبيق..." aria-label="ابحث بالسلسلة أو المقاومة أو التطبيق...">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">12</span> منتجاً</p>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> منتجاً</p>
         <div class="fx-product-grid" id="fx-product-grid">
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-nknp.webp" alt="مقاومة سلكية غير حثية" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">سلسلة NKNP</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">سلكية · NKNP</div>
-              <h3>مقاومة سلكية غير حثية</h3>
-              <p>لفّ منخفض الحث من 1/2W إلى 5W (تشترك 3W و5WS بجسم مدمج Φ6.5×18 mm) لدوائر التردد العالي والنبضات.</p>
-              <div class="fx-product-tags"><span>1/2W–5W</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-nknp">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-knp.webp" alt="مقاومة سلكية مقاومة للاشتعال" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">KNP / RX21</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">سلكية · KNP / RX21</div>
-              <h3>مقاومة سلكية مقاومة للاشتعال</h3>
-              <p>سلك سبيكي بطلاء مقاوم للاشتعال، مدى 0.1Ω–2.2kΩ وجهد عزل 350V (1/4W–2W) حتى 500V (3W–5W).</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–2.2kΩ</span><span>350V/500V</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#knp-table">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-winding.webp" alt="مقاومة سلكية بدون أطراف" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 ماكينات متخصصة</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">سلكية · مدمجة</div>
-              <h3>مقاومة سلكية بدون أطراف</h3>
-              <p>بنية مدمجة تُصنَّع على 8 ماكينات لفّ أحادية الرأس للتركيب الآلي وتوفير المساحة على اللوحة.</p>
-              <div class="fx-product-tags"><span>بدون أطراف</span><span>شريط وبكرة</span><span>حجم مدمج</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#spec-table">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-rxm.webp" alt="مقاومة MELF سلكية (RXM)" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">RXM · UL1412</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">MELF · RXM</div>
-              <h3>مقاومة MELF سلكية (RXM)</h3>
-              <p>أسطوانة سوداء ثنائية الغطاء المعدني (0207–0411)، مدى حرارة ‎−55°C~+275°C واختبار UL1412 لمقاومة الاشتعال.</p>
-              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="quality.html#rxm-reference">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-cf.webp" alt="مقاومة فيلم كربوني" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-cf.webp" alt="فيلم كربوني" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CF / RT</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">فيلم كربوني · GB/T 5729</div>
-              <h3>مقاومة فيلم كربوني</h3>
+              <div class="fx-product-meta">CF / RT</div>
+              <h3>فيلم كربوني</h3>
               <p>سلسلة محورية قياسية من 1/8W إلى 5W (‎−55~+125°C مع خفض قدرة من 70°C) بتكلفة اقتصادية وتوريد بكميات كبيرة.</p>
               <div class="fx-product-tags"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±5% (J)</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-cf">المواصفات</a>
+                <a class="fx-product-spec-link" href="/ar/products/cf.html">عرض التفاصيل</a>
                 <a class="fx-product-link" href="contact.html?product=carbon#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-mf.webp" alt="مقاومة فيلم معدني دقيقة" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">MF / RJ · ±1%</span>
+              <img src="../assets/images/series-mf.webp" alt="فيلم معدني دقيق" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">MF / RJ</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">فيلم معدني · MF / RJ</div>
-              <h3>مقاومة فيلم معدني دقيقة</h3>
+              <div class="fx-product-meta">MF / RJ</div>
+              <h3>فيلم معدني دقيق</h3>
               <p>فيلم معدني أزرق مضبوط على 40 ماكينة حزّ لدقة ±1% و±100 ppm/°C وضوضاء منخفضة مع خيار FBT العمودي.</p>
               <div class="fx-product-tags"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/°C</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mf">المواصفات</a>
+                <a class="fx-product-spec-link" href="/ar/products/mf.html">عرض التفاصيل</a>
                 <a class="fx-product-link" href="contact.html?product=metal#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-mof.webp" alt="مقاومة فيلم أكسيد معدني" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-mof.webp" alt="فيلم أكسيد معدني" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">MOF / RY</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">أكسيد معدني · MOF / RY</div>
-              <h3>مقاومة فيلم أكسيد معدني</h3>
+              <div class="fx-product-meta">MOF / RY</div>
+              <h3>فيلم أكسيد معدني</h3>
               <p>طلاء غير عضوي مقاوم للاشتعال لقدرات 1/4W–5W (تشمل مقاسات WS المدمجة) بقدرة عالية على تحمّل الحرارة والنبضات.</p>
               <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–560kΩ</span><span>±2%/±5%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mof">المواصفات</a>
+                <a class="fx-product-spec-link" href="/ar/products/mof.html">عرض التفاصيل</a>
                 <a class="fx-product-link" href="contact.html?product=oxide#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
               </div>
             </div>
           </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-welding.webp" alt="ثني وتشكيل الأطراف" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">24 ماكينة تشكيل</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">تخصيص OEM · M / F / FK</div>
-              <h3>ثني وتشكيل الأطراف</h3>
-              <p>تشكيل M أفقي (مرجع M12.5–M22.5) وF عمودي وFK بثنية داخلية حسب تباعد ثقوب PCB ومتطلبات التركيب.</p>
-              <div class="fx-product-tags"><span>M / F / FK</span><span>تشكيل شعاعي</span><span>حسب الرسم</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-taping.webp" alt="التغليف بالشريط العمودي والمحوري" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">شريط FBT / T</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">تخصيص OEM · إدخال آلي</div>
-              <h3>التغليف بالشريط العمودي والمحوري</h3>
-              <p>شريط محوري T وشريط عمودي FBT (يشمل MF 1/2W–3W) للعمل المتواصل على خطوط الإدخال الآلي.</p>
-              <div class="fx-product-tags"><span>عمودي FBT</span><span>محوري T</span><span>إدخال آلي</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="../assets/images/hero-flagship.webp" alt="مقاومات القدرة العالية" width="1344" height="756" loading="lazy" decoding="async">
-              <span class="fx-product-badge">1W–40W قدرة عالية</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">مقاومات قدرة · حمل حراري</div>
-              <h3>مقاومات القدرة العالية</h3>
-              <p>تصاميم عالية القدرة تُقيَّم عند 70°C محيط (1–10W) و25°C محيط (15W فأعلى) لتبديد الأحمال الحرارية الشديدة.</p>
-              <div class="fx-product-tags"><span>1W–40W</span><span>قلب سلكي/فيلم</span><span>تبديد عالٍ</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="../assets/images/pillar-cement-forming.webp" alt="مقاومة بأنبوب عازل" width="1152" height="864" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 ماكينات أنابيب</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">عزل معزز · T52 / F</div>
-              <h3>مقاومة بأنبوب عازل</h3>
-              <p>تُنتج على 8 ماكينات متخصصة بخيارات سائب وشريط T52 وعمودي نوع F لرفع أمان العزل والحماية الميكانيكية.</p>
-              <div class="fx-product-tags"><span>أنبوب T52</span><span>نوع F</span><span>عزل إضافي</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">المواصفات</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
+          <article class="fx-product-card" data-cat="wirewound">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-cr.webp" alt="مقاومة إسمنتية وإسمنتية غير حثية" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-knp.webp" alt="سلكية بطلاء مقاوم للاشتعال" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">KNP / RX21</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">KNP / RX21</div>
+              <h3>سلكية بطلاء مقاوم للاشتعال</h3>
+              <p>سلك سبيكي بطلاء مقاوم للاشتعال، مدى 0.1Ω–2.2kΩ وجهد عزل 350V (1/4W–2W) حتى 500V (3W–5W).</p>
+              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–2.2kΩ</span><span>350V/500V</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ar/products/knp.html">عرض التفاصيل</a>
+                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="wirewound">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-nknp.webp" alt="سلكية غير حثية" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">NKNP</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">NKNP</div>
+              <h3>سلكية غير حثية</h3>
+              <p>لفّ منخفض الحث من 1/2W إلى 5W (تشترك 3W و5WS بجسم مدمج Φ6.5×18 mm) لدوائر التردد العالي والنبضات.</p>
+              <div class="fx-product-tags"><span>1/2W–5W</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ar/products/nknp.html">عرض التفاصيل</a>
+                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-rxm.webp" alt="MELF سلكية (UL1412)" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">RXM</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">RXM</div>
+              <h3>MELF سلكية (UL1412)</h3>
+              <p>أسطوانة سوداء ثنائية الغطاء المعدني (0207–0411)، مدى حرارة ‎−55°C~+275°C واختبار UL1412 لمقاومة الاشتعال.</p>
+              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ar/products/rxm.html">عرض التفاصيل</a>
+                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-cr.webp" alt="مقاومة إسمنتية للقدرة" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CR-L / CR-M</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">إسمنتية · غلاف سيراميكي</div>
-              <h3>مقاومة إسمنتية وإسمنتية غير حثية</h3>
+              <div class="fx-product-meta">CR</div>
+              <h3>مقاومة إسمنتية للقدرة</h3>
               <p>CR-L محورية (1–40W) وCR-M عمودية (2–10W) بقلب سلكي (±300 ppm/°C) أو فيلم (±700 ppm/°C) مع خيار غير حثي.</p>
               <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>RoHS</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">المواصفات</a>
+                <a class="fx-product-spec-link" href="/ar/products/cr.html">عرض التفاصيل</a>
                 <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>طلب سعر</span><span aria-hidden="true">←</span></a>
               </div>
             </div>
           </article>
         </div>
         <div class="fx-product-empty" id="fx-product-empty" hidden>لم يتم العثور على منتجات مطابقة للبحث.</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">خدمات التشكيل والتخصيص OEM</p>
+            <h2>ثني الأطراف، الأنابيب العازلة والتغليف لخطوط الإدخال الآلي</h2>
+            <p>24 ماكينة تشكيل متخصصة (5 أفقية، 5 عمودية سائبة، 3 شريط عمودي، 3 يدوية، 8 أنابيب عازلة) لثني M/F/FK وتغليف T52/F وأشرطة T/FBT.</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="/ar/products/forming.html"><span>صفحة التشكيل والتغليف OEM</span><span aria-hidden="true">←</span></a>
+              <a class="fx-btn fx-btn--ghost" href="contact.html?product=forming#inquiry">طلب سعر</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="../assets/images/factory-taping.webp" alt="ثني الأطراف، الأنابيب العازلة والتغليف لخطوط الإدخال الآلي" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
       </div>
     </section>
     <section class="fx-section fx-section--subtle">
@@ -438,10 +417,6 @@
             <p>اختر RXM MELF (0207–0411، حتى 275°C، UL1412) للشواحن ومشغلات الإضاءة؛ واختر CR (CR-L 1–40W / CR-M 2–10W) للتبديد العالي.</p>
           </article>
         </div>
-        <div class="fx-diagram-box">
-          <img src="../assets/images/forming-guide.svg" alt="ثني الأطراف والأنابيب العازلة والتغليف لخطوط التجميع" width="960" height="260" loading="lazy" decoding="async">
-          <p class="fx-diagram-caption">رسم توضيحي غير قياسي: تشكيل M أفقي (مرجع M12.5/M15/M20/M22.5)، وF عمودي، وFK عمودي بانحناء داخلي، وشريط عمودي FBT، وأنابيب عازلة سائبة / T52 / نوع F. تُعتمد المقاسات الدقيقة وفق ورقة المواصفات.</p>
-        </div>
       </div>
     </section>
     <section class="fx-section fx-section--white">
@@ -462,17 +437,17 @@
   <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> شركة شنتشن شيانيانغ هواشينغ للإلكتروميكانيك المحدودة (Shenzhen Xianyang Huaxing)</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="../terms.html">الشروط والخصوصية</a><span>·</span><a class="fx-shared-link" href="../terms.html#privacy">سياسة الخصوصية</a><span>·</span><a href="../llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="/terms.html">الشروط والخصوصية</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">سياسة الخصوصية</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
-      <a href="products.html">المنتجات</a>
-      <a href="technical-data.html">البيانات الفنية</a>
-      <a href="quality.html">الجودة والتصنيع</a>
-      <a href="about.html">عن المصنع</a>
-      <a href="contact.html">تواصل معنا</a>
+      <a href="/ar/products.html">المنتجات</a>
+      <a href="/ar/technical-data.html">البيانات الفنية</a>
+      <a href="/ar/quality.html">الجودة والتصنيع</a>
+      <a href="/ar/about.html">عن المصنع</a>
+      <a href="/ar/contact.html">تواصل معنا</a>
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=7" defer></script>
+  <script src="../assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>

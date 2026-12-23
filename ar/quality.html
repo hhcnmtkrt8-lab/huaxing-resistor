@@ -148,7 +148,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">الانتقال إلى المحتوى الرئيسي</a>
@@ -161,11 +161,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="التنقل الرئيسي">
-        <a href="products.html">المنتجات</a>
-        <a href="technical-data.html">البيانات الفنية</a>
-        <a href="quality.html">الجودة والتصنيع</a>
-        <a href="about.html">عن المصنع</a>
-        <a href="contact.html">تواصل معنا</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ar/products.html">المنتجات</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">سلاسل مقاومات الفيلم</div>
+            <a href="/ar/products/cf.html"><strong>CF / RT فيلم كربوني</strong><span>1/8W–5W · 1Ω–10MΩ استخدام عام</span></a>
+            <a href="/ar/products/mf.html"><strong>MF / RJ فيلم معدني</strong><span>1/8W–3W · دقة ±1% ضوضاء منخفضة</span></a>
+            <a href="/ar/products/mof.html"><strong>MOF / RY أكسيد معدني</strong><span>1/4W–5W · مقاوم للحرارة والنبضات</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">السلكية والقدرة العالية</div>
+            <a href="/ar/products/knp.html"><strong>KNP / RX21 سلكية مقاومة للاشتعال</strong><span>1/4W–5W · عزل 350V/500V</span></a>
+            <a href="/ar/products/nknp.html"><strong>NKNP سلكية غير حثية</strong><span>1/2W–5W · حث طفيلي منخفض</span></a>
+            <a href="/ar/products/rxm.html"><strong>RXM سلكية MELF</strong><span>0207–0411 · UL1412 ثنائية الغطاء</span></a>
+            <a href="/ar/products/cr.html"><strong>CR مقاومة إسمنتية</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/ar/products/forming.html"><strong>تشكيل الأطراف والتغليف OEM</strong><span>ثني M/F/FK، أنابيب عازلة وتغليف بالشريط الآلي ←</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ar/technical-data.html">البيانات الفنية</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ar/technical-data.html#spec-table"><strong>جدول السلاسل السبع</strong><span>مقارنة القدرة والمقاومة والتفاوت</span></a>
+          <a href="/ar/technical-data.html#knp-table"><strong>عزل KNP وقواعد CR</strong><span>شرائح القدرة وحرارة المحيط</span></a>
+          <a href="/ar/technical-data.html#derating"><strong>منحنيات خفض القدرة</strong><span>منحنيات CF/MF وRXM الموثقة</span></a>
+          <a href="/ar/products/forming.html"><strong>دليل التشكيل والتغليف</strong><span>24 ماكينة تشكيل وأنابيب وأشرطة</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ar/quality.html">الجودة والتصنيع</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ar/quality.html#process"><strong>التصنيع في 8 مراحل</strong><span>تتبع كامل من IQC حتى OQC</span></a>
+          <a href="/ar/quality.html#equipment"><strong>تجهيزات المصنع</strong><span>8 خطوط آلية · 110 ماكينات لفّ</span></a>
+          <a href="/ar/quality.html#lab"><strong>10 أجهزة فحص مخبرية</strong><span>زيادة حمل 2.5× وTCR والصدمات</span></a>
+          <a href="/ar/quality.html#certifications"><strong>الشهادات والامتثال</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/ar/about.html">عن المصنع</a>
+        <a href="/ar/contact.html">تواصل معنا</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -182,7 +227,7 @@
             <a class="fx-lang-link" href="/ja/quality.html" hreflang="ja"><span>日本語</span><em>JA</em></a>
           </div>
         </details>
-        <a class="fx-cta" href="contact.html#inquiry">طلب سعر</a>
+        <a class="fx-cta" href="/ar/contact.html#inquiry">طلب سعر</a>
         <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="فتح قائمة التنقل">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
@@ -232,7 +277,7 @@
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--subtle" id="process">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -285,7 +330,7 @@
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--white">
+    <section class="fx-section fx-section--white" id="equipment">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -344,7 +389,7 @@
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--subtle" id="lab">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -489,17 +534,17 @@
   <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> شركة شنتشن شيانيانغ هواشينغ للإلكتروميكانيك المحدودة (Shenzhen Xianyang Huaxing)</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="../terms.html">الشروط والخصوصية</a><span>·</span><a class="fx-shared-link" href="../terms.html#privacy">سياسة الخصوصية</a><span>·</span><a href="../llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="/terms.html">الشروط والخصوصية</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">سياسة الخصوصية</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
-      <a href="products.html">المنتجات</a>
-      <a href="technical-data.html">البيانات الفنية</a>
-      <a href="quality.html">الجودة والتصنيع</a>
-      <a href="about.html">عن المصنع</a>
-      <a href="contact.html">تواصل معنا</a>
+      <a href="/ar/products.html">المنتجات</a>
+      <a href="/ar/technical-data.html">البيانات الفنية</a>
+      <a href="/ar/quality.html">الجودة والتصنيع</a>
+      <a href="/ar/about.html">عن المصنع</a>
+      <a href="/ar/contact.html">تواصل معنا</a>
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=7" defer></script>
+  <script src="../assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>

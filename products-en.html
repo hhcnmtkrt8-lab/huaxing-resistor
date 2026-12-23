@@ -77,7 +77,7 @@
   </script>
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -90,11 +90,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="Primary navigation">
-          <a href="products-en.html">Products</a>
-          <a href="technical-data.html">Technical Data</a>
-          <a href="quality-en.html">Quality</a>
-          <a href="about-us.html">About</a>
-          <a href="contact-us.html">Contact</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/products-en.html">Products</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Toggle submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Film Resistor Series</div>
+            <a href="/en/products/cf.html"><strong>CF / RT Carbon Film</strong><span>1/8W–5W · 1Ω–10MΩ general purpose</span></a>
+            <a href="/en/products/mf.html"><strong>MF / RJ Metal Film</strong><span>1/8W–3W · ±1% low-noise precision</span></a>
+            <a href="/en/products/mof.html"><strong>MOF / RY Metal Oxide</strong><span>1/4W–5W · heat &amp; pulse resistant</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Wirewound &amp; Power</div>
+            <a href="/en/products/knp.html"><strong>KNP / RX21 Wirewound</strong><span>1/4W–5W · 350V/500V insulation</span></a>
+            <a href="/en/products/nknp.html"><strong>NKNP Non-Inductive</strong><span>1/2W–5W · low-inductance pulse</span></a>
+            <a href="/en/products/rxm.html"><strong>RXM Wirewound MELF</strong><span>0207–0411 · UL1412 dual-cap</span></a>
+            <a href="/en/products/cr.html"><strong>CR Cement Power</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/en/products/forming.html"><strong>OEM Lead Forming &amp; Taping</strong><span>M/F/FK bends, insulated sleeving &amp; auto-insert reels →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/technical-data.html">Technical Data</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Toggle submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/technical-data.html#spec-table"><strong>7-Series Spec Matrix</strong><span>Side-by-side ratings, TCR &amp; packaging</span></a>
+          <a href="/technical-data.html#knp-table"><strong>KNP Insulation &amp; CR Rules</strong><span>Wirewound tiers &amp; 70°C/25°C ambient split</span></a>
+          <a href="/technical-data.html#derating"><strong>Power Derating Curves</strong><span>Verified CF/MF and RXM thermal curves</span></a>
+          <a href="/en/products/forming.html"><strong>Forming &amp; Packaging Guide</strong><span>24 forming units, sleeving &amp; tape specs</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/quality-en.html">Quality</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Toggle submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/quality-en.html#process"><strong>8-Stage Process Control</strong><span>IQC incoming check through OQC release</span></a>
+          <a href="/quality-en.html#equipment"><strong>Equipment &amp; Capacity</strong><span>8 automated lines · 110 winding units</span></a>
+          <a href="/quality-en.html#lab"><strong>10 In-House Test Systems</strong><span>2.5× overload, TCR, surge &amp; solderability</span></a>
+          <a href="/quality-en.html#certifications"><strong>Certifications &amp; RoHS</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/about-us.html">About</a>
+        <a href="/contact-us.html">Contact</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -137,208 +182,142 @@
       <div class="fx-shell">
         <h2 class="sr-only">Resistor product catalog</h2>
         <div class="fx-product-toolbar">
-          <div class="fx-filter-row" role="group" aria-label="Product filters"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">All products</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">Wirewound</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">Film</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">Forming & taping</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">Other</button></div>
+          <div class="fx-filter-row" role="group" aria-label="Product filters"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">All Series (7)</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">Film</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">Wirewound</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">MELF & Power</button></div>
           <div class="fx-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
-            <input id="fx-product-search" type="text" placeholder="Search products, ohms...">
+            <input id="fx-product-search" type="text" placeholder="Search series, ohms, wattage...">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">12</span> products</p>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> core series</p>
         <div class="fx-product-grid" id="fx-product-grid">
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-nknp.webp" alt="NKNP non-inductive wirewound resistor" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">NKNP Series</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Wirewound · NKNP</div>
-              <h3>Non-inductive wirewound resistor</h3>
-              <p>Low-inductance winding from 1/2W to 5W (incl. 5WS sharing Φ6.5×18 mm body with 3W) for high-frequency and pulse stages.</p>
-              <div class="fx-product-tags"><span>1/2W–5W</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-nknp">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=nonInductive#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-knp.webp" alt="KNP / RX21 flame-retardant lacquer wirewound resistor" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">KNP / RX21</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Wirewound · KNP / RX21</div>
-              <h3>Wirewound resistor</h3>
-              <p>Flame-retardant lacquer alloy winding across 0.1Ω–2.2kΩ with 350V (1/4W–2W) to 500V (3W–5W) insulation voltage.</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–2.2kΩ</span><span>350V/500V</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#knp-table">Power Table</a>
-                <a class="fx-product-link" href="contact-us.html?product=wirewound#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media">
-              <img src="assets/images/factory-winding.webp" alt="Leadless wirewound resistor production line" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 Single-Head Lines</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Wirewound · Compact Mount</div>
-              <h3>Leadless wirewound resistor</h3>
-              <p>Compact leadless construction built on 8 dedicated single-head winding machines for automated assembly and reel packaging.</p>
-              <div class="fx-product-tags"><span>Leadless</span><span>Taped reel</span><span>Space saving</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#spec-table">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=wirewound#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-rxm.webp" alt="RXM dual-cap wirewound MELF resistor" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">RXM · UL1412</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">MELF · RXM</div>
-              <h3>RXM wirewound MELF resistor</h3>
-              <p>Black-lacquer dual metal-cap cylindrical MELF in 0207–0411, rated −55°C to +275°C with UL1412 non-flammability testing.</p>
-              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="quality-en.html#rxm-reference">Dimensions</a>
-                <a class="fx-product-link" href="contact-us.html?product=rxm#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-cf.webp" alt="CF / RT carbon film resistor" width="655" height="491" loading="lazy" decoding="async">
+              <img src="assets/images/series-cf.webp" alt="CF / RT Carbon Film Resistor" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CF / RT</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Carbon Film · GB/T 5729-2003</div>
-              <h3>Carbon film resistor</h3>
-              <p>Proven general-purpose axial carbon film across 1/8W–5W (−55 to +125°C, 70°C derating) for dependable volume production.</p>
+              <div class="fx-product-meta">CF / RT</div>
+              <h3>Carbon Film Resistor</h3>
+              <p>Proven general-purpose axial carbon film series from 1/8W to 5W referencing GB/T 5729-2003, rated −55°C to +125°C (derating above 70°C) for dependable volume production.</p>
               <div class="fx-product-tags"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±5% (J)</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-cf">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=carbon#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/en/products/cf.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=carbon#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-mf.webp" alt="MF / RJ precision metal film resistor" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">MF / RJ · ±1%</span>
+              <img src="assets/images/series-mf.webp" alt="MF / RJ Precision Metal Film Resistor" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">MF / RJ</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Metal Film · MF / RJ</div>
-              <h3>Metal film resistor</h3>
-              <p>Cobalt-blue precision metal film trimmed on 40 grooving machines for ±1% accuracy, ±100 ppm/°C TCR, and FBT radial options.</p>
+              <div class="fx-product-meta">MF / RJ</div>
+              <h3>Metal Film Resistor</h3>
+              <p>Cobalt-blue precision metal film resistors trimmed on 40 grooving machines for ±1% tolerance, ±100 ppm/°C TCR and low current noise across 1/8W–3W with FBT radial taping.</p>
               <div class="fx-product-tags"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/°C</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mf">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=metal#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/en/products/mf.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=metal#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-mof.webp" alt="MOF / RY metal oxide film resistor" width="655" height="491" loading="lazy" decoding="async">
+              <img src="assets/images/series-mof.webp" alt="MOF / RY Metal Oxide Film Resistor" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">MOF / RY</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Metal Oxide · MOF / RY</div>
-              <h3>Metal oxide film resistor</h3>
-              <p>Flame-retardant inorganic coated oxide film covering 1/4W–5W (incl. WS miniature sizes) with high heat and pulse stability.</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–560kΩ</span><span>±2%/±5%</span></div>
+              <div class="fx-product-meta">MOF / RY</div>
+              <h3>Metal Oxide Film Resistor</h3>
+              <p>Flame-retardant inorganic coated metal oxide film resistors covering 1/4W to 5W (including miniature WS sizes) and 0.1Ω–560kΩ for high-heat and pulse-load circuits.</p>
+              <div class="fx-product-tags"><span>1/4W–5W (WS)</span><span>0.1Ω–560kΩ</span><span>±2% / ±5%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mof">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=oxide#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/en/products/mof.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=oxide#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="assets/images/factory-welding.webp" alt="Custom resistor lead forming and welding" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">24 Forming Units</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Forming &amp; Taping · M / F / FK</div>
-              <h3>Lead forming</h3>
-              <p>M horizontal (M12.5–M22.5 ref), F vertical, FK vertical inner-kink, inner-bend and frog-leg forming tailored to your PCB pitch.</p>
-              <div class="fx-product-tags"><span>M / F / FK</span><span>Frog-leg</span><span>Drawing-based</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">Forming Guide</a>
-                <a class="fx-product-link" href="contact-us.html?product=forming#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="assets/images/factory-taping.webp" alt="Radial taping" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">FBT / T Taping</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Forming &amp; Taping · Auto-Insert</div>
-              <h3>Radial taping</h3>
-              <p>T axial taping, FBT vertical radial taping (incl. MF 1/2W(1WS)–3W(5WS)) and reel packing for high-speed automated insertion.</p>
-              <div class="fx-product-tags"><span>FBT Radial</span><span>T Axial</span><span>Auto-insertion</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">Packaging</a>
-                <a class="fx-product-link" href="contact-us.html?product=forming#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="assets/images/hero-flagship.webp" alt="High-power resistor" width="1344" height="756" loading="lazy" decoding="async">
-              <span class="fx-product-badge">1W–40W High load</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Power Series · Thermal Load</div>
-              <h3>High-power resistor</h3>
-              <p>Ceramic cement and heavy-duty power packages evaluated at 70°C ambient (1–10W) and 25°C ambient (15W and above).</p>
-              <div class="fx-product-tags"><span>1W–40W</span><span>Wire/Film Core</span><span>High dissipation</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=highPower#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="assets/images/pillar-cement-forming.webp" alt="Sleeved resistor" width="1152" height="864" loading="lazy" decoding="async">
-              <span class="fx-product-badge">8 Sleeving Units</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">Reinforced Insulation · T52 / F</div>
-              <h3>Sleeved resistor</h3>
-              <p>Produced on 8 dedicated sleeving machines in bulk sleeved, T52 taped sleeved, and F-type vertical sleeved builds.</p>
-              <div class="fx-product-tags"><span>T52 Sleeved</span><span>F-Type Sleeve</span><span>Creepage shield</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">Forming Guide</a>
-                <a class="fx-product-link" href="contact-us.html?product=highPower#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
+          <article class="fx-product-card" data-cat="wirewound">
             <div class="fx-product-media fx-product-media--render">
-              <img src="assets/images/series-cr.webp" alt="CR-L axial and CR-M vertical ceramic cement resistors" width="655" height="491" loading="lazy" decoding="async">
+              <img src="assets/images/series-knp.webp" alt="KNP / RX21 Flame-Retardant Wirewound Resistor" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">KNP / RX21</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">KNP / RX21</div>
+              <h3>Flame-Retardant Wirewound</h3>
+              <p>Alloy resistance wire wound on ceramic cores with flame-retardant lacquer across 1/4W–5W (incl. WS) and 0.1Ω–2.2kΩ, rated 350V (1/4W–2W) to 500V (3W–5W) insulation.</p>
+              <div class="fx-product-tags"><span>1/4W–5W (WS)</span><span>0.1Ω–2.2kΩ</span><span>350V / 500V</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/en/products/knp.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=wirewound#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="wirewound">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/series-nknp.webp" alt="NKNP Non-Inductive Wirewound Resistor" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">NKNP</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">NKNP</div>
+              <h3>Non-Inductive Wirewound</h3>
+              <p>Low-inductance non-inductive alloy winding across 6 verified power tiers from 1/2W to 5W (incl. 5WS) and 0.1Ω–43Ω for high-frequency, pulse and SMPS snubber stages.</p>
+              <div class="fx-product-tags"><span>1/2W–5W (5WS)</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/en/products/nknp.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=nonInductive#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/series-rxm.webp" alt="RXM Wirewound MELF Resistor (UL1412)" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">RXM</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">RXM</div>
+              <h3>Wirewound MELF (UL1412)</h3>
+              <p>Black-lacquer dual metal-cap cylindrical wirewound MELF resistors in 0207, 0309, 0410 and 0411 packages across 1Ω–100Ω, rated −55°C to +275°C with UL1412 non-flammability testing.</p>
+              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/en/products/rxm.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=rxm#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="assets/images/series-cr.webp" alt="CR Cement Power &amp; Non-Inductive Resistor" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CR-L / CR-M</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">Cement Power · Ceramic Case</div>
-              <h3>Cement &amp; non-inductive cement resistor</h3>
-              <p>CR-L axial (1–40W) and CR-M vertical (2–10W) ceramic cases with wirewound (±300 ppm/°C) or film (±700 ppm/°C) cores and non-inductive options.</p>
-              <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>RoHS compliant</span></div>
+              <div class="fx-product-meta">CR</div>
+              <h3>Cement Power Resistor</h3>
+              <p>RoHS-compliant rectangular ceramic cement resistors in CR-L axial (1W–40W) and CR-M vertical (2W–10W) formats, with wirewound (±300 ppm/°C) or film (±700 ppm/°C) cores.</p>
+              <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>±5% / ±10%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">Tech Specs</a>
-                <a class="fx-product-link" href="contact-us.html?product=highPower#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
+                <a class="fx-product-spec-link" href="/en/products/cr.html">View Details</a>
+                <a class="fx-product-link" href="/contact-us.html?product=highPower#inquiry"><span>Request Quote</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
         </div>
-        <div class="fx-product-empty" id="fx-product-empty" hidden>No matching products found. Try another filter or search term.</div>
+        <div class="fx-product-empty" id="fx-product-empty" hidden>No matching resistor series found.</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">OEM SECONDARY PROCESSING</p>
+            <h2>Lead Forming, Insulated Sleeving &amp; Auto-Insertion Taping</h2>
+            <p>Backed by 24 dedicated forming machines (5 horizontal, 5 vertical bulk, 3 vertical taped, 3 manual, 8 sleeving) for M/F/FK bends, frog-leg radial profiles, T52/F sleeving and T/FBT taping.</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="/en/products/forming.html"><span>Explore OEM Forming Page</span><span aria-hidden="true">→</span></a>
+              <a class="fx-btn fx-btn--ghost" href="/contact-us.html?product=forming#inquiry">Inquire Forming</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="assets/images/factory-taping.webp" alt="Lead Forming, Insulated Sleeving &amp; Auto-Insertion Taping" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
       </div>
     </section>
 
@@ -404,6 +383,6 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/flagship.js?v=7" defer></script>
+  <script src="assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>

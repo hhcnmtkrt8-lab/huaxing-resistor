@@ -148,7 +148,7 @@
   </script>
   <link rel="preload" href="../assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=12">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=13">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">本文へ移動</a>
@@ -161,11 +161,56 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="メインナビゲーション">
-        <a href="products.html">製品一覧</a>
-        <a href="technical-data.html">技術資料</a>
-        <a href="quality.html">製造・品質</a>
-        <a href="about.html">会社概要</a>
-        <a href="contact.html">お問合せ</a>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ja/products.html">製品一覧</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="サブメニューを開く"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">皮膜抵抗器シリーズ</div>
+            <a href="/ja/products/cf.html"><strong>CF / RT 炭素皮膜抵抗器</strong><span>1/8W–5W · 1Ω–10MΩ 汎用標準</span></a>
+            <a href="/ja/products/mf.html"><strong>MF / RJ 金属皮膜抵抗器</strong><span>1/8W–3W · ±1% 低雑音高精度</span></a>
+            <a href="/ja/products/mof.html"><strong>MOF / RY 酸化金属皮膜</strong><span>1/4W–5W · 耐熱・耐パルス難燃</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">巻線・大電力シリーズ</div>
+            <a href="/ja/products/knp.html"><strong>KNP / RX21 難燃巻線</strong><span>1/4W–5W · 絶縁耐圧 350V/500V</span></a>
+            <a href="/ja/products/nknp.html"><strong>NKNP 無誘導巻線抵抗器</strong><span>1/2W–5W · 高周波・低インダクタンス</span></a>
+            <a href="/ja/products/rxm.html"><strong>RXM 巻線 MELF 抵抗器</strong><span>0207–0411 · UL1412 両端キャップ</span></a>
+            <a href="/ja/products/cr.html"><strong>CR セメント大電力抵抗器</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/ja/products/forming.html"><strong>OEM リード加工・荷姿</strong><span>M/F/FK フォーミング、絶縁チューブ・テーピング対応 →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ja/technical-data.html">技術資料</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="サブメニューを開く"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ja/technical-data.html#spec-table"><strong>7シリーズ一覧仕様表</strong><span>電力・抵抗範囲・精度・荷姿の比較</span></a>
+          <a href="/ja/technical-data.html#knp-table"><strong>KNP 耐圧・CR 周囲温度規定</strong><span>巻線区分とセメント抵抗の温度条件</span></a>
+          <a href="/ja/technical-data.html#derating"><strong>負荷軽減曲線・寸法公差</strong><span>CF/MF・RXM 検証済みディレーティング</span></a>
+          <a href="/ja/products/forming.html"><strong>フォーミング・荷姿ガイド</strong><span>加工機24台・チューブ・テーピング仕様</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ja/quality.html">製造・品質</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="サブメニューを開く"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ja/quality.html#process"><strong>8工程の製造・品質管理</strong><span>IQC受入からOQC出荷までのトレーサビリティ</span></a>
+          <a href="/ja/quality.html#equipment"><strong>主要生産設備・能力</strong><span>自動ライン8本・巻線機110台</span></a>
+          <a href="/ja/quality.html#lab"><strong>社内10種試験計測設備</strong><span>2.5倍過負荷・TCR・雷サージ・はんだ性</span></a>
+          <a href="/ja/quality.html#certifications"><strong>品質・安全・環境認証</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          </div>
+        </div>
+        <a href="/ja/about.html">会社概要</a>
+        <a href="/ja/contact.html">お問合せ</a>
       </nav>
       <div class="fx-actions">
         <details class="fx-lang-switch">
@@ -182,7 +227,7 @@
             <a class="fx-lang-link is-current" href="/ja/products.html" hreflang="ja" aria-current="page"><span>日本語</span><em>JA</em></a>
           </div>
         </details>
-        <a class="fx-cta" href="contact.html#inquiry">お見積り</a>
+        <a class="fx-cta" href="/ja/contact.html#inquiry">お見積り</a>
         <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
@@ -208,90 +253,26 @@
       <div class="fx-shell">
         <h2 class="sr-only">製品一覧</h2>
         <div class="fx-product-toolbar">
-          <div class="fx-filter-row" role="group" aria-label="製品ラインアップ"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">すべて</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">巻線抵抗器</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">皮膜抵抗器</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">二次加工・荷姿</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">大電力・その他</button></div>
+          <div class="fx-filter-row" role="group" aria-label="製品ラインアップ"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">すべて (7)</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">皮膜抵抗器</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">巻線抵抗器</button><button class="fx-filter-btn" type="button" data-fx-product-filter="power" aria-pressed="false">MELF・大電力</button></div>
           <div class="fx-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
             <input id="fx-product-search" type="text" placeholder="シリーズ名・抵抗値・用途で検索..." aria-label="シリーズ名・抵抗値・用途で検索...">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">12</span> 製品</p>
+        <p class="fx-product-count"><span id="fx-product-count">7</span> 製品</p>
         <div class="fx-product-grid" id="fx-product-grid">
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-nknp.webp" alt="無誘導巻線抵抗器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">NKNP 主力</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">巻線抵抗器 · NKNP</div>
-              <h3>無誘導巻線抵抗器</h3>
-              <p>寄生インダクタンスを抑えた無誘導巻線。1/2W〜5W（3W・5WSはΦ6.5×18 mmの小型同寸）で高周波・パルス回路に好適。</p>
-              <div class="fx-product-tags"><span>1/2W–5W</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-nknp">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-knp.webp" alt="難燃塗装巻線抵抗器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">KNP / RX21</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">巻線抵抗器 · KNP / RX21</div>
-              <h3>難燃塗装巻線抵抗器</h3>
-              <p>難燃性塗装を施した合金巻線構造。0.1Ω〜2.2kΩ、絶縁耐圧350V（1/4W〜2W）・500V（3W〜5W）に対応。</p>
-              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–2.2kΩ</span><span>350V/500V</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#knp-table">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-winding.webp" alt="リードなし巻線抵抗器" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">専用機8台</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">巻線抵抗器 · 省スペース</div>
-              <h3>リードなし巻線抵抗器</h3>
-              <p>リードなし単頭巻線機8台により製造。自動実装および省スペース基板に向けたテーピング供給が可能です。</p>
-              <div class="fx-product-tags"><span>リードなし</span><span>テーピング</span><span>省スペース</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#spec-table">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="wirewound">
-            <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-rxm.webp" alt="RXM 巻線MELF抵抗器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">RXM · UL1412</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">MELF · RXM</div>
-              <h3>RXM 巻線MELF抵抗器</h3>
-              <p>黒色塗装・両端金属キャップの円筒構造（0207〜0411）。使用温度−55〜+275°C、UL1412不燃性試験に準拠。</p>
-              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="quality.html#rxm-reference">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
               <img src="../assets/images/series-cf.webp" alt="炭素皮膜抵抗器" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CF / RT</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">炭素皮膜 · GB/T 5729</div>
+              <div class="fx-product-meta">CF / RT</div>
               <h3>炭素皮膜抵抗器</h3>
               <p>1/8W〜5Wを網羅する汎用アキシャル抵抗器（−55〜+125°C、70°Cディレーティング）。コストと量産供給のバランスに優れます。</p>
               <div class="fx-product-tags"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±5% (J)</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-cf">技術仕様</a>
+                <a class="fx-product-spec-link" href="/ja/products/cf.html">詳細を見る</a>
                 <a class="fx-product-link" href="contact.html?product=carbon#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
@@ -299,15 +280,15 @@
           <article class="fx-product-card" data-cat="film">
             <div class="fx-product-media fx-product-media--render">
               <img src="../assets/images/series-mf.webp" alt="金属皮膜抵抗器" width="655" height="491" loading="lazy" decoding="async">
-              <span class="fx-product-badge">MF / RJ · ±1%</span>
+              <span class="fx-product-badge">MF / RJ</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">金属皮膜 · MF / RJ</div>
+              <div class="fx-product-meta">MF / RJ</div>
               <h3>金属皮膜抵抗器</h3>
               <p>40台の溝切り機で精密トリミングした±1%・±100 ppm/°Cの低雑音抵抗器。FBT垂直テーピングにも対応。</p>
               <div class="fx-product-tags"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/°C</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mf">技術仕様</a>
+                <a class="fx-product-spec-link" href="/ja/products/mf.html">詳細を見る</a>
                 <a class="fx-product-link" href="contact.html?product=metal#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
@@ -318,98 +299,96 @@
               <span class="fx-product-badge">MOF / RY</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">酸化金属皮膜 · MOF / RY</div>
+              <div class="fx-product-meta">MOF / RY</div>
               <h3>酸化金属皮膜抵抗器</h3>
               <p>無機難燃塗装の1/4W〜5W（小型WS含む）。耐熱性・耐パルス性に優れ、電源・家電用途で広く採用されています。</p>
               <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–560kΩ</span><span>±2%/±5%</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#series-mof">技術仕様</a>
+                <a class="fx-product-spec-link" href="/ja/products/mof.html">詳細を見る</a>
                 <a class="fx-product-link" href="contact.html?product=oxide#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-welding.webp" alt="リードフォーミング加工" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">加工機24台</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">二次加工OEM · M / F / FK</div>
-              <h3>リードフォーミング加工</h3>
-              <p>基板ピッチや実装空間に合わせ、M型水平（M12.5〜M22.5参考）、F型垂直、FK型内曲げ、フロッグレッグを加工。</p>
-              <div class="fx-product-tags"><span>M / F / FK</span><span>フロッグレッグ</span><span>図面対応</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="processing">
-            <div class="fx-product-media">
-              <img src="../assets/images/factory-taping.webp" alt="ラジアル・アキシャルテーピング" width="800" height="533" loading="lazy" decoding="async">
-              <span class="fx-product-badge">FBT / T 荷姿</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">二次加工OEM · 自動挿入</div>
-              <h3>ラジアル・アキシャルテーピング</h3>
-              <p>TアキシャルおよびFBT垂直テーピング（MF 1/2W〜3Wなど）により、自動挿入ラインの連続稼働を支えます。</p>
-              <div class="fx-product-tags"><span>垂直FBT</span><span>アキシャルT</span><span>自動挿入</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=forming#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="../assets/images/hero-flagship.webp" alt="大電力抵抗器" width="1344" height="756" loading="lazy" decoding="async">
-              <span class="fx-product-badge">1W–40W 高負荷</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">電力抵抗器 · 放熱対応</div>
-              <h3>大電力抵抗器</h3>
-              <p>放熱・サージ条件に応じた電力構造。1〜10Wは周囲温度70°C、15W以上は25°Cを基準に熱設計を確認します。</p>
-              <div class="fx-product-tags"><span>1W–40W</span><span>巻線/皮膜</span><span>高放熱</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
-            <div class="fx-product-media">
-              <img src="../assets/images/pillar-cement-forming.webp" alt="絶縁チューブ付抵抗器" width="1152" height="864" loading="lazy" decoding="async">
-              <span class="fx-product-badge">被覆機8台</span>
-            </div>
-            <div class="fx-product-body">
-              <div class="fx-product-meta">絶縁強化 · T52 / F型</div>
-              <h3>絶縁チューブ付抵抗器</h3>
-              <p>8台の専用被覆機によりバルク・T52テーピング・F型垂直チューブを加工。沿面距離と機械的保護を強化します。</p>
-              <div class="fx-product-tags"><span>T52チューブ</span><span>F型被覆</span><span>絶縁保護</span></div>
-              <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#forming-packaging">技術仕様</a>
-                <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="fx-product-card" data-cat="other">
+          <article class="fx-product-card" data-cat="wirewound">
             <div class="fx-product-media fx-product-media--render">
-              <img src="../assets/images/series-cr.webp" alt="セメント・無誘導セメント抵抗器" width="655" height="491" loading="lazy" decoding="async">
+              <img src="../assets/images/series-knp.webp" alt="難燃塗装巻線抵抗器" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">KNP / RX21</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">KNP / RX21</div>
+              <h3>難燃塗装巻線抵抗器</h3>
+              <p>難燃性塗装を施した合金巻線構造。0.1Ω〜2.2kΩ、絶縁耐圧350V（1/4W〜2W）・500V（3W〜5W）に対応。</p>
+              <div class="fx-product-tags"><span>1/4W–5W</span><span>0.1Ω–2.2kΩ</span><span>350V/500V</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ja/products/knp.html">詳細を見る</a>
+                <a class="fx-product-link" href="contact.html?product=wirewound#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="wirewound">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-nknp.webp" alt="無誘導巻線抵抗器" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">NKNP</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">NKNP</div>
+              <h3>無誘導巻線抵抗器</h3>
+              <p>寄生インダクタンスを抑えた無誘導巻線。1/2W〜5W（3W・5WSはΦ6.5×18 mmの小型同寸）で高周波・パルス回路に好適。</p>
+              <div class="fx-product-tags"><span>1/2W–5W</span><span>0.1Ω–43Ω</span><span>±5% (J)</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ja/products/nknp.html">詳細を見る</a>
+                <a class="fx-product-link" href="contact.html?product=nonInductive#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-rxm.webp" alt="巻線MELF抵抗器（UL1412）" width="655" height="491" loading="lazy" decoding="async">
+              <span class="fx-product-badge">RXM</span>
+            </div>
+            <div class="fx-product-body">
+              <div class="fx-product-meta">RXM</div>
+              <h3>巻線MELF抵抗器（UL1412）</h3>
+              <p>黒色塗装・両端金属キャップの円筒構造（0207〜0411）。使用温度−55〜+275°C、UL1412不燃性試験に準拠。</p>
+              <div class="fx-product-tags"><span>0207–0411</span><span>1Ω–100Ω</span><span>−55~+275°C</span></div>
+              <div class="fx-product-actions">
+                <a class="fx-product-spec-link" href="/ja/products/rxm.html">詳細を見る</a>
+                <a class="fx-product-link" href="contact.html?product=rxm#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="fx-product-card" data-cat="power">
+            <div class="fx-product-media fx-product-media--render">
+              <img src="../assets/images/series-cr.webp" alt="セメント抵抗器" width="655" height="491" loading="lazy" decoding="async">
               <span class="fx-product-badge">CR-L / CR-M</span>
             </div>
             <div class="fx-product-body">
-              <div class="fx-product-meta">セメント · セラミックケース</div>
-              <h3>セメント・無誘導セメント抵抗器</h3>
+              <div class="fx-product-meta">CR</div>
+              <h3>セメント抵抗器</h3>
               <p>CR-Lアキシャル（1〜40W）およびCR-M垂直型（2〜10W）。巻線素子（±300 ppm/°C）と皮膜素子（±700 ppm/°C）を選択可能。</p>
               <div class="fx-product-tags"><span>CR-L 1–40W</span><span>CR-M 2–10W</span><span>RoHS対応</span></div>
               <div class="fx-product-actions">
-                <a class="fx-product-spec-link" href="technical-data.html#cr-cement">技術仕様</a>
+                <a class="fx-product-spec-link" href="/ja/products/cr.html">詳細を見る</a>
                 <a class="fx-product-link" href="contact.html?product=highPower#inquiry"><span>お見積り</span><span aria-hidden="true">→</span></a>
               </div>
             </div>
           </article>
         </div>
         <div class="fx-product-empty" id="fx-product-empty" hidden>該当する製品が見つかりませんでした。</div>
+        <div class="fx-oem-banner">
+          <div>
+            <p class="fx-eyebrow" style="color:var(--copper-on-dark)">OEM SECONDARY PROCESSING</p>
+            <h2>リードフォーミング・絶縁チューブ・自動挿入テーピング</h2>
+            <p>フォーミング専用機24台（横型5・縦型バルク5・縦型テーピング3・手動3・チューブ8）により、M/F/FK曲げ、FBTラジアル、T52/F絶縁チューブまで一貫対応します。</p>
+            <div class="fx-hero-actions" style="margin-top:24px">
+              <a class="fx-btn fx-btn--primary" href="/ja/products/forming.html"><span>OEM 加工専用ページを見る</span><span aria-hidden="true">→</span></a>
+              <a class="fx-btn fx-btn--ghost" href="contact.html?product=forming#inquiry">お見積り</a>
+            </div>
+          </div>
+          <div class="fx-oem-banner-media">
+            <img src="../assets/images/factory-taping.webp" alt="リードフォーミング・絶縁チューブ・自動挿入テーピング" width="800" height="533" loading="lazy" decoding="async">
+          </div>
+        </div>
       </div>
     </section>
     <section class="fx-section fx-section--subtle">
@@ -438,10 +417,6 @@
             <p>充電器・LEDドライバの省スペース実装にはRXM MELF（0207〜0411、−55〜+275°C、UL1412）、高放熱負荷にはCR（CR-L 1〜40W / CR-M 2〜10W）をお選びください。</p>
           </article>
         </div>
-        <div class="fx-diagram-box">
-          <img src="../assets/images/forming-guide.svg" alt="リードフォーミング・絶縁チューブ・自動実装向け荷姿" width="960" height="260" loading="lazy" decoding="async">
-          <p class="fx-diagram-caption">概念模式図（非縮尺）：M型水平（M12.5/M15/M20/M22.5参考ピッチ）、F型垂直、FK型内曲げ、FBT垂直ラジアル／フロッグレッグ、バルク・T52・F型絶縁チューブ。詳細寸法・公差は納入仕様書にて確認。</p>
-        </div>
       </div>
     </section>
     <section class="fx-section fx-section--white">
@@ -462,17 +437,17 @@
   <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="../terms.html">規約・プライバシー</a><span>·</span><a class="fx-shared-link" href="../terms.html#privacy">プライバシーポリシー</a><span>·</span><a href="../llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a class="fx-shared-link" href="/terms.html">規約・プライバシー</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">プライバシーポリシー</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
-      <a href="products.html">製品一覧</a>
-      <a href="technical-data.html">技術資料</a>
-      <a href="quality.html">製造・品質</a>
-      <a href="about.html">会社概要</a>
-      <a href="contact.html">お問合せ</a>
+      <a href="/ja/products.html">製品一覧</a>
+      <a href="/ja/technical-data.html">技術資料</a>
+      <a href="/ja/quality.html">製造・品質</a>
+      <a href="/ja/about.html">会社概要</a>
+      <a href="/ja/contact.html">お問合せ</a>
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=7" defer></script>
+  <script src="../assets/js/flagship.js?v=8" defer></script>
 </body>
 </html>
