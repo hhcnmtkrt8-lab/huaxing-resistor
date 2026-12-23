@@ -13,7 +13,7 @@
   };
   const SITE = "https://hx-ohm.com/";
   const DEFAULT_TITLE = "Xianyang Huaxing | Precision Resistor Manufacturer";
-  const DEFAULT_DESCRIPTION = "Shenzhen-based Xianyang Huaxing makes wirewound, film, high-power & custom resistors for industrial & energy use. Request a quote.";
+  const DEFAULT_DESCRIPTION = "Shenzhen resistor manufacturer since 2006. Wirewound, film, metal oxide, MELF and cement resistors for power supplies, appliances and lighting.";
 
   const query = new URLSearchParams(window.location.search);
   let activeLocale = supportedLocales.includes(query.get("lang")) ? query.get("lang") : "en";

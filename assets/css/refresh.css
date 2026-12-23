@@ -530,6 +530,7 @@ p { line-height: 1.7; }
 .data-table tbody th, .spec-table td:first-child { color: var(--color-primary-deep); }
 .data-table caption, .spec-table caption { color: var(--color-muted); }
 .data-note, .data-footnote { color: var(--color-muted); font-size: 10.5px; line-height: 1.65; }
+.data-table-wrap:focus-visible, .spec-table-wrap:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
 .metric-grid { border: 1px solid var(--color-border); border-radius: var(--radius); overflow: hidden; box-shadow: none; }
 .metric-card { border-color: var(--color-border); background: #fff; }
 .metric-card strong { color: var(--color-primary-deep); font-size: 32px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
@@ -617,3 +618,42 @@ table, .metric-grid, .equipment-grid, .hero-metrics, .hero-proof, .manufacturing
   .sector-card h3 { margin-top: 0; }
   .sector-number { flex: 0 0 22px; }
 }
+
+/* ---------- Contrast and accessibility audit fixes ---------- */
+/* Outline buttons sitting on dark panels must inherit light text, not the
+   darker label colour used on the light hero. */
+.cta-band .button-outline-light,
+.cta-band-actions .button-outline-light,
+.support-cta .button-outline-light,
+.support-contact .button-outline-light {
+  color: #fff;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+.cta-band .button-outline-light:hover,
+.cta-band-actions .button-outline-light:hover,
+.support-cta .button-outline-light:hover,
+.support-contact .button-outline-light:hover {
+  color: var(--color-primary-deep);
+  background: #fff;
+  border-color: #fff;
+}
+
+/* The v2 inner footer rule is more specific than the base footer rule. */
+.footer-bottom-inner,
+.footer-bottom-inner > span,
+.footer-bottom-inner a { color: #a3b8c7; }
+.footer-bottom-inner a:hover { color: #fff; }
+
+/* Dark-section micro labels need a lighter copper for AA contrast. */
+.mfg .section-kicker .num,
+.rfq .section-kicker .num,
+.mfg .process-list > div > span { color: #e8c5b2; }
+
+/* Small orange labels used across Chinese interior pages. */
+.page-hero-side > span { color: var(--color-accent-deep); }
+.response-badge,
+.intro-badge > span,
+.gallery-grid figcaption,
+.factory-photo figcaption,
+.factory-mosaic figcaption { color: #fff; }
