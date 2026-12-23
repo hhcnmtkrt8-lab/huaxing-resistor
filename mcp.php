@@ -35,7 +35,7 @@ function hx_products(): array {
         ['id' => 'metal', 'name' => 'Metal film resistor', 'category' => 'film', 'summary' => 'Stable temperature behavior and low noise for precision control, sensing and signal circuits.'],
         ['id' => 'oxide', 'name' => 'Metal oxide film resistor', 'category' => 'film', 'summary' => 'Heat-resistant, pulse-capable resistor for power, appliance and industrial electronics.'],
         ['id' => 'forming', 'name' => 'Lead forming and assembly', 'category' => 'custom', 'summary' => 'Project-specific lead bends, forming and taping for automated production lines.'],
-        ['id' => 'highPower', 'name' => 'High-power resistor', 'category' => 'custom', 'summary' => 'Multiple body styles for power, braking and industrial-control applications with demanding thermal loads.'],
+        ['id' => 'highPower', 'name' => 'High-power resistor', 'category' => 'custom', 'summary' => 'Multiple body styles for power applications with demanding thermal loads.'],
     ];
 }
 

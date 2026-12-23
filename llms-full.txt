@@ -1,6 +1,6 @@
 # Xianyang Huaxing — Full Site Context
 
-> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. The company designs and manufactures wirewound, carbon film, metal film, metal oxide film, high-power and custom resistors for power, industrial, automotive and energy applications.
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. The company designs and manufactures wirewound, carbon film, metal film, metal oxide film, high-power and custom resistors for power supplies, appliances, communications, instrumentation and lighting applications.
 
 ## Company facts
 
@@ -24,7 +24,7 @@
 - Metal film resistor: stable temperature behavior and low noise for precision control, sensing and signal circuits.
 - Metal oxide film resistor: built for higher temperatures and demanding load conditions in power, appliance and industrial electronics; pulse capable.
 - Lead forming and assembly: project-specific lead bends, forming and taping for assembly.
-- High-power resistor: multiple body styles for power, braking and industrial-control applications with demanding thermal loads.
+- High-power resistor: multiple body styles for power applications with demanding thermal loads.
 - Additional Chinese catalogue entries include leadless wirewound resistors, sleeve resistors and non-inductive cement resistors.
 
 ## Series reference (family-level)

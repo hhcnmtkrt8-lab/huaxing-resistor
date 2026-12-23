@@ -81,6 +81,15 @@ DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指�
 - **默认中文**：`/` 由 `.htaccess` 的 `DirectoryIndex zh.html index.html` 提供中文完整站；英文首页改为 `/index.html`，英文首页的多语言地址为 `/index.html?lang=…`。canonical / hreflang / JSON-LD / sitemap / feed / LLM 文档同步更新。
 - 英文首页语言菜单选择“中文”会进入根路径的完整中文站；英文首页的旧 `?lang=zh` 客户端翻译入口不再作为常规导航路径。
 
+
+## 视觉与信息架构刷新 v7 · 精密工业（2026-12）
+
+- **设计方向**：参考工业电阻制造商的技术资料风格，采用冷白 / 极浅工业灰底、深石板灰正文、工业深蓝 `#173b58` 主色与铜橙 `#b9562f` 单一强调色；移除大圆角、投影、渐变和「像落地页」的大字首屏。
+- **Design Tokens**：集中在 `assets/css/refresh.css` 的 `:root`，包含颜色、字体（Archivo / Manrope / Noto Sans SC / 系统中文字体回退）、1–6px 小圆角、4–104px 间距刻度、`--section-space`、`--container-max` 等；参数表、设备数量、指标卡统一使用 `font-variant-numeric: tabular-nums`。
+- **信息架构**：中英文 Header 统一为 Products / Technical Data / Quality / About / Contact（中文：产品中心 / 技术资料 / 制造与品质 / 关于华星 / 联系我们）；Hero 改为列出七大电阻系列、电源与充电器 / 电视与家电 / 通讯 / 仪器仪表 / 照明应用与 OEM 配套；首页产品区加入 7 个系列代码索引；产品页将「七大电阻器系列，主规格速查」表提升到目录之前。
+- **事实清理**：移除资料中没有依据的 automotive / renewable energy / rail transit / braking / 工业控制等应用宣称，统一为宣传册报告明确支持的五个应用领域；保持设备数量、检测项目、质量目标与电阻系列规格不变。地址因资料存在新旧两个版本，本轮未改，待确认。
+- **版本号**：`refresh.css?v=2`、`global.js?v=7`、`products.js?v=5`、`agent-tools.js?v=2`、语言包按需加载 `?v=3`。
+
 ### 本地验证建议
 
 ```bash
