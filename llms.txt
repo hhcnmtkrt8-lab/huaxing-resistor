@@ -37,7 +37,7 @@ Email: szxyhx@163.com
 ## Capabilities
 
 - 8 automated resistor production lines.
-- Company profile equipment counts: 110 winding machines, 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines.
+- Primary production equipment: 110 winding machines, 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines; actual lead time and capacity depend on model mix, specifications and order schedule.
 - 4 core resistor families: wirewound, carbon film, metal film, metal oxide film.
 - Custom resistance, power, tolerance, lead forming, taping and packaging.
 - Quality documentation on request; certification scope and validity are confirmed per product and model before ordering.

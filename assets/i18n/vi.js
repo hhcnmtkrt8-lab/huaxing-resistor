@@ -44,6 +44,7 @@ window.HX_I18N["vi"] = {
     "products.title1": "Điện trở phù hợp",
     "products.title2": "cho ứng dụng thực tế.",
     "products.lede": "Chọn theo kết cấu và ứng dụng. Kỹ sư của chúng tôi xác nhận điện trở, công suất, sai số, kích thước và đóng gói thành một quy cách sẵn sàng sản xuất.",
+    "products.technicalLink": "Xem dữ liệu kỹ thuật đầy đủ cho 7 dòng sản phẩm",
     "filters.all": "Tất cả sản phẩm",
     "filters.wirewound": "Dây quấn",
     "filters.film": "Điện trở màng",

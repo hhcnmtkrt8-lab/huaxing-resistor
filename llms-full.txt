@@ -44,8 +44,8 @@
 - Published quality and compliance information includes ISO 9001, UL, CQC and RoHS/SVHC. The company states that certification and test scope depend on the specific product and model, and current certificates, reports and declarations should be requested before purchase.
 - The Chinese quality page lists these historical quality statements: ISO 9000 certification in 2008; UL safety certification for wirewound resistors in February 2013; and CQC certification information (including CQC23001411224, 11226 and 11228 series). Always confirm current validity for the exact part number.
 - Quality system covers incoming materials, production, inspection and batch records. Samples, documentation and batch production follow one agreed specification.
-- Company profile equipment counts: 110 winding machines (8 leadless single-head and 102 leaded), 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines (sum of the listed forming categories). These describe equipment resources, not an annual-capacity commitment.
-- Company profile quality objectives: customer satisfaction above 80 points; monthly finished-batch defect rate below 0.5%; on-time delivery above 98%. These are objectives, not measured performance claims.
+- Primary production equipment: 110 winding machines (8 leadless single-head and 102 leaded), 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines (forming-machine total is the sum of the listed categories). Actual lead time and production capacity depend on resistor series, specifications, and order schedule.
+- Internal quality management targets: customer satisfaction above 80 points; monthly finished-batch defect rate below 0.5%; on-time delivery above 98%. These figures represent internal quality management targets.
 
 ## RXM wirewound MELF technical reference (from the Chinese quality page)
 
