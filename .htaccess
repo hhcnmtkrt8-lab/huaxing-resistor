@@ -3,6 +3,7 @@ DirectoryIndex index.html
 
 AddType text/markdown .md
 AddCharset UTF-8 .md
+AddCharset UTF-8 .txt
 AddType application/json .json
 AddCharset UTF-8 .json
 
@@ -23,7 +24,13 @@ AddCharset UTF-8 .json
   RewriteRule ^terms\.html$ /terms.md [L,T=text/markdown]
 </IfModule>
 
+<IfModule mod_setenvif.c>
+  # Explicitly label negotiated responses as Markdown for clients that ask for it.
+  SetEnvIf Accept "(text/markdown|application/markdown)" HX_MARKDOWN=1
+</IfModule>
+
 <IfModule mod_headers.c>
   Header always set Link '<https://hx-ohm.com/llms.txt>; rel="describedby"; type="text/plain", <https://hx-ohm.com/index.md>; rel="alternate"; type="text/markdown", <https://hx-ohm.com/.well-known/mcp/server-card.json>; rel="mcp-server-card"'
   Header append Vary "Accept"
+  Header set Content-Type "text/markdown; charset=utf-8" env=HX_MARKDOWN
 </IfModule>
