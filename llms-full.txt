@@ -1,0 +1,75 @@
+# Xianyang Huaxing — Full Site Context
+
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. The company designs and manufactures wirewound, carbon film, metal film, metal oxide film, high-power and custom resistors for power, industrial, automotive and energy applications.
+
+## Company facts
+
+- English name: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.
+- Chinese name: 深圳市咸阳华星机电有限公司
+- Short names: Xianyang Huaxing / 咸阳华星
+- Founded: 2006
+- Production address: Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District, Shenzhen, Guangdong, China
+- Phone: +86 755 8178 5561
+- Email: szxyhx@163.com
+- Website: https://hx-ohm.com/
+- Product families: wirewound, carbon film, metal film and metal oxide film resistors, plus high-power resistors and custom lead forming, taping and packaging.
+- Manufacturing: 8 automated resistor production lines.
+
+## Product range
+
+- Non-inductive wirewound resistor: a low-inductance winding structure for high-frequency, pulse and high-stability circuits; high power and customizable.
+- Wirewound resistor: alloy wire on an insulated core for dependable power handling and stable electrical performance; heat resistant and industrial.
+- RXM wirewound MELF resistor: a dual-cap cylindrical construction for chargers, power supplies and energy-saving lighting; 0207–0411, 1Ω–100Ω, UL1412.
+- Carbon film resistor: a cost-efficient resistor family for general-purpose electronic circuits and volume production; tape and reel available.
+- Metal film resistor: stable temperature behavior and low noise for precision control, sensing and signal circuits.
+- Metal oxide film resistor: built for higher temperatures and demanding load conditions in power, appliance and industrial electronics; pulse capable.
+- Lead forming and assembly: project-specific lead bends, forming and taping for assembly.
+- High-power resistor: multiple body styles for power, braking and industrial-control applications with demanding thermal loads.
+- Additional Chinese catalogue entries include leadless wirewound resistors, sleeve resistors and non-inductive cement resistors.
+
+## Manufacturing and quality
+
+- Typical process: incoming material confirmation → winding or film formation → welding and cutting → coating and marking → forming or taping → inspection and packaging. Specific processes depend on the product series.
+- Published quality and compliance information includes ISO 9001, UL, CQC and RoHS/SVHC. The company states that certification and test scope depend on the specific product and model, and current certificates, reports and declarations should be requested before purchase.
+- The Chinese quality page lists these historical quality statements: ISO 9000 certification in 2008; UL safety certification for wirewound resistors in February 2013; and CQC certification information (including CQC23001411224, 11226 and 11228 series). Always confirm current validity for the exact part number.
+- Quality system covers incoming materials, production, inspection and batch records. Samples, documentation and batch production follow one agreed specification.
+
+## RXM wirewound MELF technical reference (from the Chinese quality page)
+
+- RXM series: 0207 / 0309 / 0410 / 0411.
+- Size range: 0207–0411; resistance range: 1Ω–100Ω; tolerance options: F ±1%, G ±2%, J ±5%; operating temperature: −55°C to 275°C; non-flammability tested to UL1412.
+- Rated power reference: RXM 0207: 1/4W, 1/2WS, 1WSS; RXM 0309: 1/2W, 1WS, 2WSS; RXM 0410 and RXM 0411: 1W, 2WS, 3WSS.
+- Table and packaging details are on https://hx-ohm.com/quality.html. Packaging quantities and power ratings must be confirmed against the specific datasheet and order.
+
+## How to request a quotation
+
+Send the product type, resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity, application/environment and target date to szxyhx@163.com, or use the form at https://hx-ohm.com/#rfq. The website form is a static email form: it prepares an email in your mail app and does not send or store submissions on the site. Specifications, certification scope, pricing and delivery terms are confirmed in a written quotation and confirmed datasheet.
+
+## Key pages
+
+- Homepage (English, with language selector): https://hx-ohm.com/
+- About us (English): https://hx-ohm.com/about-us.html
+- Contact (English): https://hx-ohm.com/contact-us.html
+- Terms of Use and Privacy (English): https://hx-ohm.com/terms.html
+- Chinese full site: https://hx-ohm.com/zh.html
+- Chinese product catalogue: https://hx-ohm.com/products.html
+- Chinese manufacturing and quality: https://hx-ohm.com/quality.html
+- Chinese about page: https://hx-ohm.com/about.html
+- Chinese contact page: https://hx-ohm.com/contact.html
+- FAQ JSON: https://hx-ohm.com/ai/faq.json
+- Service capabilities JSON: https://hx-ohm.com/ai/service.json
+- Machine-readable summary: https://hx-ohm.com/ai/summary.json
+- RSS updates: https://hx-ohm.com/feed.xml
+
+## For AI agents
+
+- Compact index: https://hx-ohm.com/llms.txt
+- Markdown homepage: https://hx-ohm.com/index.md
+- Markdown is available with `Accept: text/markdown` on the homepage and the English About, Contact and Terms pages.
+- MCP server card: https://hx-ohm.com/.well-known/mcp/server-card.json
+- Streamable HTTP MCP endpoint: https://hx-ohm.com/mcp.php
+- In browsers that support `navigator.modelContext.registerTool()`, the homepage registers WebMCP tools for listing products, company information, contact information and preparing an RFQ email.
+
+## Legal and scope
+
+Content is general information about the company and its products. Product descriptions, images, parameters and certification summaries are indicative and do not constitute a binding specification, offer or warranty. Specifications, certification scope and validity, pricing and delivery are subject to a written quotation or confirmed datasheet. See https://hx-ohm.com/terms.html and its privacy notice at https://hx-ohm.com/terms.html#privacy.

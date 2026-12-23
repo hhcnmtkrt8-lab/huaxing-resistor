@@ -163,6 +163,7 @@ window.HX_I18N["vi"] = {
     "nav.about": "Giới thiệu",
     "footer.about": "Về chúng tôi",
     "footer.contactPage": "Trang liên hệ",
-    "footer.terms": "Điều khoản và quyền riêng tư"
+    "footer.terms": "Điều khoản và quyền riêng tư",
+    "footer.privacy": "Chính sách quyền riêng tư"
   }
 };

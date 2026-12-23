@@ -163,6 +163,7 @@ window.HX_I18N["fr"] = {
     "nav.about": "À propos",
     "footer.about": "À propos",
     "footer.contactPage": "Page de contact",
-    "footer.terms": "Conditions et confidentialité"
+    "footer.terms": "Conditions et confidentialité",
+    "footer.privacy": "Politique de confidentialité"
   }
 };

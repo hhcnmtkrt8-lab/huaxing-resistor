@@ -1,0 +1,31 @@
+{
+  "name": "Xianyang Huaxing custom resistor manufacturing",
+  "serviceType": "Custom resistor manufacturing, lead forming, taping and packaging",
+  "provider": {
+    "@id": "https://hx-ohm.com/#organization",
+    "name": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd."
+  },
+  "areaServed": "Worldwide",
+  "url": "https://hx-ohm.com/#manufacturing",
+  "description": "Application-led resistor specification, custom lead forming, taping and packaging, with support from sample to volume production.",
+  "capabilities": [
+    "Custom resistance, power and tolerance specification",
+    "Custom lead forming and assembly",
+    "Vertical taping and packaging",
+    "Resistor selection support from sample to volume production",
+    "8 automated resistor production lines across four core resistor families"
+  ],
+  "productFamilies": [
+    "Wirewound resistors",
+    "Carbon film resistors",
+    "Metal film resistors",
+    "Metal oxide film resistors",
+    "High-power resistors"
+  ],
+  "contact": {
+    "email": "szxyhx@163.com",
+    "telephone": "+86-755-81785561",
+    "url": "https://hx-ohm.com/#rfq"
+  },
+  "updated": "2026-12-23"
+}

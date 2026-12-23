@@ -1,0 +1,23 @@
+# AI usage and discovery preferences for hx-ohm.com
+# Human-readable summary: https://hx-ohm.com/llms.txt
+# Full context: https://hx-ohm.com/llms-full.txt
+# Machine-readable summary: https://hx-ohm.com/ai/summary.json
+# Site update feed: https://hx-ohm.com/feed.xml
+# Content signals: search=yes, ai-input=yes, ai-train=no
+
+User-Agent: *
+Allow: /
+Allow: /.well-known/
+Allow: /ai/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /feed.xml
+Allow: /index.md
+Allow: /about-us.md
+Allow: /contact-us.md
+Allow: /terms.md
+Disallow: /.git/
+Disallow: /_work/
+Disallow: /tools/
+Disallow: /README.md
+Disallow: /.gitignore
