@@ -31,8 +31,8 @@ import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-p
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "15";
-const JS_VER = "8";
+const CSS_VER = "16";
+const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
 const DATE_MODIFIED = "2026-12-24";
@@ -109,10 +109,17 @@ const RXM_ROWS = [
 ];
 
 const GALLERY_IMAGES = [
-  "factory-winding.webp",
-  "factory-cut.webp",
-  "factory-taping.webp",
-  "factory-welding.webp"
+  "studio-factory.webp",
+  "studio-forming.webp",
+  "studio-lab.webp",
+  "studio-power-load.webp"
+];
+
+const CERT_BADGES = [
+  "badge-iso9001.svg",
+  "badge-ul1412.svg",
+  "badge-cqc.svg",
+  "badge-rohs.svg"
 ];
 
 const ZH_META = {
@@ -400,7 +407,7 @@ function renderOrgJsonLd() {
     url: `${SITE}/`,
     logo: `${SITE}/assets/images/logo-512.png`,
     foundingDate: "2006",
-    email: "szxyhx@163.com",
+    email: "sales@hx-ohm.com",
     telephone: "+86-755-81785561",
     address: {
       "@type": "PostalAddress",
@@ -522,14 +529,14 @@ ${preloadHero ? `  <link rel="preload" href="${assetPrefix}assets/images/hero-fl
 </head>`;
 }
 
-function renderHeader(L, pageKey, brandHrefOverride = null) {
+function renderHeader(L, pageKey, brandHrefOverride = null, assetPrefix = "../") {
   const brandHref = brandHrefOverride || ROUTE_MAP.home[L.slug];
   const contactHref = `${ROUTE_MAP.contact[L.slug]}#inquiry`;
   return `  <a class="fx-skip" href="#main-content">${esc(L.skipText)}</a>
   <header class="fx-header">
     <div class="fx-shell fx-header-inner">
       <a class="fx-brand" href="${brandHref}">
-        <span class="fx-brand-mark" aria-hidden="true">HX</span>
+        <span class="fx-brand-mark" aria-hidden="true"><img src="${assetPrefix}assets/images/brand-logo.svg" alt="" width="24" height="24"></span>
         <span class="fx-brand-copy">
           <strong>${esc(L.brandName)}</strong><span>${esc(L.brandSub)}</span>
         </span>
@@ -551,7 +558,7 @@ function renderFooter(L, assetPrefix = "../") {
   return `  <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> ${esc(L.footer.company)}</div>
-      <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">${esc(L.footer.icp)}</a><span>·</span><a class="fx-shared-link" href="${termsUrl}">${esc(L.footer.terms)}</a><span>·</span><a class="fx-shared-link" href="${termsUrl}#privacy">${esc(L.footer.privacy)}</a><span>·</span><a href="/llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span><a class="fx-shared-link" href="${termsUrl}">${esc(L.footer.terms)}</a><span>·</span><a class="fx-shared-link" href="${termsUrl}#privacy">${esc(L.footer.privacy)}</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
       <a href="${ROUTE_MAP.products[L.slug]}">${esc(L.nav.products)}</a>
@@ -604,10 +611,10 @@ function renderForm(L, isPageForm = false) {
           <div class="fx-form-actions">
             <button class="fx-form-btn" type="submit"><span>${esc(f.submit)}</span> <span aria-hidden="true">${arrow}</span></button>
             <button class="fx-form-btn fx-form-btn--secondary" type="button" data-fx-copy>${esc(f.copy)}</button>
-            <a class="fx-form-btn fx-form-btn--secondary" data-fx-mailto href="mailto:szxyhx@163.com">szxyhx@163.com</a>
+            <a class="fx-form-btn fx-form-btn--secondary" data-fx-mailto href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a>
           </div>
           <p class="fx-form-status" data-fx-status role="status" aria-live="polite"></p>
-          <p class="fx-form-note">${esc(f.note)}</p>
+          <p class="fx-form-note">${esc(String(f.note || "").replace(/szxyhx@163\.com/g, "sales@hx-ohm.com"))}</p>
         </form>`;
 }
 
@@ -708,9 +715,12 @@ function renderHome(L) {
 
   const certsHtml = h.certs
     .map(
-      ([title, desc]) => `          <div>
-            <div class="fx-cert-title"><span class="fx-cert-dot" aria-hidden="true"></span><span>${esc(title)}</span></div>
-            <div class="fx-cert-desc">${esc(desc)}</div>
+      ([title, desc], i) => `          <div class="fx-cert-strip-row">
+            <img class="fx-cert-strip-icon" src="../assets/images/${CERT_BADGES[i]}" alt="${esc(title)}" width="40" height="40" loading="lazy">
+            <div>
+              <div class="fx-cert-title"><span>${esc(title)}</span></div>
+              <div class="fx-cert-desc" style="padding-left:0">${esc(desc)}</div>
+            </div>
           </div>`
     )
     .join("\n");
@@ -878,7 +888,7 @@ ${stepsHtml}
             </div>
             <div class="fx-contact-item">
               <div class="fx-contact-label">${esc(h.contactLabels.email)}</div>
-              <a class="fx-contact-value" href="mailto:szxyhx@163.com">szxyhx@163.com</a>
+              <a class="fx-contact-value" href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a>
             </div>
             <div class="fx-contact-item">
               <div class="fx-contact-label">${esc(h.contactLabels.factory)}</div>
@@ -981,7 +991,7 @@ ${cardsHtml}
             </div>
           </div>
           <div class="fx-oem-banner-media">
-            <img src="../assets/images/factory-taping.webp" alt="${esc(ui.oemTitle)}" width="800" height="533" loading="lazy" decoding="async">
+            <img src="../assets/images/studio-forming.webp" alt="${esc(ui.oemTitle)}" width="1280" height="720" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -1217,7 +1227,7 @@ ${labSummaryHtml}
         </div>
         <div class="fx-prose">
           <h2>${esc(t.howToTitle)}</h2>
-          <p>${esc(t.howToBody)}</p>
+          <p>${esc(String(t.howToBody || "").replace(/szxyhx@163\.com/g, "sales@hx-ohm.com"))}</p>
         </div>
         <p class="fx-section-action"><a href="quality.html"><span>${esc(t.ctaSecondary)}</span><span aria-hidden="true">${arrow}</span></a></p>
       </div>
@@ -1300,9 +1310,14 @@ function renderQuality(L) {
 
   const certCardsHtml = q.certCards
     .map(
-      ([kicker, title, desc]) => `          <article class="fx-card">
-            <div class="fx-card-kicker">${esc(kicker)}</div>
-            <h3>${esc(title)}</h3>
+      ([kicker, title, desc], i) => `          <article class="fx-card">
+            <div class="fx-cert-card-head">
+              <img class="fx-cert-badge" src="../assets/images/${CERT_BADGES[i]}" alt="${esc(kicker)}" width="58" height="58" loading="lazy">
+              <div>
+                <div class="fx-card-kicker" style="margin-bottom:4px">${esc(kicker)}</div>
+                <h3>${esc(title)}</h3>
+              </div>
+            </div>
             <p>${esc(desc)}</p>
           </article>`
     )
@@ -1417,7 +1432,7 @@ ${labItemsHtml}
           </div>
           <p class="fx-section-desc">${esc(q.certDesc)}</p>
         </div>
-        <div class="fx-card-grid">
+        <div class="fx-card-grid fx-card-grid--two">
 ${certCardsHtml}
         </div>
       </div>
@@ -1648,9 +1663,11 @@ function renderContact(L) {
 
   const cardsHtml = c.cards
     .map((card) => {
-      const mainText = L.dir === "rtl" ? card.main.replace(/→/g, "←") : card.main;
-      const mainNode = card.href
-        ? `<a class="fx-contact-main" href="${esc(card.href)}">${esc(mainText)}</a>`
+      const mainRaw = card.main.replace(/szxyhx@163\.com/g, "sales@hx-ohm.com");
+      const hrefRaw = card.href.replace(/szxyhx@163\.com/g, "sales@hx-ohm.com");
+      const mainText = L.dir === "rtl" ? mainRaw.replace(/→/g, "←") : mainRaw;
+      const mainNode = hrefRaw
+        ? `<a class="fx-contact-main" href="${esc(hrefRaw)}">${esc(mainText)}</a>`
         : `<strong>${esc(mainText)}</strong>`;
       return `          <article class="fx-contact-card">
             <div class="fx-contact-label">${esc(card.label)}</div>
@@ -1662,7 +1679,7 @@ function renderContact(L) {
 
   const checklistHtml = c.checklist.map((item) => `          <li>${esc(item)}</li>`).join("\n");
 
-  return `${renderHead(L, "contact", { title: c.title, description: c.description, pageType: "ContactPage", breadcrumbLabel: L.nav.contact })}
+  return `${renderHead(L, "contact", { title: c.title, description: String(c.description || "").replace(/szxyhx@163\.com/g, "sales@hx-ohm.com"), pageType: "ContactPage", breadcrumbLabel: L.nav.contact })}
 <body class="flagship-page">
 ${renderHeader(L, "contact", "index.html")}
   <main id="main-content" class="fx-page-main">
@@ -1890,7 +1907,7 @@ ${fcards.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-c
     productSchema: { name: titleText, description: leadText, image: meta.img, code: meta.code }
   })}
 <body class="flagship-page">
-${renderHeader(L, pageKey)}
+${renderHeader(L, pageKey, null, assetPrefix)}
   <main id="main-content" class="fx-page-main">
     <section class="fx-pd-hero">
       <div class="fx-shell">
@@ -2014,6 +2031,9 @@ function renderSubPage(L, def) {
       .join("\n");
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-power-load.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-table-wrap">
           <div class="fx-table-scroll">
             <table class="fx-table fx-table--responsive">
@@ -2038,6 +2058,9 @@ ${rowsHtml}
     const cb = isZhEn ? L.crBullets : L.technical.crBullets;
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-power-load.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-two-grid">
           <div>
             <div class="fx-table-wrap">
@@ -2080,6 +2103,9 @@ ${cb.map((b) => `                <li>${esc(b)}</li>`).join("\n")}
     const steps = isZhEn ? L.processSteps : L.quality.processSteps;
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-factory.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-step-grid fx-step-grid--four">
 ${steps.map(([idx, t, d]) => `          <article class="fx-step"><span class="fx-step-index">${esc(idx)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
         </div>
@@ -2090,6 +2116,9 @@ ${steps.map(([idx, t, d]) => `          <article class="fx-step"><span class="fx
     const er = isZhEn ? L.equipRows : L.quality.equipRows;
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-factory.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-fact-grid">
 ${er.map(([name, total, dist]) => `          <div class="fx-fact"><div class="fx-fact-value">${esc(total)}</div><div class="fx-fact-label">${esc(name)}</div><p>${esc(dist)}</p></div>`).join("\n")}
         </div>
@@ -2111,6 +2140,9 @@ ${er.map(([name, total, dist, util]) => `                <tr><td><span class="fx
     const li = isZhEn ? L.labItems : L.quality.labItems;
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-lab.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-card-grid">
 ${ls.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
         </div>
@@ -2125,8 +2157,8 @@ ${li.map(([n, t, d]) => `          <div class="fx-lab-item"><span class="fx-lab-
     const rn = isZhEn ? L.rxmNote : L.quality.rxmNote;
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
-        <div class="fx-card-grid">
-${cc.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        <div class="fx-card-grid fx-card-grid--two">
+${cc.map(([k, t, d], i) => `          <article class="fx-card"><div class="fx-cert-card-head"><img class="fx-cert-badge" src="${assetPrefix}assets/images/${CERT_BADGES[i]}" alt="${esc(k)}" width="58" height="58" loading="lazy"><div><div class="fx-card-kicker" style="margin-bottom:4px">${esc(k)}</div><h3>${esc(t)}</h3></div></div><p>${esc(d)}</p></article>`).join("\n")}
         </div>
         <div class="fx-table-wrap" style="margin-top:32px">
           <div class="fx-table-scroll">
@@ -2152,7 +2184,7 @@ ${RXM_ROWS.map(([model, pw, len, dia, cap, pack]) => `                <tr><td><s
     assetPrefix
   })}
 <body class="flagship-page">
-${renderHeader(L, def.key)}
+${renderHeader(L, def.key, null, assetPrefix)}
   <main id="main-content" class="fx-page-main">
     <section class="fx-page-hero">
       <div class="fx-shell">
@@ -2291,7 +2323,7 @@ ${cardsHtml}
             </div>
           </div>
           <div class="fx-oem-banner-media">
-            <img src="assets/images/factory-taping.webp" alt="${esc(ui.oemTitle)}" width="800" height="533" loading="lazy" decoding="async">
+            <img src="assets/images/studio-forming.webp" alt="${esc(ui.oemTitle)}" width="1280" height="720" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -2372,7 +2404,27 @@ function patchRootPages() {
       }
     }
 
-    // 7. Update font preload to Manrope Variable & bump CSS/JS cache-busting query versions
+    // 7. Replace text HX logo mark with vector brand-logo.svg, remove legacy ICP & 163 email shadows
+    html = html.replace(
+      /<span class="fx-brand-mark" aria-hidden="true">HX<\/span>/g,
+      '<span class="fx-brand-mark" aria-hidden="true"><img src="assets/images/brand-logo.svg" alt="" width="24" height="24"></span>'
+    );
+    html = html.replace(
+      /<a href="https:\/\/beian\.miit\.gov\.cn\/"[^>]*>[^<]*<\/a><span>·<\/span>/g,
+      '<a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span>'
+    );
+    html = html.replace(/<span>·<\/span><a href="llms\.txt">llms\.txt<\/a>/g, "");
+    html = html.replace(/szxyhx@163\.com/g, "sales@hx-ohm.com");
+
+    // Upgrade about gallery images to modern studio renders
+    if (cfg.file === "about.html" || cfg.file === "about-us.html") {
+      html = html.replace(/assets\/images\/factory-winding\.webp/g, "assets/images/studio-factory.webp");
+      html = html.replace(/assets\/images\/factory-cut\.webp/g, "assets/images/studio-forming.webp");
+      html = html.replace(/assets\/images\/factory-taping\.webp/g, "assets/images/studio-lab.webp");
+      html = html.replace(/assets\/images\/factory-welding\.webp/g, "assets/images/studio-power-load.webp");
+    }
+
+    // Update font preload to Manrope Variable & bump CSS/JS cache-busting query versions
     html = html.replace(
       /[ \t]*<link rel="preload" href="assets\/fonts\/SpaceGrotesk-Regular-400-latin\.woff2"[^>]*>\r?\n[ \t]*<link rel="preload" href="assets\/fonts\/Inter-Regular-400-latin\.woff2"[^>]*>/g,
       '  <link rel="preload" href="assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>'

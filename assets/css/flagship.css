@@ -423,18 +423,20 @@ html[lang="zh-CN"] .fx-h2 em { font-family: var(--font-display); font-style: nor
 
 .fx-brand-mark {
   display: grid;
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   place-items: center;
+  padding: 5px;
   color: #fff;
-  background: linear-gradient(145deg, rgba(235, 152, 102, 0.18), rgba(255, 255, 255, 0.03));
-  border: 1px solid rgba(235, 152, 102, 0.42);
-  border-radius: 6px;
+  background: linear-gradient(145deg, rgba(235, 152, 102, 0.14), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(235, 152, 102, 0.36);
+  border-radius: 7px;
   font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.08em;
 }
+.fx-brand-mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
 .fx-brand-copy { display: flex; flex-direction: column; line-height: 1; }
 .fx-brand-copy strong { color: #fff; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; }
@@ -1928,6 +1930,7 @@ html[lang="zh-CN"] .fx-page-title em { font-family: var(--font-display); white-s
   .fx-page-hero { padding: 96px 0 72px; }
   .fx-page-hero-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; gap: 48px; }
   .fx-card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fx-card-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fx-step-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fx-gallery-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .fx-contact-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -2646,3 +2649,47 @@ html[lang="zh-CN"] .fx-pd-info h1 { letter-spacing: 0.015em; line-height: 1.22; 
   display: block;
 }
 .fx-series-link:hover .fx-code { color: var(--copper); }
+
+/* ---------- Architectural studio visual banners & vector cert badges ---------- */
+.fx-visual-banner {
+  margin-bottom: 36px;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--hairline-light);
+  background: #0d1117;
+  box-shadow: 0 20px 48px rgba(13, 17, 23, 0.08);
+}
+.fx-visual-banner img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 640px) {
+  .fx-visual-banner img { aspect-ratio: 16 / 10; }
+}
+.fx-cert-card-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.fx-cert-badge {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+.fx-cert-strip-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.fx-cert-strip-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  opacity: 0.95;
+}

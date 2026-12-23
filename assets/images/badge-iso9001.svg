@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" fill="none" role="img" aria-label="ISO 9001 Quality Management Badge">
+  <rect x="4" y="4" width="80" height="80" rx="16" fill="#FAF9F6" stroke="#E2DFD8" stroke-width="1.5"/>
+  <circle cx="44" cy="44" r="30" stroke="#181C24" stroke-width="1.5"/>
+  <circle cx="44" cy="44" r="25" stroke="#B24E1B" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="44" y="39" text-anchor="middle" fill="#B24E1B" font-family="Manrope, Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">ISO</text>
+  <text x="44" y="54" text-anchor="middle" fill="#181C24" font-family="Manrope, Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">9001</text>
+  <path d="M36 62.5L41.5 67.5L53 56" stroke="#B24E1B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

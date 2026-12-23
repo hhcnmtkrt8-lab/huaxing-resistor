@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" fill="none" role="img" aria-label="CQC Product Certification Badge">
+  <rect x="4" y="4" width="80" height="80" rx="16" fill="#FAF9F6" stroke="#E2DFD8" stroke-width="1.5"/>
+  <polygon points="44,13 70,28 70,60 44,75 18,60 18,28" fill="#FFFFFF" stroke="#181C24" stroke-width="1.6"/>
+  <polygon points="44,19 64.5,31 64.5,57 44,69 23.5,57 23.5,31" stroke="#B24E1B" stroke-width="1" stroke-opacity="0.65"/>
+  <text x="44" y="45" text-anchor="middle" fill="#181C24" font-family="Manrope, Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">CQC</text>
+  <text x="44" y="58" text-anchor="middle" fill="#B24E1B" font-family="Manrope, Inter, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.4">CERTIFIED</text>
+</svg>

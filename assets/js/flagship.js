@@ -320,7 +320,7 @@
       const product = form.querySelector("#global-product");
       const subject = `${str.subjectPrefix}: ${product?.selectedOptions?.[0]?.textContent?.trim() || product?.value || "Resistor"}`;
       if (mailLink) {
-        mailLink.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
+        mailLink.href = `mailto:sales@hx-ohm.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
       }
       setStatus(str.fallback);
       try {
@@ -328,7 +328,7 @@
       } catch (error) {
         // The mailto link still works if clipboard permission is denied.
       }
-      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
+      window.location.href = `mailto:sales@hx-ohm.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
     }
 
     form.addEventListener("submit", async (event) => {
