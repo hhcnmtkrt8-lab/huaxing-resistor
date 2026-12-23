@@ -27,7 +27,7 @@ import ja from "./i18n-data/ja.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "11";
+const CSS_VER = "12";
 const JS_VER = "7";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -732,6 +732,7 @@ ${renderHeader(L, "products")}
     </section>
     <section class="fx-section fx-section--white" id="products">
       <div class="fx-shell">
+        <h2 class="sr-only">${esc(L.nav.products)}</h2>
         <div class="fx-product-toolbar">
           <div class="fx-filter-row" role="group" aria-label="${esc(p.eyebrow)}"><button class="fx-filter-btn is-active" type="button" data-fx-product-filter="all" aria-pressed="true">${esc(p.filters.all)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="wirewound" aria-pressed="false">${esc(p.filters.wirewound)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="film" aria-pressed="false">${esc(p.filters.film)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="processing" aria-pressed="false">${esc(p.filters.processing)}</button><button class="fx-filter-btn" type="button" data-fx-product-filter="other" aria-pressed="false">${esc(p.filters.other)}</button></div>
           <div class="fx-search">
