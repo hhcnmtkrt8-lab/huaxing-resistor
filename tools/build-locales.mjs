@@ -31,7 +31,7 @@ import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-p
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "14";
+const CSS_VER = "15";
 const JS_VER = "8";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -517,8 +517,7 @@ ${altOg}
   <script type="application/ld+json">
 ${ldJson}
   </script>
-${preloadHero ? `  <link rel="preload" href="${assetPrefix}assets/images/hero-flagship.webp" as="image" type="image/webp">\n` : ""}  <link rel="preload" href="${assetPrefix}assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="${assetPrefix}assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+${preloadHero ? `  <link rel="preload" href="${assetPrefix}assets/images/hero-flagship.webp" as="image" type="image/webp">\n` : ""}  <link rel="preload" href="${assetPrefix}assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${assetPrefix}assets/css/flagship.css?v=${CSS_VER}">
 </head>`;
 }
@@ -2373,7 +2372,11 @@ function patchRootPages() {
       }
     }
 
-    // 7. Bump CSS & flagship.js cache-busting query versions
+    // 7. Update font preload to Manrope Variable & bump CSS/JS cache-busting query versions
+    html = html.replace(
+      /[ \t]*<link rel="preload" href="assets\/fonts\/SpaceGrotesk-Regular-400-latin\.woff2"[^>]*>\r?\n[ \t]*<link rel="preload" href="assets\/fonts\/Inter-Regular-400-latin\.woff2"[^>]*>/g,
+      '  <link rel="preload" href="assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>'
+    );
     html = html.replace(/assets\/css\/flagship\.css(\?v=\d+)?/g, `assets/css/flagship.css?v=${CSS_VER}`);
     html = html.replace(/assets\/js\/flagship\.js(\?v=\d+)?/g, `assets/js/flagship.js?v=${JS_VER}`);
 

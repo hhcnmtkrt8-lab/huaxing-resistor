@@ -4,30 +4,13 @@
    No external utility framework; all layout is authored static CSS.
    ========================================================================== */
 
-/* Self-hosted variable/static fonts for the flagship theme (latin, latin-ext, vietnamese) */
+/* Self-hosted flagship typography: Manrope Variable (200-800, Latin + Cyrillic) + Inter + IBM Plex Mono */
 @font-face {
-  font-family: "Space Grotesk";
+  font-family: "Manrope";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 200 800;
   font-display: swap;
-  src: url("../fonts/SpaceGrotesk-Regular-400-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("../fonts/SpaceGrotesk-Regular-400-latin-ext.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("../fonts/SpaceGrotesk-Regular-400-vietnamese.woff2") format("woff2");
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+  src: url("../fonts/Manrope-Variable.woff2") format("woff2");
 }
 @font-face {
   font-family: "Inter";
@@ -193,12 +176,12 @@
   --dark: #080a0e;
   --dark-2: #11151d;
 
-  --font-sans: "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-display: "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-body: "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-label: var(--font-body);
-  --font-serif: "Instrument Serif", Georgia, serif;
-  --font-mono: "IBM Plex Mono", "Inter", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", ui-monospace, SFMono-Regular, Menlo, sans-serif;
+  --font-sans: "Manrope", "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Manrope", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Manrope", "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-label: var(--font-display);
+  --font-serif: var(--font-display);
+  --font-mono: "IBM Plex Mono", "Manrope", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", ui-monospace, SFMono-Regular, Menlo, sans-serif;
   --display: var(--font-display);
   --body: var(--font-body);
   --mono: var(--font-mono);
@@ -365,13 +348,15 @@ button, input, select, textarea { font: inherit; }
 html[lang="zh-CN"] .fx-h2 { font-weight: 600; letter-spacing: 0; line-height: 1.26; }
 
 .fx-h2 em {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--copper);
 }
 
-html[lang="zh-CN"] .fx-h2 em { font-family: var(--font-display); font-style: normal; font-weight: 600; letter-spacing: 0.02em; }
+html[lang="zh-CN"] .fx-h2 { font-weight: 500; letter-spacing: -0.015em; line-height: 1.24; }
+html[lang="zh-CN"] .fx-h2 em { font-family: var(--font-display); font-style: normal; font-weight: 500; letter-spacing: -0.015em; }
 
 .fx-section-head {
   display: flex;
@@ -768,28 +753,28 @@ html[lang="zh-CN"] .fx-h2 em { font-family: var(--font-display); font-style: nor
 .fx-hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(38px, 5.4vw, 66px);
+  font-size: clamp(38px, 5.2vw, 64px);
   font-weight: 600;
-  line-height: 1.06;
-  letter-spacing: -0.04em;
-  background: linear-gradient(180deg, #ffffff 20%, #d4dce7 100%);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  background: linear-gradient(180deg, #ffffff 25%, #d6dde8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .fx-hero-title em {
   display: inline;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.015em;
-  background: linear-gradient(95deg, #fff5ee 0%, #f4c8ab 55%, #e58e5a 100%);
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  background: linear-gradient(95deg, #fff5ed 0%, #f3c6a7 55%, #e58e5a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-html[lang="zh-CN"] .fx-hero-title { font-weight: 600; line-height: 1.22; letter-spacing: 0.01em; }
-html[lang="zh-CN"] .fx-hero-title em { font-family: var(--font-display); font-style: normal; font-weight: 600; letter-spacing: 0.01em; }
+html[lang="zh-CN"] .fx-hero-title { font-weight: 500; line-height: 1.2; letter-spacing: -0.015em; }
+html[lang="zh-CN"] .fx-hero-title em { font-family: var(--font-display); font-style: normal; font-weight: 500; letter-spacing: -0.015em; }
 
 .fx-hero-desc {
   max-width: 540px;
@@ -1052,16 +1037,17 @@ html[lang="zh-CN"] .fx-hero-title em { font-family: var(--font-display); font-st
   -webkit-text-fill-color: transparent;
 }
 .fx-mfg .fx-h2 em {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: -0.025em;
   background: linear-gradient(95deg, #fff 0%, #f4c8ab 60%, #e58e5a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-html[lang="zh-CN"] .fx-mfg .fx-h2 { font-weight: 700; letter-spacing: 0.02em; line-height: 1.24; }
-html[lang="zh-CN"] .fx-mfg .fx-h2 em { font-family: var(--font-display); font-style: normal; font-weight: 700; }
+html[lang="zh-CN"] .fx-mfg .fx-h2 { font-weight: 500; letter-spacing: -0.015em; line-height: 1.24; }
+html[lang="zh-CN"] .fx-mfg .fx-h2 em { font-family: var(--font-display); font-style: normal; font-weight: 500; letter-spacing: -0.015em; }
 
 .fx-mfg-top { display: grid; gap: 40px; padding-bottom: 52px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
 .fx-mfg-desc { color: rgba(255, 255, 255, 0.76); font-size: 15px; font-weight: 400; line-height: 1.8; }
@@ -1490,19 +1476,20 @@ a.fx-contact-value:hover { color: var(--copper); }
 .fx-page-title {
   color: var(--ink-dark);
   font-family: var(--font-display);
-  font-size: clamp(38px, 5vw, 58px);
+  font-size: clamp(34px, 4.6vw, 54px);
   font-weight: 600;
-  line-height: 1.06;
+  line-height: 1.1;
   letter-spacing: -0.035em;
 }
 .fx-page-title em {
   color: var(--copper);
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: -0.035em;
 }
-html[lang="zh-CN"] .fx-page-title { font-weight: 600; letter-spacing: 0.005em; line-height: 1.24; }
-html[lang="zh-CN"] .fx-page-title em { font-family: var(--font-display); white-space: nowrap; font-style: normal; font-weight: 600; letter-spacing: 0.005em; }
+html[lang="zh-CN"] .fx-page-title { font-weight: 500; letter-spacing: -0.015em; line-height: 1.24; }
+html[lang="zh-CN"] .fx-page-title em { font-family: var(--font-display); white-space: nowrap; font-style: normal; font-weight: 500; letter-spacing: -0.015em; }
 
 .fx-page-lede {
   max-width: 540px;
@@ -2167,53 +2154,56 @@ html[lang="zh-CN"] .fx-page-title em { font-family: var(--font-display); white-s
 
 /* ---------- Multilingual typography & true RTL (Arabic) support ---------- */
 html[lang="zh-CN"] {
-  --font-body: "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --font-display: "Inter", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-body: "Manrope", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-display: "Manrope", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
 }
-html[lang="zh-CN"] body { line-height: 1.78; }
+html[lang="zh-CN"] body { line-height: 1.82; }
+html[lang="zh-CN"] .fx-pd-info h1 { font-weight: 500; letter-spacing: -0.015em; }
 
 html[lang="ja"] {
-  --font-body: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
-  --font-display: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+  --font-body: "Manrope", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
+  --font-display: "Manrope", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
   --font-serif: var(--font-display);
 }
-html[lang="ja"] body { line-height: 1.82; }
+html[lang="ja"] body { line-height: 1.84; }
 html[lang="ja"] .fx-hero-title,
 html[lang="ja"] .fx-h2,
-html[lang="ja"] .fx-page-title { font-weight: 600; letter-spacing: 0; line-height: 1.28; }
+html[lang="ja"] .fx-page-title,
+html[lang="ja"] .fx-pd-info h1 { font-weight: 500; letter-spacing: -0.01em; line-height: 1.28; }
 html[lang="ja"] .fx-hero-title em,
 html[lang="ja"] .fx-h2 em,
-html[lang="ja"] .fx-page-title em { font-family: var(--font-display); font-style: normal; font-weight: 600; letter-spacing: 0; }
+html[lang="ja"] .fx-page-title em { font-family: var(--font-display); font-style: normal; font-weight: 500; letter-spacing: -0.01em; }
 
 html[lang="ko"] {
-  --font-body: "Inter", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
-  --font-display: "Inter", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --font-body: "Manrope", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --font-display: "Manrope", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
   --font-serif: var(--font-display);
 }
-html[lang="ko"] body { line-height: 1.76; word-break: keep-all; }
+html[lang="ko"] body { line-height: 1.78; word-break: keep-all; }
 html[lang="ko"] .fx-hero-title,
 html[lang="ko"] .fx-h2,
-html[lang="ko"] .fx-page-title { font-weight: 600; letter-spacing: -0.02em; line-height: 1.24; }
+html[lang="ko"] .fx-page-title,
+html[lang="ko"] .fx-pd-info h1 { font-weight: 500; letter-spacing: -0.025em; line-height: 1.24; }
 html[lang="ko"] .fx-hero-title em,
 html[lang="ko"] .fx-h2 em,
-html[lang="ko"] .fx-page-title em { font-family: var(--font-display); font-style: normal; font-weight: 600; }
+html[lang="ko"] .fx-page-title em { font-family: var(--font-display); font-style: normal; font-weight: 500; }
 
 html[lang="ru"] {
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-serif: var(--font-display);
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 html[lang="ru"] .fx-hero-title,
 html[lang="ru"] .fx-h2,
-html[lang="ru"] .fx-page-title { font-weight: 600; letter-spacing: -0.02em; line-height: 1.18; }
+html[lang="ru"] .fx-page-title { font-weight: 600; letter-spacing: -0.025em; line-height: 1.16; }
 html[lang="ru"] .fx-hero-title em,
 html[lang="ru"] .fx-h2 em,
 html[lang="ru"] .fx-page-title em { font-family: var(--font-display); font-style: normal; font-weight: 600; }
 
 html[lang="ar"] {
-  --font-body: "SF Arabic", "Geeza Pro", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
-  --font-display: "SF Arabic", "Geeza Pro", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-body: "Manrope", "SF Arabic", "Geeza Pro", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-display: "Manrope", "SF Arabic", "Geeza Pro", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
   --font-serif: var(--font-display);
 }
 html[lang="ar"] body { line-height: 1.82; }
