@@ -4,47 +4,147 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Xianyang Huaxing</title>
+  <meta name="description" content="The requested page could not be found on hx-ohm.com. Return to Xianyang Huaxing’s English or Chinese homepage.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#102b24">
-  <link rel="icon" href="https://hx-ohm.com/assets/images/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#102d44">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xianyang Huaxing">
+  <meta property="og:title" content="Page not found | Xianyang Huaxing">
+  <meta property="og:description" content="The requested page could not be found on hx-ohm.com.">
+  <meta property="og:url" content="https://hx-ohm.com/404.html">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Page not found | Xianyang Huaxing">
+  <meta name="twitter:description" content="The requested page could not be found on hx-ohm.com.">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/og-cover.jpg">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/refresh.css?v=3">
   <style>
-    :root { color-scheme: dark; }
-    * { box-sizing: border-box; }
+    .not-found, .not-found * { box-sizing: border-box; }
     body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background: radial-gradient(circle at 80% 0%, #12396b 0, #081a34 45%, #061226 100%);
-      color: #fff; font-family: "Manrope", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background: var(--color-bg-subtle);
+      color: var(--color-text);
     }
-    main { width: min(720px, 90vw); padding: 56px 0; text-align: center; }
-    .mark {
-      display: inline-grid; place-items: center; width: 56px; height: 56px; margin-bottom: 28px;
-      border: 1px solid rgba(255,255,255,.22); border-radius: 14px;
-      font-weight: 800; letter-spacing: -.03em; font-size: 22px;
+    .not-found {
+      width: min(680px, 100%);
+      padding: 52px 44px 40px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-top: 3px solid var(--color-accent);
+      border-radius: var(--radius);
     }
-    .kicker { color: #32d4cf; font-size: 12px; font-weight: 700; letter-spacing: .14em; }
-    h1 { margin: 16px 0 14px; font-size: clamp(42px, 7vw, 72px); line-height: 1.02; letter-spacing: -.04em; }
-    p { margin: 0 auto 30px; max-width: 520px; color: #a9bdd6; font-size: 16px; line-height: 1.7; }
-    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-    a.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border-radius: 999px; font-size: 14px; font-weight: 700; text-decoration: none; }
-    a.primary { color: #081a34; background: #ff7f4c; }
-    a.ghost { color: #fff; border: 1px solid rgba(255,255,255,.25); }
-    a:hover { opacity: .88; }
-    :focus-visible { outline: 2px solid #32d4cf; outline-offset: 3px; }
+    .not-found .brand-line {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--color-primary-deep);
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .not-found .brand-line span {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      color: #fff;
+      background: var(--color-primary);
+      border-radius: var(--radius);
+      font-size: 14px;
+    }
+    .not-found .kicker {
+      display: block;
+      margin-top: 40px;
+      color: var(--color-accent-deep);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+    .not-found h1 {
+      max-width: 14ch;
+      margin: 14px 0 16px;
+      color: var(--color-primary-deep);
+      font-size: clamp(38px, 7vw, 60px);
+      font-weight: 780;
+      line-height: 1.04;
+      letter-spacing: -0.045em;
+    }
+    .not-found p {
+      max-width: 52ch;
+      margin: 0;
+      color: var(--color-muted);
+      font-size: 15px;
+      line-height: 1.72;
+    }
+    .not-found .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .not-found .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 18px;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+    }
+    .not-found .btn-primary {
+      color: #fff;
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+    .not-found .btn-ghost {
+      color: var(--color-primary-deep);
+      background: #fff;
+      border-color: var(--color-border-strong);
+    }
+    .not-found .btn-primary:hover { background: var(--color-accent-deep); border-color: var(--color-accent-deep); }
+    .not-found .btn-ghost:hover { background: var(--color-bg-subtle); border-color: var(--color-primary); }
+    .not-found .meta {
+      margin-top: 32px;
+      padding-top: 15px;
+      border-top: 1px solid var(--color-border);
+      color: var(--color-muted);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.03em;
+    }
+    :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
+    @media (max-width: 520px) {
+      .not-found { padding: 34px 24px 28px; }
+      .not-found .actions .btn { width: 100%; }
+    }
   </style>
-  <link rel="stylesheet" href="assets/css/refresh.css?v=2">
 </head>
 <body>
-  <main id="main-content">
-    <span class="mark" aria-hidden="true">HX</span>
+  <main class="not-found" id="main-content">
+    <div class="brand-line"><span aria-hidden="true">HX</span>XIANYANG HUAXING</div>
     <span class="kicker">404 / PAGE NOT FOUND</span>
-    <h1>This page has moved.</h1>
-    <p>Return to the English homepage, browse the Chinese site, or contact our resistor team directly.</p>
+    <h1>This page could not be found.</h1>
+    <p>The address may have changed, or the page is no longer available. Return to the English homepage, or continue to the Chinese site.</p>
     <div class="actions">
-      <a class="btn primary" href="https://hx-ohm.com/">English homepage</a>
-      <a class="btn ghost" href="https://hx-ohm.com/" lang="zh-CN">中文官网</a>
-      <a class="btn ghost" href="https://hx-ohm.com/products.html">Products</a>
-      <a class="btn ghost" href="https://hx-ohm.com/contact.html">Contact</a>
+      <a class="btn btn-primary" href="https://hx-ohm.com/index.html">English homepage</a>
+      <a class="btn btn-ghost" href="https://hx-ohm.com/" lang="zh-CN">中文官网</a>
+      <a class="btn btn-ghost" href="https://hx-ohm.com/products.html">Products</a>
+      <a class="btn btn-ghost" href="https://hx-ohm.com/technical-data.html">Technical data</a>
+      <a class="btn btn-ghost" href="https://hx-ohm.com/contact.html">Contact</a>
     </div>
+    <p class="meta">Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. · Resistor manufacturing since 2006</p>
   </main>
 </body>
 </html>

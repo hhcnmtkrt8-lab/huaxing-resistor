@@ -1,6 +1,7 @@
 # hx-ohm.com — Hostinger (LiteSpeed/Apache) agent-readiness configuration
 DirectoryIndex zh.html index.html
 Options -Indexes
+ErrorDocument 404 /404.html
 
 AddType text/markdown .md
 AddCharset UTF-8 .md

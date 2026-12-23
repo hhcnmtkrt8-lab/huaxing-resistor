@@ -89,6 +89,7 @@ DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指�
 - **信息架构**：中英文 Header 统一为 Products / Technical Data / Quality / About / Contact（中文：产品中心 / 技术资料 / 制造与品质 / 关于华星 / 联系我们）；Hero 改为列出七大电阻系列、电源与充电器 / 电视与家电 / 通讯 / 仪器仪表 / 照明应用与 OEM 配套；首页产品区加入 7 个系列代码索引；产品页将「七大电阻器系列，主规格速查」表提升到目录之前。
 - **事实清理**：移除资料中没有依据的 automotive / renewable energy / rail transit / braking / 工业控制等应用宣称，统一为宣传册报告明确支持的五个应用领域；保持设备数量、检测项目、质量目标与电阻系列规格不变。地址因资料存在新旧两个版本，本轮未改，待确认。
 - **版本号**：`refresh.css?v=2`、`global.js?v=7`、`products.js?v=5`、`agent-tools.js?v=2`、语言包按需加载 `?v=3`。
+- **可访问性与 SEO 审计修复**：`refresh.css?v=3`、`global.js?v=8`、`main.js?v=5`（中文站）/ `v=6`（英文站）；接入自定义 `404.html`，补齐 Twitter Card，并将英文 about-us / contact-us 的 description 压缩至 160 字符以内。
 
 ### 本地验证建议
 

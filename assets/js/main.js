@@ -90,7 +90,7 @@
     article.className = "product-card";
     article.dataset.productId = product.id;
     article.innerHTML = `
-      <button class="product-card-link" type="button" aria-label="查看${safeText(product.name)}详情">
+      <button class="product-card-link" type="button">
         <span class="product-media">
           <span class="product-badge">${safeText(product.badge)}</span>
           <img src="${safeText(product.image)}" alt="${safeText(product.name)}" loading="lazy" width="1200" height="947">
