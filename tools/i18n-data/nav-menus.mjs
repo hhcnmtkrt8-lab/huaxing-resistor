@@ -18,16 +18,16 @@ export const NAV_MENUS = {
       cr: ["CR 水泥大功率电阻", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "七大系列选型总表", "全系列阻值、功率、精度与包装对照"],
-      ["#knp-table", "KNP 绝缘与 CR 环温规则", "绕线分档表与水泥大功率降额边界"],
-      ["#derating", "功率降额曲线与公差", "CF/MF 与 RXM 实测温度降额曲线"],
-      ["FORMING", "成型与包装工艺规范", "24 台成型专机与料带编带参数"]
+      ["tech-matrix", "七大系列选型总表", "全系列阻值、功率、精度与包装对照"],
+      ["tech-knp-cr", "KNP 绝缘与 CR 环温规则", "绕线分档表与水泥大功率降额边界"],
+      ["tech-derating", "功率降额曲线与公差", "CF/MF 与 RXM 实测温度降额曲线"],
+      ["product-forming", "成型与包装工艺规范", "24 台成型专机与料带编带参数"]
     ],
     qualityItems: [
-      ["#process", "八步制造与品控流程", "IQC 来料至 OQC 批次全追溯"],
-      ["#equipment", "核心产线与设备台账", "8 条全自动线 · 110 台绕线机"],
-      ["#lab", "10 类内部检测实验室", "2.5× 过载、TCR、耐压与雷击浪涌"],
-      ["#certifications", "质量与安规认证", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "八步制造与品控流程", "IQC 来料至 OQC 批次全追溯"],
+      ["qual-equipment", "核心产线与设备台账", "8 条全自动线 · 110 台绕线机"],
+      ["qual-lab", "10 类内部检测实验室", "2.5× 过载、TCR、耐压与雷击浪涌"],
+      ["qual-certs", "质量与安规认证", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "查看详情",
@@ -64,16 +64,16 @@ export const NAV_MENUS = {
       cr: ["CR Cement Power", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "7-Series Spec Matrix", "Side-by-side ratings, TCR & packaging"],
-      ["#knp-table", "KNP Insulation & CR Rules", "Wirewound tiers & 70°C/25°C ambient split"],
-      ["#derating", "Power Derating Curves", "Verified CF/MF and RXM thermal curves"],
-      ["FORMING", "Forming & Packaging Guide", "24 forming units, sleeving & tape specs"]
+      ["tech-matrix", "7-Series Spec Matrix", "Side-by-side ratings, TCR & packaging"],
+      ["tech-knp-cr", "KNP Insulation & CR Rules", "Wirewound tiers & 70°C/25°C ambient split"],
+      ["tech-derating", "Power Derating Curves", "Verified CF/MF and RXM thermal curves"],
+      ["product-forming", "Forming & Packaging Guide", "24 forming units, sleeving & tape specs"]
     ],
     qualityItems: [
-      ["#process", "8-Stage Process Control", "IQC incoming check through OQC release"],
-      ["#equipment", "Equipment & Capacity", "8 automated lines · 110 winding units"],
-      ["#lab", "10 In-House Test Systems", "2.5× overload, TCR, surge & solderability"],
-      ["#certifications", "Certifications & RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "8-Stage Process Control", "IQC incoming check through OQC release"],
+      ["qual-equipment", "Equipment & Capacity", "8 automated lines · 110 winding units"],
+      ["qual-lab", "10 In-House Test Systems", "2.5× overload, TCR, surge & solderability"],
+      ["qual-certs", "Certifications & RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "View Details",
@@ -110,16 +110,16 @@ export const NAV_MENUS = {
       cr: ["CR Cimento de Potência", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "Tabela das 7 Séries", "Potência, resistência, TCR e embalagem"],
-      ["#knp-table", "Isolação KNP e Regras CR", "Faixas KNP e regime térmico CR"],
-      ["#derating", "Curvas de Derating", "Curvas verificadas CF/MF e RXM"],
-      ["FORMING", "Guia de Conformação", "24 máquinas de dobra, tubo e fita"]
+      ["tech-matrix", "Tabela das 7 Séries", "Potência, resistência, TCR e embalagem"],
+      ["tech-knp-cr", "Isolação KNP e Regras CR", "Faixas KNP e regime térmico CR"],
+      ["tech-derating", "Curvas de Derating", "Curvas verificadas CF/MF e RXM"],
+      ["product-forming", "Guia de Conformação", "24 máquinas de dobra, tubo e fita"]
     ],
     qualityItems: [
-      ["#process", "Processo em 8 Etapas", "Do IQC ao OQC com rastreabilidade"],
-      ["#equipment", "Parque Fabril", "8 linhas automáticas · 110 enroladeiras"],
-      ["#lab", "10 Instrumentos de Lab", "Sobrecarga 2,5×, TCR, surto e solda"],
-      ["#certifications", "Certificações e RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "Processo em 8 Etapas", "Do IQC ao OQC com rastreabilidade"],
+      ["qual-equipment", "Parque Fabril", "8 linhas automáticas · 110 enroladeiras"],
+      ["qual-lab", "10 Instrumentos de Lab", "Sobrecarga 2,5×, TCR, surto e solda"],
+      ["qual-certs", "Certificações e RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "Ver Detalhes",
@@ -156,16 +156,16 @@ export const NAV_MENUS = {
       cr: ["CR Cementada Potencia", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "Tabla de 7 Series", "Potencia, rango óhmico, TCR y empaque"],
-      ["#knp-table", "Aislamiento KNP y Reglas CR", "Niveles KNP y temperatura ambiente CR"],
-      ["#derating", "Curvas de Derating", "Curvas verificadas CF/MF y RXM"],
-      ["FORMING", "Guía de Conformado", "24 conformadoras, fundas y encintado"]
+      ["tech-matrix", "Tabla de 7 Series", "Potencia, rango óhmico, TCR y empaque"],
+      ["tech-knp-cr", "Aislamiento KNP y Reglas CR", "Niveles KNP y temperatura ambiente CR"],
+      ["tech-derating", "Curvas de Derating", "Curvas verificadas CF/MF y RXM"],
+      ["product-forming", "Guía de Conformado", "24 conformadoras, fundas y encintado"]
     ],
     qualityItems: [
-      ["#process", "Proceso en 8 Etapas", "Trazabilidad completa de IQC a OQC"],
-      ["#equipment", "Parque de Maquinaria", "8 líneas automáticas · 110 bobinadoras"],
-      ["#lab", "10 Equipos de Laboratorio", "Sobrecarga 2,5×, TCR, impulso y soldadura"],
-      ["#certifications", "Certificaciones y RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "Proceso en 8 Etapas", "Trazabilidad completa de IQC a OQC"],
+      ["qual-equipment", "Parque de Maquinaria", "8 líneas automáticas · 110 bobinadoras"],
+      ["qual-lab", "10 Equipos de Laboratorio", "Sobrecarga 2,5×, TCR, impulso y soldadura"],
+      ["qual-certs", "Certificaciones y RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "Ver Detalles",
@@ -202,16 +202,16 @@ export const NAV_MENUS = {
       cr: ["CR Ciment Puissance", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "Tableau des 7 Séries", "Puissance, valeur, TCR et conditionnement"],
-      ["#knp-table", "Isolement KNP & Règles CR", "Paliers KNP et déclassement CR"],
-      ["#derating", "Courbes de Déclassement", "Courbes vérifiées CF/MF et RXM"],
-      ["FORMING", "Guide Cambrage & Bande", "24 machines de cambrage et gainage"]
+      ["tech-matrix", "Tableau des 7 Séries", "Puissance, valeur, TCR et conditionnement"],
+      ["tech-knp-cr", "Isolement KNP & Règles CR", "Paliers KNP et déclassement CR"],
+      ["tech-derating", "Courbes de Déclassement", "Courbes vérifiées CF/MF et RXM"],
+      ["product-forming", "Guide Cambrage & Bande", "24 machines de cambrage et gainage"]
     ],
     qualityItems: [
-      ["#process", "Processus en 8 Étapes", "Traçabilité complète de l'IQC à l'OQC"],
-      ["#equipment", "Parc Industriel", "8 lignes auto · 110 bobineuses"],
-      ["#lab", "10 Instruments de Labo", "Surcharge 2,5×, TCR, choc et soudure"],
-      ["#certifications", "Certifications & RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "Processus en 8 Étapes", "Traçabilité complète de l'IQC à l'OQC"],
+      ["qual-equipment", "Parc Industriel", "8 lignes auto · 110 bobineuses"],
+      ["qual-lab", "10 Instruments de Labo", "Surcharge 2,5×, TCR, choc et soudure"],
+      ["qual-certs", "Certifications & RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "Voir la Fiche",
@@ -248,16 +248,16 @@ export const NAV_MENUS = {
       cr: ["CR مقاومة إسمنتية", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "جدول السلاسل السبع", "مقارنة القدرة والمقاومة والتفاوت"],
-      ["#knp-table", "عزل KNP وقواعد CR", "شرائح القدرة وحرارة المحيط"],
-      ["#derating", "منحنيات خفض القدرة", "منحنيات CF/MF وRXM الموثقة"],
-      ["FORMING", "دليل التشكيل والتغليف", "24 ماكينة تشكيل وأنابيب وأشرطة"]
+      ["tech-matrix", "جدول السلاسل السبع", "مقارنة القدرة والمقاومة والتفاوت"],
+      ["tech-knp-cr", "عزل KNP وقواعد CR", "شرائح القدرة وحرارة المحيط"],
+      ["tech-derating", "منحنيات خفض القدرة", "منحنيات CF/MF وRXM الموثقة"],
+      ["product-forming", "دليل التشكيل والتغليف", "24 ماكينة تشكيل وأنابيب وأشرطة"]
     ],
     qualityItems: [
-      ["#process", "التصنيع في 8 مراحل", "تتبع كامل من IQC حتى OQC"],
-      ["#equipment", "تجهيزات المصنع", "8 خطوط آلية · 110 ماكينات لفّ"],
-      ["#lab", "10 أجهزة فحص مخبرية", "زيادة حمل 2.5× وTCR والصدمات"],
-      ["#certifications", "الشهادات والامتثال", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "التصنيع في 8 مراحل", "تتبع كامل من IQC حتى OQC"],
+      ["qual-equipment", "تجهيزات المصنع", "8 خطوط آلية · 110 ماكينات لفّ"],
+      ["qual-lab", "10 أجهزة فحص مخبرية", "زيادة حمل 2.5× وTCR والصدمات"],
+      ["qual-certs", "الشهادات والامتثال", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "عرض التفاصيل",
@@ -294,16 +294,16 @@ export const NAV_MENUS = {
       cr: ["CR Цементные мощные", "CR-L 1–40 Вт · CR-M 2–10 Вт"]
     },
     techItems: [
-      ["#spec-table", "Сводная таблица 7 серий", "Мощность, номиналы, допуск и упаковка"],
-      ["#knp-table", "Изоляция KNP и нормы CR", "Ступени KNP и правила 70°C / 25°C"],
-      ["#derating", "Кривые снижения мощности", "Подтверждённые кривые CF/MF и RXM"],
-      ["FORMING", "Формовка и упаковка", "24 станка формовки, трубки и ленты"]
+      ["tech-matrix", "Сводная таблица 7 серий", "Мощность, номиналы, допуск и упаковка"],
+      ["tech-knp-cr", "Изоляция KNP и нормы CR", "Ступени KNP и правила 70°C / 25°C"],
+      ["tech-derating", "Кривые снижения мощности", "Подтверждённые кривые CF/MF и RXM"],
+      ["product-forming", "Формовка и упаковка", "24 станка формовки, трубки и ленты"]
     ],
     qualityItems: [
-      ["#process", "8 этапов производства", "Прослеживаемость от IQC до OQC"],
-      ["#equipment", "Парк оборудования", "8 автолиний · 110 намоточных станков"],
-      ["#lab", "10 систем контроля", "Перегрузка 2,5×, ТКС, импульс и пайка"],
-      ["#certifications", "Сертификаты и RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "8 этапов производства", "Прослеживаемость от IQC до OQC"],
+      ["qual-equipment", "Парк оборудования", "8 автолиний · 110 намоточных станков"],
+      ["qual-lab", "10 систем контроля", "Перегрузка 2,5×, ТКС, импульс и пайка"],
+      ["qual-certs", "Сертификаты и RoHS", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "Подробнее",
@@ -340,16 +340,16 @@ export const NAV_MENUS = {
       cr: ["CR 시멘트 대용량", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "7대 시리즈 사양표", "전력, 저항 범위, 허용오차 및 포장"],
-      ["#knp-table", "KNP 절연 · CR 온도 기준", "권선 절연 등급 및 시멘트 주위온도"],
-      ["#derating", "전력 디레이팅 곡선", "검증된 CF/MF 및 RXM 열 디레이팅"],
-      ["FORMING", "포밍 및 포장 가이드", "포밍기 24대, 슬리브 및 테이핑 규격"]
+      ["tech-matrix", "7대 시리즈 사양표", "전력, 저항 범위, 허용오차 및 포장"],
+      ["tech-knp-cr", "KNP 절연 · CR 온도 기준", "권선 절연 등급 및 시멘트 주위온도"],
+      ["tech-derating", "전력 디레이팅 곡선", "검증된 CF/MF 및 RXM 열 디레이팅"],
+      ["product-forming", "포밍 및 포장 가이드", "포밍기 24대, 슬리브 및 테이핑 규격"]
     ],
     qualityItems: [
-      ["#process", "8단계 제조·품질 공정", "IQC 입고부터 OQC 출하 로트 추적"],
-      ["#equipment", "핵심 생산 설비 현황", "자동라인 8개 · 권선기 110대"],
-      ["#lab", "사내 10종 시험 계측실", "2.5배 과부하, TCR, 서지 및 납땜성"],
-      ["#certifications", "품질 및 안전 인증", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "8단계 제조·품질 공정", "IQC 입고부터 OQC 출하 로트 추적"],
+      ["qual-equipment", "핵심 생산 설비 현황", "자동라인 8개 · 권선기 110대"],
+      ["qual-lab", "사내 10종 시험 계측실", "2.5배 과부하, TCR, 서지 및 납땜성"],
+      ["qual-certs", "품질 및 안전 인증", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "상세 보기",
@@ -386,16 +386,16 @@ export const NAV_MENUS = {
       cr: ["CR セメント大電力抵抗器", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["#spec-table", "7シリーズ一覧仕様表", "電力・抵抗範囲・精度・荷姿の比較"],
-      ["#knp-table", "KNP 耐圧・CR 周囲温度規定", "巻線区分とセメント抵抗の温度条件"],
-      ["#derating", "負荷軽減曲線・寸法公差", "CF/MF・RXM 検証済みディレーティング"],
-      ["FORMING", "フォーミング・荷姿ガイド", "加工機24台・チューブ・テーピング仕様"]
+      ["tech-matrix", "7シリーズ一覧仕様表", "電力・抵抗範囲・精度・荷姿の比較"],
+      ["tech-knp-cr", "KNP 耐圧・CR 周囲温度規定", "巻線区分とセメント抵抗の温度条件"],
+      ["tech-derating", "負荷軽減曲線・寸法公差", "CF/MF・RXM 検証済みディレーティング"],
+      ["product-forming", "フォーミング・荷姿ガイド", "加工機24台・チューブ・テーピング仕様"]
     ],
     qualityItems: [
-      ["#process", "8工程の製造・品質管理", "IQC受入からOQC出荷までのトレーサビリティ"],
-      ["#equipment", "主要生産設備・能力", "自動ライン8本・巻線機110台"],
-      ["#lab", "社内10種試験計測設備", "2.5倍過負荷・TCR・雷サージ・はんだ性"],
-      ["#certifications", "品質・安全・環境認証", "ISO 9001 · UL · CQC · RoHS/SVHC"]
+      ["qual-process", "8工程の製造・品質管理", "IQC受入からOQC出荷までのトレーサビリティ"],
+      ["qual-equipment", "主要生産設備・能力", "自動ライン8本・巻線機110台"],
+      ["qual-lab", "社内10種試験計測設備", "2.5倍過負荷・TCR・雷サージ・はんだ性"],
+      ["qual-certs", "品質・安全・環境認証", "ISO 9001 · UL · CQC · RoHS/SVHC"]
     ],
     ui: {
       viewDetail: "詳細を見る",

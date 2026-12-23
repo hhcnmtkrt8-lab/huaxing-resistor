@@ -31,7 +31,7 @@ import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-p
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "13";
+const CSS_VER = "14";
 const JS_VER = "8";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -74,6 +74,30 @@ for (const slug of PRODUCT_SLUGS) {
     ru: `/ru/products/${slug}.html`,
     ko: `/ko/products/${slug}.html`,
     ja: `/ja/products/${slug}.html`
+  };
+}
+
+const SUBPAGE_DEFS = [
+  { key: "tech-matrix", section: "technical", path: "technical/spec-matrix.html" },
+  { key: "tech-knp-cr", section: "technical", path: "technical/knp-cr-rules.html" },
+  { key: "tech-derating", section: "technical", path: "technical/derating-curves.html" },
+  { key: "qual-process", section: "quality", path: "quality/process.html" },
+  { key: "qual-equipment", section: "quality", path: "quality/equipment.html" },
+  { key: "qual-lab", section: "quality", path: "quality/testing-lab.html" },
+  { key: "qual-certs", section: "quality", path: "quality/certifications.html" }
+];
+
+for (const def of SUBPAGE_DEFS) {
+  ROUTE_MAP[def.key] = {
+    zh: `/${def.path}`,
+    en: `/en/${def.path}`,
+    pt: `/pt/${def.path}`,
+    es: `/es/${def.path}`,
+    fr: `/fr/${def.path}`,
+    ar: `/ar/${def.path}`,
+    ru: `/ru/${def.path}`,
+    ko: `/ko/${def.path}`,
+    ja: `/ja/${def.path}`
   };
 }
 
@@ -128,14 +152,51 @@ const ZH_META = {
     "精度与芯体 TCR：J ±5% 或 K ±10%；绕线芯 ±300 ppm/°C；膜芯 ±700 ppm/°C。",
     "额定环温分界规则：1W–10W 按 70°C 环境温度评估，15W 及以上按 25°C 环境温度评估，密闭机箱需留足散热余量。"
   ],
-  equipHeads: ["成型类别", "设备数量", "工艺说明"],
-  formingEquipRows: [
-    ["卧式成型机", "5 台", "M 卧式跨距成型（参考 M12.5 / M15 / M20 / M22.5）"],
-    ["立式散装成型机", "5 台", "F 立式、FK 带内折防倾倒成型与青蛙腿成型"],
-    ["立式编带成型机", "3 台", "FBT 立式编带（含 MF/RJ 1/2W–3W）直配自动插件机"],
-    ["手摇成型机", "3 台", "打样、小批量与非标异形引脚快速制样"],
-    ["套管成型专机", "8 台", "散装套管、T52 编带套管与 F 型立式绝缘套管"]
-  ]
+  equipHeads: ["设备类别", "数量", "功率分档 / 机型配置", "配套仪表与辅助设施"],
+  equipRows: [
+    ["全自动电阻产线", "8 条", "覆盖绕线与膜式核心系列批量生产", "独立于 8 条涂装线单独统计"],
+    ["绕线机", "110 台", "8 台无引线单头专机 + 102 台引线绕线机", "产线配 4 台在线电阻测试仪"],
+    ["刻槽机", "40 台", "1/4W (4) · 1/2W (11) · 1W (11) · 2W (9) · 3W (3) · 5W (2)", "配 9330 精密测试仪 1 台"],
+    ["碰焊机", "37 台", "1/4W (3) · 1/2W (12) · 1W (11) · 2W (6) · 3W (4) · 5W (1)", "端帽与引线高强度精密焊接"],
+    ["分功率涂装线", "8 条", "1/4W–1/2W T60 (1) · 1/2W–1W T60 (2) · 1W–2W T70 (3) · 2W–3W T80 (1) · 3W–5W T94/T90 (1)", "配 9330 仪 1 台 + 在线测试仪 14 台"],
+    ["成型加工机", "24 台", "卧式 (5) · 立式散装 (5) · 立式编带 (3) · 手摇 (3) · 套管成型 (8)", "75P/30P 空压机 2 台、冷干机 1 台、储气罐 2 台"]
+  ],
+  processSteps: [
+    ["01 · IQC", "来料检验", "核对带帽瓷棒、合金电阻丝与镀锡铜引线材质及尺寸，合格后放行投产。"],
+    ["02 · 焊接", "引线碰焊", "37 台分功率碰焊机完成端帽与引线高强度焊接，保障拉拔力与接触可靠性。"],
+    ["03 · 绕线/刻槽", "阻值修调", "110 台绕线机与 40 台刻槽机将阻值精准修调至目标精度与温漂范围。"],
+    ["04 · 涂装", "阻燃绝缘涂装", "8 条分功率涂装线涂覆绝缘阻燃漆、高温烘干并印制色环或型号标印。"],
+    ["05 · 成型", "引脚成型与套管", "24 台成型专机执行 M/F/FK 成型、青蛙腿折弯与绝缘套管包覆。"],
+    ["06 · 包装", "编带与盒装", "按产线需求提供 B/P 散装、T 型轴向编带、FBT 立式编带或 RXM 载带卷盘。"],
+    ["07 · OQC", "实验室与出厂检验", "10 类品管仪器执行 2.5× 过载、介电耐压、可焊性、TCR 与抽检放行。"],
+    ["08 · 交付", "分系列仓储与发运", "按系列分区仓储并随批次检验标签交付，支持全流程批号追溯。"]
+  ],
+  labSummary: [
+    ["01", "10 类内部检测仪器", "熔断电阻器测试仪（恒流源）、2546 测试仪、温度系数测量系统、LCR 电桥、直流稳压电源、过载测试仪、可焊性测试仪、高低温恒温箱、雷击浪涌发生器与工业显微镜。"],
+    ["02", "6 项产品专项试验", "2.5 倍额定电压短时过载、涂层介电耐压、引线可焊性与耐焊接热、电阻温度系数（TCR）、熔断电阻熔断时间以及特殊规格雷击浪涌试验。"],
+    ["03", "品质方针与内部目标", "品质方针：诚信服务、客户满意、开拓创新、持续改进。内部管理目标：顾客满意度 > 80 分；月度成品批退率 < 0.5%；准时交付率 > 98%。"]
+  ],
+  labItems: [
+    ["01", "熔断电阻测试仪", "恒流源熔断时间验证"],
+    ["02", "2546 精密测试仪", "阻值分选与电气筛查"],
+    ["03", "TCR 温漂系统", "电阻温度系数测定"],
+    ["04", "LCR 数字电桥", "寄生电感与电容核验"],
+    ["05", "直流稳压电源", "额定负载稳态老化试验"],
+    ["06", "短时过载测试仪", "2.5× 额定电压过载试验"],
+    ["07", "可焊性测试仪", "引线润湿与耐焊接热检查"],
+    ["08", "高低温恒温箱", "热循环与高温耐久试验"],
+    ["09", "雷击浪涌发生器", "特殊抗脉冲与浪涌验证"],
+    ["10", "工业显微镜", "涂装、刻槽与焊点外观检视"]
+  ],
+  certCards: [
+    ["ISO 9001", "质量管理体系", "2008 年 12 月通过 ISO 9000 认证，持续完善来料至出厂的过程控制与批次记录。"],
+    ["UL", "绕线电阻安规认证", "绕线电阻器于 2013 年 2 月通过美国 UL 安全认证，RXM 系列通过 UL1412 不燃性测试。"],
+    ["CQC", "中国质量认证中心", "官网公开列出 CQC23001411224、11226、11228 系列产品认证信息，可按项目核验。"],
+    ["SGS", "RoHS / SVHC 环保合规", "碳膜、金属膜、金属氧化膜及绕线电阻器持续开展 RoHS 与 SVHC 环保检测。"]
+  ],
+  nknpCalloutTitle: "NKNP 无感绕线说明：",
+  nknpCalloutBody: "涵盖 6 档经核实规格（1/2W、1W、2W、3W、5WS、5W），阻值由 0.1Ω–6.8Ω（1/2W）递进至 0.1Ω–43Ω（5W）；其中 3W 与 5WS 共用 Φ6.5×18 mm 紧凑机身，标称精度 ±5% (J)。",
+  tableHeads: ["系列 / 型号", "工艺结构", "功率 / 封装", "阻值范围", "精度与温漂", "包装形态"]
 };
 
 const EN_META = {
@@ -175,14 +236,51 @@ const EN_META = {
     "Tolerance & TCR by Core: J ±5% or K ±10%; wirewound core ±300 ppm/°C; film core ±700 ppm/°C.",
     "Rated Ambient Temperature Split: 1W–10W rated at 70°C ambient, while 15W+ is rated at 25°C ambient — factor this into enclosed thermal budgets."
   ],
-  equipHeads: ["Machine Category", "Units", "Process Capability"],
-  formingEquipRows: [
-    ["Horizontal Forming", "5 units", "M-type horizontal bends (M12.5 / M15 / M20 / M22.5 pitch references)"],
-    ["Vertical Bulk Forming", "5 units", "F vertical, FK inner-kink anti-tilt, and frog-leg bends"],
-    ["Vertical Taped Forming", "3 units", "FBT radial vertical taping (incl. MF/RJ 1/2W–3W) for auto-insertion"],
-    ["Manual Forming", "3 units", "Rapid prototyping, small batches, and non-standard lead profiles"],
-    ["Insulated Sleeving", "8 units", "Bulk sleeved, T52 taped sleeved, and F-type vertical sleeved builds"]
-  ]
+  equipHeads: ["Equipment Category", "Total", "Allocation by Power / Type", "Inline Instrumentation & Utilities"],
+  equipRows: [
+    ["Automated Lines", "8 lines", "Continuous production across wirewound and film core families", "Separate metric from the 8 coating lines"],
+    ["Winding Machines", "110 units", "8 leadless single-head + 102 leaded winding machines", "4 inline test meters"],
+    ["Grooving Machines", "40 units", "1/4W (4) · 1/2W (11) · 1W (11) · 2W (9) · 3W (3) · 5W (2)", "1 × 9330 resistance tester"],
+    ["Spot Welders", "37 units", "1/4W (3) · 1/2W (12) · 1W (11) · 2W (6) · 3W (4) · 5W (1)", "Dedicated end-cap & lead welding"],
+    ["Coating Lines", "8 lines", "1/4W–1/2W T60 (1) · 1/2W–1W T60 (2) · 1W–2W T70 (3) · 2W–3W T80 (1) · 3W–5W T94/T90 (1)", "1 × 9330 tester + 14 inline test meters"],
+    ["Forming Machines", "24 units", "Horizontal (5) · Vertical bulk (5) · Vertical taped (3) · Manual (3) · Sleeving (8)", "75P & 30P compressors (2), dehumidifier (1), air tanks (2)"]
+  ],
+  processSteps: [
+    ["01 · IQC", "Incoming Material Check", "Verify capped ceramic cores, resistance alloy wire, and terminals before entering production batches."],
+    ["02 · WELDING", "Terminal Spot Welding", "37 power-graded spot welding machines secure end caps and leads for mechanical pull strength."],
+    ["03 · WINDING / CUT", "Winding & Grooving", "110 winding machines and 40 grooving machines wind alloy wire or trim film to target tolerance."],
+    ["04 · COATING", "Flame-Retardant Coating", "8 dedicated coating lines apply insulating lacquer, bake curing, and colour-band or part marking."],
+    ["05 · FORMING", "Lead Forming & Sleeving", "24 forming machines execute M/F/FK bends, frog-leg radial profiles, and insulated sleeving."],
+    ["06 · PACKAGING", "Taping & Packing", "Pack into B/P bulk boxes, T axial tape, FBT radial tape, or embossed carrier reels for RXM MELF."],
+    ["07 · OQC & LAB", "Final Inspection & Testing", "10 in-house QC instrument types verify 2.5× overload, dielectric withstand, solderability, and TCR."],
+    ["08 · DELIVERY", "Warehousing & Dispatch", "Finished lots are stocked by series and released with batch labels and inspection traceability."]
+  ],
+  labSummary: [
+    ["01", "In-house quality instruments (10)", "Fusing-resistor tester (constant-current source), 2546 precision tester, TCR test setup, LCR meter, DC regulated supply, overload tester, solderability tester, temperature chamber, lightning-surge generator and microscope."],
+    ["02", "Product test items (6)", "Overload at 2.5× rated voltage, coating dielectric withstand, lead solderability, temperature coefficient (TCR), fusing-resistor fusing time, and lightning-surge testing for special-request parts."],
+    ["03", "Quality policy & targets", "Policy: honest service, customer satisfaction, innovation and continuous improvement. Internal targets: satisfaction > 80 pts; monthly defect rate < 0.5%; on-time delivery > 98%."]
+  ],
+  labItems: [
+    ["01", "Fusing Resistor Tester", "Constant-current fusing time verification"],
+    ["02", "2546 Precision Tester", "Resistance and electrical lot screening"],
+    ["03", "TCR Test Setup", "Temperature coefficient drift checks"],
+    ["04", "LCR Meter", "Inductance and capacitance checks"],
+    ["05", "DC Regulated Supply", "Rated load & steady-state testing"],
+    ["06", "Overload Tester", "2.5× rated voltage short-time overload"],
+    ["07", "Solderability Tester", "Lead wetting & soldering heat checks"],
+    ["08", "Temperature Chamber", "Thermal endurance & cycling tests"],
+    ["09", "Surge Generator", "Lightning surge tests for special specs"],
+    ["10", "Inspection Microscope", "Coating, groove & weld visual checks"]
+  ],
+  certCards: [
+    ["ISO 9001", "Quality Management System", "Passed ISO 9000 certification in December 2008 with ongoing process control and lot traceability."],
+    ["UL", "Wirewound Resistor Safety", "Wirewound resistors passed US UL safety certification in February 2013; RXM tested to UL1412."],
+    ["CQC", "CQC Product Certification", "Published CQC23001411224, 11226 and 11228 series certification records confirmed per project."],
+    ["SGS", "RoHS / SVHC Compliance", "Ongoing RoHS and SVHC environmental compliance testing across all four core resistor families."]
+  ],
+  nknpCalloutTitle: "NKNP Non-Inductive Note:",
+  nknpCalloutBody: "Covers 6 verified sizes (1/2W, 1W, 2W, 3W, 5WS, 5W) from 0.1Ω–6.8Ω (1/2W) up to 0.1Ω–43Ω (5W). Both 3W and 5WS share a compact Φ6.5×18 mm body; nominal tolerance ±5% (J).",
+  tableHeads: ["Series / Model", "Construction", "Power / Package", "Resistance", "Tolerance & TCR", "Packaging"]
 };
 
 const ALL_LANGS = [ZH_META, EN_META, ...NEW_LOCALES];
@@ -244,13 +342,10 @@ function renderMultiLevelNav(langKey, navLabels, navAria) {
     .map((s) => `            <a href="${ROUTE_MAP[`product-${s}`][langKey]}"><strong>${esc(m.productsItems[s][0])}</strong><span>${esc(m.productsItems[s][1])}</span></a>`)
     .join("\n");
   const techLinks = m.techItems
-    .map(([anchor, title, sub]) => {
-      const href = anchor === "FORMING" ? formingUrl : `${techUrl}${anchor}`;
-      return `          <a href="${href}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`;
-    })
+    .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
   const qualLinks = m.qualityItems
-    .map(([anchor, title, sub]) => `          <a href="${qualUrl}${anchor}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
+    .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
 
   return `      <nav class="fx-nav" id="primary-nav" aria-label="${esc(navAria)}">
@@ -1886,6 +1981,227 @@ function generateLocales() {
   console.log(`Generated ${coreCount} localized core HTML pages across ${NEW_LOCALES.length} languages.`);
 }
 
+function renderSubPage(L, def) {
+  const m = NAV_MENUS[L.slug];
+  const ui = m.ui;
+  const arrow = L.dir === "rtl" ? "←" : "→";
+  const assetPrefix = L.slug === "zh" ? "../" : "../../";
+  const isZhEn = L.slug === "zh" || L.slug === "en";
+  const isTech = def.section === "technical";
+  const parentName = isTech ? L.nav.technical : L.nav.quality;
+  const parentUrl = ROUTE_MAP[def.section][L.slug];
+  const contactUrl = ROUTE_MAP.contact[L.slug];
+
+  const menuList = isTech ? m.techItems : m.qualityItems;
+  const [, titleText, subDesc] = menuList.find(([k]) => k === def.key);
+  const pageTitle = `${titleText} | ${L.brandName}`;
+
+  let bodySections = "";
+
+  if (def.key === "tech-matrix") {
+    const th = isZhEn ? L.tableHeads : L.home.tableHeads.slice(0, 6);
+    const rowsHtml = L.seriesRows
+      .map((r) => {
+        const pSlug = seriesSlugFromId(r.id);
+        return `              <tr>
+                <td><a class="fx-series-link" href="${ROUTE_MAP[`product-${pSlug}`][L.slug]}"><span class="fx-code">${esc(r.code)}</span><div class="fx-row-name">${esc(r.name)}</div></a></td>
+                <td data-label="${esc(th[1])}">${esc(r.construction)}</td>
+                <td class="fx-mono" data-label="${esc(th[2])}">${esc(r.power)}</td>
+                <td class="fx-mono" data-label="${esc(th[3])}">${esc(r.resistance)}</td>
+                <td class="fx-mono-muted" data-label="${esc(th[4])}">${esc(r.tol)}</td>
+                <td data-label="${esc(th[5])}">${esc(r.pack)}</td>
+              </tr>`;
+      })
+      .join("\n");
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(titleText)}</caption>
+              <thead><tr>${th.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${rowsHtml}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "tech-knp-cr") {
+    const kh = isZhEn ? L.knpHeads : L.technical.knpHeads;
+    const kr = isZhEn ? L.knpRows : L.technical.knpRows;
+    const nTitle = isZhEn ? L.nknpCalloutTitle : L.technical.nknpCalloutTitle;
+    const nBody = isZhEn ? L.nknpCalloutBody : L.technical.nknpCalloutBody;
+    const ck = isZhEn ? L.crKicker : L.technical.crKicker;
+    const ct = isZhEn ? L.crTitle : L.technical.crTitle;
+    const ci = isZhEn ? L.crIntro : L.technical.crIntro;
+    const cb = isZhEn ? L.crBullets : L.technical.crBullets;
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-two-grid">
+          <div>
+            <div class="fx-table-wrap">
+              <div class="fx-table-scroll">
+                <table class="fx-table fx-table--responsive">
+                  <caption>KNP / RX21</caption>
+                  <thead><tr>${kh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+                  <tbody>
+${kr.map(([pw, res, ins, tol]) => `                    <tr><td><span class="fx-code">${esc(pw)}</span></td><td class="fx-mono" data-label="${esc(kh[1])}">${esc(res)}</td><td class="fx-mono" data-label="${esc(kh[2])}">${esc(ins)}</td><td class="fx-mono-muted" data-label="${esc(kh[3])}">${esc(tol)}</td></tr>`).join("\n")}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="fx-callout"><strong>${esc(nTitle)}</strong> ${esc(nBody)}</div>
+          </div>
+          <div>
+            <div class="fx-card" style="height:100%">
+              <div class="fx-card-kicker">${esc(ck)}</div>
+              <h3>${esc(ct)}</h3>
+              <p>${esc(ci)}</p>
+              <ul class="fx-check-list">
+${cb.map((b) => `                <li>${esc(b)}</li>`).join("\n")}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "tech-derating") {
+    const dcap = isZhEn ? L.deratingCaption : L.technical.deratingCaption;
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-diagram-box" style="margin-top:0">
+          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="${esc(titleText)}" width="960" height="320" fetchpriority="high" decoding="async">
+          <p class="fx-diagram-caption">${esc(dcap)}</p>
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "qual-process") {
+    const steps = isZhEn ? L.processSteps : L.quality.processSteps;
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-step-grid fx-step-grid--four">
+${steps.map(([idx, t, d]) => `          <article class="fx-step"><span class="fx-step-index">${esc(idx)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "qual-equipment") {
+    const eh = isZhEn ? L.equipHeads : L.quality.equipHeads;
+    const er = isZhEn ? L.equipRows : L.quality.equipRows;
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-fact-grid">
+${er.map(([name, total, dist]) => `          <div class="fx-fact"><div class="fx-fact-value">${esc(total)}</div><div class="fx-fact-label">${esc(name)}</div><p>${esc(dist)}</p></div>`).join("\n")}
+        </div>
+        <div class="fx-table-wrap" style="margin-top:28px">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(titleText)}</caption>
+              <thead><tr>${eh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${er.map(([name, total, dist, util]) => `                <tr><td><span class="fx-code">${esc(name)}</span></td><td class="fx-mono" data-label="${esc(eh[1])}">${esc(total)}</td><td data-label="${esc(eh[2])}">${esc(dist)}</td><td data-label="${esc(eh[3])}">${esc(util)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "qual-lab") {
+    const ls = isZhEn ? L.labSummary : L.quality.labSummary;
+    const li = isZhEn ? L.labItems : L.quality.labItems;
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-card-grid">
+${ls.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+        <div class="fx-lab-grid" aria-label="${esc(titleText)}">
+${li.map(([n, t, d]) => `          <div class="fx-lab-item"><span class="fx-lab-num">${esc(n)}</span><div><strong>${esc(t)}</strong><span>${esc(d)}</span></div></div>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "qual-certs") {
+    const cc = isZhEn ? L.certCards : L.quality.certCards;
+    const rh = isZhEn ? L.rxmHeads : L.quality.rxmHeads;
+    const rn = isZhEn ? L.rxmNote : L.quality.rxmNote;
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-card-grid">
+${cc.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+        <div class="fx-table-wrap" style="margin-top:32px">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>RXM 0207 / 0309 / 0410 / 0411 · UL1412</caption>
+              <thead><tr>${rh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${RXM_ROWS.map(([model, pw, len, dia, cap, pack]) => `                <tr><td><span class="fx-code">${esc(model)}</span></td><td class="fx-mono" data-label="${esc(rh[1])}">${esc(pw)}</td><td class="fx-mono" data-label="${esc(rh[2])}">${esc(len)}</td><td class="fx-mono" data-label="${esc(rh[3])}">${esc(dia)}</td><td class="fx-mono" data-label="${esc(rh[4])}">${esc(cap)}</td><td class="fx-mono" data-label="${esc(rh[5])}">${esc(pack)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="fx-table-note">${esc(rn)}</p>
+      </div>
+    </section>`;
+  }
+
+  return `${renderHead(L, def.key, {
+    title: pageTitle,
+    description: subDesc,
+    breadcrumbLabel: titleText,
+    parentBreadcrumb: { name: parentName, url: parentUrl },
+    assetPrefix
+  })}
+<body class="flagship-page">
+${renderHeader(L, def.key)}
+  <main id="main-content" class="fx-page-main">
+    <section class="fx-page-hero">
+      <div class="fx-shell">
+        <nav class="fx-breadcrumbs" aria-label="Breadcrumb">
+          <a href="${ROUTE_MAP.home[L.slug]}">${esc(L.nav.home)}</a><span aria-hidden="true">/</span><a href="${parentUrl}">${esc(parentName)}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(titleText)}</span>
+        </nav>
+        <div class="fx-page-hero-grid">
+          <div>
+            <p class="fx-eyebrow">${esc(parentName)}</p>
+            <h1 class="fx-page-title">${esc(titleText)}</h1>
+          </div>
+          <p class="fx-page-lede">${esc(subDesc)}</p>
+        </div>
+      </div>
+    </section>
+${bodySections}
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-cta-panel">
+          <div>
+            <h2>${esc(ui.requestSheet)}</h2>
+            <p>${esc(subDesc)}</p>
+          </div>
+          <div class="fx-cta-actions">
+            <a class="fx-btn fx-btn--primary" href="${contactUrl}#inquiry"><span>${esc(L.nav.cta)}</span><span aria-hidden="true">${arrow}</span></a>
+            <a class="fx-btn fx-btn--ghost" href="${parentUrl}">${esc(parentName)}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+${renderFooter(L, assetPrefix)}`;
+}
+
+function generateSubPages() {
+  let count = 0;
+  for (const L of ALL_LANGS) {
+    for (const def of SUBPAGE_DEFS) {
+      const relOut = L.slug === "zh" ? def.path : path.join(L.slug, def.path);
+      const fullOut = path.join(ROOT, relOut);
+      fs.mkdirSync(path.dirname(fullOut), { recursive: true });
+      fs.writeFileSync(fullOut, renderSubPage(L, def), "utf8");
+      count += 1;
+    }
+  }
+  console.log(`Generated ${count} dedicated Technical & Quality sub-pages across ${ALL_LANGS.length} languages.`);
+}
+
 function generateProductPages() {
   let prodCount = 0;
   for (const L of ALL_LANGS) {
@@ -2069,7 +2385,8 @@ function patchRootPages() {
 function writeSitemap() {
   const groups = [
     "home", "products", "technical", "quality", "about", "contact",
-    ...PRODUCT_SLUGS.map((s) => `product-${s}`)
+    ...PRODUCT_SLUGS.map((s) => `product-${s}`),
+    ...SUBPAGE_DEFS.map((d) => d.key)
   ];
   const blocks = [];
 
@@ -2116,5 +2433,6 @@ function writeSitemap() {
 
 generateLocales();
 generateProductPages();
+generateSubPages();
 patchRootPages();
 writeSitemap();
