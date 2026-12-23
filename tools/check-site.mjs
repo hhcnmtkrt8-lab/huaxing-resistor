@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Local verification for hx-ohm.com.
- * - Static checks: bilingual link isolation, anchors, missing targets, single CSS.
- * - Browser checks: 1440px / 390px overflow, 404s, console errors.
+ * Local verification for hx-ohm.com (9 languages, 57 static HTML pages).
+ * - Static checks: 9-language switcher & link isolation, RTL checks, anchors, missing targets, single CSS.
+ * - Browser checks: 1440px / 390px overflow, header fit, 404s, console errors across all 57 pages.
  *
  * Usage: node tools/check-site.mjs
  * Requires Node 22+ (uses built-in WebSocket/fetch) and a local Chrome/Chromium.
@@ -16,23 +16,10 @@ import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const MIRROR = {
-  "index.html": "zh.html",
-  "zh.html": "index.html",
-  "products.html": "products-en.html",
-  "products-en.html": "products.html",
-  "technical-data.html": "technical-data-zh.html",
-  "technical-data-zh.html": "technical-data.html",
-  "quality.html": "quality-en.html",
-  "quality-en.html": "quality.html",
-  "about.html": "about-us.html",
-  "about-us.html": "about.html",
-  "contact.html": "contact-us.html",
-  "contact-us.html": "contact.html",
-  "terms.html": "terms-zh.html",
-  "terms-zh.html": "terms.html",
-};
-const PAGES = [
+const SUB_LOCALES = ["pt", "es", "fr", "ar", "ru", "ko", "ja"];
+const SUB_FILES = ["index.html", "products.html", "technical-data.html", "quality.html", "about.html", "contact.html"];
+
+const ROOT_PAGES = [
   "index.html", "zh.html",
   "products.html", "products-en.html",
   "technical-data.html", "technical-data-zh.html",
@@ -40,12 +27,17 @@ const PAGES = [
   "about.html", "about-us.html",
   "contact.html", "contact-us.html",
   "terms.html", "terms-zh.html",
-  "404.html",
+  "404.html"
+];
+
+const PAGES = [
+  ...ROOT_PAGES,
+  ...SUB_LOCALES.flatMap((lang) => SUB_FILES.map((file) => `${lang}/${file}`))
 ];
 
 let failures = 0;
 let checks = 0;
-function pass(msg) { checks += 1; console.log("PASS", msg); }
+function pass(msg) { checks += 1; if (process.env.VERBOSE) console.log("PASS", msg); }
 function fail(msg) { checks += 1; failures += 1; console.error("FAIL", msg); }
 function assert(condition, msg) { if (condition) pass(msg); else fail(msg); }
 
@@ -66,13 +58,29 @@ function readPages() {
 
 function pageLanguage(html) {
   const m = html.match(/<html[^>]*\blang="([^"]+)"/i);
-  return m && m[1].toLowerCase().startsWith("zh") ? "zh" : "en";
+  if (!m) return "en";
+  const raw = m[1].toLowerCase();
+  return raw.startsWith("zh") ? "zh" : raw.split("-")[0];
 }
 
 function idsOf(html) {
   const set = new Set();
   for (const m of html.matchAll(/\bid="([^"]+)"/g)) set.add(m[1]);
   return set;
+}
+
+function resolvePageTarget(sourcePage, rawPath) {
+  if (!rawPath) return sourcePage;
+  let resolved;
+  if (rawPath.startsWith("/")) {
+    resolved = rawPath.slice(1);
+  } else {
+    const baseDir = path.posix.dirname(sourcePage);
+    resolved = path.posix.normalize(baseDir === "." ? rawPath : path.posix.join(baseDir, rawPath));
+  }
+  if (resolved === "" || resolved === ".") return "zh.html";
+  if (resolved.endsWith("/")) return `${resolved}index.html`;
+  return resolved;
 }
 
 function checkStatic() {
@@ -91,6 +99,13 @@ function checkStatic() {
     assert(styles.every((tag) => /assets\/css\/flagship\.css/.test(tag)), `${name} only references flagship.css`);
     assert(!/fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.tailwindcss\.com/.test(clean), `${name} has no external font/Tailwind dependency`);
 
+    const sourceLang = langs.get(name);
+    if (name.startsWith("ar/")) {
+      assert(/<html[^>]*\bdir="rtl"/i.test(html), `${name} declares dir="rtl"`);
+      assert(sourceLang === "ar", `${name} declares lang="ar"`);
+    }
+
+    let langSwitchLinks = 0;
     for (const tag of clean.matchAll(/<a\b[^>]*>/gi)) {
       const full = tag[0];
       const hrefMatch = full.match(/\bhref="([^"]*)"/i);
@@ -98,43 +113,44 @@ function checkStatic() {
       const href = hrefMatch[1];
       if (/^(https?:|mailto:|tel:|javascript:)/i.test(href)) continue;
       const isLanguageSwitch = /\bclass="[^"]*\bfx-lang-link\b/i.test(full);
+      const isSharedLink = /\bclass="[^"]*\bfx-shared-link\b/i.test(full);
+      if (isLanguageSwitch) langSwitchLinks += 1;
+
       const [targetPath, ...hashParts] = href.split("#");
       const fragment = hashParts.join("#");
       const [rawPath] = targetPath.split("?");
-      let target = rawPath;
-      if (!target) {
+
+      if (!rawPath) {
         if (fragment && !ids.get(name).has(fragment)) fail(`${name}: missing same-page anchor #${fragment}`);
         continue;
       }
-      if (target.startsWith("/")) target = target.slice(1);
-      if (target === "") target = "zh.html";
+
+      const target = resolvePageTarget(name, rawPath);
       if (!target.endsWith(".html")) continue;
+
       if (!pages.has(target)) {
-        fail(`${name}: link target missing: ${href}`);
+        fail(`${name}: link target missing: ${href} (resolved: ${target})`);
         continue;
       }
-      if (fragment && !ids.get(target).has(fragment)) fail(`${name}: missing anchor #${fragment} in ${target}`);
-      const sourceLang = langs.get(name);
+      if (fragment && !ids.get(target).has(fragment)) {
+        fail(`${name}: missing anchor #${fragment} in ${target}`);
+      }
       const targetLang = langs.get(target);
-      if (isLanguageSwitch) {
-        const expected = MIRROR[name];
-        if (expected && target !== expected) fail(`${name}: language switch points to ${target}, expected ${expected}`);
-      } else if (sourceLang !== targetLang) {
+      if (!isLanguageSwitch && !isSharedLink && sourceLang !== targetLang) {
         fail(`${name}: ${sourceLang} page links to ${targetLang} page ${href}`);
       }
     }
 
-    const langSwitch = clean.match(/<a\b[^>]*class="[^"]*\bfx-lang-link\b[^>]*>/i);
-    assert(Boolean(langSwitch), `${name} has a language switch link`);
+    assert(langSwitchLinks === 9, `${name} has all 9 language switch links (found ${langSwitchLinks})`);
     const brand = clean.match(/<a\b[^>]*class="[^"]*\bfx-brand\b[^>]*>/i);
     assert(Boolean(brand), `${name} has a brand logo link`);
     if (brand) {
       const href = (brand[0].match(/\bhref="([^"]*)"/i) || [])[1] || "";
-      if (langs.get(name) === "zh") assert(href === "/", `${name} Chinese logo returns to /`);
-      else assert(href === "index.html", `${name} English logo returns to index.html`);
+      if (sourceLang === "zh") assert(href === "/", `${name} Chinese logo returns to /`);
+      else assert(href === "index.html", `${name} logo returns to index.html`);
     }
   }
-
+  console.log(`Static checks completed across ${pages.size} pages.`);
 }
 
 function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
@@ -171,6 +187,7 @@ function startServer() {
       const url = new URL(req.url, "http://127.0.0.1");
       let pathname = decodeURIComponent(url.pathname);
       if (pathname === "/") pathname = "/zh.html";
+      else if (pathname.endsWith("/")) pathname += "index.html";
       const file = path.join(ROOT, pathname);
       if (!file.startsWith(ROOT) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
         res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
@@ -191,7 +208,7 @@ function findChrome() {
     "/usr/bin/google-chrome",
     "/usr/bin/google-chrome-stable",
     "/usr/bin/chromium",
-    "/usr/bin/chromium-browser",
+    "/usr/bin/chromium-browser"
   ].filter(Boolean);
   return candidates.find((candidate) => fs.existsSync(candidate));
 }
@@ -238,7 +255,7 @@ function makeCdp(ws) {
         ws.send(JSON.stringify({ id: callId, method, params }));
       });
     },
-    on(listener) { listeners.push(listener); },
+    on(listener) { listeners.push(listener); }
   };
 }
 
@@ -258,14 +275,19 @@ async function checkBrowser() {
     `--remote-debugging-port=${debugPort}`,
     `--user-data-dir=${userDir}`,
     "--window-size=1440,1000",
-    "about:blank",
+    "about:blank"
   ], { stdio: "ignore" });
 
   try {
     const ws = await connectCdp(debugPort);
     const cdp = makeCdp(ws);
     const errors = [];
+    let loadResolver = null;
     cdp.on((message) => {
+      if (message.method === "Page.loadEventFired" && loadResolver) {
+        loadResolver();
+        loadResolver = null;
+      }
       if (message.method === "Runtime.exceptionThrown") {
         errors.push("exception: " + (message.params.exceptionDetails.text || ""));
       }
@@ -285,8 +307,10 @@ async function checkBrowser() {
       await cdp.send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile });
       for (const name of PAGES) {
         errors.length = 0;
+        const loaded = new Promise((resolve) => { loadResolver = resolve; });
         await cdp.send("Page.navigate", { url: `http://127.0.0.1:${httpPort}/${name}` });
-        await sleep(900);
+        await Promise.race([loaded, sleep(2500)]);
+        await sleep(180);
         const result = await cdp.send("Runtime.evaluate", {
           returnByValue: true,
           awaitPromise: true,
@@ -308,20 +332,25 @@ async function checkBrowser() {
               }
               if (!insideScrollArea) bad.push(element.tagName + "." + (typeof element.className === "string" ? element.className : ""));
             }
+            const header = document.querySelector(".fx-header-inner");
+            const headerOverflow = header ? header.scrollWidth > header.clientWidth + 1 : false;
             return {
               innerWidth: viewportWidth,
               scrollWidth: document.documentElement.scrollWidth,
               bodyScrollWidth: document.body.scrollWidth,
-              bad: bad.slice(0, 5),
+              headerOverflow,
+              bad: bad.slice(0, 5)
             };
-          })()`,
+          })()`
         });
         const value = result.result.value;
         assert(value.scrollWidth <= value.innerWidth, `${width}px ${name} document width fits viewport`);
         assert(value.bodyScrollWidth <= value.innerWidth, `${width}px ${name} body width fits viewport`);
+        assert(!value.headerOverflow, `${width}px ${name} header fits without clipping`);
         assert(value.bad.length === 0, `${width}px ${name} has no overflowing children${value.bad.length ? ": " + value.bad.join(", ") : ""}`);
         assert(errors.length === 0, `${width}px ${name} has no console/network errors${errors.length ? ": " + errors.slice(0, 3).join(" | ") : ""}`);
       }
+      console.log(`Browser ${width}px checks completed across ${PAGES.length} pages.`);
     }
     ws.close();
   } finally {

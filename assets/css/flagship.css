@@ -436,11 +436,91 @@ html[lang="zh-CN"] .fx-h2 em { font-style: normal; font-weight: 500; letter-spac
   letter-spacing: 0.22em;
 }
 
-.fx-nav { display: none; align-items: center; gap: 32px; font-size: 14px; }
-.fx-nav a { color: rgba(255, 255, 255, 0.75); text-decoration: none; transition: color 0.2s ease; }
+.fx-nav { display: none; align-items: center; gap: clamp(16px, 2vw, 28px); font-size: 13.5px; }
+.fx-nav a { color: rgba(255, 255, 255, 0.78); text-decoration: none; white-space: nowrap; transition: color 0.2s ease; }
 .fx-nav a:hover, .fx-nav a:focus-visible { color: #fff; }
 
 .fx-actions { display: flex; flex-shrink: 0; align-items: center; gap: 10px; }
+
+/* 9-language context-preserving dropdown switcher */
+.fx-lang-switch { position: relative; }
+.fx-lang-switch > summary {
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  gap: 5px;
+  padding: 0 11px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.fx-lang-switch > summary::-webkit-details-marker { display: none; }
+.fx-lang-switch > summary:hover,
+.fx-lang-switch[open] > summary {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.fx-lang-switch > summary svg {
+  width: 12px;
+  height: 12px;
+  transition: transform 0.2s ease;
+}
+.fx-lang-switch[open] > summary svg { transform: rotate(180deg); }
+.fx-lang-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 220;
+  min-width: 172px;
+  padding: 6px;
+  background: #11151b;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+}
+.fx-lang-panel a {
+  display: flex;
+  height: auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 36px;
+  padding: 6px 10px;
+  color: rgba(255, 255, 255, 0.86);
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.fx-lang-panel a:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
+.fx-lang-panel a.is-current {
+  color: var(--copper-on-dark);
+  background: rgba(230, 143, 94, 0.12);
+  font-weight: 600;
+}
+.fx-lang-panel a em {
+  color: rgba(255, 255, 255, 0.72);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-style: normal;
+  letter-spacing: 0.06em;
+}
+.fx-lang-panel a.is-current em { color: var(--copper-on-dark); }
 
 .fx-cta {
   display: inline-flex;
@@ -520,12 +600,14 @@ html[lang="zh-CN"] .fx-h2 em { font-style: normal; font-weight: 500; letter-spac
 @media (max-width: 959px) {
   .fx-brand { min-height: 44px; }
   .fx-lang-link,
+  .fx-lang-switch > summary,
   .fx-nav-toggle {
     min-width: 44px;
     min-height: 44px;
     height: 44px;
     justify-content: center;
   }
+  .fx-lang-panel a { min-height: 42px; }
   .fx-nav {
     position: fixed;
     top: 64px;
@@ -1884,4 +1966,95 @@ html[lang="zh-CN"] .fx-page-title em { font-style: normal; font-weight: 500; let
   .fx-app-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .fx-lab-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .fx-step-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Multilingual typography & true RTL (Arabic) support ---------- */
+html[lang="ja"] {
+  --font-body: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
+  --font-display: "Space Grotesk", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+  --font-serif: "Instrument Serif", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+}
+html[lang="ja"] .fx-hero-title em,
+html[lang="ja"] .fx-h2 em,
+html[lang="ja"] .fx-page-title em { font-style: normal; font-weight: 500; }
+
+html[lang="ko"] {
+  --font-body: "Inter", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --font-display: "Space Grotesk", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --font-serif: "Instrument Serif", "AppleMyungjo", "Batang", Georgia, serif;
+}
+html[lang="ko"] .fx-hero-title em,
+html[lang="ko"] .fx-h2 em,
+html[lang="ko"] .fx-page-title em { font-style: normal; font-weight: 500; }
+
+html[lang="ru"] {
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+html[lang="ru"] .fx-hero-title em,
+html[lang="ru"] .fx-h2 em,
+html[lang="ru"] .fx-page-title em { font-family: Georgia, "Times New Roman", serif; }
+
+html[lang="ar"] {
+  --font-body: "Geeza Pro", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
+  --font-display: "Geeza Pro", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
+  --font-serif: "Geeza Pro", "Segoe UI", Tahoma, serif;
+}
+html[lang="ar"] .fx-hero-title,
+html[lang="ar"] .fx-h2,
+html[lang="ar"] .fx-page-title { letter-spacing: 0; line-height: 1.25; }
+html[lang="ar"] .fx-hero-title em,
+html[lang="ar"] .fx-h2 em,
+html[lang="ar"] .fx-page-title em { font-style: normal; font-weight: 600; letter-spacing: 0; }
+html[lang="ar"] .fx-eyebrow,
+html[lang="ar"] .fx-hero-eyebrow,
+html[lang="ar"] .fx-card-kicker,
+html[lang="ar"] .fx-app-kicker,
+html[lang="ar"] .fx-step-index,
+html[lang="ar"] .fx-apps-label,
+html[lang="ar"] .fx-contact-label,
+html[lang="ar"] .fx-panel-top,
+html[lang="ar"] .fx-form-topline,
+html[lang="ar"] .fx-breadcrumbs { font-family: var(--font-body); letter-spacing: 0; text-transform: none; }
+
+[dir="rtl"] .fx-lang-panel { right: auto; left: 0; }
+[dir="rtl"] .fx-hero-scrim {
+  background:
+    linear-gradient(270deg, rgba(9, 11, 14, 0.94) 0%, rgba(9, 11, 14, 0.8) 38%, rgba(9, 11, 14, 0.28) 72%, rgba(9, 11, 14, 0.14) 100%),
+    linear-gradient(180deg, rgba(9, 11, 14, 0.55) 0%, rgba(9, 11, 14, 0) 28%, rgba(9, 11, 14, 0.82) 100%);
+}
+[dir="rtl"] .fx-table { text-align: right; }
+[dir="rtl"] .fx-table caption { text-align: right; }
+[dir="rtl"] .fx-table thead th:first-child,
+[dir="rtl"] .fx-table tbody td:first-child { padding-left: 16px; padding-right: 20px; }
+[dir="rtl"] .fx-table thead th:last-child,
+[dir="rtl"] .fx-table tbody td:last-child { padding-right: 16px; padding-left: 20px; }
+[dir="rtl"] .fx-search input { padding: 10px 38px 10px 14px; }
+[dir="rtl"] .fx-search svg { left: auto; right: 13px; }
+[dir="rtl"] .fx-section-action { text-align: left; }
+[dir="rtl"] .fx-check-list li { padding-left: 0; padding-right: 20px; }
+[dir="rtl"] .fx-check-list li::before { left: auto; right: 0; }
+[dir="rtl"] .fx-form-sla,
+[dir="rtl"] .fx-callout { border-left: 1px solid var(--hairline-light); border-right: 3px solid var(--copper); }
+[dir="rtl"] .fx-ledger-sub,
+[dir="rtl"] .fx-ledger-metric { padding-left: 0; padding-right: 28px; }
+[dir="rtl"] .fx-ledger-value { text-align: left; }
+[dir="rtl"] .fx-cert-desc { padding-left: 0; padding-right: 14px; }
+[dir="rtl"] .fx-product-badge { left: auto; right: 12px; }
+[dir="rtl"] .fx-product-media--diagram .fx-product-badge { right: auto; left: 12px; }
+[dir="rtl"] span.fx-code,
+[dir="rtl"] .fx-contact-value:not(.fx-contact-value--sans),
+[dir="rtl"] .fx-contact-main[href^="tel:"],
+[dir="rtl"] .fx-contact-main[href^="mailto:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+[dir="rtl"] div.fx-code { direction: ltr; unicode-bidi: isolate; text-align: right; }
+[dir="rtl"] .fx-row-name { display: block; }
+[dir="rtl"] td.fx-mono { direction: ltr; unicode-bidi: isolate; text-align: right; }
+[dir="rtl"] .fx-stat-value,
+[dir="rtl"] .fx-stat-label--mono,
+[dir="rtl"] .fx-app-series { direction: ltr; unicode-bidi: isolate; text-align: right; }
+@media (max-width: 768px) {
+  [dir="rtl"] .fx-table--responsive tbody td,
+  [dir="rtl"] .fx-table--responsive tbody td.fx-mono { direction: rtl; text-align: left; }
+  [dir="rtl"] .fx-table--responsive tbody td:first-child { text-align: right; padding-right: 0; }
+  [dir="rtl"] .fx-table--responsive tbody td[data-label]::before { text-align: right; }
 }

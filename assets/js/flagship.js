@@ -94,11 +94,172 @@
     });
   }
 
+  function getFormStrings() {
+    const raw = (document.documentElement.lang || "en").toLowerCase();
+    const lang = raw.startsWith("zh") ? "zh" : raw.split("-")[0];
+    const table = {
+      zh: {
+        header: "询价 — 咸阳华星 (hx-ohm.com)",
+        subjectPrefix: "询价",
+        series: "产品系列",
+        name: "姓名",
+        email: "邮箱",
+        contact: "电话 / 微信",
+        country: "国家/地区",
+        qty: "预计数量",
+        req: "技术需求",
+        missing: "请先填写姓名、邮箱和技术需求。",
+        sending: "正在提交询价…",
+        success: "已收到您的询价，工程团队将在 1 个工作日内回复。",
+        fallback: "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。",
+        copied: "询价摘要已复制到剪贴板。",
+        copyFail: "复制失败，请手动复制表单内容。"
+      },
+      en: {
+        header: "RFQ — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "RFQ",
+        series: "Series",
+        name: "Name",
+        email: "Email",
+        contact: "Phone / WhatsApp",
+        country: "Country / Region",
+        qty: "Quantity",
+        req: "Requirements",
+        missing: "Please fill in your name, work email, and requirements.",
+        sending: "Sending your inquiry…",
+        success: "Inquiry received. Our engineering team will reply within 1 business day.",
+        fallback: "Online submission is currently unavailable. We prepared an email and copied the RFQ summary for you.",
+        copied: "RFQ summary copied to clipboard.",
+        copyFail: "Copy failed. Please copy the form content manually."
+      },
+      pt: {
+        header: "Cotação — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "Cotação",
+        series: "Série",
+        name: "Nome",
+        email: "E-mail",
+        contact: "Telefone / WhatsApp",
+        country: "País / Região",
+        qty: "Quantidade estimada",
+        req: "Especificação técnica",
+        missing: "Informe seu nome, e-mail comercial e a especificação técnica.",
+        sending: "Enviando sua solicitação…",
+        success: "Solicitação recebida. Nossa equipe de engenharia responderá em até 1 dia útil.",
+        fallback: "O envio online está indisponível no momento. Preparamos o e-mail e copiamos o resumo da cotação.",
+        copied: "Resumo da cotação copiado para a área de transferência.",
+        copyFail: "Não foi possível copiar automaticamente. Copie os dados manualmente."
+      },
+      es: {
+        header: "Cotización — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "Cotización",
+        series: "Serie",
+        name: "Nombre",
+        email: "Correo",
+        contact: "Teléfono / WhatsApp",
+        country: "País / Región",
+        qty: "Cantidad estimada",
+        req: "Requerimiento técnico",
+        missing: "Complete su nombre, correo laboral y el requerimiento técnico.",
+        sending: "Enviando solicitud…",
+        success: "Solicitud recibida. Nuestro equipo de ingeniería responderá en 1 día hábil.",
+        fallback: "El envío en línea no está disponible ahora. Preparamos un correo y copiamos el resumen de su cotización.",
+        copied: "Resumen de cotización copiado al portapapeles.",
+        copyFail: "No se pudo copiar. Copie los datos del formulario manualmente."
+      },
+      fr: {
+        header: "Demande de devis — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "Devis",
+        series: "Série",
+        name: "Nom",
+        email: "E-mail",
+        contact: "Téléphone / WhatsApp",
+        country: "Pays / Région",
+        qty: "Quantité estimée",
+        req: "Besoin technique",
+        missing: "Veuillez renseigner votre nom, votre e-mail professionnel et votre besoin technique.",
+        sending: "Envoi de votre demande…",
+        success: "Demande bien reçue. Notre équipe technique vous répondra sous 1 jour ouvré.",
+        fallback: "Le formulaire en ligne est temporairement indisponible. Un e-mail a été préparé et le récapitulatif copié.",
+        copied: "Récapitulatif copié dans le presse-papiers.",
+        copyFail: "Échec de la copie. Veuillez copier les informations manuellement."
+      },
+      ar: {
+        header: "طلب عرض سعر — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "طلب عرض سعر",
+        series: "السلسلة",
+        name: "الاسم",
+        email: "البريد الإلكتروني",
+        contact: "الهاتف / واتساب",
+        country: "الدولة / المنطقة",
+        qty: "الكمية التقديرية",
+        req: "المتطلبات الفنية",
+        missing: "يرجى إدخال الاسم والبريد الإلكتروني والمتطلبات الفنية أولاً.",
+        sending: "جارٍ إرسال الطلب…",
+        success: "تم استلام طلبك بنجاح. سيتواصل معك فريق الهندسة خلال يوم عمل واحد.",
+        fallback: "الإرسال المباشر غير متاح حالياً؛ تم تجهيز رسالة بريد إلكتروني ونسخ ملخص الطلب.",
+        copied: "تم نسخ ملخص الطلب إلى الحافظة.",
+        copyFail: "تعذّر النسخ التلقائي، يرجى نسخ البيانات يدوياً."
+      },
+      ru: {
+        header: "Запрос КП — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "Запрос КП",
+        series: "Серия",
+        name: "Имя",
+        email: "E-mail",
+        contact: "Телефон / WhatsApp",
+        country: "Страна / регион",
+        qty: "Ориентировочный объём",
+        req: "Технические требования",
+        missing: "Укажите имя, рабочий e-mail и технические требования.",
+        sending: "Отправка запроса…",
+        success: "Запрос получен. Инженеры ответят в течение 1 рабочего дня.",
+        fallback: "Онлайн-отправка временно недоступна. Подготовлено письмо, а текст запроса скопирован в буфер.",
+        copied: "Текст запроса скопирован в буфер обмена.",
+        copyFail: "Не удалось скопировать автоматически. Скопируйте данные вручную."
+      },
+      ko: {
+        header: "견적 문의 — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "견적 문의",
+        series: "제품 시리즈",
+        name: "담당자명",
+        email: "이메일",
+        contact: "전화 / WhatsApp / 위챗",
+        country: "국가 / 지역",
+        qty: "예상 수량",
+        req: "기술 사양 및 요청사항",
+        missing: "담당자명, 업무용 이메일, 기술 사양을 먼저 입력해 주세요.",
+        sending: "문의 내용을 전송하는 중입니다…",
+        success: "견적 문의가 접수되었습니다. 영업일 기준 1일 이내에 엔지니어링 팀이 회신합니다.",
+        fallback: "온라인 전송이 일시적으로 불가해 메일 초안을 열고 문의 요약을 복사했습니다.",
+        copied: "견적 문의 요약이 클립보드에 복사되었습니다.",
+        copyFail: "복사에 실패했습니다. 입력 내용을 직접 복사해 주세요."
+      },
+      ja: {
+        header: "お見積り依頼 — Xianyang Huaxing (hx-ohm.com)",
+        subjectPrefix: "お見積り依頼",
+        series: "シリーズ",
+        name: "お名前",
+        email: "メールアドレス",
+        contact: "電話番号 / WhatsApp",
+        country: "国・地域",
+        qty: "想定数量",
+        req: "仕様・ご要望",
+        missing: "お名前・メールアドレス・仕様をご入力ください。",
+        sending: "送信しています…",
+        success: "お問い合わせを受け付けました。1営業日以内に技術担当よりご連絡いたします。",
+        fallback: "オンライン送信が利用できないため、メール作成画面を開き依頼内容をコピーしました。",
+        copied: "お問い合わせ内容をクリップボードにコピーしました。",
+        copyFail: "コピーに失敗しました。お手数ですが手動でコピーしてください。"
+      }
+    };
+    return table[lang] || table.en;
+  }
+
   function initStandaloneForm() {
     const form = document.querySelector('form[data-fx-form="standalone"]');
     if (!form) return;
 
-    const isZh = (document.documentElement.lang || "").toLowerCase().startsWith("zh");
+    const str = getFormStrings();
     const status = form.querySelector("[data-fx-status]");
     const copyButton = form.querySelector("[data-fx-copy]");
     const mailLink = form.querySelector("[data-fx-mailto]");
@@ -117,15 +278,15 @@
       const product = form.querySelector("#global-product");
       const productLabel = product?.selectedOptions?.[0]?.textContent?.trim() || "-";
       return [
-        isZh ? "询价 — 咸阳华星 (hx-ohm.com)" : "RFQ — Xianyang Huaxing (hx-ohm.com)",
-        `${isZh ? "产品系列" : "Series"}: ${productLabel}`,
-        `${isZh ? "姓名" : "Name"}: ${field("name")}${field("company") ? ` (${field("company")})` : ""}`,
-        `${isZh ? "邮箱" : "Email"}: ${field("email")}`,
-        `${isZh ? "电话 / 微信" : "Phone / WhatsApp"}: ${field("contact") || "-"}`,
-        `${isZh ? "国家/地区" : "Country / Region"}: ${field("country") || "-"}`,
-        `${isZh ? "预计数量" : "Quantity"}: ${field("quantity") || "-"}`,
+        str.header,
+        `${str.series}: ${productLabel}`,
+        `${str.name}: ${field("name")}${field("company") ? ` (${field("company")})` : ""}`,
+        `${str.email}: ${field("email")}`,
+        `${str.contact}: ${field("contact") || "-"}`,
+        `${str.country}: ${field("country") || "-"}`,
+        `${str.qty}: ${field("quantity") || "-"}`,
         "",
-        `${isZh ? "技术需求" : "Requirements"}:`,
+        `${str.req}:`,
         field("message")
       ].join("\n");
     }
@@ -150,20 +311,18 @@
         quantity: field("quantity"),
         message: field("message"),
         website: field("website"),
-        language: document.documentElement.lang || (isZh ? "zh-CN" : "en")
+        language: document.documentElement.lang || "en"
       };
     }
 
     async function fallbackToEmail() {
       const brief = buildBrief();
       const product = form.querySelector("#global-product");
-      const subject = `${isZh ? "询价" : "RFQ"}: ${product?.selectedOptions?.[0]?.textContent?.trim() || product?.value || "Resistor"}`;
+      const subject = `${str.subjectPrefix}: ${product?.selectedOptions?.[0]?.textContent?.trim() || product?.value || "Resistor"}`;
       if (mailLink) {
         mailLink.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
       }
-      setStatus(isZh
-        ? "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。"
-        : "The online form is unavailable. We prepared an email and copied the RFQ summary—please send it from your mail application.");
+      setStatus(str.fallback);
       try {
         await navigator.clipboard.writeText(brief);
       } catch (error) {
@@ -177,11 +336,11 @@
       if (!form.reportValidity()) return;
       const missing = !field("name") || !field("email") || !field("message");
       if (missing) {
-        setStatus(isZh ? "请先填写姓名、邮箱和技术需求。" : "Please fill in your name, email, and requirements.");
+        setStatus(str.missing);
         return;
       }
       if (submitButton) submitButton.disabled = true;
-      setStatus(isZh ? "正在提交询价…" : "Sending your inquiry…");
+      setStatus(str.sending);
       try {
         const response = await fetch("/rfq.php", {
           method: "POST",
@@ -193,9 +352,7 @@
         if (!response.ok || !result || result.ok !== true) {
           throw new Error((result && result.message) || "RFQ service error");
         }
-        setStatus(isZh
-          ? "已收到您的询价，工程团队将在 24 小时内回复。"
-          : "Inquiry received. Our engineering team will reply within 24 hours.");
+        setStatus(str.success);
       } catch (error) {
         await fallbackToEmail();
       } finally {
@@ -207,15 +364,30 @@
       if (!form.reportValidity()) return;
       const missing = !field("name") || !field("email") || !field("message");
       if (missing) {
-        setStatus(isZh ? "请先填写姓名、邮箱和技术需求。" : "Please fill in your name, email, and requirements.");
+        setStatus(str.missing);
         return;
       }
       const brief = buildBrief();
       try {
         await navigator.clipboard.writeText(brief);
-        setStatus(isZh ? "询价摘要已复制到剪贴板。" : "RFQ brief copied to clipboard.");
+        setStatus(str.copied);
       } catch (error) {
-        setStatus(isZh ? "复制失败，请手动复制表单内容。" : "Copy failed. Please copy the form content manually.");
+        setStatus(str.copyFail);
+      }
+    });
+  }
+
+  function initLangSwitcher() {
+    const switchers = Array.from(document.querySelectorAll(".fx-lang-switch"));
+    if (!switchers.length) return;
+    document.addEventListener("click", (event) => {
+      switchers.forEach((details) => {
+        if (details.open && !details.contains(event.target)) details.open = false;
+      });
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        switchers.forEach((details) => { details.open = false; });
       }
     });
   }
@@ -276,6 +448,7 @@
 
   function init() {
     initYear();
+    initLangSwitcher();
     initSelector();
     initSelectorQuoteButtons();
     initStandaloneForm();
