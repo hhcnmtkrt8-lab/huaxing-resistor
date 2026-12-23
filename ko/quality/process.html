@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">본문 바로가기</a>
@@ -268,6 +268,45 @@
           <article class="fx-step"><span class="fx-step-index">06 · 포장</span><h3>테이핑 · 벌크 포장</h3><p>고객사 생산라인에 맞춰 B/P 벌크, T 축방향, FBT 수직, RXM 캐리어 릴로 포장합니다.</p></article>
           <article class="fx-step"><span class="fx-step-index">07 · OQC · 시험</span><h3>출하 검사 · 신뢰성 시험</h3><p>10종 품질 장비로 2.5× 과부하, 내전압, 납땜성, TCR 등 출하 검사를 수행합니다.</p></article>
           <article class="fx-step"><span class="fx-step-index">08 · 출하</span><h3>창고 보관 · 로트 납품</h3><p>시리즈별 구역 보관 및 라벨·검사 이력 확인 후 추적 가능한 상태로 출하합니다.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="qc-plan">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">품질 관리 계획</p>
+            <h2 class="fx-h2">IQC · IPQC · FQC · OQC 전 공정 검사 계획</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IQC · IPQC · FQC · OQC</caption>
+              <thead><tr><th>QC Stage</th><th>Key Control Points</th><th>Sampling / Freq.</th><th>Instruments</th><th>Acceptance Criteria</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">IQC Incoming</span></td><td data-label="Key Control Points">Ceramic concentricity, alloy wire Ω/dia, cap plating, lacquer viscosity</td><td class="fx-mono" data-label="Sampling / Freq.">MIL-STD-105E L-II AQL 0.65</td><td data-label="Instruments">Micrometer, LCR bridge, plating gauge</td><td data-label="Acceptance Criteria">100% pass required before warehouse release</td></tr>
+                <tr><td><span class="fx-code">IPQC In-Process</span></td><td data-label="Key Control Points">Cap pull force, trim/winding distribution, coat thickness, bend pitch</td><td class="fx-mono" data-label="Sampling / Freq.">First-article + every 2 hours</td><td data-label="Instruments">2546/9330 bridges, pull tester, projector</td><td data-label="Acceptance Criteria">Signed first-article &amp; SPC monitoring</td></tr>
+                <tr><td><span class="fx-code">FQC Final Sort</span></td><td data-label="Key Control Points">100% automated resistance sorting, color-band/marking, solderability</td><td class="fx-mono" data-label="Sampling / Freq.">100% Ω sort + AQL 0.4 visual</td><td data-label="Instruments">Auto-sorting taping lines, microscope</td><td data-label="Acceptance Criteria">Zero out-of-tolerance units packed</td></tr>
+                <tr><td><span class="fx-code">OQC Outgoing</span></td><td data-label="Key Control Points">Resistance audit, tape pitch/peel force, RoHS lot match, moisture seal</td><td class="fx-mono" data-label="Sampling / Freq.">AQL 0.4 (Major) / 1.0 (Minor)</td><td data-label="Instruments">Precision bridge, caliper, barcode check</td><td data-label="Acceptance Criteria">Released with batch CoA report</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="traceability">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">로트 추적성</p>
+            <h2 class="fx-h2">바코드 로트 추적 및 자동 선별 시스템</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+          <article class="fx-card"><div class="fx-card-kicker">01 · Lot Barcode Traceability</div><h3>Raw Wire to Shipping Carton</h3><p>Every shipment links raw material lot, winding/trimming machine ID, and QC inspector—full traceability retrieved within 2 hours.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · 100% Automated Ω Sorting</div><h3>Zero Mix-Up Prevention</h3><p>Inline 4-wire digital bridges verify every single resistor before taping, air-ejecting any out-of-spec part automatically.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · Target Quality KPIs</div><h3>Batch Defect Rate &lt; 0.5%</h3><p>Driven by monthly quality targets (≥98% on-time delivery, &lt;0.5% lot defect rate) with continuous SPC improvement.</p></article>
         </div>
       </div>
     </section>

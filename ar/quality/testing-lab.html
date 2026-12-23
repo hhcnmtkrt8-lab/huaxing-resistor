@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">الانتقال إلى المحتوى الرئيسي</a>
@@ -275,6 +275,51 @@
           <div class="fx-lab-item"><span class="fx-lab-num">08</span><div><strong>غرفة التحكم الحراري</strong><span>اختبارات التحمل والدورات الحرارية</span></div></div>
           <div class="fx-lab-item"><span class="fx-lab-num">09</span><div><strong>مولد صدمات الصاعقة</strong><span>اختبارات النبضات للمواصفات الخاصة</span></div></div>
           <div class="fx-lab-item"><span class="fx-lab-num">10</span><div><strong>المجهر الصناعي</strong><span>فحص الطلاء والحزّ ونقاط اللحام</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="lab-standards">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">معايير المختبر</p>
+            <h2 class="fx-h2">مصفوفة اختبارات IEC 60115-1 وحدود تغير المقاومة ΔR</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60115-1 / GB/T 5729 Qualification Matrix</caption>
+              <thead><tr><th>Test Item (IEC 60115-1)</th><th>Standard Test Condition</th><th>Acceptance Criterion (ΔR)</th><th>Scope</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Short-Time Overload (Cl. 4.13)</strong></td><td data-label="Standard Test Condition">2.5 × RCWV (≤2× Max Working V) for 5 seconds</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(1–2% R₀ + 0.05Ω), no visual damage</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Dielectric Withstanding (Cl. 4.7)</strong></td><td data-label="Standard Test Condition">V-block method, 350V–700V AC (50Hz) for 60s</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">No breakdown, flashover, or arcing</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Insulation Resistance (Cl. 4.6)</strong></td><td data-label="Standard Test Condition">500V DC (100V DC for 1/8W) body-to-lead</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">≥ 1,000 MΩ with intact coating</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Solderability (Cl. 4.17)</strong></td><td data-label="Standard Test Condition">245°C ± 5°C Pb-free solder bath for 3 ± 0.5s</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">≥ 95% smooth wettable coverage</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Resistance to Soldering Heat (Cl. 4.18)</strong></td><td data-label="Standard Test Condition">260°C ± 5°C solder bath for 10 ± 1s (2mm from body)</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(1% R₀ + 0.05Ω), no blistering</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Rapid Temp. Change (Cl. 4.19)</strong></td><td data-label="Standard Test Condition">−55°C (30m) ↔ +125°C/+155°C (30m), 5 cycles</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(1% R₀ + 0.05Ω), no cracking</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Damp Heat Steady State (Cl. 4.24)</strong></td><td data-label="Standard Test Condition">40°C ± 2°C, 90–95% RH for 240–500 hours</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(3–5% R₀ + 0.05Ω)</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Load Life Endurance (Cl. 4.25)</strong></td><td data-label="Standard Test Condition">70°C at RCWV (1.5h ON / 0.5h OFF) for 1,000 hours</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(2–5% R₀ + 0.05Ω), legible marking</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Flameproof Test (UL 1412)</strong></td><td data-label="Standard Test Condition">5× / 10× rated power fault overload to open/limit</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">No flame or glowing drips igniting cheesecloth</td><td class="fx-mono-muted" data-label="Scope">MOF / KNP / RXM</td></tr>
+                <tr><td><strong>Surge / Lightning (Cl. 4.27)</strong></td><td data-label="Standard Test Condition">1.2/50μs impulse waveform per safety spec</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±5%, no open-circuit or coating burst</td><td class="fx-mono-muted" data-label="Scope">KNP / NKNP / CR</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="response-8d">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">استجابة 8D</p>
+            <h2 class="fx-h2">اتفاقية مستوى الخدمة لتحليل الأعطال وتقارير 8D</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+          <article class="fx-card"><div class="fx-card-kicker">Within 24h · D1–D3</div><h3>Containment &amp; Lot Quarantine</h3><p>Cross-functional team isolates suspect WIP/stock within 24h and expedites verified replacement lots to protect your line.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">Within 72h · D4–D5</div><h3>Lab Failure Analysis &amp; Root Cause</h3><p>Microscopy, LCR, and surge testing reproduce the failure mode and deliver a documented root-cause and corrective plan.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">Within 7 Days · D6–D8</div><h3>Verification &amp; Standardization</h3><p>Three consecutive lots verified; control plans and SOPs updated and closed with a formal 8D report.</p></article>
         </div>
       </div>
     </section>

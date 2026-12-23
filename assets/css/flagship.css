@@ -2693,3 +2693,121 @@ html[lang="zh-CN"] .fx-pd-info h1 { letter-spacing: 0.015em; line-height: 1.22; 
   border-radius: 9px;
   opacity: 0.95;
 }
+
+/* ---------- Deep engineering modules (v17): Part Number Decoder, Color Swatches & FAQ ---------- */
+.fx-pn-decoder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.fx-pn-seg {
+  position: relative;
+  padding: 20px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--hairline-light);
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(13, 17, 23, 0.03);
+}
+.fx-pn-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: #14181f;
+  color: #eb9866;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+.fx-pn-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-strong);
+  margin-bottom: 4px;
+}
+.fx-pn-desc {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.fx-color-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+.fx-color-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  border: 1px solid rgba(13, 17, 23, 0.22);
+  flex-shrink: 0;
+}
+
+.fx-faq-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+.fx-faq-item {
+  border: 1px solid var(--hairline-light);
+  border-radius: 10px;
+  background: #ffffff;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.fx-faq-item[open] {
+  border-color: rgba(178, 78, 27, 0.35);
+  box-shadow: 0 10px 28px rgba(13, 17, 23, 0.05);
+}
+.fx-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+.fx-faq-item summary::-webkit-details-marker { display: none; }
+.fx-faq-item summary::after {
+  content: "+";
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--bg-subtle);
+  color: var(--copper);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.fx-faq-item[open] summary::after {
+  content: "−";
+  background: var(--copper);
+  color: #ffffff;
+}
+.fx-faq-body {
+  padding: 0 24px 22px;
+  color: var(--ink-muted);
+  font-size: 14.5px;
+  line-height: 1.75;
+  border-top: 1px solid rgba(13, 17, 23, 0.05);
+  padding-top: 16px;
+}
+.fx-diagram-stack {
+  display: grid;
+  gap: 28px;
+}

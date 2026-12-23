@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -321,6 +321,66 @@
                 <td class="fx-mono-muted" data-label="精度与温漂">J ±5% / K ±10%；±300/±700 ppm</td>
                 <td data-label="包装形态">按承认书确认</td>
               </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="decision-matrix">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">SERIES SELECTION MATRIX</p>
+            <h2 class="fx-h2">七大电阻系列工程选型决策对照</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>七大电阻系列工程选型决策对照</caption>
+              <thead><tr><th>工程选型目标</th><th>首选推荐系列</th><th>备选系列</th><th>核心选型理由</th></tr></thead>
+              <tbody>
+                <tr><td><strong>通用消费类最低 BOM 成本</strong></td><td><span class="fx-code">CF / RT 碳膜</span></td><td class="fx-mono-muted" data-label="备选系列">MOF / RY</td><td data-label="核心选型理由">1/8W–5W 全覆，1Ω–10MΩ 宽阻值，适合普通偏置与限流</td></tr>
+                <tr><td><strong>精密分压 / 低噪 / 低温漂</strong></td><td><span class="fx-code">MF / RJ 金属膜</span></td><td class="fx-mono-muted" data-label="备选系列">—</td><td data-label="核心选型理由">±1% 精度、±100 ppm/°C，支持 FBT 立式自动编带</td></tr>
+                <tr><td><strong>高压高频吸收 / 阻燃耐高温</strong></td><td><span class="fx-code">MOF / RY 氧化膜</span></td><td class="fx-mono-muted" data-label="备选系列">KNP / RX21</td><td data-label="核心选型理由">0.1Ω–560kΩ 高阻高压，阻燃漆层，235°C 上限</td></tr>
+                <tr><td><strong>强抗雷击 / 开机防浪涌限流</strong></td><td><span class="fx-code">KNP / RX21 绕线</span></td><td class="fx-mono-muted" data-label="备选系列">CR 水泥</td><td data-label="核心选型理由">实体合金丝热容高，支持 1.2/50μs 浪涌与阻燃套管</td></tr>
+                <tr><td><strong>高频电流采样 / 音频无感负载</strong></td><td><span class="fx-code">NKNP 无感绕线</span></td><td class="fx-mono-muted" data-label="备选系列">—</td><td data-label="核心选型理由">双线反向并绕抵消电感，0.1Ω–43Ω 纯阻频响</td></tr>
+                <tr><td><strong>全自动 SMT 贴装抗浪涌</strong></td><td><span class="fx-code">RXM 双帽 MELF</span></td><td class="fx-mono-muted" data-label="备选系列">—</td><td data-label="核心选型理由">UL 1412 不燃认证，−55~+275°C，压纹载带直接贴片</td></tr>
+                <tr><td><strong>10W–40W 大功率制动 / 假负载</strong></td><td><span class="fx-code">CR-L / CR-M 水泥</span></td><td class="fx-mono-muted" data-label="备选系列">KNP 5W</td><td data-label="核心选型理由">陶瓷矩形密封封装，高耐震与高能量泄放能力</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="color-code">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">EIA COLOR CODE &amp; MARKING</p>
+            <h2 class="fx-h2">四色环 / 五色环阻值标识与容差对照表</h2>
+          </div>
+          <p class="fx-section-desc">碳膜、金属膜与氧化膜轴向电阻默认采用 IEC 60062 色环标识；高功率绕线与水泥电阻采用阻燃丝印直标。</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60062 Color Code</caption>
+              <thead><tr><th>色环颜色</th><th>有效数字</th><th>倍率 (Multiplier)</th><th>精度 (Tolerance)</th><th>典型 TCR</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#111827"></span>黑 / Black</span></td><td class="fx-mono" data-label="有效数字">0</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 1 Ω</td><td class="fx-mono" data-label="精度 (Tolerance)">—</td><td class="fx-mono-muted" data-label="典型 TCR">±250 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#78350f"></span>棕 / Brown</span></td><td class="fx-mono" data-label="有效数字">1</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 10 Ω</td><td class="fx-mono" data-label="精度 (Tolerance)">±1% (F)</td><td class="fx-mono-muted" data-label="典型 TCR">±100 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#dc2626"></span>红 / Red</span></td><td class="fx-mono" data-label="有效数字">2</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 100 Ω</td><td class="fx-mono" data-label="精度 (Tolerance)">±2% (G)</td><td class="fx-mono-muted" data-label="典型 TCR">±50 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#ea580c"></span>橙 / Orange</span></td><td class="fx-mono" data-label="有效数字">3</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 1 kΩ</td><td class="fx-mono" data-label="精度 (Tolerance)">—</td><td class="fx-mono-muted" data-label="典型 TCR">±15 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#eab308"></span>黄 / Yellow</span></td><td class="fx-mono" data-label="有效数字">4</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 10 kΩ</td><td class="fx-mono" data-label="精度 (Tolerance)">—</td><td class="fx-mono-muted" data-label="典型 TCR">±25 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#16a34a"></span>绿 / Green</span></td><td class="fx-mono" data-label="有效数字">5</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 100 kΩ</td><td class="fx-mono" data-label="精度 (Tolerance)">±0.5% (D)</td><td class="fx-mono-muted" data-label="典型 TCR">±20 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#2563eb"></span>蓝 / Blue</span></td><td class="fx-mono" data-label="有效数字">6</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 1 MΩ</td><td class="fx-mono" data-label="精度 (Tolerance)">±0.25% (C)</td><td class="fx-mono-muted" data-label="典型 TCR">±10 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#7c3aed"></span>紫 / Violet</span></td><td class="fx-mono" data-label="有效数字">7</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 10 MΩ</td><td class="fx-mono" data-label="精度 (Tolerance)">±0.1% (B)</td><td class="fx-mono-muted" data-label="典型 TCR">±5 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#64748b"></span>灰 / Grey</span></td><td class="fx-mono" data-label="有效数字">8</td><td class="fx-mono" data-label="倍率 (Multiplier)">—</td><td class="fx-mono" data-label="精度 (Tolerance)">±0.05%</td><td class="fx-mono-muted" data-label="典型 TCR">—</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#f8fafc"></span>白 / White</span></td><td class="fx-mono" data-label="有效数字">9</td><td class="fx-mono" data-label="倍率 (Multiplier)">—</td><td class="fx-mono" data-label="精度 (Tolerance)">—</td><td class="fx-mono-muted" data-label="典型 TCR">—</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#d4a017"></span>金 / Gold</span></td><td class="fx-mono" data-label="有效数字">—</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 0.1 Ω</td><td class="fx-mono" data-label="精度 (Tolerance)">±5% (J)</td><td class="fx-mono-muted" data-label="典型 TCR">—</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#94a3b8"></span>银 / Silver</span></td><td class="fx-mono" data-label="有效数字">—</td><td class="fx-mono" data-label="倍率 (Multiplier)">× 0.01 Ω</td><td class="fx-mono" data-label="精度 (Tolerance)">±10% (K)</td><td class="fx-mono-muted" data-label="典型 TCR">—</td></tr>
               </tbody>
             </table>
           </div>

@@ -168,7 +168,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Ir al contenido principal</a>
@@ -318,7 +318,112 @@
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--white" id="related">
+    <section class="fx-section fx-section--white" id="dimensions">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">DIMENSIONES Y TENSIÓN</p>
+            <h2 class="fx-h2">Potencias, Dimensiones Mecánicas y Tensión Máxima</h2>
+          </div>
+          <p class="fx-section-desc">Dimensiones estándar y límites eléctricos por rango de potencia.</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>OEM · M / F / FK — Potencias, Dimensiones Mecánicas y Tensión Máxima</caption>
+              <thead><tr><th>Forming / Pack</th><th>Power Range</th><th>Key Pitch / Spec</th><th>Typical Tol.</th><th>In-House Units</th><th>Assembly Line</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">M 卧式成型</span></td><td class="fx-mono" data-label="Power Range">1/4W – 5W</td><td class="fx-mono" data-label="Key Pitch / Spec">跨距 P = 10.0 – 25.0 mm</td><td class="fx-mono" data-label="Typical Tol.">±0.5 mm</td><td class="fx-mono" data-label="In-House Units">5 台卧式成型机</td><td class="" data-label="Assembly Line">手工插件 / 波峰焊</td></tr>
+                <tr><td><span class="fx-code">F 立式成型</span></td><td class="fx-mono" data-label="Power Range">1/4W – 5W</td><td class="fx-mono" data-label="Key Pitch / Spec">脚距 F = 5.0 / 7.5 mm</td><td class="fx-mono" data-label="Typical Tol.">±0.5 mm</td><td class="fx-mono" data-label="In-House Units">5 台立式散装机</td><td class="" data-label="Assembly Line">紧凑型立插电源板</td></tr>
+                <tr><td><span class="fx-code">FK 内折防倾倒</span></td><td class="fx-mono" data-label="Power Range">1/2W – 5W</td><td class="fx-mono" data-label="Key Pitch / Spec">支架高 H1 = 3.0 – 6.0 mm</td><td class="fx-mono" data-label="Typical Tol.">±0.5 mm</td><td class="fx-mono" data-label="In-House Units">立式专用模具</td><td class="" data-label="Assembly Line">防倾倒 / 防贴板散热</td></tr>
+                <tr><td><span class="fx-code">FBT 立式编带</span></td><td class="fx-mono" data-label="Power Range">MF 1/2W – 3W</td><td class="fx-mono" data-label="Key Pitch / Spec">孔距 12.7mm · 脚距 5.0mm</td><td class="fx-mono" data-label="Typical Tol.">±0.3 mm</td><td class="fx-mono" data-label="In-House Units">3 台立式编带机</td><td class="" data-label="Assembly Line">立式自动插件机 (AI)</td></tr>
+                <tr><td><span class="fx-code">T52 / T63 轴向编带</span></td><td class="fx-mono" data-label="Power Range">1/8W – 5W</td><td class="fx-mono" data-label="Key Pitch / Spec">带距 52.4 / 63.5 mm</td><td class="fx-mono" data-label="Typical Tol.">±1.5 mm</td><td class="fx-mono" data-label="In-House Units">全自动编带线</td><td class="" data-label="Assembly Line">卧式自动插件机 (AI)</td></tr>
+                <tr><td><span class="fx-code">绝缘套管加工</span></td><td class="fx-mono" data-label="Power Range">1/2W – 5W</td><td class="fx-mono" data-label="Key Pitch / Spec">散装 / T52 / F 型阻燃套管</td><td class="fx-mono" data-label="Typical Tol.">耐压 ≥ 1.5kV</td><td class="fx-mono" data-label="In-House Units">8 台套管成型专机</td><td class="" data-label="Assembly Line">高压安规隔离防护</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="part-numbering">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">CÓDIGO DE PEDIDO</p>
+            <h2 class="fx-h2">Estructura de Código de Pedido (Part Number)</h2>
+          </div>
+          <p class="fx-section-desc">Construya el código BOM en cinco segmentos para agilizar muestras.</p>
+        </div>
+        <div class="fx-pn-decoder">
+          <div class="fx-pn-seg"><div class="fx-pn-code">BASE</div><div class="fx-pn-label">Base Series</div><div class="fx-pn-desc">CF / MF / MOF / KNP / NKNP</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">FORM</div><div class="fx-pn-label">Bend Profile</div><div class="fx-pn-desc">M Horiz / F Vert / FK Kink</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">P12.5</div><div class="fx-pn-label">Lead Pitch</div><div class="fx-pn-desc">Custom PCB Pitch (mm)</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">H4.0</div><div class="fx-pn-label">Cut / Standoff</div><div class="fx-pn-desc">Trim Length or Standoff H</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">SL-BK</div><div class="fx-pn-label">Sleeving</div><div class="fx-pn-desc">Optional Flameproof Sleeve</div></div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="reliability">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">FIABILIDAD IEC 60115-1</p>
+            <h2 class="fx-h2">Pruebas de Fiabilidad y Ensayos Ambientales</h2>
+          </div>
+          <p class="fx-section-desc">Verificación de lote y calificación según IEC 60115-1 y GB/T 5729.</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60115-1 / GB/T 5729</caption>
+              <thead><tr><th>Test Item (IEC 60115-1)</th><th>Standard Test Condition</th><th>Acceptance Criterion (ΔR)</th><th>Scope</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Short-Time Overload (Cl. 4.13)</strong></td><td data-label="Standard Test Condition">2.5 × RCWV (≤2× Max Working V) for 5 seconds</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(1–2% R₀ + 0.05Ω), no visual damage</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Dielectric Withstanding (Cl. 4.7)</strong></td><td data-label="Standard Test Condition">V-block method, 350V–700V AC (50Hz) for 60s</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">No breakdown, flashover, or arcing</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Insulation Resistance (Cl. 4.6)</strong></td><td data-label="Standard Test Condition">500V DC (100V DC for 1/8W) body-to-lead</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">≥ 1,000 MΩ with intact coating</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Solderability (Cl. 4.17)</strong></td><td data-label="Standard Test Condition">245°C ± 5°C Pb-free solder bath for 3 ± 0.5s</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">≥ 95% smooth wettable coverage</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Resistance to Soldering Heat (Cl. 4.18)</strong></td><td data-label="Standard Test Condition">260°C ± 5°C solder bath for 10 ± 1s (2mm from body)</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(1% R₀ + 0.05Ω), no blistering</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Rapid Temp. Change (Cl. 4.19)</strong></td><td data-label="Standard Test Condition">−55°C (30m) ↔ +125°C/+155°C (30m), 5 cycles</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(1% R₀ + 0.05Ω), no cracking</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Damp Heat Steady State (Cl. 4.24)</strong></td><td data-label="Standard Test Condition">40°C ± 2°C, 90–95% RH for 240–500 hours</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(3–5% R₀ + 0.05Ω)</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+                <tr><td><strong>Load Life Endurance (Cl. 4.25)</strong></td><td data-label="Standard Test Condition">70°C at RCWV (1.5h ON / 0.5h OFF) for 1,000 hours</td><td class="fx-mono" data-label="Acceptance Criterion (ΔR)">ΔR ≤ ±(2–5% R₀ + 0.05Ω), legible marking</td><td class="fx-mono-muted" data-label="Scope">All Series</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="applications">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">APLICACIONES TÍPICAS</p>
+            <h2 class="fx-h2">Circuitos Típicos y Guía de Selección</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+          <article class="fx-card"><div class="fx-card-kicker">01 · Wave-Solder Anti-Tilt</div><h3>FK &amp; Frog-Leg Standoffs</h3><p>Precision kinks seat firmly in PCB holes, preventing tilt, float, or board scorching during wave soldering.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · Primary-Side Isolation</div><h3>F-Type &amp; T52 Sleeving</h3><p>Factory-installed flameproof sleeves ensure creepage compliance while eliminating manual factory sleeving.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · Zero-Jam Auto-Insertion</div><h3>T52 Axial &amp; FBT Radial Ammo</h3><p>Tight cumulative pitch tolerances keep AI pick-and-insert rejection rates minimal.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">FAQ DE INGENIERÍA</p>
+            <h2 class="fx-h2">Preguntas Frecuentes de Ingeniería y Compras</h2>
+          </div>
+        </div>
+        <div class="fx-faq-list">
+          <details class="fx-faq-item" open><summary>Are tooling fees required for custom forming?</summary><div class="fx-faq-body">Standard M, F, FK profiles and common pitches (10/12.5/15/20mm) use existing tooling with zero NRE and 3–5 day sample turnaround.</div></details>
+          <details class="fx-faq-item"><summary>What is the standard lead cut length tolerance?</summary><div class="fx-faq-body">Standard trim tolerance is ±0.5 mm; tighter tolerances for automated fixtures can be arranged on request.</div></details>
+          <details class="fx-faq-item"><summary>What sleeving materials and temp ratings are available?</summary><div class="fx-faq-body">UL-rated flameproof PVC (105°C) and high-temp silicone fiberglass sleeving (200°C+), matched to resistor operating temperature.</div></details>
+          <details class="fx-faq-item"><summary>What info do you need to quote custom forming?</summary><div class="fx-faq-body">Share the base resistor series, PCB hole pitch, body standoff height, and cut lead length—or email a quick sketch to sales@hx-ohm.com.</div></details>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="related">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>

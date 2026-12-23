@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Aller au contenu principal</a>
@@ -256,9 +256,84 @@
     </section>
     <section class="fx-section fx-section--white">
       <div class="fx-shell">
-        <div class="fx-diagram-box" style="margin-top:0">
-          <img src="../../assets/images/derating-curve.svg" alt="Courbes de Déclassement" width="960" height="320" fetchpriority="high" decoding="async">
-          <p class="fx-diagram-caption">CF/RT et MF/RJ tiennent 100% de la puissance de −55°C à +70°C avec décroissance linéaire jusqu'à 0% à +125°C (CF/RT selon GB/T 5729-2003, tolérances axiales ΦD ±0,5 / L ±1,5 / I ±2 / Φd ±0,05 mm). RXM MELF tient 100% jusqu'à 70°C et décroît linéairement jusqu'à +275°C.</p>
+        <div class="fx-diagram-stack">
+          <div class="fx-diagram-box" style="margin-top:0">
+            <img src="../../assets/images/derating-curve.svg" alt="Courbes de Déclassement" width="1080" height="540" fetchpriority="high" decoding="async">
+            <p class="fx-diagram-caption">CF/RT et MF/RJ tiennent 100% de la puissance de −55°C à +70°C avec décroissance linéaire jusqu'à 0% à +125°C (CF/RT selon GB/T 5729-2003, tolérances axiales ΦD ±0,5 / L ±1,5 / I ±2 / Φd ±0,05 mm). RXM MELF tient 100% jusqu'à 70°C et décroît linéairement jusqu'à +275°C.</p>
+          </div>
+          <div class="fx-section-head" style="margin-top:16px">
+            <div>
+              <p class="fx-eyebrow">ÉCHAUFFEMENT &amp; IMPULSION</p>
+              <h2 class="fx-h2">Courbes d'Échauffement (ΔT) et Surcharge Impulsionnelle</h2>
+            </div>
+            <p class="fx-section-desc">Échauffement de surface et facteur de surcharge impulsionnelle unique.</p>
+          </div>
+          <div class="fx-diagram-box" style="margin-top:0">
+            <img src="../../assets/images/thermal-pulse-curves.svg" alt="Courbes d'Échauffement (ΔT) et Surcharge Impulsionnelle" width="1080" height="440" loading="lazy" decoding="async">
+            <p class="fx-diagram-caption">Échauffement de surface et facteur de surcharge impulsionnelle unique.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="derating-lookup">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">TABLE DE DÉCLASSEMENT</p>
+            <h2 class="fx-h2">Table de Déclassement Thermique (% PR selon Ta)</h2>
+          </div>
+          <p class="fx-section-desc">Pourcentage de puissance admissible en convection naturelle (réf. 70°C).</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>Table de Déclassement Thermique (% PR selon Ta)</caption>
+              <thead><tr><th>Ambient Ta</th><th>CF/RT &amp; MF/RJ (Max 125°C)</th><th>MOF/RY Oxide (Max 235°C)</th><th>CR-L/M Cement (Max 250°C)</th><th>RXM / KNP / NKNP (Max 275°C)</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">−55°C ~ +70°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">100% PR</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">100% PR</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">100% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">100% PR</td></tr>
+                <tr><td><span class="fx-code">+85°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">72.7% PR</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">90.9% PR</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">91.7% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">92.7% PR</td></tr>
+                <tr><td><span class="fx-code">+100°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">45.5% PR</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">81.8% PR</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">83.3% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">85.4% PR</td></tr>
+                <tr><td><span class="fx-code">+125°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">0% (终止点)</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">66.7% PR</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">69.4% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">73.2% PR</td></tr>
+                <tr><td><span class="fx-code">+155°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">—</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">48.5% PR</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">52.8% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">58.5% PR</td></tr>
+                <tr><td><span class="fx-code">+200°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">—</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">21.2% PR</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">27.8% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">36.6% PR</td></tr>
+                <tr><td><span class="fx-code">+235°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">—</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">0% (终止点)</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">8.3% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">19.5% PR</td></tr>
+                <tr><td><span class="fx-code">+250°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">—</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">—</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">0% (终止点)</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">12.2% PR</td></tr>
+                <tr><td><span class="fx-code">+275°C</span></td><td class="fx-mono" data-label="CF/RT &amp; MF/RJ (Max 125°C)">—</td><td class="fx-mono" data-label="MOF/RY Oxide (Max 235°C)">—</td><td class="fx-mono" data-label="CR-L/M Cement (Max 250°C)">—</td><td class="fx-mono" data-label="RXM / KNP / NKNP (Max 275°C)">0% (终止点)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="pcb-thermal">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">CONCEPTION THERMIQUE PCB</p>
+            <h2 class="fx-h2">Règles d'Implantation Thermique sur PCB</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid fx-card-grid--two">
+          <article class="fx-card"><div class="fx-card-kicker">01 · 50% Continuous Margin</div><h3>Industrial 10,000h+ Life</h3><p>While curves permit 100% PR up to 70°C, keep continuous B2B dissipation ≤50–60% PR to hold surface ΔT under 60°C.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · Standoff Clearance</div><h3>FK Kinks &amp; 3–5mm Elevation</h3><p>Elevate ≥2W MOF, KNP, and CR bodies 3–5mm above the PCB via FK standoffs to prevent FR-4 laminate browning.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · Mutual Heating Spacing</div><h3>Keep Away from Electrolytics</h3><p>Space adjacent power resistors ≥1.5× body diameter apart and ≥10mm from aluminum electrolytic capacitors.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">04 · Lead Thermal Sinking</div><h3>Copper Pad Conduction</h3><p>30–45% of axial resistor heat exits via the leads. Generous copper pads and short lead spans measurably cut hot-spot ΔT.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="thermal-faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">FAQ INGÉNIERIE</p>
+            <h2 class="fx-h2">Questions Fréquentes Ingénierie &amp; Achats</h2>
+          </div>
+        </div>
+        <div class="fx-faq-list">
+          <details class="fx-faq-item" open><summary>Why is the curve flat below 70°C?</summary><div class="fx-faq-body">Below 70°C ambient, 100% rated power keeps the internal hot-spot below the coating limit. Above 70°C, power must decrease linearly so Ta + ΔT never exceeds Tmax.</div></details>
+          <details class="fx-faq-item"><summary>Where should ambient temperature Ta be measured in an enclosure?</summary><div class="fx-faq-body">Never use 25°C room air! Measure local air temperature ~15mm from the resistor body inside the sealed enclosure (typically 65–90°C).</div></details>
+          <details class="fx-faq-item"><summary>Do single surge pulses follow the steady-state derating curve?</summary><div class="fx-faq-body">Isolated pulses (10μs–100ms) are governed by adiabatic thermal mass (see right-hand pulse curve). Repetitive pulses must also satisfy average steady-state derating.</div></details>
+          <details class="fx-faq-item"><summary>How can I estimate surface temperature rise ΔT?</summary><div class="fx-faq-body">Use ΔT ≈ P_applied × R_th. Operating a 2W resistor at 50% load (1W) typically keeps ΔT around 45–55°C versus 95–115°C at full load.</div></details>
         </div>
       </div>
     </section>

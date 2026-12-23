@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">本文へ移動</a>
@@ -321,6 +321,66 @@
                 <td class="fx-mono-muted" data-label="許容差・TCR">J ±5% / K ±10%；±300/±700 ppm</td>
                 <td data-label="荷姿">納入仕様書確認</td>
               </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="decision-matrix">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">シリーズ選定マトリクス</p>
+            <h2 class="fx-h2">7シリーズ技術選定・比較マトリクス</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>7シリーズ技術選定・比較マトリクス</caption>
+              <thead><tr><th>Design Priority</th><th>Primary Choice</th><th>Alternative</th><th>Engineering Rationale</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Lowest BOM Cost (General Use)</strong></td><td><span class="fx-code">CF / RT Carbon Film</span></td><td class="fx-mono-muted" data-label="Alternative">MOF / RY</td><td data-label="Engineering Rationale">1/8W–5W, 1Ω–10MΩ for bias, pull-up, and LED limiting</td></tr>
+                <tr><td><strong>Precision Divider / Low Noise</strong></td><td><span class="fx-code">MF / RJ Metal Film</span></td><td class="fx-mono-muted" data-label="Alternative">—</td><td data-label="Engineering Rationale">±1% tolerance, ±100 ppm/°C, FBT radial tape available</td></tr>
+                <tr><td><strong>HV Snubber / Flameproof Heat</strong></td><td><span class="fx-code">MOF / RY Metal Oxide</span></td><td class="fx-mono-muted" data-label="Alternative">KNP / RX21</td><td data-label="Engineering Rationale">High resistance to 560kΩ, flameproof lacquer, 235°C max</td></tr>
+                <tr><td><strong>AC Inrush &amp; Lightning Surge</strong></td><td><span class="fx-code">KNP / RX21 Wirewound</span></td><td class="fx-mono-muted" data-label="Alternative">CR Cement</td><td data-label="Engineering Rationale">High thermal mass alloy wire, 1.2/50μs surge, optional sleeve</td></tr>
+                <tr><td><strong>HF Current Sense / Audio Load</strong></td><td><span class="fx-code">NKNP Non-Inductive</span></td><td class="fx-mono-muted" data-label="Alternative">—</td><td data-label="Engineering Rationale">Ayrton-Perry zero-inductance winding, 0.1Ω–43Ω</td></tr>
+                <tr><td><strong>Automated SMT Surge Protection</strong></td><td><span class="fx-code">RXM Dual-Cap MELF</span></td><td class="fx-mono-muted" data-label="Alternative">—</td><td data-label="Engineering Rationale">UL 1412 flameproof, −55 to +275°C, embossed SMT reel</td></tr>
+                <tr><td><strong>10W–40W Braking / Dummy Load</strong></td><td><span class="fx-code">CR-L / CR-M Cement</span></td><td class="fx-mono-muted" data-label="Alternative">KNP 5W</td><td data-label="Engineering Rationale">Ceramic-encased high energy dissipation and vibration endurance</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="color-code">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">カラーコード IEC 60062</p>
+            <h2 class="fx-h2">4バンド / 5バンド抵抗カラーコード対照表</h2>
+          </div>
+          <p class="fx-section-desc">アキシャル皮膜抵抗器の国際標準カラーコード表です。</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60062 Color Code</caption>
+              <thead><tr><th>Band Color</th><th>Digit</th><th>Multiplier</th><th>Tolerance</th><th>Typical TCR</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#111827"></span>黑 / Black</span></td><td class="fx-mono" data-label="Digit">0</td><td class="fx-mono" data-label="Multiplier">× 1 Ω</td><td class="fx-mono" data-label="Tolerance">—</td><td class="fx-mono-muted" data-label="Typical TCR">±250 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#78350f"></span>棕 / Brown</span></td><td class="fx-mono" data-label="Digit">1</td><td class="fx-mono" data-label="Multiplier">× 10 Ω</td><td class="fx-mono" data-label="Tolerance">±1% (F)</td><td class="fx-mono-muted" data-label="Typical TCR">±100 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#dc2626"></span>红 / Red</span></td><td class="fx-mono" data-label="Digit">2</td><td class="fx-mono" data-label="Multiplier">× 100 Ω</td><td class="fx-mono" data-label="Tolerance">±2% (G)</td><td class="fx-mono-muted" data-label="Typical TCR">±50 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#ea580c"></span>橙 / Orange</span></td><td class="fx-mono" data-label="Digit">3</td><td class="fx-mono" data-label="Multiplier">× 1 kΩ</td><td class="fx-mono" data-label="Tolerance">—</td><td class="fx-mono-muted" data-label="Typical TCR">±15 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#eab308"></span>黄 / Yellow</span></td><td class="fx-mono" data-label="Digit">4</td><td class="fx-mono" data-label="Multiplier">× 10 kΩ</td><td class="fx-mono" data-label="Tolerance">—</td><td class="fx-mono-muted" data-label="Typical TCR">±25 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#16a34a"></span>绿 / Green</span></td><td class="fx-mono" data-label="Digit">5</td><td class="fx-mono" data-label="Multiplier">× 100 kΩ</td><td class="fx-mono" data-label="Tolerance">±0.5% (D)</td><td class="fx-mono-muted" data-label="Typical TCR">±20 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#2563eb"></span>蓝 / Blue</span></td><td class="fx-mono" data-label="Digit">6</td><td class="fx-mono" data-label="Multiplier">× 1 MΩ</td><td class="fx-mono" data-label="Tolerance">±0.25% (C)</td><td class="fx-mono-muted" data-label="Typical TCR">±10 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#7c3aed"></span>紫 / Violet</span></td><td class="fx-mono" data-label="Digit">7</td><td class="fx-mono" data-label="Multiplier">× 10 MΩ</td><td class="fx-mono" data-label="Tolerance">±0.1% (B)</td><td class="fx-mono-muted" data-label="Typical TCR">±5 ppm/°C</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#64748b"></span>灰 / Grey</span></td><td class="fx-mono" data-label="Digit">8</td><td class="fx-mono" data-label="Multiplier">—</td><td class="fx-mono" data-label="Tolerance">±0.05%</td><td class="fx-mono-muted" data-label="Typical TCR">—</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#f8fafc"></span>白 / White</span></td><td class="fx-mono" data-label="Digit">9</td><td class="fx-mono" data-label="Multiplier">—</td><td class="fx-mono" data-label="Tolerance">—</td><td class="fx-mono-muted" data-label="Typical TCR">—</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#d4a017"></span>金 / Gold</span></td><td class="fx-mono" data-label="Digit">—</td><td class="fx-mono" data-label="Multiplier">× 0.1 Ω</td><td class="fx-mono" data-label="Tolerance">±5% (J)</td><td class="fx-mono-muted" data-label="Typical TCR">—</td></tr>
+                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:#94a3b8"></span>银 / Silver</span></td><td class="fx-mono" data-label="Digit">—</td><td class="fx-mono" data-label="Multiplier">× 0.01 Ω</td><td class="fx-mono" data-label="Tolerance">±10% (K)</td><td class="fx-mono-muted" data-label="Typical TCR">—</td></tr>
               </tbody>
             </table>
           </div>

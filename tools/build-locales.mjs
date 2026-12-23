@@ -28,10 +28,11 @@ import ko from "./i18n-data/ko.mjs";
 import ja from "./i18n-data/ja.mjs";
 import { NAV_MENUS } from "./i18n-data/nav-menus.mjs";
 import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-pages.mjs";
+import { DEEP_UI, PRODUCT_DEEP, RELIABILITY_MATRIX, SUBPAGE_DEEP } from "./i18n-data/deep-content.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "16";
+const CSS_VER = "17";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -1176,7 +1177,7 @@ ${crBulletsHtml}
           <p class="fx-section-desc">${esc(t.deratingDesc)}</p>
         </div>
         <div class="fx-diagram-box">
-          <img src="../assets/images/derating-curve.svg" alt="${esc(t.deratingTitle)}" width="960" height="320" loading="lazy" decoding="async">
+          <img src="../assets/images/derating-curve.svg" alt="${esc(t.deratingTitle)}" width="1080" height="540" loading="lazy" decoding="async">
           <p class="fx-diagram-caption">${esc(t.deratingCaption)}</p>
         </div>
       </div>
@@ -1818,7 +1819,7 @@ ${RXM_ROWS.map(([model, pw, len, dia, cap, pack]) => `                <tr><td><s
         </div>
         <p class="fx-table-note">${esc(rnote)}</p>
         <div class="fx-diagram-box">
-          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="RXM MELF derating curve" width="960" height="320" loading="lazy" decoding="async">
+          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="RXM MELF derating curve" width="1080" height="540" loading="lazy" decoding="async">
           <p class="fx-diagram-caption">${esc(dcap)}</p>
         </div>`;
   } else if (pSlug === "cr") {
@@ -1869,8 +1870,52 @@ ${fcards.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-c
               </tbody>
             </table>
           </div>
-        </div>${meta.diagram === "derating" ? `\n        <div class="fx-diagram-box">\n          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="${esc(titleText)}" width="960" height="320" loading="lazy" decoding="async">\n          <p class="fx-diagram-caption">${esc(dcap)}</p>\n        </div>` : ""}`;
+        </div>${meta.diagram === "derating" ? `\n        <div class="fx-diagram-box">\n          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="${esc(titleText)}" width="1080" height="540" loading="lazy" decoding="async">\n          <p class="fx-diagram-caption">${esc(dcap)}</p>\n        </div>` : ""}`;
   }
+
+  // Deep engineering sections (v17): Dimensions & Voltage Table, Part Number Decoder,
+  // IEC 60115-1 Reliability Matrix, Application Circuits, and Engineering FAQ.
+  const dUi = DEEP_UI[L.slug] || DEEP_UI.en;
+  const dLang = L.slug === "zh" ? "zh" : "en";
+  const pd = PRODUCT_DEEP[pSlug];
+  const dimHeads = pd.dimHeads[dLang];
+  const dimTableHtml = `        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(meta.code)} — ${esc(dUi.dimTitle)}</caption>
+              <thead><tr>${dimHeads.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${pd.dimRows.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}</span></td>${r.slice(1).map((cell, ci) => `<td class="${ci < 4 ? "fx-mono" : ""}" data-label="${esc(dimHeads[ci + 1])}">${esc(cell)}</td>`).join("")}</tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>`;
+
+  const pnSegsHtml = pd.pnSegments[dLang]
+    .map(([code, label, desc]) => `          <div class="fx-pn-seg"><div class="fx-pn-code">${esc(code)}</div><div class="fx-pn-label">${esc(label)}</div><div class="fx-pn-desc">${esc(desc)}</div></div>`)
+    .join("\n");
+
+  const relHeads = RELIABILITY_MATRIX.heads[dLang];
+  const relRows = RELIABILITY_MATRIX.rows[dLang].slice(0, 8);
+  const relTableHtml = `        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60115-1 / GB/T 5729</caption>
+              <thead><tr>${relHeads.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${relRows.map(([item, cond, crit, scope]) => `                <tr><td><strong>${esc(item)}</strong></td><td data-label="${esc(relHeads[1])}">${esc(cond)}</td><td class="fx-mono" data-label="${esc(relHeads[2])}">${esc(crit)}</td><td class="fx-mono-muted" data-label="${esc(relHeads[3])}">${esc(scope)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>`;
+
+  const appsHtml = pd.apps[dLang]
+    .map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`)
+    .join("\n");
+
+  const faqsHtml = pd.faqs[dLang]
+    .map(([q, a], idx) => `          <details class="fx-faq-item"${idx === 0 ? " open" : ""}><summary>${esc(q)}</summary><div class="fx-faq-body">${esc(a)}</div></details>`)
+    .join("\n");
 
   const highlightsHtml = highlights
     .map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`)
@@ -1958,7 +2003,71 @@ ${highlightsHtml}
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--white" id="related">
+    <section class="fx-section fx-section--white" id="dimensions">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.dimEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.dimTitle)}</h2>
+          </div>
+          <p class="fx-section-desc">${esc(dUi.dimDesc)}</p>
+        </div>
+${dimTableHtml}
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="part-numbering">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.pnEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.pnTitle)}</h2>
+          </div>
+          <p class="fx-section-desc">${esc(dUi.pnDesc)}</p>
+        </div>
+        <div class="fx-pn-decoder">
+${pnSegsHtml}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="reliability">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.relEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.relTitle)}</h2>
+          </div>
+          <p class="fx-section-desc">${esc(dUi.relDesc)}</p>
+        </div>
+${relTableHtml}
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="applications">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.appEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.appTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${appsHtml}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.faqEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.faqTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-faq-list">
+${faqsHtml}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="related">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -2012,6 +2121,8 @@ function renderSubPage(L, def) {
   const [, titleText, subDesc] = menuList.find(([k]) => k === def.key);
   const pageTitle = `${titleText} | ${L.brandName}`;
 
+  const dUi = DEEP_UI[L.slug] || DEEP_UI.en;
+  const dLang = L.slug === "zh" ? "zh" : "en";
   let bodySections = "";
 
   if (def.key === "tech-matrix") {
@@ -2029,6 +2140,10 @@ function renderSubPage(L, def) {
               </tr>`;
       })
       .join("\n");
+    const dmH = SUBPAGE_DEEP.decisionMatrix.heads[dLang];
+    const dmR = SUBPAGE_DEEP.decisionMatrix.rows[dLang];
+    const ccH = SUBPAGE_DEEP.colorCode.heads[dLang];
+    const ccR = SUBPAGE_DEEP.colorCode.rows;
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-visual-banner">
@@ -2046,6 +2161,49 @@ ${rowsHtml}
           </div>
         </div>
       </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="decision-matrix">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.decisionEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.decisionTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(dUi.decisionTitle)}</caption>
+              <thead><tr>${dmH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${dmR.map(([goal, pri, alt, why]) => `                <tr><td><strong>${esc(goal)}</strong></td><td><span class="fx-code">${esc(pri)}</span></td><td class="fx-mono-muted" data-label="${esc(dmH[2])}">${esc(alt)}</td><td data-label="${esc(dmH[3])}">${esc(why)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="color-code">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.colorEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.colorTitle)}</h2>
+          </div>
+          <p class="fx-section-desc">${esc(dUi.colorDesc)}</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60062 Color Code</caption>
+              <thead><tr>${ccH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${ccR.map(([hex, name, dig, mul, tol, tcr]) => `                <tr><td><span class="fx-color-cell"><span class="fx-color-swatch" style="background:${hex}"></span>${esc(name)}</span></td><td class="fx-mono" data-label="${esc(ccH[1])}">${esc(dig)}</td><td class="fx-mono" data-label="${esc(ccH[2])}">${esc(mul)}</td><td class="fx-mono" data-label="${esc(ccH[3])}">${esc(tol)}</td><td class="fx-mono-muted" data-label="${esc(ccH[4])}">${esc(tcr)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
     </section>`;
   } else if (def.key === "tech-knp-cr") {
     const kh = isZhEn ? L.knpHeads : L.technical.knpHeads;
@@ -2056,6 +2214,9 @@ ${rowsHtml}
     const ct = isZhEn ? L.crTitle : L.technical.crTitle;
     const ci = isZhEn ? L.crIntro : L.technical.crIntro;
     const cb = isZhEn ? L.crBullets : L.technical.crBullets;
+    const pcH = SUBPAGE_DEEP.powerCompare.heads[dLang];
+    const pcR = SUBPAGE_DEEP.powerCompare.rows[dLang];
+    const sc = SUBPAGE_DEEP.surgeCards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-visual-banner">
@@ -2088,19 +2249,125 @@ ${cb.map((b) => `                <li>${esc(b)}</li>`).join("\n")}
           </div>
         </div>
       </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="power-compare">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.compareEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.compareTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>KNP vs. NKNP vs. CR</caption>
+              <thead><tr>${pcH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${pcR.map(([dim, k1, k2, k3]) => `                <tr><td><strong>${esc(dim)}</strong></td><td data-label="${esc(pcH[1])}">${esc(k1)}</td><td data-label="${esc(pcH[2])}">${esc(k2)}</td><td data-label="${esc(pcH[3])}">${esc(k3)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="surge-sizing">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.surgeEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.surgeTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${sc.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+        <div class="fx-diagram-box" style="margin-top:32px">
+          <img src="${assetPrefix}assets/images/thermal-pulse-curves.svg" alt="${esc(dUi.pulseChartTitle)}" width="1080" height="440" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">${esc(dUi.pulseChartDesc)}</p>
+        </div>
+      </div>
     </section>`;
   } else if (def.key === "tech-derating") {
     const dcap = isZhEn ? L.deratingCaption : L.technical.deratingCaption;
+    const dtH = SUBPAGE_DEEP.deratingTable.heads[dLang];
+    const dtR = SUBPAGE_DEEP.deratingTable.rows;
+    const pcbG = SUBPAGE_DEEP.pcbGuidelines[dLang];
+    const dFaq = SUBPAGE_DEEP.deratingFaqs[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
-        <div class="fx-diagram-box" style="margin-top:0">
-          <img src="${assetPrefix}assets/images/derating-curve.svg" alt="${esc(titleText)}" width="960" height="320" fetchpriority="high" decoding="async">
-          <p class="fx-diagram-caption">${esc(dcap)}</p>
+        <div class="fx-diagram-stack">
+          <div class="fx-diagram-box" style="margin-top:0">
+            <img src="${assetPrefix}assets/images/derating-curve.svg" alt="${esc(titleText)}" width="1080" height="540" fetchpriority="high" decoding="async">
+            <p class="fx-diagram-caption">${esc(dcap)}</p>
+          </div>
+          <div class="fx-section-head" style="margin-top:16px">
+            <div>
+              <p class="fx-eyebrow">${esc(dUi.pulseChartEyebrow)}</p>
+              <h2 class="fx-h2">${esc(dUi.pulseChartTitle)}</h2>
+            </div>
+            <p class="fx-section-desc">${esc(dUi.pulseChartDesc)}</p>
+          </div>
+          <div class="fx-diagram-box" style="margin-top:0">
+            <img src="${assetPrefix}assets/images/thermal-pulse-curves.svg" alt="${esc(dUi.pulseChartTitle)}" width="1080" height="440" loading="lazy" decoding="async">
+            <p class="fx-diagram-caption">${esc(dUi.pulseChartDesc)}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="derating-lookup">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.deratingTableEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.deratingTableTitle)}</h2>
+          </div>
+          <p class="fx-section-desc">${esc(dUi.deratingTableDesc)}</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(dUi.deratingTableTitle)}</caption>
+              <thead><tr>${dtH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${dtR.map(([ta, c1, c2, c3, c4]) => `                <tr><td><span class="fx-code">${esc(ta)}</span></td><td class="fx-mono" data-label="${esc(dtH[1])}">${esc(c1)}</td><td class="fx-mono" data-label="${esc(dtH[2])}">${esc(c2)}</td><td class="fx-mono" data-label="${esc(dtH[3])}">${esc(c3)}</td><td class="fx-mono" data-label="${esc(dtH[4])}">${esc(c4)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="pcb-thermal">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.pcbEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.pcbTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid fx-card-grid--two">
+${pcbG.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="thermal-faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.faqEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.faqTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-faq-list">
+${dFaq.map(([q, a], idx) => `          <details class="fx-faq-item"${idx === 0 ? " open" : ""}><summary>${esc(q)}</summary><div class="fx-faq-body">${esc(a)}</div></details>`).join("\n")}
         </div>
       </div>
     </section>`;
   } else if (def.key === "qual-process") {
     const steps = isZhEn ? L.processSteps : L.quality.processSteps;
+    const qpH = SUBPAGE_DEEP.qcPlan.heads[dLang];
+    const qpR = SUBPAGE_DEEP.qcPlan.rows[dLang];
+    const trC = SUBPAGE_DEEP.traceCards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-visual-banner">
@@ -2110,10 +2377,47 @@ ${cb.map((b) => `                <li>${esc(b)}</li>`).join("\n")}
 ${steps.map(([idx, t, d]) => `          <article class="fx-step"><span class="fx-step-index">${esc(idx)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
         </div>
       </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="qc-plan">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.qcPlanEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.qcPlanTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IQC · IPQC · FQC · OQC</caption>
+              <thead><tr>${qpH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${qpR.map(([st, pt, smp, inst, crit]) => `                <tr><td><span class="fx-code">${esc(st)}</span></td><td data-label="${esc(qpH[1])}">${esc(pt)}</td><td class="fx-mono" data-label="${esc(qpH[2])}">${esc(smp)}</td><td data-label="${esc(qpH[3])}">${esc(inst)}</td><td data-label="${esc(qpH[4])}">${esc(crit)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="traceability">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.traceEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.traceTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${trC.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
     </section>`;
   } else if (def.key === "qual-equipment") {
     const eh = isZhEn ? L.equipHeads : L.quality.equipHeads;
     const er = isZhEn ? L.equipRows : L.quality.equipRows;
+    const slH = SUBPAGE_DEEP.slaTable.heads[dLang];
+    const slR = SUBPAGE_DEEP.slaTable.rows[dLang];
+    const mtC = SUBPAGE_DEEP.metroCards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-visual-banner">
@@ -2134,10 +2438,47 @@ ${er.map(([name, total, dist, util]) => `                <tr><td><span class="fx
           </div>
         </div>
       </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="delivery-sla">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.slaEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.slaTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(dUi.slaTitle)}</caption>
+              <thead><tr>${slH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${slR.map(([tier, lt, moq, pk, sup]) => `                <tr><td><strong>${esc(tier)}</strong></td><td class="fx-mono" data-label="${esc(slH[1])}">${esc(lt)}</td><td class="fx-mono" data-label="${esc(slH[2])}">${esc(moq)}</td><td data-label="${esc(slH[3])}">${esc(pk)}</td><td data-label="${esc(slH[4])}">${esc(sup)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="metrology">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.metroEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.metroTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${mtC.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
     </section>`;
   } else if (def.key === "qual-lab") {
     const ls = isZhEn ? L.labSummary : L.quality.labSummary;
     const li = isZhEn ? L.labItems : L.quality.labItems;
+    const relH = RELIABILITY_MATRIX.heads[dLang];
+    const relR = RELIABILITY_MATRIX.rows[dLang];
+    const d8C = SUBPAGE_DEEP.d8Cards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-visual-banner">
@@ -2150,11 +2491,48 @@ ${ls.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-
 ${li.map(([n, t, d]) => `          <div class="fx-lab-item"><span class="fx-lab-num">${esc(n)}</span><div><strong>${esc(t)}</strong><span>${esc(d)}</span></div></div>`).join("\n")}
         </div>
       </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="lab-standards">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.labStdEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.labStdTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60115-1 / GB/T 5729 Qualification Matrix</caption>
+              <thead><tr>${relH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${relR.map(([item, cond, crit, scope]) => `                <tr><td><strong>${esc(item)}</strong></td><td data-label="${esc(relH[1])}">${esc(cond)}</td><td class="fx-mono" data-label="${esc(relH[2])}">${esc(crit)}</td><td class="fx-mono-muted" data-label="${esc(relH[3])}">${esc(scope)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="response-8d">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.d8Eyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.d8Title)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${d8C.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
     </section>`;
   } else if (def.key === "qual-certs") {
     const cc = isZhEn ? L.certCards : L.quality.certCards;
     const rh = isZhEn ? L.rxmHeads : L.quality.rxmHeads;
     const rn = isZhEn ? L.rxmNote : L.quality.rxmNote;
+    const roH = SUBPAGE_DEEP.rohsTable.heads[dLang];
+    const roR = SUBPAGE_DEEP.rohsTable.rows;
+    const auC = SUBPAGE_DEEP.auditCards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-card-grid fx-card-grid--two">
@@ -2172,6 +2550,40 @@ ${RXM_ROWS.map(([model, pw, len, dia, cap, pack]) => `                <tr><td><s
           </div>
         </div>
         <p class="fx-table-note">${esc(rn)}</p>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="rohs-matrix">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.rohsEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.rohsTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>RoHS 2.0 (2011/65/EU &amp; 2015/863)</caption>
+              <thead><tr>${roH.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${roR.map(([sub, sym, lim, st]) => `                <tr><td><strong>${esc(sub)}</strong></td><td class="fx-mono" data-label="${esc(roH[1])}">${esc(sym)}</td><td class="fx-mono" data-label="${esc(roH[2])}">${esc(lim)}</td><td class="fx-mono-muted" data-label="${esc(roH[3])}">${esc(st)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="audit-pack">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.auditEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.auditTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${auC.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
       </div>
     </section>`;
   }

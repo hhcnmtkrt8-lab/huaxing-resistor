@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" role="img" aria-labelledby="tp-title tp-desc">
+  <title id="tp-title">Surface Temperature Rise &amp; Single-Pulse Overload Curves</title>
+  <desc id="tp-desc">Two side-by-side engineering charts: Left panel shows surface temperature rise delta-T vs percent rated load across 1/4W to 10W resistors; Right panel shows single-pulse overload factor vs pulse duration on a log-log scale comparing wirewound KNP/CR, metal oxide MOF, and thin-film CF/MF.</desc>
+  <defs>
+    <linearGradient id="tp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#faf9f6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="440" rx="12" fill="#f4f2ec"/>
+
+  <!-- ==================== LEFT PANEL: TEMPERATURE RISE ΔT ==================== -->
+  <g transform="translate(16,16)">
+    <rect width="516" height="408" rx="10" fill="url(#tp-bg)" stroke="#e2ddd4"/>
+    <rect width="516" height="52" rx="10" fill="#14181f"/>
+    <rect y="40" width="516" height="12" fill="#14181f"/>
+    <text x="20" y="23" fill="#eb9866" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="0.14em">THERMAL DISSIPATION · FREE AIR 25°C</text>
+    <text x="20" y="42" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600">Surface Temperature Rise (ΔT) vs. Load Ratio</text>
+
+    <!-- Plot box: X = 66 to 480 (w=414, 0..100%), Y = 86 (200°C) to 326 (0°C) (h=240, 1.2 px/°C) -->
+    <g stroke="#ece9e2" stroke-width="1">
+      <line x1="66" y1="86" x2="480" y2="86"/>
+      <line x1="66" y1="146" x2="480" y2="146"/>
+      <line x1="66" y1="206" x2="480" y2="206"/>
+      <line x1="66" y1="266" x2="480" y2="266"/>
+      <line x1="148.8" y1="86" x2="148.8" y2="326"/>
+      <line x1="231.6" y1="86" x2="231.6" y2="326"/>
+      <line x1="314.4" y1="86" x2="314.4" y2="326"/>
+      <line x1="397.2" y1="86" x2="397.2" y2="326"/>
+      <line x1="480" y1="86" x2="480" y2="326"/>
+    </g>
+
+    <!-- Safe PCB zone band (0 to 60°C ΔT) -->
+    <rect x="66" y="254" width="414" height="72" fill="#15803d" opacity="0.06"/>
+    <text x="472" y="316" text-anchor="end" fill="#166534" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="600">LOW-STRESS PCB ZONE (ΔT ≤ 60°C)</text>
+
+    <!-- 50% Load guide -->
+    <line x1="273" y1="86" x2="273" y2="326" stroke="#b24e1b" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+    <!-- Curves:
+         10W–20W CR Cement: 0%->0, 50%->92°C (y=215.6), 100%->178°C (y=112.4)
+         3W–5W KNP/MOF:     0%->0, 50%->72°C (y=239.6), 100%->138°C (y=160.4)
+         1W–2W MOF/MF:      0%->0, 50%->50°C (y=266.0), 100%->98°C  (y=208.4)
+         1/4W–1/2W CF/MF:   0%->0, 50%->32°C (y=287.6), 100%->64°C  (y=249.2)
+    -->
+    <path d="M66 326 Q273 226 480 112" fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M66 326 Q273 248 480 160" fill="none" stroke="#b24e1b" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M66 326 Q273 272 480 208" fill="none" stroke="#1d6f8a" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M66 326 Q273 292 480 249" fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="6 3" stroke-linecap="round"/>
+
+    <!-- Inline labels -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">
+      <text x="474" y="106" text-anchor="end" fill="#0f172a">CR 10–20W (178°C)</text>
+      <text x="474" y="154" text-anchor="end" fill="#b24e1b">KNP / MOF 3–5W (138°C)</text>
+      <text x="474" y="202" text-anchor="end" fill="#1d6f8a">MOF / MF 1–2W (98°C)</text>
+      <text x="474" y="243" text-anchor="end" fill="#475569">CF / MF 1/4–1/2W (64°C)</text>
+    </g>
+
+    <!-- Axes -->
+    <path d="M66 80 V326 H488" fill="none" stroke="#14181f" stroke-width="1.6"/>
+
+    <!-- Y Labels -->
+    <g fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end">
+      <text x="56" y="90">200°C</text>
+      <text x="56" y="150">150°C</text>
+      <text x="56" y="210">100°C</text>
+      <text x="56" y="270">50°C</text>
+      <text x="56" y="330">0°C</text>
+    </g>
+    <text x="19" y="206" transform="rotate(-90 19 206)" text-anchor="middle" fill="#14181f" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">HOT-SPOT RISE ΔT (°C)</text>
+
+    <!-- X Labels -->
+    <g fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="middle">
+      <text x="66" y="344">0%</text>
+      <text x="148.8" y="344">20%</text>
+      <text x="231.6" y="344">40%</text>
+      <text x="273" y="357" fill="#b24e1b" font-weight="700">50%</text>
+      <text x="314.4" y="344">60%</text>
+      <text x="397.2" y="344">80%</text>
+      <text x="480" y="344" fill="#0f172a" font-weight="700">100%</text>
+    </g>
+    <text x="273" y="384" text-anchor="middle" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600">APPLIED POWER LOAD (% OF RATED POWER PR)</text>
+  </g>
+
+  <!-- ==================== RIGHT PANEL: PULSE OVERLOAD ==================== -->
+  <g transform="translate(548,16)">
+    <rect width="516" height="408" rx="10" fill="url(#tp-bg)" stroke="#e2ddd4"/>
+    <rect width="516" height="52" rx="10" fill="#14181f"/>
+    <rect y="40" width="516" height="12" fill="#14181f"/>
+    <text x="20" y="23" fill="#eb9866" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="0.14em">TRANSIENT SURGE · IEC 60115-1 CL. 4.13 / 4.27</text>
+    <text x="20" y="42" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600">Single-Pulse Overload Factor (Ppulse / PR)</text>
+
+    <!-- Log-Log Plot box: X = 66 to 480 (6 decades: 10us, 100us, 1ms, 10ms, 100ms, 1s, 10s => 69 px/decade)
+         Y = 86 (1000x) to 326 (1x) (3 decades: 1x, 10x, 100x, 1000x => 80 px/decade)
+         Y coords: 1000x=86, 100x=166, 10x=246, 1x=326
+         X coords: 10us=66, 100us=135, 1ms=204, 10ms=273, 100ms=342, 1s=411, 10s=480
+    -->
+    <g stroke="#ece9e2" stroke-width="1">
+      <line x1="66" y1="86" x2="480" y2="86"/>
+      <line x1="66" y1="166" x2="480" y2="166"/>
+      <line x1="66" y1="246" x2="480" y2="246"/>
+      <line x1="135" y1="86" x2="135" y2="326"/>
+      <line x1="204" y1="86" x2="204" y2="326"/>
+      <line x1="273" y1="86" x2="273" y2="326"/>
+      <line x1="342" y1="86" x2="342" y2="326"/>
+      <line x1="411" y1="86" x2="411" y2="326"/>
+      <line x1="480" y1="86" x2="480" y2="326"/>
+    </g>
+
+    <!-- 5s Short-Time Overload reference marker (x ≈ 459) -->
+    <line x1="459" y1="86" x2="459" y2="326" stroke="#b24e1b" stroke-width="1.1" stroke-dasharray="4 4"/>
+    <text x="454" y="99" text-anchor="end" fill="#b24e1b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.8" font-weight="700">5s STOL</text>
+
+    <!-- Curves (log-log):
+         KNP / CR Wirewound: 10us=600x(y=104), 100us=350x(y=122), 1ms=160x(y=150), 10ms=60x(y=184), 100ms=22x(y=219), 1s=8x(y=254), 10s=3x(y=288)
+         MOF Metal Oxide:    10us=140x(y=154), 100us=80x(y=174), 1ms=35x(y=203), 10ms=14x(y=234), 100ms=6x(y=264), 1s=2.8x(y=290), 10s=1.6x(y=310)
+         CF / MF Thin Film:  10us=35x(y=203), 100us=18x(y=226), 1ms=8.5x(y=252), 10ms=4.2x(y=276), 100ms=2.2x(y=299), 1s=1.4x(y=314), 10s=1.1x(y=323)
+    -->
+    <polyline points="66,104 135,122 204,150 273,184 342,219 411,254 480,288" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="66,154 135,174 204,203 273,234 342,264 411,290 480,310" fill="none" stroke="#1d6f8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="66,203 135,226 204,252 273,276 342,299 411,314 480,323" fill="none" stroke="#b24e1b" stroke-width="2.2" stroke-dasharray="6 3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Curve Callout Badges -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">
+      <rect x="200" y="128" width="196" height="20" rx="4" fill="#0f172a"/>
+      <text x="298" y="141.5" text-anchor="middle" fill="#ffffff" font-size="9">KNP / CR WIREWOUND (HIGH SURGE)</text>
+      <rect x="212" y="196" width="112" height="18" rx="4" fill="#f0f9ff" stroke="#1d6f8a"/>
+      <text x="268" y="209" text-anchor="middle" fill="#1d6f8a">MOF METAL OXIDE</text>
+      <rect x="82" y="256" width="116" height="18" rx="4" fill="#fff7ed" stroke="#b24e1b"/>
+      <text x="140" y="269" text-anchor="middle" fill="#b24e1b">CF / MF THIN FILM</text>
+    </g>
+
+    <!-- Axes -->
+    <path d="M66 80 V326 H488" fill="none" stroke="#14181f" stroke-width="1.6"/>
+
+    <!-- Y Labels -->
+    <g fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end">
+      <text x="56" y="90">1000×</text>
+      <text x="56" y="170">100×</text>
+      <text x="56" y="250">10×</text>
+      <text x="56" y="330">1×</text>
+    </g>
+    <text x="19" y="206" transform="rotate(-90 19 206)" text-anchor="middle" fill="#14181f" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">PEAK OVERLOAD FACTOR (× PR)</text>
+
+    <!-- X Labels -->
+    <g fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="middle">
+      <text x="66" y="344">10µs</text>
+      <text x="135" y="344">100µs</text>
+      <text x="204" y="344">1ms</text>
+      <text x="273" y="344">10ms</text>
+      <text x="342" y="344">100ms</text>
+      <text x="411" y="344">1s</text>
+      <text x="480" y="344">10s</text>
+    </g>
+    <text x="273" y="384" text-anchor="middle" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600">RECTANGULAR PULSE DURATION tp (LOG SCALE)</text>
+  </g>
+</svg>

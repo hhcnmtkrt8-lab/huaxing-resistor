@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -256,9 +256,84 @@
     </section>
     <section class="fx-section fx-section--white">
       <div class="fx-shell">
-        <div class="fx-diagram-box" style="margin-top:0">
-          <img src="../assets/images/derating-curve.svg" alt="功率降额曲线与公差" width="960" height="320" fetchpriority="high" decoding="async">
-          <p class="fx-diagram-caption">CF/RT 与 MF/RJ 在 −55°C 至 +70°C 保持 100% 额定功率，+70°C 至 +125°C 线性降额至 0%；RXM 晶圆 MELF 在 +70°C 以下满额输出，线性降额至 +275°C。</p>
+        <div class="fx-diagram-stack">
+          <div class="fx-diagram-box" style="margin-top:0">
+            <img src="../assets/images/derating-curve.svg" alt="功率降额曲线与公差" width="1080" height="540" fetchpriority="high" decoding="async">
+            <p class="fx-diagram-caption">CF/RT 与 MF/RJ 在 −55°C 至 +70°C 保持 100% 额定功率，+70°C 至 +125°C 线性降额至 0%；RXM 晶圆 MELF 在 +70°C 以下满额输出，线性降额至 +275°C。</p>
+          </div>
+          <div class="fx-section-head" style="margin-top:16px">
+            <div>
+              <p class="fx-eyebrow">THERMAL RISE &amp; TRANSIENT PULSE</p>
+              <h2 class="fx-h2">表面温升特性 (ΔT) 与单脉冲过载能力曲线</h2>
+            </div>
+            <p class="fx-section-desc">左图展示自由空气对流下不同功率电阻的表面温升趋势；右图展示线绕、金属氧化膜与薄膜电阻在不同脉宽下的短时浪涌承受倍率。</p>
+          </div>
+          <div class="fx-diagram-box" style="margin-top:0">
+            <img src="../assets/images/thermal-pulse-curves.svg" alt="表面温升特性 (ΔT) 与单脉冲过载能力曲线" width="1080" height="440" loading="lazy" decoding="async">
+            <p class="fx-diagram-caption">左图展示自由空气对流下不同功率电阻的表面温升趋势；右图展示线绕、金属氧化膜与薄膜电阻在不同脉宽下的短时浪涌承受倍率。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="derating-lookup">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">QUANTITATIVE DERATING TABLE</p>
+            <h2 class="fx-h2">各系列环境温度降额速查表 (% 额定功率)</h2>
+          </div>
+          <p class="fx-section-desc">基于 70°C 基准环境温度的线性降额比例；工程持续满载应用建议额外保留 40%–50% 功率裕量。</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>各系列环境温度降额速查表 (% 额定功率)</caption>
+              <thead><tr><th>环境温度 Ta</th><th>CF / RT &amp; MF / RJ (上限 125°C)</th><th>MOF / RY 氧化膜 (上限 235°C)</th><th>CR-L / CR-M 水泥 (上限 250°C)</th><th>RXM / KNP / NKNP (上限 275°C)</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">−55°C ~ +70°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">100% PR</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">100% PR</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">100% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">100% PR</td></tr>
+                <tr><td><span class="fx-code">+85°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">72.7% PR</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">90.9% PR</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">91.7% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">92.7% PR</td></tr>
+                <tr><td><span class="fx-code">+100°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">45.5% PR</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">81.8% PR</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">83.3% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">85.4% PR</td></tr>
+                <tr><td><span class="fx-code">+125°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">0% (终止点)</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">66.7% PR</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">69.4% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">73.2% PR</td></tr>
+                <tr><td><span class="fx-code">+155°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">—</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">48.5% PR</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">52.8% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">58.5% PR</td></tr>
+                <tr><td><span class="fx-code">+200°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">—</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">21.2% PR</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">27.8% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">36.6% PR</td></tr>
+                <tr><td><span class="fx-code">+235°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">—</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">0% (终止点)</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">8.3% PR</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">19.5% PR</td></tr>
+                <tr><td><span class="fx-code">+250°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">—</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">—</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">0% (终止点)</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">12.2% PR</td></tr>
+                <tr><td><span class="fx-code">+275°C</span></td><td class="fx-mono" data-label="CF / RT &amp; MF / RJ (上限 125°C)">—</td><td class="fx-mono" data-label="MOF / RY 氧化膜 (上限 235°C)">—</td><td class="fx-mono" data-label="CR-L / CR-M 水泥 (上限 250°C)">—</td><td class="fx-mono" data-label="RXM / KNP / NKNP (上限 275°C)">0% (终止点)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="pcb-thermal">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">PCB THERMAL DESIGN GUIDELINES</p>
+            <h2 class="fx-h2">PCB 热设计与安装间距工程规范</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid fx-card-grid--two">
+          <article class="fx-card"><div class="fx-card-kicker">01 · 50% 功率裕量法则</div><h3>工业级长寿命降额</h3><p>虽然曲线允许在 70°C 下施加 100% PR，但 B2B 电源与工控设计强烈建议持续功耗 ≤ 50%–60% PR，将表面温升 ΔT 压低至 60°C 以内。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · 立式架高防烤板</div><h3>FK 脚型与 3–5mm 间隙</h3><p>对于 2W 以上氧化膜、绕线与水泥电阻，建议采用 FK 带支架立式成型或卧式留高 3–5mm，避免 FR-4 基板长期受热发黄碳化。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · 邻近热耦合间距</div><h3>远离电解电容与热敏件</h3><p>多颗功率电阻并排布局时，本体间距应 ≥ 1.5 倍本体直径，并与铝电解电容保持 ≥ 10mm 距离，防止相互烘烤缩短电容寿命。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">04 · 引线散热与焊盘</div><h3>粗引线导热效应</h3><p>轴向电阻 30%–45% 的热量通过引线传导至 PCB 铜箔。适当加大焊盘面积并保持引线长度 ≤ 10mm 可显著降低电阻热点温度。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="thermal-faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">ENGINEERING FAQ</p>
+            <h2 class="fx-h2">常见工程技术与采购问答</h2>
+          </div>
+        </div>
+        <div class="fx-faq-list">
+          <details class="fx-faq-item" open><summary>为什么 70°C 以下不是恒温而是恒功率？</summary><div class="fx-faq-body">在 −55°C 至 +70°C 区间，电阻本体在 100% 额定功率下的热点温度仍低于涂层与基体允许上限；超过 70°C 后必须按线性削减功率，确保环境温度 + 自身温升不超过最高允许热点温度。</div></details>
+          <details class="fx-faq-item"><summary>密闭无风电源盒内的环境温度 Ta 该按哪一点算？</summary><div class="fx-faq-body">不可按室温 25°C 计算！必须以热电偶实测电阻周围 15mm 处的机箱内部局部空气温度（常见 65°C–90°C）作为 Ta 代入降额曲线。</div></details>
+          <details class="fx-faq-item"><summary>短时脉冲过载时，是否必须满足连续功率降额？</summary><div class="fx-faq-body">短时单脉冲（如 1ms–100ms 电容预充）主要受限于电阻丝绝热温升，可查阅上方右图的单脉冲过载曲线；但若是周期性重复脉冲，仍须计算平均功率并满足连续降额。</div></details>
+          <details class="fx-faq-item"><summary>如何快速估算电阻表面温升 ΔT？</summary><div class="fx-faq-body">可按经验公式 ΔT ≈ P_applied × R_th 估算。例如 2W 电阻在 50% 负载（1W）下，表面温升通常在 45°C–55°C，远低于满载时的 95°C–115°C。</div></details>
         </div>
       </div>
     </section>

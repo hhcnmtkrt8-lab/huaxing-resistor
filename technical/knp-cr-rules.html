@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -292,6 +292,51 @@
               </ul>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="power-compare">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">POWER RESISTOR COMPARISON</p>
+            <h2 class="fx-h2">KNP 绕线 · NKNP 无感 · CR 水泥工程参数横评</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>KNP vs. NKNP vs. CR</caption>
+              <thead><tr><th>工程维度</th><th>KNP / RX21 阻燃绕线</th><th>NKNP 无感绕线</th><th>CR-L / CR-M 水泥电阻</th></tr></thead>
+              <tbody>
+                <tr><td><strong>功率覆盖范围</strong></td><td data-label="KNP / RX21 阻燃绕线">1/4W – 5W (含 WS 小型化)</td><td data-label="NKNP 无感绕线">1/2W – 5W (含 5WS)</td><td data-label="CR-L / CR-M 水泥电阻">CR-L 1W–40W / CR-M 2W–10W</td></tr>
+                <tr><td><strong>阻值范围</strong></td><td data-label="KNP / RX21 阻燃绕线">0.1Ω – 2.2kΩ</td><td data-label="NKNP 无感绕线">0.1Ω – 43Ω</td><td data-label="CR-L / CR-M 水泥电阻">0.1Ω – 330kΩ (低阻绕线/高阻皮膜)</td></tr>
+                <tr><td><strong>寄生电感特性</strong></td><td data-label="KNP / RX21 阻燃绕线">标准螺旋绕线（中低频适用）</td><td data-label="NKNP 无感绕线">双线反绕无感（高频/音频适用）</td><td data-label="CR-L / CR-M 水泥电阻">低阻为螺旋绕线 / 高阻为低感皮膜</td></tr>
+                <tr><td><strong>外包封结构</strong></td><td data-label="KNP / RX21 阻燃绕线">阻燃硅树脂灰漆（可加绝缘套管）</td><td data-label="NKNP 无感绕线">阻燃硅树脂灰漆</td><td data-label="CR-L / CR-M 水泥电阻">矩形耐高温氧化铝瓷壳 + 无机水泥</td></tr>
+                <tr><td><strong>抗浪涌与能量吸收</strong></td><td data-label="KNP / RX21 阻燃绕线">极强（短时可达 20–100× 额定功率）</td><td data-label="NKNP 无感绕线">强（受限于双线并绕空间）</td><td data-label="CR-L / CR-M 水泥电阻">超强（大热容陶瓷整体散热）</td></tr>
+                <tr><td><strong>自动化插件适配</strong></td><td data-label="KNP / RX21 阻燃绕线">T 编带 / B 散装 / M·F·FK 成型</td><td data-label="NKNP 无感绕线">T 编带 / B 散装 / M·F·FK 成型</td><td data-label="CR-L / CR-M 水泥电阻">散装防震盒（手工插件/波峰焊）</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="surge-sizing">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">INRUSH &amp; PULSE SIZING</p>
+            <h2 class="fx-h2">浪涌能量与脉冲过载选型计算要点</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+          <article class="fx-card"><div class="fx-card-kicker">01 · 电容预充能量公式</div><h3>E = ½ × C × V²</h3><p>电源上电瞬间，母线大电容充电能量约一半消耗在限流电阻上。例如 470μF 充电至 380V DC，单次脉冲能量 E ≈ 33.9 J，必须选用 3W–10W 绕线或水泥电阻。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · 峰值电压校核</div><h3>V_peak ≤ √(P_pulse × R)</h3><p>即使单次能量未超标，过高瞬态尖峰电压仍会导致漆层击穿或螺旋匝间拉弧。1.2/50μs 浪涌回路建议选 1W 以上粗瓷棒 KNP 或加装绝缘套管。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · UL 1412 安全熔断</div><h3>无明火开路保护</h3><p>在电源异常短路故障中，阻燃绕线与 RXM 晶圆电阻可在不产生明火、不引燃周边部件的前提下安全开路，助力整机通过 UL/IEC 安规认证。</p></article>
+        </div>
+        <div class="fx-diagram-box" style="margin-top:32px">
+          <img src="../assets/images/thermal-pulse-curves.svg" alt="表面温升特性 (ΔT) 与单脉冲过载能力曲线" width="1080" height="440" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">左图展示自由空气对流下不同功率电阻的表面温升趋势；右图展示线绕、金属氧化膜与薄膜电阻在不同脉宽下的短时浪涌承受倍率。</p>
         </div>
       </div>
     </section>

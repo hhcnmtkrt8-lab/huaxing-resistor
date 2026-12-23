@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Ir al contenido principal</a>
@@ -292,6 +292,51 @@
               </ul>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="power-compare">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">COMPARATIVA DE POTENCIA</p>
+            <h2 class="fx-h2">KNP Bobinada vs. NKNP No Inductiva vs. CR Cemento</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>KNP vs. NKNP vs. CR</caption>
+              <thead><tr><th>Engineering Dimension</th><th>KNP / RX21 Wirewound</th><th>NKNP Non-Inductive</th><th>CR-L / CR-M Cement</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Power Coverage</strong></td><td data-label="KNP / RX21 Wirewound">1/4W – 5W (incl. WS)</td><td data-label="NKNP Non-Inductive">1/2W – 5W (incl. 5WS)</td><td data-label="CR-L / CR-M Cement">CR-L 1–40W / CR-M 2–10W</td></tr>
+                <tr><td><strong>Resistance Range</strong></td><td data-label="KNP / RX21 Wirewound">0.1Ω – 2.2kΩ</td><td data-label="NKNP Non-Inductive">0.1Ω – 43Ω</td><td data-label="CR-L / CR-M Cement">0.1Ω – 330kΩ (WW / Film)</td></tr>
+                <tr><td><strong>Parasitic Inductance</strong></td><td data-label="KNP / RX21 Wirewound">Standard helical (LF/DC)</td><td data-label="NKNP Non-Inductive">Ayrton-Perry non-inductive (HF)</td><td data-label="CR-L / CR-M Cement">Helical (low Ω) / Film (high Ω)</td></tr>
+                <tr><td><strong>Encapsulation</strong></td><td data-label="KNP / RX21 Wirewound">Flameproof silicone lacquer</td><td data-label="NKNP Non-Inductive">Flameproof silicone lacquer</td><td data-label="CR-L / CR-M Cement">Rectangular ceramic + inorganic cement</td></tr>
+                <tr><td><strong>Surge Energy Mass</strong></td><td data-label="KNP / RX21 Wirewound">Very High (20–100× short pulse)</td><td data-label="NKNP Non-Inductive">High (bifilar core)</td><td data-label="CR-L / CR-M Cement">Extreme (high ceramic thermal mass)</td></tr>
+                <tr><td><strong>Auto-Insertion</strong></td><td data-label="KNP / RX21 Wirewound">T Tape / Bulk / M·F·FK</td><td data-label="NKNP Non-Inductive">T Tape / Bulk / M·F·FK</td><td data-label="CR-L / CR-M Cement">Partition Box (manual / wave)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="surge-sizing">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">ENERGÍA DE SOBRETENSIÓN</p>
+            <h2 class="fx-h2">Cálculo de Corriente de Arranque (Inrush) y Pulsos</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+          <article class="fx-card"><div class="fx-card-kicker">01 · Capacitor Pre-Charge Energy</div><h3>E = ½ × C × V²</h3><p>During bulk cap charging, roughly half the stored energy dissipates in the limiting resistor. A 470μF cap at 380V DC delivers ~33.9 J—requiring 3W–10W KNP or CR.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · Peak Voltage Verification</div><h3>V_peak ≤ √(P_pulse × R)</h3><p>Excessive peak voltage can arc between adjacent winding turns even when energy is low. Use ≥1W larger bodies or sleeved builds for 1.2/50μs surge paths.</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · UL 1412 Flameproof Safety</div><h3>Safe Fault Open-Circuit</h3><p>Under severe short-circuit faults, flameproof KNP and RXM open cleanly without flaming or dripping, supporting UL/IEC end-product certification.</p></article>
+        </div>
+        <div class="fx-diagram-box" style="margin-top:32px">
+          <img src="../../assets/images/thermal-pulse-curves.svg" alt="Curvas de Elevación de Temperatura (ΔT) y Sobrecarga de Pulso" width="1080" height="440" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">Elevación térmica superficial y factor de sobrecarga por pulso único.</p>
         </div>
       </div>
     </section>

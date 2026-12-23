@@ -168,7 +168,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=16">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=17">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -318,7 +318,112 @@
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--white" id="related">
+    <section class="fx-section fx-section--white" id="dimensions">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">DIMENSION &amp; ELECTRICAL RATINGS</p>
+            <h2 class="fx-h2">功率分档、外形尺寸与耐压参数</h2>
+          </div>
+          <p class="fx-section-desc">以下为各功率档位的典型机械尺寸与电气额定值；定制引脚成型（M/F/FK）或特殊阻值请于询价时注明。</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>OEM · M / F / FK — 功率分档、外形尺寸与耐压参数</caption>
+              <thead><tr><th>加工/包装类型</th><th>适用功率范围</th><th>关键尺寸/跨距</th><th>典型公差</th><th>产线装备</th><th>适配产线工艺</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">M 卧式成型</span></td><td class="fx-mono" data-label="适用功率范围">1/4W – 5W</td><td class="fx-mono" data-label="关键尺寸/跨距">跨距 P = 10.0 – 25.0 mm</td><td class="fx-mono" data-label="典型公差">±0.5 mm</td><td class="fx-mono" data-label="产线装备">5 台卧式成型机</td><td class="" data-label="适配产线工艺">手工插件 / 波峰焊</td></tr>
+                <tr><td><span class="fx-code">F 立式成型</span></td><td class="fx-mono" data-label="适用功率范围">1/4W – 5W</td><td class="fx-mono" data-label="关键尺寸/跨距">脚距 F = 5.0 / 7.5 mm</td><td class="fx-mono" data-label="典型公差">±0.5 mm</td><td class="fx-mono" data-label="产线装备">5 台立式散装机</td><td class="" data-label="适配产线工艺">紧凑型立插电源板</td></tr>
+                <tr><td><span class="fx-code">FK 内折防倾倒</span></td><td class="fx-mono" data-label="适用功率范围">1/2W – 5W</td><td class="fx-mono" data-label="关键尺寸/跨距">支架高 H1 = 3.0 – 6.0 mm</td><td class="fx-mono" data-label="典型公差">±0.5 mm</td><td class="fx-mono" data-label="产线装备">立式专用模具</td><td class="" data-label="适配产线工艺">防倾倒 / 防贴板散热</td></tr>
+                <tr><td><span class="fx-code">FBT 立式编带</span></td><td class="fx-mono" data-label="适用功率范围">MF 1/2W – 3W</td><td class="fx-mono" data-label="关键尺寸/跨距">孔距 12.7mm · 脚距 5.0mm</td><td class="fx-mono" data-label="典型公差">±0.3 mm</td><td class="fx-mono" data-label="产线装备">3 台立式编带机</td><td class="" data-label="适配产线工艺">立式自动插件机 (AI)</td></tr>
+                <tr><td><span class="fx-code">T52 / T63 轴向编带</span></td><td class="fx-mono" data-label="适用功率范围">1/8W – 5W</td><td class="fx-mono" data-label="关键尺寸/跨距">带距 52.4 / 63.5 mm</td><td class="fx-mono" data-label="典型公差">±1.5 mm</td><td class="fx-mono" data-label="产线装备">全自动编带线</td><td class="" data-label="适配产线工艺">卧式自动插件机 (AI)</td></tr>
+                <tr><td><span class="fx-code">绝缘套管加工</span></td><td class="fx-mono" data-label="适用功率范围">1/2W – 5W</td><td class="fx-mono" data-label="关键尺寸/跨距">散装 / T52 / F 型阻燃套管</td><td class="fx-mono" data-label="典型公差">耐压 ≥ 1.5kV</td><td class="fx-mono" data-label="产线装备">8 台套管成型专机</td><td class="" data-label="适配产线工艺">高压安规隔离防护</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="part-numbering">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">PART NUMBERING SYSTEM</p>
+            <h2 class="fx-h2">型号命名与订购编码规则</h2>
+          </div>
+          <p class="fx-section-desc">参照下列编码规则可直接生成 BOM 料号，缩短工程确认与打样周期。</p>
+        </div>
+        <div class="fx-pn-decoder">
+          <div class="fx-pn-seg"><div class="fx-pn-code">BASE</div><div class="fx-pn-label">基础型号</div><div class="fx-pn-desc">CF / MF / MOF / KNP / NKNP</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">FORM</div><div class="fx-pn-label">脚型代码</div><div class="fx-pn-desc">M 卧式 / F 立式 / FK 内折</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">P12.5</div><div class="fx-pn-label">成型跨距</div><div class="fx-pn-desc">按 PCB 孔距定制 (mm)</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">H4.0</div><div class="fx-pn-label">切脚/架高</div><div class="fx-pn-desc">引线留长或支架高度</div></div>
+          <div class="fx-pn-seg"><div class="fx-pn-code">SL-BK</div><div class="fx-pn-label">附加防护</div><div class="fx-pn-desc">可选阻燃黑/白套管</div></div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="reliability">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">RELIABILITY &amp; ENVIRONMENTAL QUALIFICATION</p>
+            <h2 class="fx-h2">IEC 60115-1 / GB/T 5729 可靠性与环境试验标准</h2>
+          </div>
+          <p class="fx-section-desc">依据国际与国标通用规范执行型式与抽检验证，确保长期负载稳定性与焊接可靠性。</p>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>IEC 60115-1 / GB/T 5729</caption>
+              <thead><tr><th>试验项目 (IEC 60115-1)</th><th>标准测试条件</th><th>判定标准 (ΔR 限值)</th><th>适用范围</th></tr></thead>
+              <tbody>
+                <tr><td><strong>短时过负荷 (Cl. 4.13)</strong></td><td data-label="标准测试条件">2.5 × 额定电压（≤2×最高工作电压），持续 5 秒</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">ΔR ≤ ±(1% ~ 2% R₀ + 0.05Ω)，无机械损伤</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>绝缘耐压 (Cl. 4.7)</strong></td><td data-label="标准测试条件">V 型金属块法，施加 350V–700V AC（50Hz）持续 1 分钟</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">无击穿、无闪络、无电弧痕迹</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>绝缘电阻 (Cl. 4.6)</strong></td><td data-label="标准测试条件">500V DC（或 100V DC 小功率）测量引线与本体间</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">≥ 1,000 MΩ（涂漆完好）</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>引线可焊性 (Cl. 4.17)</strong></td><td data-label="标准测试条件">245°C ± 5°C 无铅锡槽浸锡 3 ± 0.5 秒</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">引线润湿覆盖面积 ≥ 95%，无针孔</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>耐焊接热 (Cl. 4.18)</strong></td><td data-label="标准测试条件">260°C ± 5°C 浸锡 10 ± 1 秒（距本体 2mm）</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">ΔR ≤ ±(1% R₀ + 0.05Ω)，涂漆无龟裂</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>温度快速变化 (Cl. 4.19)</strong></td><td data-label="标准测试条件">−55°C (30min) ↔ +125°C/+155°C (30min)，循环 5 次</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">ΔR ≤ ±(1% R₀ + 0.05Ω)，无涂层剥落</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>稳态湿热 (Cl. 4.24)</strong></td><td data-label="标准测试条件">40°C ± 2°C，相对湿度 90%–95% RH，240–500 小时</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">ΔR ≤ ±(3% ~ 5% R₀ + 0.05Ω)</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+                <tr><td><strong>额定负载寿命 (Cl. 4.25)</strong></td><td data-label="标准测试条件">70°C 施加额定电压（通 1.5h / 断 0.5h），连续 1,000 小时</td><td class="fx-mono" data-label="判定标准 (ΔR 限值)">ΔR ≤ ±(2% ~ 5% R₀ + 0.05Ω)，标识清晰</td><td class="fx-mono-muted" data-label="适用范围">全系列</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="applications">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">TYPICAL CIRCUIT APPLICATIONS</p>
+            <h2 class="fx-h2">典型应用电路与工程选型要点</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+          <article class="fx-card"><div class="fx-card-kicker">01 · 波峰焊防浮高防倾倒</div><h3>FK / 青蛙腿支架脚型</h3><p>成型内折台阶精准卡住 PCB 焊盘孔，防止过波峰焊时电阻歪斜、浮高或紧贴基板烤焦焊盘。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">02 · 高压安规隔离</div><h3>F 型与 T52 绝缘套管</h3><p>为一次侧绕线或氧化膜电阻加装阻燃套管，直接通过安规爬电距离测试，减少产线手工套管成本。</p></article>
+          <article class="fx-card"><div class="fx-card-kicker">03 · 自动插件机无缝上料</div><h3>T52 轴向与 FBT 立式弹药盒</h3><p>严格控制编带累积孔距误差与引线平直度，降低 AI 自动插件机抛料率至行业低位。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">ENGINEERING FAQ</p>
+            <h2 class="fx-h2">常见工程技术与采购问答</h2>
+          </div>
+        </div>
+        <div class="fx-faq-list">
+          <details class="fx-faq-item" open><summary>定制成型需要开模费吗？打样需要多久？</summary><div class="fx-faq-body">常规 M 卧式、F/FK 立式及常见跨距（10/12.5/15/20mm）均有现成模具，免开模费，3–5 天出样；特殊异形脚按图纸评估。</div></details>
+          <details class="fx-faq-item"><summary>切脚长度的公差可以控制到多少？</summary><div class="fx-faq-body">标准切脚长度公差为 ±0.5 mm，如有自动化夹具或超薄外壳要求，可在询价时说明加严控制。</div></details>
+          <details class="fx-faq-item"><summary>绝缘套管采用什么材质？耐温多少？</summary><div class="fx-faq-body">常规提供 UL 认证阻燃 PVC（105°C）及耐高温硅胶玻璃纤维套管（200°C+），按电阻实际工作温升匹配。</div></details>
+          <details class="fx-faq-item"><summary>如何提供成型需求给华星工程团队？</summary><div class="fx-faq-body">只需在询盘中写明：基础型号、PCB 孔距（Pitch）、本体距板高度（H）与切脚长度（L），或直接邮件发送 CAD/PDF 简图至 sales@hx-ohm.com。</div></details>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="related">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
