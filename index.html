@@ -385,7 +385,7 @@
   <link rel="preload" href="assets/images/hero-flagship.webp" as="image" type="image/webp">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=4">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=6">
 </head>
 <body class="flagship-home">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -398,10 +398,11 @@
         </span>
       </a>
       <nav class="fx-nav" id="primary-nav" aria-label="Primary navigation">
-          <a href="#families" data-i18n="fx.nav.families">Families</a>
-          <a href="#selector" data-i18n="fx.nav.selector">Spec Matrix</a>
-          <a href="#manufacturing" data-i18n="fx.nav.manufacturing">Manufacturing</a>
-          <a href="#rfq" data-i18n="fx.nav.contact">RFQ</a>
+          <a href="products.html" data-i18n="nav.products">Products</a>
+          <a href="technical-data.html" data-i18n="nav.technical">Technical Data</a>
+          <a href="quality.html" data-i18n="nav.quality">Quality</a>
+          <a href="about-us.html" data-i18n="nav.about">About</a>
+          <a href="contact-us.html" data-i18n="nav.contact">Contact</a>
       </nav>
       <div class="fx-actions">
         <div class="language-picker fx-lang" data-language-picker>
@@ -490,6 +491,7 @@
             </div>
           </article>
         </div>
+        <p class="fx-section-action"><a href="products.html"><span data-i18n="fx.pillars.action">View all product details</span><span aria-hidden="true">→</span></a></p>
       </div>
     </section>
     <section class="fx-section fx-section--subtle" id="selector">
@@ -582,6 +584,7 @@
           <div class="fx-table-empty" id="series-empty" hidden data-i18n="fx.table.empty">No matching resistor series found.</div>
         </div>
         <p class="fx-selector-note" data-i18n="fx.selector.footnote">Family-level summary ratings. Exact derating curves, test limits, and dimensions are confirmed per part number on the acknowledgement sheet.</p>
+        <p class="fx-section-action"><a href="technical-data.html"><span data-i18n="products.technicalLink">View full 7-series technical data</span><span aria-hidden="true">→</span></a></p>
       </div>
     </section>
     <section class="fx-mfg" id="manufacturing">
@@ -727,9 +730,16 @@
       <div class="fx-footer-company">© <span data-year>2026</span> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
       <div class="fx-footer-meta"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">ICP 07500667</a><span>·</span><a href="terms.html" data-i18n="footer.terms">Terms &amp; privacy</a><span>·</span><a href="terms.html#privacy" data-i18n="footer.privacy">Privacy Policy</a><span>·</span><a href="llms.txt">llms.txt</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
+    <div class="fx-shell fx-footer-nav">
+      <a href="products.html" data-i18n="nav.products">Products</a>
+      <a href="technical-data.html" data-i18n="nav.technical">Technical Data</a>
+      <a href="quality.html" data-i18n="nav.quality">Quality</a>
+      <a href="about-us.html" data-i18n="nav.about">About</a>
+      <a href="contact-us.html" data-i18n="nav.contact">Contact</a>
+    </div>
   </footer>
   <script src="assets/js/main.js?v=9" defer></script>
-  <script src="assets/js/global.js?v=11" defer></script>
+  <script src="assets/js/global.js?v=12" defer></script>
   <script src="assets/js/agent-tools.js?v=3" defer></script>
   <script src="assets/js/flagship.js?v=3" defer></script>
 </body>

@@ -236,3 +236,4 @@ window.HX_I18N["zh"].messages["fx.filter.all"] = "全部系列 (7)";
 window.HX_I18N["zh"].messages["form.sending"] = "正在提交询价…";
 window.HX_I18N["zh"].messages["form.success"] = "已收到您的询价，工程团队将在 24 小时内回复。";
 window.HX_I18N["zh"].messages["form.fallback"] = "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。";
+window.HX_I18N["zh"].messages["fx.pillars.action"] = "查看全部产品详情";

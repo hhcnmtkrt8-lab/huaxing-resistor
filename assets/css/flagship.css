@@ -279,6 +279,34 @@ button, input, select, textarea { font: inherit; }
 }
 .fx-lang-link:hover { background: rgba(255, 255, 255, 0.09); border-color: rgba(255, 255, 255, 0.35); }
 
+
+.fx-section-action { margin-top: 32px; text-align: right; }
+.fx-section-action a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 4px;
+  color: var(--ink-dark);
+  border-bottom: 1px solid var(--copper);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.fx-section-action a:hover { color: var(--copper); }
+.fx-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px;
+}
+.fx-footer-nav a { color: rgba(255, 255, 255, 0.62); text-decoration: none; }
+.fx-footer-nav a:hover { color: #fff; }
+@media (max-width: 600px) { .fx-section-action { text-align: left; } }
+
 /* ---------- Shared shell and section primitives ---------- */
 .fx-shell {
   width: min(calc(100% - (var(--fx-gutter) * 2)), 1280px);
@@ -482,13 +510,13 @@ html[lang="zh-CN"] .fx-h2 em { font-style: normal; font-weight: 500; letter-spac
 .fx-lang .language-menu button:hover,
 .fx-lang .language-menu button.is-current { color: #fff; background: rgba(255, 255, 255, 0.08); }
 .fx-lang .language-menu button em { color: rgba(255, 255, 255, 0.4); }
-@media (min-width: 860px) {
+@media (min-width: 960px) {
   .fx-nav { display: flex; }
   .fx-nav-toggle { display: none; }
   .fx-lang .language-trigger [data-language-name] { display: inline; }
 }
 
-@media (max-width: 859px) {
+@media (max-width: 959px) {
   .fx-nav {
     position: fixed;
     top: 64px;

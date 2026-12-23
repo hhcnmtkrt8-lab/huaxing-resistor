@@ -236,3 +236,4 @@ window.HX_I18N["vi"].messages["fx.filter.all"] = "Tất cả dòng (7)";
 window.HX_I18N["vi"].messages["form.sending"] = "Đang gửi yêu cầu của bạn…";
 window.HX_I18N["vi"].messages["form.success"] = "Đã nhận yêu cầu. Đội ngũ kỹ thuật sẽ phản hồi trong vòng 24 giờ.";
 window.HX_I18N["vi"].messages["form.fallback"] = "Biểu mẫu trực tuyến tạm thời không khả dụng. Chúng tôi đã chuẩn bị email và sao chép tóm tắt yêu cầu; vui lòng gửi qua ứng dụng email.";
+window.HX_I18N["vi"].messages["fx.pillars.action"] = "Xem tất cả chi tiết sản phẩm";

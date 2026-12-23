@@ -34,7 +34,7 @@
     if (loadingLocales.has(locale)) return loadingLocales.get(locale);
     const promise = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = `assets/i18n/${locale}.js?v=6`;
+      script.src = `assets/i18n/${locale}.js?v=7`;
       script.async = true;
       script.onload = () => {
         const data = window.HX_I18N && window.HX_I18N[locale];

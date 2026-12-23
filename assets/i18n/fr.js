@@ -236,3 +236,4 @@ window.HX_I18N["fr"].messages["fx.filter.all"] = "Toutes séries (7)";
 window.HX_I18N["fr"].messages["form.sending"] = "Envoi de votre demande…";
 window.HX_I18N["fr"].messages["form.success"] = "Demande reçue. Notre équipe technique répondra sous 24 heures.";
 window.HX_I18N["fr"].messages["form.fallback"] = "Le formulaire en ligne est indisponible. Un e-mail a été préparé et le résumé de la demande a été copié ; envoyez-le depuis votre messagerie.";
+window.HX_I18N["fr"].messages["fx.pillars.action"] = "Voir tous les détails produits";
