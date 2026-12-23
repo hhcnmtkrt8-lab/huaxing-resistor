@@ -44,6 +44,7 @@ window.HX_I18N["fr"] = {
     "products.title1": "La bonne résistance",
     "products.title2": "pour le monde réel.",
     "products.lede": "Choisissez selon la construction et l'application. Nos ingénieurs transforment résistance, puissance, tolérance, encombrement et conditionnement en une spécification prête à produire.",
+    "products.technicalLink": "Voir les données techniques des 7 séries",
     "filters.all": "Tous les produits",
     "filters.wirewound": "Bobinées",
     "filters.film": "Couche",
@@ -164,6 +165,7 @@ window.HX_I18N["fr"] = {
     "footer.about": "À propos",
     "footer.contactPage": "Page de contact",
     "footer.terms": "Conditions et confidentialité",
-    "footer.privacy": "Politique de confidentialité"
+    "footer.privacy": "Politique de confidentialité",
+    "footer.technical": "Données techniques"
   }
 };

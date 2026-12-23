@@ -44,6 +44,7 @@ window.HX_I18N["pt-br"] = {
     "products.title1": "O resistor certo",
     "products.title2": "para o mundo real.",
     "products.lede": "Escolha por construção e aplicação. Nossos engenheiros transformam resistência, potência, tolerância, dimensões e embalagem em uma especificação pronta para produção.",
+    "products.technicalLink": "Ver dados técnicos completos das 7 séries",
     "filters.all": "Todos os produtos",
     "filters.wirewound": "Fio",
     "filters.film": "Filme",
@@ -164,6 +165,7 @@ window.HX_I18N["pt-br"] = {
     "footer.about": "Sobre nós",
     "footer.contactPage": "Página de contato",
     "footer.terms": "Termos e privacidade",
-    "footer.privacy": "Política de privacidade"
+    "footer.privacy": "Política de privacidade",
+    "footer.technical": "Dados técnicos"
   }
 };

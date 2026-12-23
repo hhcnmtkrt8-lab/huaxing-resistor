@@ -44,6 +44,7 @@ window.HX_I18N["zh"] = {
     "products.title1": "真正适合现场的",
     "products.title2": "那一颗电阻器。",
     "products.lede": "按结构与应用选择产品。工程师会结合阻值、功率、精度、安装空间和包装方式，整理成可直接生产的规格。",
+    "products.technicalLink": "查看完整七大系列技术资料",
     "filters.all": "全部产品",
     "filters.wirewound": "绕线电阻器",
     "filters.film": "膜式电阻器",
@@ -164,6 +165,7 @@ window.HX_I18N["zh"] = {
     "footer.about": "关于我们",
     "footer.contactPage": "联系我们",
     "footer.terms": "条款与隐私",
-    "footer.privacy": "隐私政策"
+    "footer.privacy": "隐私政策",
+    "footer.technical": "技术资料"
   }
 };

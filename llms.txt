@@ -19,6 +19,7 @@ Email: szxyhx@163.com
 - [Chinese full site](https://hx-ohm.com/zh.html): Full Chinese-language version of the website.
 - [Product catalogue (Chinese)](https://hx-ohm.com/products.html): Searchable catalogue with specifications.
 - [Quality (Chinese)](https://hx-ohm.com/quality.html): Manufacturing process, certifications and RXM parameters.
+- [Technical data (English)](https://hx-ohm.com/technical-data.html): Seven resistor families with family-level main ratings, packaging, equipment counts and inspection capability.
 - [About (Chinese)](https://hx-ohm.com/about.html): Company history, manufacturing capabilities and factory information.
 - [Contact (Chinese)](https://hx-ohm.com/contact.html): Chinese contact details and the inquiry form.
 
@@ -36,6 +37,7 @@ Email: szxyhx@163.com
 ## Capabilities
 
 - 8 automated resistor production lines.
+- Primary production equipment: 110 winding machines, 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines; actual lead time and capacity depend on model mix, specifications and order schedule.
 - 4 core resistor families: wirewound, carbon film, metal film, metal oxide film.
 - Custom resistance, power, tolerance, lead forming, taping and packaging.
 - Quality documentation on request; certification scope and validity are confirmed per product and model before ordering.

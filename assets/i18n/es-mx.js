@@ -44,6 +44,7 @@ window.HX_I18N["es-mx"] = {
     "products.title1": "La resistencia correcta",
     "products.title2": "para el mundo real.",
     "products.lede": "Elija por construcción y aplicación. Nuestros ingenieros convierten resistencia, potencia, tolerancia, tamaño y embalaje en una especificación lista para producir.",
+    "products.technicalLink": "Ver datos técnicos completos de las 7 series",
     "filters.all": "Todos los productos",
     "filters.wirewound": "Bobinadas",
     "filters.film": "Película",
@@ -164,6 +165,7 @@ window.HX_I18N["es-mx"] = {
     "footer.about": "Sobre nosotros",
     "footer.contactPage": "Página de contacto",
     "footer.terms": "Términos y privacidad",
-    "footer.privacy": "Política de privacidad"
+    "footer.privacy": "Política de privacidad",
+    "footer.technical": "Datos técnicos"
   }
 };

@@ -2243,3 +2243,36 @@ h2 {
 :root {
   --header-h-fallback: 78px;
 }
+
+/* Link from the product overview to the full family-level technical data */
+.products-tech-link {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+.products-tech-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 6px;
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.products-tech-link a:hover {
+  color: var(--accent-deep);
+  border-color: var(--accent-deep);
+}
+
+@media (max-width: 640px) {
+  .products-tech-link {
+    justify-content: flex-start;
+  }
+}

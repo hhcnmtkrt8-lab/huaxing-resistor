@@ -27,12 +27,25 @@
 - High-power resistor: multiple body styles for power, braking and industrial-control applications with demanding thermal loads.
 - Additional Chinese catalogue entries include leadless wirewound resistors, sleeve resistors and non-inductive cement resistors.
 
+## Series reference (family-level)
+
+- CF / RT carbon film: 1/8W–5W; 1Ω–10MΩ; ±5% (J); TCR +350 to −1000 ppm/°C; T taped or B/P bulk.
+- MF / RJ metal film: 1/8W–3W; 1Ω–1MΩ; ±1%; ±100 ppm/°C; T taped, B/P bulk, and FBT vertical taping on selected sizes.
+- MOF / RY metal oxide film: 1/4W–5W (including WS-code sizes); 0.1Ω–560kΩ; G ±2% / J ±5%; ±350 ppm/°C; T taped or B/P bulk.
+- KNP / RX21 flame-retardant lacquer wirewound: 1/4W–5W (including WS-code sizes); 0.1Ω–2.2kΩ by power; ±5% (J); TCR ±300 ppm/°C at R≥10Ω, ±500 ppm/°C at 5Ω<R<10Ω, not specified at R<5Ω; B/P bulk or T taped.
+- NKNP non-inductive wirewound: 1/2W–5W (including 5WS); 0.1Ω–43Ω by power; ±5% (J); TCR per current acknowledgement; T taped or B/P bulk.
+- RXM double-cap wirewound MELF: sizes 0207 / 0309 / 0410 / 0411 (rated power per acknowledgement); 1Ω–100Ω; F ±1% / G ±2% / J ±5%; embossed carrier tape or reel.
+- CR cement: CR-L 1–40W; CR-M 2–10W; resistance by power and core; J ±5% / K ±10%; TCR film core ±700 ppm/°C and wirewound core ±300 ppm/°C.
+- Family-level summaries only. Power, tolerance, TCR, dimensions and packaging vary by size and resistance. Temperature derating curves, detailed test limits, colour-code tables and carton quantities are confirmed against the current acknowledgement sheet for the exact part number. See https://hx-ohm.com/technical-data.html.
+
 ## Manufacturing and quality
 
 - Typical process: incoming material confirmation → winding or film formation → welding and cutting → coating and marking → forming or taping → inspection and packaging. Specific processes depend on the product series.
 - Published quality and compliance information includes ISO 9001, UL, CQC and RoHS/SVHC. The company states that certification and test scope depend on the specific product and model, and current certificates, reports and declarations should be requested before purchase.
 - The Chinese quality page lists these historical quality statements: ISO 9000 certification in 2008; UL safety certification for wirewound resistors in February 2013; and CQC certification information (including CQC23001411224, 11226 and 11228 series). Always confirm current validity for the exact part number.
 - Quality system covers incoming materials, production, inspection and batch records. Samples, documentation and batch production follow one agreed specification.
+- Primary production equipment: 110 winding machines (8 leadless single-head and 102 leaded), 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines (forming-machine total is the sum of the listed categories). Actual lead time and production capacity depend on resistor series, specifications, and order schedule.
+- Internal quality management targets: customer satisfaction above 80 points; monthly finished-batch defect rate below 0.5%; on-time delivery above 98%. These figures represent internal quality management targets.
 
 ## RXM wirewound MELF technical reference (from the Chinese quality page)
 
@@ -50,6 +63,7 @@ Send the product type, resistance, power rating, tolerance, dimensions or assemb
 - Homepage (English, with language selector): https://hx-ohm.com/
 - About us (English): https://hx-ohm.com/about-us.html
 - Contact (English): https://hx-ohm.com/contact-us.html
+- Technical data (English): https://hx-ohm.com/technical-data.html
 - Terms of Use and Privacy (English): https://hx-ohm.com/terms.html
 - Chinese full site: https://hx-ohm.com/zh.html
 - Chinese product catalogue: https://hx-ohm.com/products.html
