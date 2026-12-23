@@ -119,7 +119,7 @@
   <meta property="og:locale:alternate" content="zh_CN">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=8">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -162,7 +162,7 @@
         </div>
       </div>
     </section>
-    <section class="fx-section fx-section--white">
+    <section class="fx-section fx-section--white" id="spec-table">
       <div class="fx-shell">
         <div class="fx-prose">
           <p>From carbon film to non-inductive wirewound and double-cap MELF resistors, the same engineering conversation sits behind every family.</p>
@@ -171,65 +171,65 @@
         </div>
         <div class="fx-table-wrap">
           <div class="fx-table-scroll">
-            <table class="fx-table">
+            <table class="fx-table fx-table--responsive">
               <caption>Family-level main ratings — company product literature, December 2026</caption>
               <thead><tr><th>Family / construction</th><th>Construction</th><th>Power / package</th><th>Resistance</th><th>Tolerance &amp; TCR</th><th>Packaging</th></tr></thead>
               <tbody>
-              <tr>
+              <tr id="series-cf">
                 <td><span class="fx-code">CF / RT</span><div class="fx-row-name">Carbon film resistor</div></td>
-                <td>Carbon film, axial</td>
-                <td class="fx-mono">1/8W–5W</td>
-                <td class="fx-mono">1Ω–10MΩ</td>
-                <td class="fx-mono-muted">±5% (J); +350 to −1000 ppm/°C</td>
-                <td>T taped; B/P bulk</td>
+                <td data-label="Construction">Carbon film, axial</td>
+                <td class="fx-mono" data-label="Power / package">1/8W–5W</td>
+                <td class="fx-mono" data-label="Resistance">1Ω–10MΩ</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">±5% (J); +350 to −1000 ppm/°C</td>
+                <td data-label="Packaging">T taped; B/P bulk</td>
               </tr>
-              <tr>
+              <tr id="series-mf">
                 <td><span class="fx-code">MF / RJ</span><div class="fx-row-name">Metal film resistor</div></td>
-                <td>Metal film, low noise</td>
-                <td class="fx-mono">1/8W–3W</td>
-                <td class="fx-mono">1Ω–1MΩ</td>
-                <td class="fx-mono-muted">±1%; ±100 ppm/°C</td>
-                <td>T taped; B/P bulk; FBT vertical on selected sizes</td>
+                <td data-label="Construction">Metal film, low noise</td>
+                <td class="fx-mono" data-label="Power / package">1/8W–3W</td>
+                <td class="fx-mono" data-label="Resistance">1Ω–1MΩ</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">±1%; ±100 ppm/°C</td>
+                <td data-label="Packaging">T taped; B/P bulk; FBT vertical on selected sizes</td>
               </tr>
-              <tr>
+              <tr id="series-mof">
                 <td><span class="fx-code">MOF / RY</span><div class="fx-row-name">Metal oxide film resistor</div></td>
-                <td>Metal oxide film, axial</td>
-                <td class="fx-mono">1/4W–5W (incl. WS)</td>
-                <td class="fx-mono">0.1Ω–560kΩ</td>
-                <td class="fx-mono-muted">G ±2% / J ±5%; ±350 ppm/°C</td>
-                <td>T taped; B/P bulk</td>
+                <td data-label="Construction">Metal oxide film, axial</td>
+                <td class="fx-mono" data-label="Power / package">1/4W–5W (incl. WS)</td>
+                <td class="fx-mono" data-label="Resistance">0.1Ω–560kΩ</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">G ±2% / J ±5%; ±350 ppm/°C</td>
+                <td data-label="Packaging">T taped; B/P bulk</td>
               </tr>
-              <tr>
+              <tr id="series-knp">
                 <td><span class="fx-code">KNP / RX21</span><div class="fx-row-name">Flame-retardant lacquer wirewound</div></td>
-                <td>Wirewound, lacquer coated</td>
-                <td class="fx-mono">1/4W–5W (incl. WS)</td>
-                <td class="fx-mono">0.1Ω–2.2kΩ (by power)</td>
-                <td class="fx-mono-muted">±5% (J); TCR by band: ±300 ppm/°C at R≥10Ω; ±500 ppm/°C at 5Ω&lt;R&lt;10Ω; not specified at R&lt;5Ω</td>
-                <td>B/P bulk; T taped</td>
+                <td data-label="Construction">Wirewound, lacquer coated</td>
+                <td class="fx-mono" data-label="Power / package">1/4W–5W (incl. WS)</td>
+                <td class="fx-mono" data-label="Resistance">0.1Ω–2.2kΩ (by power)</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">±5% (J); TCR by band: ±300 ppm/°C at R≥10Ω; ±500 ppm/°C at 5Ω&lt;R&lt;10Ω; not specified at R&lt;5Ω</td>
+                <td data-label="Packaging">B/P bulk; T taped</td>
               </tr>
-              <tr>
+              <tr id="series-nknp">
                 <td><span class="fx-code">NKNP</span><div class="fx-row-name">Non-inductive wirewound resistor</div></td>
-                <td>Non-inductive winding, lacquer coated</td>
-                <td class="fx-mono">1/2W–5W (incl. 5WS)</td>
-                <td class="fx-mono">0.1Ω–43Ω (by power)</td>
-                <td class="fx-mono-muted">±5% (J); TCR per acknowledgement</td>
-                <td>T taped; B/P bulk</td>
+                <td data-label="Construction">Non-inductive winding, lacquer coated</td>
+                <td class="fx-mono" data-label="Power / package">1/2W–5W (incl. 5WS)</td>
+                <td class="fx-mono" data-label="Resistance">0.1Ω–43Ω (by power)</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">±5% (J); TCR per acknowledgement</td>
+                <td data-label="Packaging">T taped; B/P bulk</td>
               </tr>
-              <tr>
+              <tr id="series-rxm">
                 <td><span class="fx-code">RXM</span><div class="fx-row-name">Double-cap wirewound MELF</div></td>
-                <td>Wirewound MELF, dual end-cap</td>
-                <td class="fx-mono">0207 / 0309 / 0410 / 0411; rated power per acknowledgement</td>
-                <td class="fx-mono">1Ω–100Ω</td>
-                <td class="fx-mono-muted">F ±1% / G ±2% / J ±5%</td>
-                <td>Embossed carrier tape; reel</td>
+                <td data-label="Construction">Wirewound MELF, dual end-cap</td>
+                <td class="fx-mono" data-label="Power / package">0207 / 0309 / 0410 / 0411; rated power per acknowledgement</td>
+                <td class="fx-mono" data-label="Resistance">1Ω–100Ω</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">F ±1% / G ±2% / J ±5%</td>
+                <td data-label="Packaging">Embossed carrier tape; reel</td>
               </tr>
-              <tr>
+              <tr id="series-cr">
                 <td><span class="fx-code">CR</span><div class="fx-row-name">Cement resistor</div></td>
-                <td>Wirewound or film core, cement case</td>
-                <td class="fx-mono">CR-L 1–40W; CR-M 2–10W</td>
-                <td class="fx-mono">By power and core (e.g. CR-L 1W: wirewound 0.1Ω–22Ω; film 25Ω–56kΩ)</td>
-                <td class="fx-mono-muted">J ±5% / K ±10%; TCR: film ±700 ppm/°C; wirewound ±300 ppm/°C</td>
-                <td>Per acknowledgement</td>
+                <td data-label="Construction">Wirewound or film core, cement case</td>
+                <td class="fx-mono" data-label="Power / package">CR-L 1–40W; CR-M 2–10W</td>
+                <td class="fx-mono" data-label="Resistance">By power and core (e.g. CR-L 1W: wirewound 0.1Ω–22Ω; film 25Ω–56kΩ)</td>
+                <td class="fx-mono-muted" data-label="Tolerance &amp; TCR">J ±5% / K ±10%; TCR: film ±700 ppm/°C; wirewound ±300 ppm/°C</td>
+                <td data-label="Packaging">Per acknowledgement</td>
               </tr>
               </tbody>
             </table>
@@ -346,6 +346,6 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/flagship.js?v=5" defer></script>
+  <script src="assets/js/flagship.js?v=6" defer></script>
 </body>
 </html>

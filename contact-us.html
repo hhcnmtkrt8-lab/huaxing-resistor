@@ -91,7 +91,7 @@
   <meta property="og:locale:alternate" content="zh_CN">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=8">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -148,9 +148,9 @@
             <span class="fx-contact-sub">Datasheets, drawings and quotations</span>
           </article>
           <article class="fx-contact-card">
-            <div class="fx-contact-label">WhatsApp / WeChat</div>
-            <strong>Contact the sales team for current business messaging details</strong>
-            <span class="fx-contact-sub">The official WhatsApp number and WeChat QR are provided by the sales team.</span>
+            <div class="fx-contact-label">Direct Desk · WhatsApp / WeChat</div>
+            <a class="fx-contact-main" href="#inquiry">Connect with sales engineering →</a>
+            <span class="fx-contact-sub">Share your WhatsApp or WeChat ID in the RFQ form below for 1-business-day follow-up on drawings and samples.</span>
           </article>
           <article class="fx-contact-card">
             <div class="fx-contact-label">Production floor</div>
@@ -178,11 +178,13 @@
             <label class="fx-field"><span>Name *</span><input name="name" type="text" autocomplete="name" required></label>
             <label class="fx-field"><span>Company</span><input name="company" type="text" autocomplete="organization"></label>
             <label class="fx-field"><span>Work email *</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="fx-field"><span>Phone / WhatsApp</span><input name="contact" type="tel" autocomplete="tel" placeholder="Optional for faster engineering follow-up"></label>
             <label class="fx-field"><span>Country / region</span><input name="country" type="text" autocomplete="country-name"></label>
-            <label class="fx-field"><span>Series / model</span><select name="product" id="global-product"><option value="">Select a product</option><option value="nonInductive">Non-inductive wirewound resistor</option><option value="wirewound">Wirewound resistor</option><option value="rxm">RXM wirewound MELF resistor</option><option value="carbon">Carbon film resistor</option><option value="metal">Metal film resistor</option><option value="oxide">Metal oxide film resistor</option><option value="forming">Lead forming &amp; assembly</option><option value="highPower">High-power resistor</option></select></label>
-            <label class="fx-field"><span>Estimated quantity</span><input name="quantity" type="text" placeholder="1,000 pcs"></label>
+            <label class="fx-field"><span>Estimated quantity</span><input name="quantity" type="text" inputmode="numeric" placeholder="1,000 pcs"></label>
+            <label class="fx-field fx-field--wide"><span>Series / model</span><select name="product" id="global-product"><option value="">Select a product</option><option value="nonInductive">Non-inductive wirewound resistor</option><option value="wirewound">Wirewound resistor</option><option value="rxm">RXM wirewound MELF resistor</option><option value="carbon">Carbon film resistor</option><option value="metal">Metal film resistor</option><option value="oxide">Metal oxide film resistor</option><option value="forming">Lead forming &amp; assembly</option><option value="highPower">High-power resistor</option></select></label>
             <label class="fx-field fx-field--wide"><span>Requirement *</span><textarea name="message" required placeholder="Series/model, resistance, power rating, tolerance, dimensions or forming, estimated quantity, target date..."></textarea></label>
           </div>
+          <div class="fx-form-sla"><span>Factory engineering reply within 1 business day</span><span>·</span><span>Samples, custom lead forming &amp; acknowledgement sheets supported</span></div>
           <div class="fx-form-actions">
             <button class="fx-form-btn" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
             <button class="fx-form-btn fx-form-btn--secondary" type="button" data-fx-copy>Copy RFQ</button>
@@ -228,7 +230,7 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/flagship.js?v=5" defer></script>
+  <script src="assets/js/flagship.js?v=6" defer></script>
   <script src="assets/js/agent-tools.js?v=4" defer></script>
 </body>
 </html>

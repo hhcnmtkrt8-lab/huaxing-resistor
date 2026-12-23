@@ -165,7 +165,7 @@
   <meta property="og:locale:alternate" content="en_US">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=8">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -222,9 +222,9 @@
             <span class="fx-contact-sub">规格书、图纸与询价</span>
           </article>
           <article class="fx-contact-card">
-            <div class="fx-contact-label">WhatsApp / 微信</div>
-            <strong>商务联系方式由销售团队提供</strong>
-            <span class="fx-contact-sub">请联系销售团队获取当前 WhatsApp 号码与微信二维码。</span>
+            <div class="fx-contact-label">即时沟通 · 微信 / WhatsApp</div>
+            <a class="fx-contact-main" href="#inquiry">预约销售工程师直连 →</a>
+            <span class="fx-contact-sub">在下方询价单留存微信或 WhatsApp，工作日 24 小时内由专人对接样品与图纸。</span>
           </article>
           <article class="fx-contact-card">
             <div class="fx-contact-label">制造基地</div>
@@ -252,14 +252,16 @@
             <label class="fx-field"><span>姓名 *</span><input name="name" type="text" autocomplete="name" required></label>
             <label class="fx-field"><span>公司名称</span><input name="company" type="text" autocomplete="organization"></label>
             <label class="fx-field"><span>工作邮箱 *</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="fx-field"><span>电话 / 微信</span><input name="contact" type="tel" autocomplete="tel" placeholder="方便工程与样品对接"></label>
             <label class="fx-field"><span>国家 / 地区</span><input name="country" type="text" autocomplete="country-name"></label>
-            <label class="fx-field"><span>产品系列 / 型号</span><select name="product" id="global-product"><option value="">请选择产品 / 系列</option><option value="nonInductive">无感绕线电阻器</option><option value="wirewound">绕线电阻器</option><option value="rxm">RXM 线绕型晶圆电阻器</option><option value="carbon">碳膜电阻器</option><option value="metal">金属膜电阻器</option><option value="oxide">金属氧化膜电阻器</option><option value="forming">引脚成型与编带</option><option value="highPower">大功率电阻器</option></select></label>
-            <label class="fx-field"><span>预计数量</span><input name="quantity" type="text" placeholder="1,000 pcs"></label>
+            <label class="fx-field"><span>预计数量</span><input name="quantity" type="text" inputmode="numeric" placeholder="1,000 pcs"></label>
+            <label class="fx-field fx-field--wide"><span>产品系列 / 型号</span><select name="product" id="global-product"><option value="">请选择产品 / 系列</option><option value="nonInductive">无感绕线电阻器</option><option value="wirewound">绕线电阻器</option><option value="rxm">RXM 线绕型晶圆电阻器</option><option value="carbon">碳膜电阻器</option><option value="metal">金属膜电阻器</option><option value="oxide">金属氧化膜电阻器</option><option value="forming">引脚成型与编带</option><option value="highPower">大功率电阻器</option></select></label>
             <label class="fx-field fx-field--wide"><span>技术需求 *</span><textarea name="message" required placeholder="例如：阻值、功率、精度、封装/引脚成型、预计批量与交期..."></textarea></label>
           </div>
+          <div class="fx-form-sla"><span>工作日 24 小时内由原厂工程团队回复</span><span>·</span><span>支持样品确认、成型定制与承认书核对</span></div>
           <div class="fx-form-actions">
             <button class="fx-form-btn" type="submit">提交询价 <span aria-hidden="true">→</span></button>
-            <button class="fx-form-btn fx-form-btn--secondary" type="button" data-fx-copy>复制询价内容</button>
+            <button class="fx-form-btn fx-form-btn--secondary" type="button" data-fx-copy>复制询价摘要</button>
             <a class="fx-form-btn fx-form-btn--secondary" href="mailto:szxyhx@163.com">szxyhx@163.com</a>
           </div>
           <p class="fx-form-status" data-fx-status role="status" aria-live="polite"></p>
@@ -302,7 +304,7 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/flagship.js?v=5" defer></script>
+  <script src="assets/js/flagship.js?v=6" defer></script>
   <script src="assets/js/agent-tools.js?v=4" defer></script>
 </body>
 </html>

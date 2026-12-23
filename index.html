@@ -365,7 +365,7 @@
   <meta property="og:locale:alternate" content="zh_CN">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=8">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
 </head>
 <body class="flagship-home">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -477,71 +477,71 @@
         </div>
         <div class="fx-table-wrap">
           <div class="fx-table-scroll">
-            <table class="fx-table">
+            <table class="fx-table fx-table--responsive">
               <thead><tr><th data-i18n="fx.table.series">Series / Model</th><th data-i18n="fx.table.construction">Construction</th><th data-i18n="fx.table.power">Power / Package</th><th data-i18n="fx.table.resistance">Resistance</th><th data-i18n="fx.table.tolerance">Tolerance & TCR</th><th data-i18n="fx.table.packaging">Packaging</th><th data-i18n="fx.table.action">Action</th></tr></thead>
               <tbody id="series-tbody">
             <tr data-cat="film">
               <td><div class="fx-code">CF / RT</div><span class="fx-row-name" data-i18n="product.carbon.name">Carbon Film</span></td>
-              <td>Carbon film, axial</td>
-              <td class="fx-mono">1/8W–5W</td>
-              <td class="fx-mono">1Ω–10MΩ</td>
-              <td class="fx-mono-muted">±5% (J); +350 to −1000 ppm/°C</td>
-              <td>T taped; B/P bulk</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="CF / RT" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Carbon film, axial</td>
+              <td class="fx-mono" data-label="Power / Package">1/8W–5W</td>
+              <td class="fx-mono" data-label="Resistance">1Ω–10MΩ</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±5% (J); +350 to −1000 ppm/°C</td>
+              <td data-label="Packaging">T taped; B/P bulk</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="CF / RT" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
             <tr data-cat="film">
               <td><div class="fx-code">MF / RJ</div><span class="fx-row-name" data-i18n="product.metal.name">Metal Film</span></td>
-              <td>Metal film, low noise</td>
-              <td class="fx-mono">1/8W–3W</td>
-              <td class="fx-mono">1Ω–1MΩ</td>
-              <td class="fx-mono-muted">±1%; ±100 ppm/°C</td>
-              <td>T taped; B/P bulk; FBT</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="MF / RJ" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Metal film, low noise</td>
+              <td class="fx-mono" data-label="Power / Package">1/8W–3W</td>
+              <td class="fx-mono" data-label="Resistance">1Ω–1MΩ</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±1%; ±100 ppm/°C</td>
+              <td data-label="Packaging">T taped; B/P bulk; FBT</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="MF / RJ" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
             <tr data-cat="film">
               <td><div class="fx-code">MOF / RY</div><span class="fx-row-name" data-i18n="product.oxide.name">Metal Oxide Film</span></td>
-              <td>Metal oxide film, axial</td>
-              <td class="fx-mono">1/4W–5W (incl. WS)</td>
-              <td class="fx-mono">0.1Ω–560kΩ</td>
-              <td class="fx-mono-muted">±2% (G) / ±5% (J); ±350 ppm/°C</td>
-              <td>T taped; B/P bulk</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="MOF / RY" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Metal oxide film, axial</td>
+              <td class="fx-mono" data-label="Power / Package">1/4W–5W (incl. WS)</td>
+              <td class="fx-mono" data-label="Resistance">0.1Ω–560kΩ</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±2% (G) / ±5% (J); ±350 ppm/°C</td>
+              <td data-label="Packaging">T taped; B/P bulk</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="MOF / RY" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
             <tr data-cat="wirewound">
               <td><div class="fx-code">KNP / RX21</div><span class="fx-row-name" data-i18n="product.wirewound.name">Lacquer Wirewound</span></td>
-              <td>Wirewound, lacquer coated</td>
-              <td class="fx-mono">1/4W–5W (incl. WS)</td>
-              <td class="fx-mono">0.1Ω–2.2kΩ</td>
-              <td class="fx-mono-muted">±5% (J); ±300 / ±500 ppm/°C</td>
-              <td>B/P bulk; T taped</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="KNP / RX21" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Wirewound, lacquer coated</td>
+              <td class="fx-mono" data-label="Power / Package">1/4W–5W (incl. WS)</td>
+              <td class="fx-mono" data-label="Resistance">0.1Ω–2.2kΩ</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±5% (J); ±300 / ±500 ppm/°C</td>
+              <td data-label="Packaging">B/P bulk; T taped</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="KNP / RX21" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
             <tr data-cat="wirewound">
               <td><div class="fx-code">NKNP</div><span class="fx-row-name" data-i18n="product.nonInductive.name">Non-Inductive Wirewound</span></td>
-              <td>Non-inductive winding</td>
-              <td class="fx-mono">1/2W–5W (incl. 5WS)</td>
-              <td class="fx-mono">0.1Ω–43Ω</td>
-              <td class="fx-mono-muted">±5% (J); per acknowledgement</td>
-              <td>T taped; B/P bulk</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="NKNP" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Non-inductive winding</td>
+              <td class="fx-mono" data-label="Power / Package">1/2W–5W (incl. 5WS)</td>
+              <td class="fx-mono" data-label="Resistance">0.1Ω–43Ω</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±5% (J); per acknowledgement</td>
+              <td data-label="Packaging">T taped; B/P bulk</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="NKNP" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
             <tr data-cat="power">
               <td><div class="fx-code">RXM</div><span class="fx-row-name" data-i18n="product.rxm.name">Wirewound MELF (UL1412)</span></td>
-              <td>Dual end-cap MELF, UL1412</td>
-              <td class="fx-mono">0207 / 0309 / 0410 / 0411</td>
-              <td class="fx-mono">1Ω–100Ω</td>
-              <td class="fx-mono-muted">±1% (F) / ±2% (G) / ±5% (J)</td>
-              <td>Embossed carrier tape; reel</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="RXM" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Dual end-cap MELF, UL1412</td>
+              <td class="fx-mono" data-label="Power / Package">0207 / 0309 / 0410 / 0411</td>
+              <td class="fx-mono" data-label="Resistance">1Ω–100Ω</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±1% (F) / ±2% (G) / ±5% (J)</td>
+              <td data-label="Packaging">Embossed carrier tape; reel</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="RXM" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
             <tr data-cat="power">
               <td><div class="fx-code">CR</div><span class="fx-row-name" data-i18n="product.highPower.name">Cement Power Resistor</span></td>
-              <td>Wirewound/film core, cement</td>
-              <td class="fx-mono">CR-L 1–40W; CR-M 2–10W</td>
-              <td class="fx-mono">0.1Ω–56kΩ (by core)</td>
-              <td class="fx-mono-muted">±5% (J) / ±10% (K); ±300/±700 ppm</td>
-              <td>Per acknowledgement</td>
-              <td><button class="fx-quote-btn" type="button" data-select-series="CR" data-i18n="fx.quoteBtn">Quote</button></td>
+              <td data-label="Construction">Wirewound/film core, cement</td>
+              <td class="fx-mono" data-label="Power / Package">CR-L 1–40W; CR-M 2–10W</td>
+              <td class="fx-mono" data-label="Resistance">0.1Ω–56kΩ (by core)</td>
+              <td class="fx-mono-muted" data-label="Tolerance & TCR">±5% (J) / ±10% (K); ±300/±700 ppm</td>
+              <td data-label="Packaging">Per acknowledgement</td>
+              <td class="fx-cell-action"><button class="fx-quote-btn" type="button" data-select-series="CR" data-i18n="fx.quoteBtn">Quote</button></td>
             </tr>
               </tbody>
             </table>
@@ -674,11 +674,13 @@
             <label class="fx-field"><span data-i18n="form.name">Name *</span><input name="name" type="text" autocomplete="name" required></label>
             <label class="fx-field"><span data-i18n="form.company">Company</span><input name="company" type="text" autocomplete="organization"></label>
             <label class="fx-field"><span data-i18n="form.email">Work email *</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="fx-field"><span>Phone / WhatsApp</span><input name="contact" type="tel" autocomplete="tel" placeholder="Optional for faster engineering follow-up"></label>
             <label class="fx-field"><span data-i18n="form.country">Country / region</span><input name="country" type="text" autocomplete="country-name"></label>
-            <label class="fx-field"><span data-i18n="form.product">Series / model</span><select name="product" id="global-product"><option value="" data-i18n="form.selectProduct">Select a product</option><option value="nonInductive" data-i18n="product.nonInductive.name">Non-inductive wirewound resistor</option><option value="wirewound" data-i18n="product.wirewound.name">Wirewound resistor</option><option value="rxm" data-i18n="product.rxm.name">RXM wirewound MELF resistor</option><option value="carbon" data-i18n="product.carbon.name">Carbon film resistor</option><option value="metal" data-i18n="product.metal.name">Metal film resistor</option><option value="oxide" data-i18n="product.oxide.name">Metal oxide film resistor</option><option value="forming" data-i18n="product.forming.name">Lead forming &amp; assembly</option><option value="highPower" data-i18n="product.highPower.name">High-power resistor</option></select></label>
-            <label class="fx-field"><span data-i18n="form.quantity">Estimated quantity</span><input name="quantity" type="text" placeholder="1,000 pcs"></label>
+            <label class="fx-field"><span data-i18n="form.quantity">Estimated quantity</span><input name="quantity" type="text" inputmode="numeric" placeholder="1,000 pcs"></label>
+            <label class="fx-field fx-field--wide"><span data-i18n="form.product">Series / model</span><select name="product" id="global-product"><option value="" data-i18n="form.selectProduct">Select a product</option><option value="nonInductive" data-i18n="product.nonInductive.name">Non-inductive wirewound resistor</option><option value="wirewound" data-i18n="product.wirewound.name">Wirewound resistor</option><option value="rxm" data-i18n="product.rxm.name">RXM wirewound MELF resistor</option><option value="carbon" data-i18n="product.carbon.name">Carbon film resistor</option><option value="metal" data-i18n="product.metal.name">Metal film resistor</option><option value="oxide" data-i18n="product.oxide.name">Metal oxide film resistor</option><option value="forming" data-i18n="product.forming.name">Lead forming &amp; assembly</option><option value="highPower" data-i18n="product.highPower.name">High-power resistor</option></select></label>
             <label class="fx-field fx-field--wide"><span data-i18n="form.message">Requirement *</span><textarea name="message" required data-i18n-placeholder="form.messagePlaceholder" placeholder="Series/model, resistance, power rating, tolerance, dimensions or forming, estimated quantity, target date..."></textarea></label>
           </div>
+          <div class="fx-form-sla"><span>Factory engineering reply within 1 business day</span><span>·</span><span>Samples, custom lead forming &amp; acknowledgement sheets supported</span></div>
           <div class="fx-form-actions">
             <button class="fx-form-btn" type="submit"><span data-i18n="form.submit">Send inquiry</span> <span aria-hidden="true">→</span></button>
             <button class="fx-form-btn fx-form-btn--secondary" type="button" data-global-copy data-fx-copy><span data-i18n="form.copy">Copy RFQ</span></button>
@@ -704,8 +706,8 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/global.js?v=13" defer></script>
+  <script src="assets/js/global.js?v=14" defer></script>
   <script src="assets/js/agent-tools.js?v=4" defer></script>
-  <script src="assets/js/flagship.js?v=5" defer></script>
+  <script src="assets/js/flagship.js?v=6" defer></script>
 </body>
 </html>
