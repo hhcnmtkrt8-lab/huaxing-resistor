@@ -12,7 +12,7 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a private technology co
 
 ## What we make
 
-The product range covers four core resistor families — wirewound, carbon film, metal film and metal oxide film — plus power resistors and value-added lead forming, taping and packaging. Applications include power supplies, industrial control, automotive electronics and renewable energy.
+The product range covers four core resistor families — wirewound, carbon film, metal film and metal oxide film — plus power resistors and value-added lead forming, taping and packaging. Applications include power supplies and chargers, TVs and home appliances, communications, instrumentation and lighting.
 
 ## How we work
 
