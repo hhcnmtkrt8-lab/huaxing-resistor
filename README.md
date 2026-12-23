@@ -53,51 +53,32 @@ Hostinger 配置（hPanel）：
 - 本项目是原生静态 HTML/CSS/JS，**不需要构建命令、不需要安装依赖**
 - 开启自动部署后，每次 push 到 `main`，Hostinger 会自动拉取
 
-推送后如果页面未更新：在 Hostinger 的 Git 部署页面查看拉取日志（确认已拉到 `main` 最新提交），必要时手动触发一次部署并清理 Hostinger/LiteSpeed 缓存。浏览器端 CSS/JS 已用 `?v=5` 做缓存刷新。
+推送后如果页面未更新：在 Hostinger 的 Git 部署页面查看拉取日志（确认已拉到 `main` 最新提交），必要时手动触发一次部署并清理 Hostinger/LiteSpeed 缓存。浏览器端 CSS/JS 已用 `?v=` 做缓存刷新，具体版本见 HTML 引用。
 
 DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指向 GitHub Pages。全站 canonical、hreflang、Open Graph、JSON-LD 和 sitemap 已指向 `https://hx-ohm.com/`。
 
-## 性能与 SEO 优化（2026-12）
+## 当前站点架构（2026-12 收口）
 
-- **语言包按需加载**：`assets/i18n/*.js` 按语言拆分，首屏只加载英文核心逻辑，切换语言时才加载对应语言包；`global.js` 从 64KB 降至约 13KB。
-- **字体**：Manrope 转为 WOFF2（164KB → 54KB），并预加载字体与首屏主图。
-- **图片**：全部 WebP 重编码（总大小约减少 30%），非首屏图片 lazy-load + async decode；新增 1200×630 分享图 `assets/images/og-cover.jpg` 和 512×512 组织 Logo。
-- **SEO**：更新 canonical / hreflang / x-default、绝对化 Open Graph 与 Twitter Card、JSON-LD Organization + WebSite、sitemap 与 robots；中国多页站点补齐 canonical 与分享信息。
-- **交互**：语言菜单支持键盘操作和 ARIA 状态；移动端导航标签按语言切换；RFQ 复制内容包含主题行；404 页面改为自包含样式并使用绝对域名链接。
-- **缓存**：CSS/JS 引用统一加版本号（首页 `?v=5`，中文站样式/脚本 `?v=4` + `v2-brand.css?v=5`）；图片通过内容变化刷新。
-
-## 视觉改版 v5（2026-12）
-
-- 英文首页改为「工业编辑 / 瑞士技术」风格：近黑石墨 + 暖纸色 + 信号橙，Archivo 大标题 + Instrument Serif 斜体强调 + Manrope 正文。
-- 首屏重构：大标题 + 产品图框 + 浮层规格卡 + 数据条；产品区改为 4 列规格型卡片；制造区改为深色双栏 + 工厂图像拼贴；质量、应用、合作流程、RFQ 改为编辑式分栏。
-- 中文多页站通过 `assets/css/v2-brand.css` 统一配色、字体与组件语言（深色顶栏、暖纸底、橙色强调、Archivo 标题）。
-- 新增字体：`archivo-latin/latin-ext/vietnamese.woff2`、`instrument-serif-latin/latin-ext-italic.woff2`；`global.js` 语言包加载逻辑不变。
-- 保留原有 i18n 键、RFQ 表单、产品筛选与 main.js 的滚动/移动导航行为。
-
-## 视觉刷新 v6 · 日光精密（2026-12）
-
-- 全站新增 `assets/css/refresh.css` 作为末层主题：浅纸色与薄荷绿底、深松绿文字、橙色克制强调；首屏改为浅色、圆角产品卡与清晰的数据条，移除大段衬线斜体和黑底网格带来的旧工业编辑感。
-- 所有中文、英文与多语言首页、产品、制造品质、关于、联系、技术数据、条款与 404 页面统一加载该主题；卡片、表格、按钮、表单、页头与页脚同步收敛为同一套圆角与层级。
-- **默认中文**：`/` 由 `.htaccess` 的 `DirectoryIndex zh.html index.html` 提供中文完整站；英文首页改为 `/index.html`，英文首页的多语言地址为 `/index.html?lang=…`。canonical / hreflang / JSON-LD / sitemap / feed / LLM 文档同步更新。
-- 英文首页语言菜单选择“中文”会进入根路径的完整中文站；英文首页的旧 `?lang=zh` 客户端翻译入口不再作为常规导航路径。
-
-
-## 视觉与信息架构刷新 v7 · 精密工业（2026-12）
-
-- **设计方向**：参考工业电阻制造商的技术资料风格，采用冷白 / 极浅工业灰底、深石板灰正文、工业深蓝 `#173b58` 主色与铜橙 `#b9562f` 单一强调色；移除大圆角、投影、渐变和「像落地页」的大字首屏。
-- **Design Tokens**：集中在 `assets/css/refresh.css` 的 `:root`，包含颜色、字体（Archivo / Manrope / Noto Sans SC / 系统中文字体回退）、1–6px 小圆角、4–104px 间距刻度、`--section-space`、`--container-max` 等；参数表、设备数量、指标卡统一使用 `font-variant-numeric: tabular-nums`。
-- **信息架构**：中英文 Header 统一为 Products / Technical Data / Quality / About / Contact（中文：产品中心 / 技术资料 / 制造与品质 / 关于华星 / 联系我们）；Hero 改为列出七大电阻系列、电源与充电器 / 电视与家电 / 通讯 / 仪器仪表 / 照明应用与 OEM 配套；首页产品区加入 7 个系列代码索引；产品页将「七大电阻器系列，主规格速查」表提升到目录之前。
-- **事实清理**：移除资料中没有依据的 automotive / renewable energy / rail transit / braking / 工业控制等应用宣称，统一为宣传册报告明确支持的五个应用领域；保持设备数量、检测项目、质量目标与电阻系列规格不变。地址因资料存在新旧两个版本，本轮未改，待确认。
-- **版本号**：`refresh.css?v=2`、`global.js?v=7`、`products.js?v=5`、`agent-tools.js?v=2`、语言包按需加载 `?v=3`。
-- **可访问性与 SEO 审计修复**：`refresh.css?v=3`、`global.js?v=8`、`main.js?v=5`（中文站）/ `v=6`（英文站）；接入自定义 `404.html`，补齐 Twitter Card，并将英文 about-us / contact-us 的 description 压缩至 160 字符以内。
+- **单套 CSS**：全站所有 HTML 只引用 `assets/css/flagship.css`。旧的 `global.css`、`pages.css`、`v2.css`、`v2-brand.css`、`refresh.css` 已从仓库移除。
+- **严格双语镜像**：首页、产品中心、技术资料、制造与品质、关于我们、联系询价、条款与隐私页均为中英文 1:1 镜像页。中文页只链接中文页，英文页只链接英文页，右上角语言按钮只切换到当前页对应的镜像页。
+- **默认首页**：`/` 由 `.htaccess` 的 `DirectoryIndex zh.html index.html` 提供中文站；英文首页为 `/index.html`。站点 UI 当前聚焦中英双语，`hreflang` 与 `sitemap.xml` 也只列这两套语言。
+- **字体**：`Space Grotesk`、`Instrument Serif`、`IBM Plex Mono`、`Inter` 已自托管到 `assets/fonts/`，由 `flagship.css` 的 `@font-face` 加载；中文使用系统黑体/宋体回退，不再请求 Google Fonts。
+- **在线询价**：表单优先 POST 到 `rfq.php`，由 Hostinger PHP `mail()` 发往 `szxyhx@163.com`；异常时自动降级为复制摘要 + 打开邮件客户端。表单含 Honeypot、邮箱校验、长度限制与头注入过滤。
+- **分享与缓存**：`og-cover.jpg` 已更新为 1200×630 暗调首屏图；所有 `og:image` / `twitter:image` 带版本参数；`.htaccess` 配置了 HSTS 与长周期静态缓存。
+- **检查脚本**：运行 `node tools/check-site.mjs`，自动检查双语链接隔离、失效锚点、缺失资源、单 CSS 引用，以及 1440px / 390px 下的横向溢出与 console/404 错误。
 
 ### 本地验证建议
 
 ```bash
 python -m http.server 4173
 # 打开 http://localhost:4173/
-# 检查语言切换（?lang=vi / es-mx / pt-br / fr）、产品筛选、RFQ 复制、移动端导航
+# 检查中文/英文页互跳、产品筛选、表单提交与移动端导航
+
+node tools/check-site.mjs
+# 自动执行静态链接检查 + 本地浏览器 1440/390 验收
 ```
+
+
 
 上线后建议在 Google Search Console 添加 `hx-ohm.com` 并提交 `https://hx-ohm.com/sitemap.xml`。
 

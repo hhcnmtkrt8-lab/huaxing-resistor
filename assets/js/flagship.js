@@ -102,6 +102,11 @@
     const status = form.querySelector("[data-fx-status]");
     const copyButton = form.querySelector("[data-fx-copy]");
     const mailLink = form.querySelector("[data-fx-mailto]");
+    const requestedProduct = new URLSearchParams(window.location.search).get("product");
+    const productSelect = form.querySelector("#global-product");
+    if (requestedProduct && productSelect && Array.from(productSelect.options).some((option) => option.value === requestedProduct)) {
+      productSelect.value = requestedProduct;
+    }
 
     function field(name) {
       const node = form.querySelector(`[name="${name}"]`);
@@ -213,6 +218,54 @@
     });
   }
 
+
+  function initProductBrowser() {
+    const cards = Array.from(document.querySelectorAll(".fx-product-card"));
+    const buttons = Array.from(document.querySelectorAll("[data-fx-product-filter]"));
+    const search = document.querySelector("#fx-product-search");
+    const count = document.querySelector("#fx-product-count");
+    const empty = document.querySelector("#fx-product-empty");
+    if (!cards.length || !buttons.length) return;
+
+    let active = "all";
+    let query = "";
+
+    function apply() {
+      const q = query.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach((card) => {
+        const catMatch = active === "all" || card.dataset.cat === active;
+        const textMatch = !q || card.textContent.toLowerCase().includes(q);
+        const show = catMatch && textMatch;
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+      if (count) count.textContent = String(visible);
+      if (empty) empty.hidden = visible > 0;
+      buttons.forEach((button) => {
+        const selected = button.dataset.fxProductFilter === active;
+        button.classList.toggle("is-active", selected);
+        button.setAttribute("aria-pressed", String(selected));
+      });
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        active = button.dataset.fxProductFilter || "all";
+        apply();
+      });
+    });
+
+    if (search) {
+      search.addEventListener("input", () => {
+        query = search.value;
+        apply();
+      });
+    }
+
+    apply();
+  }
+
   function initYear() {
     document.querySelectorAll("[data-year]").forEach((node) => {
       node.textContent = String(new Date().getFullYear());
@@ -224,6 +277,7 @@
     initSelector();
     initSelectorQuoteButtons();
     initStandaloneForm();
+    initProductBrowser();
   }
 
   if (document.readyState === "loading") {

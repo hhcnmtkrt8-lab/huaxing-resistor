@@ -16,23 +16,27 @@ Email: szxyhx@163.com
 - [English homepage](https://hx-ohm.com/index.html): English product overview, manufacturing capabilities, quality and RFQ entry point.
 - [About us](https://hx-ohm.com/about-us.html): Company profile, capabilities, certifications and facts for supplier evaluation.
 - [Contact](https://hx-ohm.com/contact-us.html): Direct contact details and the information needed for a resistor RFQ.
-- [Terms and privacy](https://hx-ohm.com/terms.html): Terms of use, quotation disclaimer and privacy notice.
+- [Terms and privacy (English)](https://hx-ohm.com/terms.html): Terms of use, quotation disclaimer and privacy notice.
+- [Terms and privacy (Chinese)](https://hx-ohm.com/terms-zh.html): Terms of use, quotation disclaimer and privacy notice.
+- [Product catalogue (English)](https://hx-ohm.com/products-en.html): Searchable catalogue with specifications.
 - [Product catalogue (Chinese)](https://hx-ohm.com/products.html): Searchable catalogue with specifications.
+- [Quality (English)](https://hx-ohm.com/quality-en.html): Manufacturing process, certifications and RXM parameters.
 - [Quality (Chinese)](https://hx-ohm.com/quality.html): Manufacturing process, certifications and RXM parameters.
 - [Technical data (English)](https://hx-ohm.com/technical-data.html): Seven resistor families with family-level main ratings, packaging, equipment counts and inspection capability.
+- [Technical data (Chinese)](https://hx-ohm.com/technical-data-zh.html): Seven resistor families with family-level main ratings, packaging, equipment counts and inspection capability.
 - [About (Chinese)](https://hx-ohm.com/about.html): Company history, manufacturing capabilities and factory information.
 - [Contact (Chinese)](https://hx-ohm.com/contact.html): Chinese contact details and the inquiry form.
 
 ## Products
 
-- [Non-inductive wirewound resistor](https://hx-ohm.com/index.html#products): Low-inductance winding for high-frequency, pulse and high-stability circuits.
-- [Wirewound resistor](https://hx-ohm.com/index.html#products): Alloy wire on an insulated core for high power and industrial applications.
-- [RXM wirewound MELF resistor](https://hx-ohm.com/index.html#products): 0207–0411, 1Ω–100Ω, UL1412.
-- [Carbon film resistor](https://hx-ohm.com/index.html#products): Cost-efficient general-purpose through-hole resistors.
-- [Metal film resistor](https://hx-ohm.com/index.html#products): Low-noise, stable precision resistors.
-- [Metal oxide film resistor](https://hx-ohm.com/index.html#products): Heat-resistant, pulse-capable resistors.
-- [Lead forming and assembly](https://hx-ohm.com/index.html#products): Custom lead bending, forming and taping.
-- [High-power resistor](https://hx-ohm.com/index.html#products): Multiple body styles for power applications with demanding thermal loads.
+- [Non-inductive wirewound resistor](https://hx-ohm.com/products-en.html): Low-inductance winding for high-frequency, pulse and high-stability circuits.
+- [Wirewound resistor](https://hx-ohm.com/products-en.html): Alloy wire on an insulated core for high power and industrial applications.
+- [RXM wirewound MELF resistor](https://hx-ohm.com/products-en.html): 0207–0411, 1Ω–100Ω, UL1412.
+- [Carbon film resistor](https://hx-ohm.com/products-en.html): Cost-efficient general-purpose through-hole resistors.
+- [Metal film resistor](https://hx-ohm.com/products-en.html): Low-noise, stable precision resistors.
+- [Metal oxide film resistor](https://hx-ohm.com/products-en.html): Heat-resistant, pulse-capable resistors.
+- [Lead forming and assembly](https://hx-ohm.com/products-en.html): Custom lead bending, forming and taping.
+- [High-power resistor](https://hx-ohm.com/products-en.html): Multiple body styles for power applications with demanding thermal loads.
 
 ## Capabilities
 
