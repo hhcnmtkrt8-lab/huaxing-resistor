@@ -169,7 +169,7 @@ const HX_PRODUCTS = [
     en: "HIGH POWER RESISTOR",
     category: "其他产品",
     categoryKey: "other",
-    image: "assets/images/high-power.webp",
+    image: "assets/images/high-power-trim.webp",
     badge: "高负载",
     summary: "覆盖多种外形与结构的功率型产品，可依据散热、安装和负载条件进行方案确认。",
     tags: ["高负载", "多结构", "定制"],
