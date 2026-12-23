@@ -1,0 +1,198 @@
+/* Brand harmonisation layer for the Chinese multi-page site (v5) */
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --ink: #11130f;
+  --ink-2: #1a1e17;
+  --ink-3: #2c3028;
+  --paper: #f2efe7;
+  --paper-deep: #e9e4d8;
+  --surface: #fbfaf6;
+  --white: #fff;
+  --muted: #65695e;
+  --muted-light: #969b8f;
+  --line: #d8d2c4;
+  --accent: #ee5a2a;
+  --accent-deep: #cf4418;
+  --acid: #ee5a2a;
+  --aqua: #ee5a2a;
+  --success: #2f6b4f;
+  --radius: 2px;
+  --radius-lg: 4px;
+  --font-sans: "Archivo Variable", "Manrope", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Mono", "Roboto Mono", Consolas, monospace;
+}
+
+::selection {
+  color: var(--ink);
+  background: #ffb392;
+}
+
+.site-header {
+  background: rgba(242, 239, 231, 0.95);
+}
+
+.site-header.is-scrolled {
+  background: rgba(242, 239, 231, 0.98);
+}
+
+.topbar {
+  background: #0a0c09;
+}
+
+.button {
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+}
+
+.button-orange {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.button-orange:hover {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+}
+
+.hero {
+  background:
+    radial-gradient(62% 78% at 88% 14%, rgba(238, 90, 42, 0.15), transparent 56%),
+    var(--ink);
+}
+
+.hero h1 {
+  font-size: clamp(50px, 5.7vw, 86px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.hero h1 span::after {
+  display: none;
+}
+
+.hero-pill {
+  color: #c4cbbd;
+  font-family: var(--font-mono);
+  letter-spacing: 0.15em;
+}
+
+.hero-pill i {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.stage-callout-two::before {
+  background: var(--accent);
+}
+
+.hero-proof-item:last-child::before {
+  background: var(--accent);
+}
+
+.product-marquee {
+  color: var(--ink);
+  background: var(--paper-deep);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.section-heading h2 {
+  font-size: clamp(34px, 4.2vw, 58px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+
+.eyebrow {
+  color: var(--accent-deep);
+  letter-spacing: 0.14em;
+}
+
+.quality-float-card {
+  color: var(--ink);
+  background: var(--accent);
+}
+
+.quality-float-icon {
+  color: var(--accent-deep);
+  background: var(--paper);
+}
+
+.quality-float-card p {
+  color: rgba(17, 19, 15, 0.8);
+}
+
+.quality-float-card strong {
+  color: var(--ink);
+}
+
+.product-card-link {
+  border-top-color: var(--line-strong, #bcb5a5);
+}
+
+.product-card-link:hover {
+  border-top-color: var(--accent);
+}
+
+.filter-chip {
+  border-radius: var(--radius);
+}
+
+.page-hero {
+  background-color: var(--ink);
+}
+
+.site-footer {
+  background: #0b0e0a;
+}
+
+.site-footer .brand-mark {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.footer-column h3 {
+  color: #8e9888;
+}
+
+.footer-column a:hover {
+  color: #ffb392;
+}
+
+.footer-bottom {
+  color: #7d8677;
+  border-top-color: rgba(242, 239, 231, 0.12);
+}
+
+/* Slightly calmer hover and focus for the Chinese pages */
+.button:focus-visible,
+.product-card-link:focus-visible,
+.filter-chip:focus-visible {
+  outline-color: var(--accent);
+}
+
+@media (max-width: 980px) {
+  .hero h1 {
+    font-size: clamp(42px, 9.6vw, 68px);
+  }
+}

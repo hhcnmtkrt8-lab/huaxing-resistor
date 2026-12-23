@@ -53,7 +53,7 @@ Hostinger 配置（hPanel）：
 - 本项目是原生静态 HTML/CSS/JS，**不需要构建命令、不需要安装依赖**
 - 开启自动部署后，每次 push 到 `main`，Hostinger 会自动拉取
 
-推送后如果页面未更新：在 Hostinger 的 Git 部署页面查看拉取日志（确认最新提交 `c0b7fc2` 之后），必要时手动触发一次部署并清理 Hostinger/LiteSpeed 缓存。浏览器端 CSS/JS 已用 `?v=4` 做缓存刷新。
+推送后如果页面未更新：在 Hostinger 的 Git 部署页面查看拉取日志（确认已拉到 `main` 最新提交），必要时手动触发一次部署并清理 Hostinger/LiteSpeed 缓存。浏览器端 CSS/JS 已用 `?v=5` 做缓存刷新。
 
 DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指向 GitHub Pages。全站 canonical、hreflang、Open Graph、JSON-LD 和 sitemap 已指向 `https://hx-ohm.com/`。
 
@@ -64,7 +64,15 @@ DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指�
 - **图片**：全部 WebP 重编码（总大小约减少 30%），非首屏图片 lazy-load + async decode；新增 1200×630 分享图 `assets/images/og-cover.jpg` 和 512×512 组织 Logo。
 - **SEO**：更新 canonical / hreflang / x-default、绝对化 Open Graph 与 Twitter Card、JSON-LD Organization + WebSite、sitemap 与 robots；中国多页站点补齐 canonical 与分享信息。
 - **交互**：语言菜单支持键盘操作和 ARIA 状态；移动端导航标签按语言切换；RFQ 复制内容包含主题行；404 页面改为自包含样式并使用绝对域名链接。
-- **缓存**：CSS/JS 引用统一加 `?v=4` 版本号；图片通过新文件名或内容变化刷新。
+- **缓存**：CSS/JS 引用统一加版本号（首页 `?v=5`，中文站样式/脚本 `?v=4` + `v2-brand.css?v=5`）；图片通过内容变化刷新。
+
+## 视觉改版 v5（2026-12）
+
+- 英文首页改为「工业编辑 / 瑞士技术」风格：近黑石墨 + 暖纸色 + 信号橙，Archivo 大标题 + Instrument Serif 斜体强调 + Manrope 正文。
+- 首屏重构：大标题 + 产品图框 + 浮层规格卡 + 数据条；产品区改为 4 列规格型卡片；制造区改为深色双栏 + 工厂图像拼贴；质量、应用、合作流程、RFQ 改为编辑式分栏。
+- 中文多页站通过 `assets/css/v2-brand.css` 统一配色、字体与组件语言（深色顶栏、暖纸底、橙色强调、Archivo 标题）。
+- 新增字体：`archivo-latin/latin-ext/vietnamese.woff2`、`instrument-serif-latin/latin-ext-italic.woff2`；`global.js` 语言包加载逻辑不变。
+- 保留原有 i18n 键、RFQ 表单、产品筛选与 main.js 的滚动/移动导航行为。
 
 ### 本地验证建议
 
