@@ -1,5 +1,6 @@
 # hx-ohm.com — Hostinger (LiteSpeed/Apache) agent-readiness configuration
 DirectoryIndex index.html
+Options -Indexes
 
 AddType text/markdown .md
 AddCharset UTF-8 .md
@@ -10,6 +11,15 @@ AddCharset UTF-8 .json
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # Hardening: never expose deployment metadata, local working files or editable docs.
+  # These are exact matches; link-acquisition Markdown notices below must stay reachable.
+  # /.well-known/ and /ai/ are intentionally not blocked.
+  RewriteRule ^\.git(?:/|$) - [F,L,NC]
+  RewriteRule ^_work(?:/|$) - [F,L,NC]
+  RewriteRule ^tools(?:/|$) - [F,L,NC]
+  RewriteRule ^README\.md$ - [F,L,NC]
+  RewriteRule ^\.gitignore$ - [F,L,NC]
 
   # Content negotiation: return Markdown when the client explicitly asks for it.
   RewriteCond %{HTTP_ACCEPT} (text/markdown|application/markdown) [NC]
@@ -33,4 +43,16 @@ AddCharset UTF-8 .json
   Header always set Link '<https://hx-ohm.com/llms.txt>; rel="describedby"; type="text/plain", <https://hx-ohm.com/index.md>; rel="alternate"; type="text/markdown", <https://hx-ohm.com/.well-known/mcp/server-card.json>; rel="mcp-server-card"'
   Header append Vary "Accept"
   Header set Content-Type "text/markdown; charset=utf-8" env=HX_MARKDOWN
+
+  # Low-risk security baseline. HSTS starts with a short max-age and no preload/includeSubDomains.
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Strict-Transport-Security "max-age=300" env=HTTPS
+
+  # Observe first; do not enforce. Upgrade-insecure-requests is intentionally omitted
+  # from Report-Only (the browser ignores it there and logs a console warning).
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self' mailto:"
 </IfModule>

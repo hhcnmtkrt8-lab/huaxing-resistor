@@ -19,6 +19,8 @@ Email: szxyhx@163.com
 - [Chinese full site](https://hx-ohm.com/zh.html): Full Chinese-language version of the website.
 - [Product catalogue (Chinese)](https://hx-ohm.com/products.html): Searchable catalogue with specifications.
 - [Quality (Chinese)](https://hx-ohm.com/quality.html): Manufacturing process, certifications and RXM parameters.
+- [About (Chinese)](https://hx-ohm.com/about.html): Company history, manufacturing capabilities and factory information.
+- [Contact (Chinese)](https://hx-ohm.com/contact.html): Chinese contact details and the inquiry form.
 
 ## Products
 
@@ -42,8 +44,14 @@ Email: szxyhx@163.com
 ## For agents
 
 - [Markdown homepage](https://hx-ohm.com/index.md): Token-efficient Markdown representation of the homepage.
+- [Full site context](https://hx-ohm.com/llms-full.txt): Extended, verified company, product, quality and contact context for language models.
 - [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json): Discovery metadata for the site MCP endpoint.
 - [MCP endpoint](https://hx-ohm.com/mcp.php): Streamable HTTP MCP server (JSON-RPC) exposing read-only company, product and contact tools plus an RFQ preparation tool.
+- [AI usage preferences](https://hx-ohm.com/.well-known/ai.txt): AI crawler and usage preferences for this site.
+- [Machine-readable summary](https://hx-ohm.com/ai/summary.json): Site name, description, verified company links and available resources.
+- [FAQ JSON](https://hx-ohm.com/ai/faq.json): Structured answers to common product, quotation, certification and location questions.
+- [Service capabilities JSON](https://hx-ohm.com/ai/service.json): Custom resistor manufacturing, forming, taping and packaging capabilities.
+- [RSS updates](https://hx-ohm.com/feed.xml): Feed of the core public pages.
 - Request Markdown with `Accept: text/markdown` on the homepage.
 - The homepage registers WebMCP tools in browsers that support `navigator.modelContext.registerTool()`.
 
@@ -54,3 +62,9 @@ For a quotation, send the required resistance, power rating, tolerance, dimensio
 ## Terms
 
 Content is for general information. Product specifications, certification scope, pricing and delivery terms are subject to a written quotation and confirmed datasheet. See https://hx-ohm.com/terms.html.
+
+## Optional
+
+- [Privacy Policy](https://hx-ohm.com/terms.html#privacy)
+- [Sitemap](https://hx-ohm.com/sitemap.xml)
+- [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json)

@@ -1,0 +1,66 @@
+{
+  "name": "Xianyang Huaxing",
+  "alternateName": [
+    "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
+    "深圳市咸阳华星机电有限公司",
+    "咸阳华星"
+  ],
+  "description": "Shenzhen-based manufacturer of wirewound, film, high-power and custom resistors since 2006, serving power, industrial, automotive and energy applications.",
+  "url": "https://hx-ohm.com/",
+  "foundingDate": "2006",
+  "telephone": "+86-755-81785561",
+  "email": "szxyhx@163.com",
+  "address": {
+    "streetAddress": "Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District",
+    "addressLocality": "Shenzhen",
+    "addressRegion": "Guangdong",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://list.szlcsc.com/brand/12344.html",
+    "https://m.dzsc.com/company/926955/index.html",
+    "https://m.hi1718.com/company/363018/",
+    "http://cps800.com/company/companyinfo_8246.htm",
+    "https://www.tianyancha.com/company/837358091"
+  ],
+  "languages": [
+    "en",
+    "zh-CN",
+    "es-MX",
+    "vi",
+    "pt-BR",
+    "es-AR",
+    "fr"
+  ],
+  "updated": "2026-12-23",
+  "pages": {
+    "home": "https://hx-ohm.com/",
+    "about": "https://hx-ohm.com/about-us.html",
+    "contact": "https://hx-ohm.com/contact-us.html",
+    "termsAndPrivacy": "https://hx-ohm.com/terms.html",
+    "chineseHome": "https://hx-ohm.com/zh.html",
+    "productsChinese": "https://hx-ohm.com/products.html",
+    "qualityChinese": "https://hx-ohm.com/quality.html",
+    "aboutChinese": "https://hx-ohm.com/about.html",
+    "contactChinese": "https://hx-ohm.com/contact.html"
+  },
+  "resources": {
+    "llms": "https://hx-ohm.com/llms.txt",
+    "llmsFull": "https://hx-ohm.com/llms-full.txt",
+    "feed": "https://hx-ohm.com/feed.xml",
+    "faq": "https://hx-ohm.com/ai/faq.json",
+    "service": "https://hx-ohm.com/ai/service.json",
+    "mcpServerCard": "https://hx-ohm.com/.well-known/mcp/server-card.json",
+    "mcpEndpoint": "https://hx-ohm.com/mcp.php"
+  },
+  "webmcp": {
+    "available": true,
+    "description": "Progressive enhancement: tools register in browsers that support navigator.modelContext.registerTool(). The site also exposes these tools over MCP at /mcp.php.",
+    "tools": [
+      "list_resistor_products",
+      "get_company_information",
+      "get_contact_information",
+      "prepare_rfq"
+    ]
+  }
+}
