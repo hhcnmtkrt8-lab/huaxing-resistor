@@ -12,11 +12,11 @@ Email: szxyhx@163.com
 
 ## Key pages
 
-- [Homepage](https://hx-ohm.com/): Product overview, manufacturing capabilities, quality and RFQ entry point.
+- [Chinese homepage (default)](https://hx-ohm.com/): Chinese product and company overview, manufacturing capabilities, quality and RFQ entry point.
+- [English homepage](https://hx-ohm.com/index.html): English product overview, manufacturing capabilities, quality and RFQ entry point.
 - [About us](https://hx-ohm.com/about-us.html): Company profile, capabilities, certifications and facts for supplier evaluation.
 - [Contact](https://hx-ohm.com/contact-us.html): Direct contact details and the information needed for a resistor RFQ.
 - [Terms and privacy](https://hx-ohm.com/terms.html): Terms of use, quotation disclaimer and privacy notice.
-- [Chinese full site](https://hx-ohm.com/zh.html): Full Chinese-language version of the website.
 - [Product catalogue (Chinese)](https://hx-ohm.com/products.html): Searchable catalogue with specifications.
 - [Quality (Chinese)](https://hx-ohm.com/quality.html): Manufacturing process, certifications and RXM parameters.
 - [Technical data (English)](https://hx-ohm.com/technical-data.html): Seven resistor families with family-level main ratings, packaging, equipment counts and inspection capability.
@@ -25,14 +25,14 @@ Email: szxyhx@163.com
 
 ## Products
 
-- [Non-inductive wirewound resistor](https://hx-ohm.com/#products): Low-inductance winding for high-frequency, pulse and high-stability circuits.
-- [Wirewound resistor](https://hx-ohm.com/#products): Alloy wire on an insulated core for high power and industrial applications.
-- [RXM wirewound MELF resistor](https://hx-ohm.com/#products): 0207–0411, 1Ω–100Ω, UL1412.
-- [Carbon film resistor](https://hx-ohm.com/#products): Cost-efficient general-purpose through-hole resistors.
-- [Metal film resistor](https://hx-ohm.com/#products): Low-noise, stable precision resistors.
-- [Metal oxide film resistor](https://hx-ohm.com/#products): Heat-resistant, pulse-capable resistors.
-- [Lead forming and assembly](https://hx-ohm.com/#products): Custom lead bending, forming and taping.
-- [High-power resistor](https://hx-ohm.com/#products): Multiple body styles for power, braking and industrial control.
+- [Non-inductive wirewound resistor](https://hx-ohm.com/index.html#products): Low-inductance winding for high-frequency, pulse and high-stability circuits.
+- [Wirewound resistor](https://hx-ohm.com/index.html#products): Alloy wire on an insulated core for high power and industrial applications.
+- [RXM wirewound MELF resistor](https://hx-ohm.com/index.html#products): 0207–0411, 1Ω–100Ω, UL1412.
+- [Carbon film resistor](https://hx-ohm.com/index.html#products): Cost-efficient general-purpose through-hole resistors.
+- [Metal film resistor](https://hx-ohm.com/index.html#products): Low-noise, stable precision resistors.
+- [Metal oxide film resistor](https://hx-ohm.com/index.html#products): Heat-resistant, pulse-capable resistors.
+- [Lead forming and assembly](https://hx-ohm.com/index.html#products): Custom lead bending, forming and taping.
+- [High-power resistor](https://hx-ohm.com/index.html#products): Multiple body styles for power, braking and industrial control.
 
 ## Capabilities
 
@@ -59,7 +59,7 @@ Email: szxyhx@163.com
 
 ## Contact and quotations
 
-For a quotation, send the required resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity and target date to szxyhx@163.com, or use the RFQ form at https://hx-ohm.com/#rfq. Specification and certification details must be confirmed in writing before an order.
+For a quotation, send the required resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity and target date to szxyhx@163.com, or use the RFQ form at https://hx-ohm.com/index.html#rfq. Specification and certification details must be confirmed in writing before an order.
 
 ## Terms
 

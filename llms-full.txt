@@ -56,16 +56,16 @@
 
 ## How to request a quotation
 
-Send the product type, resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity, application/environment and target date to szxyhx@163.com, or use the form at https://hx-ohm.com/#rfq. The website form is a static email form: it prepares an email in your mail app and does not send or store submissions on the site. Specifications, certification scope, pricing and delivery terms are confirmed in a written quotation and confirmed datasheet.
+Send the product type, resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity, application/environment and target date to szxyhx@163.com, or use the form at https://hx-ohm.com/index.html#rfq. The website form is a static email form: it prepares an email in your mail app and does not send or store submissions on the site. Specifications, certification scope, pricing and delivery terms are confirmed in a written quotation and confirmed datasheet.
 
 ## Key pages
 
-- Homepage (English, with language selector): https://hx-ohm.com/
+- Chinese homepage (default): https://hx-ohm.com/
+- English homepage (with language selector): https://hx-ohm.com/index.html
 - About us (English): https://hx-ohm.com/about-us.html
 - Contact (English): https://hx-ohm.com/contact-us.html
 - Technical data (English): https://hx-ohm.com/technical-data.html
 - Terms of Use and Privacy (English): https://hx-ohm.com/terms.html
-- Chinese full site: https://hx-ohm.com/zh.html
 - Chinese product catalogue: https://hx-ohm.com/products.html
 - Chinese manufacturing and quality: https://hx-ohm.com/quality.html
 - Chinese about page: https://hx-ohm.com/about.html

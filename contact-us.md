@@ -6,7 +6,7 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.
 - Phone: +86 755 8178 5561
 - Phone (Chinese site): 0755-81785561 / 0755-81785562 / 0755-81785563
 - Email: szxyhx@163.com
-- RFQ form: https://hx-ohm.com/#rfq
+- RFQ form: https://hx-ohm.com/index.html#rfq
 - Homepage: https://hx-ohm.com/
 - About: https://hx-ohm.com/about-us.html
 - Terms and privacy: https://hx-ohm.com/terms.html

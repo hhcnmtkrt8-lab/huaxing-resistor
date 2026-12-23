@@ -13,7 +13,7 @@
   };
   const SITE = "https://hx-ohm.com/";
   const DEFAULT_TITLE = "Xianyang Huaxing | Precision Resistor Manufacturer";
-  const DEFAULT_DESCRIPTION = "Xianyang Huaxing is a Shenzhen-based resistor manufacturer with 20 years of experience in wirewound, film, high-power and custom resistor solutions for global buyers.";
+  const DEFAULT_DESCRIPTION = "Shenzhen-based Xianyang Huaxing makes wirewound, film, high-power & custom resistors for industrial & energy use. Request a quote.";
 
   const query = new URLSearchParams(window.location.search);
   let activeLocale = supportedLocales.includes(query.get("lang")) ? query.get("lang") : "en";
@@ -77,6 +77,10 @@
 
   async function applyLocale(locale, updateUrl = true) {
     const next = supportedLocales.includes(locale) ? locale : "en";
+    if (next === "zh" && document.querySelector("[data-language-picker]")) {
+      window.location.assign("/");
+      return true;
+    }
     const localeData = next === "en" ? localeCache.en : await loadLocale(next);
     if (!localeData) return false;
     activeLocale = next;
@@ -104,10 +108,10 @@
     setMeta('meta[name="twitter:description"]', description);
 
     const localizedUrl = activeLocale === "en"
-      ? SITE
+      ? `${SITE}index.html`
       : activeLocale === "zh"
-        ? `${SITE}zh.html`
-        : `${SITE}?lang=${activeLocale}`;
+        ? SITE
+        : `${SITE}index.html?lang=${activeLocale}`;
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", localizedUrl);
     setMeta('meta[property="og:url"]', localizedUrl);
@@ -130,7 +134,7 @@
       window.history.replaceState(null, "", `${nextUrl.pathname}${nextUrl.search}${nextUrl.hash}`);
     }
     document.querySelectorAll("[data-localized-home]").forEach((link) => {
-      link.setAttribute("href", activeLocale === "en" ? "./" : `./?lang=${activeLocale}`);
+      link.setAttribute("href", activeLocale === "en" ? "/index.html" : activeLocale === "zh" ? "/" : `/index.html?lang=${activeLocale}`);
     });
     closeLanguageMenu();
     return true;
