@@ -45,11 +45,44 @@ python3 -m http.server 4173
 
 仓库推送到 GitHub 后，在仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，分支选择 `main`，目录选择 `/ (root)`。
 
-预计站点地址：
+正式域名为 `hx-ohm.com`，仓库根目录的 `CNAME` 文件已写入该域名。GitHub Pages 预览地址仍为：
 
 ```text
 https://hhcnmtkrt8-lab.github.io/huaxing-resistor/
 ```
+
+### 绑定 hx-ohm.com 的 DNS 设置
+
+在域名 DNS 管理后台（当前为 Hostinger，NS 为 `ns1/ns2.dns-parking.com`）添加以下记录，并删除旧站点的 A/AAAA 记录：
+
+| 类型 | 主机记录 | 值 |
+|---|---|---|
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `hhcnmtkrt8-lab.github.io` |
+
+**不要修改 MX、TXT 记录**（`mx1/mx2.hostinger.com` 与 SPF 用于企业邮箱）。DNS 生效后在 GitHub Pages 设置中确认 `hx-ohm.com` 并通过 HTTPS 检查。全站 canonical、hreflang、Open Graph、JSON-LD 和 sitemap 已全部指向 `https://hx-ohm.com/`。
+
+## 性能与 SEO 优化（2026-12）
+
+- **语言包按需加载**：`assets/i18n/*.js` 按语言拆分，首屏只加载英文核心逻辑，切换语言时才加载对应语言包；`global.js` 从 64KB 降至约 8KB。
+- **字体**：Manrope 转为 WOFF2（164KB → 54KB），并预加载字体与首屏主图。
+- **图片**：全部 WebP 重编码（总大小约减少 30%），非首屏图片 lazy-load + async decode；新增 1200×630 分享图 `assets/images/og-cover.jpg` 和 512×512 组织 Logo。
+- **SEO**：更新 canonical / hreflang / x-default、绝对化 Open Graph 与 Twitter Card、JSON-LD Organization + WebSite、sitemap 与 robots；中国多页站点补齐 canonical 与分享信息。
+- **交互**：语言菜单支持键盘操作和 ARIA 状态；移动端导航标签按语言切换；RFQ 复制内容包含主题行；404 页面改为自包含样式并使用绝对域名链接。
+- **缓存**：CSS/JS 引用统一加 `?v=4` 版本号；图片通过新文件名或内容变化刷新。
+
+### 本地验证建议
+
+```bash
+python -m http.server 4173
+# 打开 http://localhost:4173/
+# 检查语言切换（?lang=vi / es-mx / pt-br / fr）、产品筛选、RFQ 复制、移动端导航
+```
+
+上线后建议在 Google Search Console 添加 `hx-ohm.com` 并提交 `https://hx-ohm.com/sitemap.xml`。
 
 ## 上线前需要确认
 

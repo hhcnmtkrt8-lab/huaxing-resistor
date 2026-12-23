@@ -18,6 +18,10 @@
     const header = document.querySelector(".site-header");
     const toggle = document.querySelector("[data-nav-toggle]");
     const nav = document.querySelector("#primary-nav");
+    const isChinese = (document.documentElement.lang || "").toLowerCase().startsWith("zh");
+    const navLabels = isChinese
+      ? { open: "打开导航菜单", close: "关闭导航菜单" }
+      : { open: "Open navigation menu", close: "Close navigation menu" };
 
     const updateHeader = () => {
       if (header) header.classList.toggle("is-scrolled", window.scrollY > 10);
@@ -30,13 +34,13 @@
     const closeNav = () => {
       document.body.classList.remove("nav-open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "打开导航菜单");
+      toggle.setAttribute("aria-label", navLabels.open);
     };
 
     toggle.addEventListener("click", () => {
       const isOpen = document.body.classList.toggle("nav-open");
       toggle.setAttribute("aria-expanded", String(isOpen));
-      toggle.setAttribute("aria-label", isOpen ? "关闭导航菜单" : "打开导航菜单");
+      toggle.setAttribute("aria-label", isOpen ? navLabels.close : navLabels.open);
     });
 
     nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeNav));
@@ -190,6 +194,7 @@
   }
 
   function initProductDialogs() {
+    if (!document.querySelector("#product-grid") && !document.querySelector("[data-product-id]")) return;
     const dialog = document.createElement("dialog");
     dialog.className = "product-dialog";
     dialog.id = "product-detail-dialog";
@@ -217,7 +222,7 @@
         <div class="dialog-grid">
           <div class="dialog-media">
             <span class="product-badge">${safeText(product.badge)}</span>
-            <img src="${safeText(product.image)}" alt="${safeText(modalImageAlt)}">
+            <img src="${safeText(product.image)}" alt="${safeText(modalImageAlt)}" width="1200" height="947" decoding="async">
             <p>产品示意图，具体外观、尺寸与包装以确认样品及规格书为准。</p>
           </div>
           <div class="dialog-content">
