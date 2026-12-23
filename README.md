@@ -43,31 +43,23 @@ python3 -m http.server 4173
 
 ## 部署
 
-仓库推送到 GitHub 后，在仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，分支选择 `main`，目录选择 `/ (root)`。
+GitHub 仅托管代码；网站由 **Hostinger 自动拉取 GitHub 仓库** 部署到 `hx-ohm.com`，不使用 GitHub Pages。
 
-正式域名为 `hx-ohm.com`，仓库根目录的 `CNAME` 文件已写入该域名。GitHub Pages 预览地址仍为：
+Hostinger 配置（hPanel）：
 
-```text
-https://hhcnmtkrt8-lab.github.io/huaxing-resistor/
-```
+- 网站 → 管理 → 高级 → **Git 部署 / Git Deployment**
+- 连接 GitHub 仓库 `hhcnmtkrt8-lab/huaxing-resistor`
+- 分支选择 `main`；仓库根目录即网站根目录
+- 本项目是原生静态 HTML/CSS/JS，**不需要构建命令、不需要安装依赖**
+- 开启自动部署后，每次 push 到 `main`，Hostinger 会自动拉取
 
-### 绑定 hx-ohm.com 的 DNS 设置
+推送后如果页面未更新：在 Hostinger 的 Git 部署页面查看拉取日志（确认最新提交 `c0b7fc2` 之后），必要时手动触发一次部署并清理 Hostinger/LiteSpeed 缓存。浏览器端 CSS/JS 已用 `?v=4` 做缓存刷新。
 
-在域名 DNS 管理后台（当前为 Hostinger，NS 为 `ns1/ns2.dns-parking.com`）添加以下记录，并删除旧站点的 A/AAAA 记录：
-
-| 类型 | 主机记录 | 值 |
-|---|---|---|
-| A | `@` | `185.199.108.153` |
-| A | `@` | `185.199.109.153` |
-| A | `@` | `185.199.110.153` |
-| A | `@` | `185.199.111.153` |
-| CNAME | `www` | `hhcnmtkrt8-lab.github.io` |
-
-**不要修改 MX、TXT 记录**（`mx1/mx2.hostinger.com` 与 SPF 用于企业邮箱）。DNS 生效后在 GitHub Pages 设置中确认 `hx-ohm.com` 并通过 HTTPS 检查。全站 canonical、hreflang、Open Graph、JSON-LD 和 sitemap 已全部指向 `https://hx-ohm.com/`。
+DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指向 GitHub Pages。全站 canonical、hreflang、Open Graph、JSON-LD 和 sitemap 已指向 `https://hx-ohm.com/`。
 
 ## 性能与 SEO 优化（2026-12）
 
-- **语言包按需加载**：`assets/i18n/*.js` 按语言拆分，首屏只加载英文核心逻辑，切换语言时才加载对应语言包；`global.js` 从 64KB 降至约 8KB。
+- **语言包按需加载**：`assets/i18n/*.js` 按语言拆分，首屏只加载英文核心逻辑，切换语言时才加载对应语言包；`global.js` 从 64KB 降至约 13KB。
 - **字体**：Manrope 转为 WOFF2（164KB → 54KB），并预加载字体与首屏主图。
 - **图片**：全部 WebP 重编码（总大小约减少 30%），非首屏图片 lazy-load + async decode；新增 1200×630 分享图 `assets/images/og-cover.jpg` 和 512×512 组织 Logo。
 - **SEO**：更新 canonical / hreflang / x-default、绝对化 Open Graph 与 Twitter Card、JSON-LD Organization + WebSite、sitemap 与 robots；中国多页站点补齐 canonical 与分享信息。
