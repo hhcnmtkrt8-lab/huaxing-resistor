@@ -164,6 +164,7 @@ window.HX_I18N["zh"] = {
     "footer.about": "关于我们",
     "footer.contactPage": "联系我们",
     "footer.terms": "条款与隐私",
-    "footer.privacy": "隐私政策"
+    "footer.privacy": "隐私政策",
+    "footer.technical": "技术资料"
   }
 };

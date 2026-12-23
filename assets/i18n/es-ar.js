@@ -164,6 +164,7 @@ window.HX_I18N["es-ar"] = {
     "footer.about": "Sobre nosotros",
     "footer.contactPage": "Página de contacto",
     "footer.terms": "Términos y privacidad",
-    "footer.privacy": "Política de privacidad"
+    "footer.privacy": "Política de privacidad",
+    "footer.technical": "Datos técnicos"
   }
 };
