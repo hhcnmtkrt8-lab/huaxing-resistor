@@ -70,7 +70,7 @@
   </script>
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=10">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -151,36 +151,46 @@
           </div>
           <p class="fx-section-desc">Steps vary by product family. The following are typical manufacturing and quality checkpoints; the actual route follows the product process documentation.</p>
         </div>
-        <div class="fx-step-grid">
+        <div class="fx-step-grid fx-step-grid--four">
           <article class="fx-step">
-            <span class="fx-step-index">01</span>
-            <h3>Incoming material check</h3>
-            <p>Confirm materials and key parameters, and establish batch records.</p>
+            <span class="fx-step-index">01 · IQC</span>
+            <h3>Incoming Material Check</h3>
+            <p>Verify capped ceramic cores, resistance alloy wire, and terminals before entering production batches.</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">02</span>
-            <h3>Winding / film process</h3>
-            <p>Complete winding or film processing according to the product construction.</p>
+            <span class="fx-step-index">02 · WELDING</span>
+            <h3>Terminal Spot Welding</h3>
+            <p>37 power-graded spot welding machines secure end caps and leads for mechanical pull strength.</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">03</span>
-            <h3>Welding and cutting</h3>
-            <p>Automated equipment completes terminal connection and dimensional processing.</p>
+            <span class="fx-step-index">03 · WINDING / CUT</span>
+            <h3>Winding &amp; Grooving</h3>
+            <p>110 winding machines and 40 grooving machines wind alloy wire or trim film to target tolerance.</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">04</span>
-            <h3>Coating and marking</h3>
-            <p>Form insulation protection and complete specification marking.</p>
+            <span class="fx-step-index">04 · COATING</span>
+            <h3>Flame-Retardant Coating</h3>
+            <p>8 dedicated coating lines apply insulating lacquer, bake curing, and colour-band or part marking.</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">05</span>
-            <h3>Forming / taping</h3>
-            <p>Complete secondary processing for assembly and auto-insertion requirements.</p>
+            <span class="fx-step-index">05 · FORMING</span>
+            <h3>Lead Forming &amp; Sleeving</h3>
+            <p>24 forming machines execute M/F/FK bends, frog-leg radial profiles, and insulated sleeving.</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">06</span>
-            <h3>Inspection and packing</h3>
-            <p>Inspect to applicable standards, pack and record batch information.</p>
+            <span class="fx-step-index">06 · PACKAGING</span>
+            <h3>Taping &amp; Packing</h3>
+            <p>Pack into B/P bulk boxes, T axial tape, FBT radial tape, or embossed carrier reels for RXM MELF.</p>
+          </article>
+          <article class="fx-step">
+            <span class="fx-step-index">07 · OQC &amp; LAB</span>
+            <h3>Final Inspection &amp; Testing</h3>
+            <p>10 in-house QC instrument types verify 2.5× overload, dielectric withstand, solderability, and TCR.</p>
+          </article>
+          <article class="fx-step">
+            <span class="fx-step-index">08 · DELIVERY</span>
+            <h3>Warehousing &amp; Dispatch</h3>
+            <p>Finished lots are stocked by series and released with batch labels and inspection traceability.</p>
           </article>
         </div>
       </div>
@@ -224,7 +234,23 @@
           <div class="fx-fact">
             <div class="fx-fact-value">24<small>machines</small></div>
             <div class="fx-fact-label">Forming machines</div>
-            <p>Horizontal, vertical bulk, vertical taped, manual and sleeve-forming categories.</p>
+            <p>5 horizontal, 5 vertical bulk, 3 vertical taped, 3 manual, 8 sleeving.</p>
+          </div>
+        </div>
+        <div class="fx-table-wrap" style="margin-top:28px">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>Production equipment allocation by wattage class (company profile)</caption>
+              <thead><tr><th>Equipment Category</th><th>Total</th><th>Allocation by Power / Type</th><th>Inline Instrumentation &amp; Utilities</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">Automated Lines</span></td><td class="fx-mono" data-label="Total">8 lines</td><td data-label="Allocation">Continuous production across wirewound and film core families</td><td data-label="Instrumentation">Separate metric from the 8 coating lines</td></tr>
+                <tr><td><span class="fx-code">Winding Machines</span></td><td class="fx-mono" data-label="Total">110 units</td><td data-label="Allocation">8 leadless single-head + 102 leaded winding machines</td><td data-label="Instrumentation">4 inline test meters</td></tr>
+                <tr><td><span class="fx-code">Grooving Machines</span></td><td class="fx-mono" data-label="Total">40 units</td><td data-label="Allocation">1/4W (4) · 1/2W (11) · 1W (11) · 2W (9) · 3W (3) · 5W (2)</td><td data-label="Instrumentation">1 × 9330 resistance tester</td></tr>
+                <tr><td><span class="fx-code">Spot Welders</span></td><td class="fx-mono" data-label="Total">37 units</td><td data-label="Allocation">1/4W (3) · 1/2W (12) · 1W (11) · 2W (6) · 3W (4) · 5W (1)</td><td data-label="Instrumentation">Dedicated end-cap &amp; lead welding</td></tr>
+                <tr><td><span class="fx-code">Coating Lines</span></td><td class="fx-mono" data-label="Total">8 lines</td><td data-label="Allocation">1/4W–1/2W T60 (1) · 1/2W–1W T60 (2) · 1W–2W T70 (3) · 2W–3W T80 (1) · 3W–5W T94/T90 (1)</td><td data-label="Instrumentation">1 × 9330 tester + 14 inline test meters</td></tr>
+                <tr><td><span class="fx-code">Forming Machines</span></td><td class="fx-mono" data-label="Total">24 units</td><td data-label="Allocation">Horizontal (5) · Vertical bulk (5) · Vertical taped (3) · Manual (3) · Sleeving (8)</td><td data-label="Instrumentation">75P &amp; 30P compressors (2), dehumidifier (1), air tanks (2)</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -253,8 +279,20 @@
           <article class="fx-card">
             <div class="fx-card-kicker">03</div>
             <h3>Quality policy and objectives</h3>
-            <p>Quality policy: honest service, customer satisfaction, innovation and continuous improvement. Internal quality management targets: customer satisfaction above 80 points; monthly finished-batch defect rate below 0.5%; on-time delivery above 98%. These are internal quality management targets.</p>
+            <p>Quality policy: honest service, customer satisfaction, innovation and continuous improvement. Internal quality management targets: customer satisfaction &gt; 80 points; monthly finished-batch defect rate &lt; 0.5%; on-time delivery &gt; 98% (internal target benchmarks).</p>
           </article>
+        </div>
+        <div class="fx-lab-grid" aria-label="10 in-house quality control instruments">
+          <div class="fx-lab-item"><span class="fx-lab-num">01</span><div><strong>Fusing Resistor Tester</strong><span>Constant-current fusing time verification</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">02</span><div><strong>2546 Precision Tester</strong><span>Resistance and electrical lot screening</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">03</span><div><strong>TCR Test Setup</strong><span>Temperature coefficient drift checks</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">04</span><div><strong>LCR Meter</strong><span>Inductance and capacitance checks</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">05</span><div><strong>DC Regulated Supply</strong><span>Rated load &amp; steady-state testing</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">06</span><div><strong>Overload Tester</strong><span>2.5× rated voltage short-time overload</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">07</span><div><strong>Solderability Tester</strong><span>Lead wetting &amp; soldering heat checks</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">08</span><div><strong>Temperature Chamber</strong><span>Thermal endurance &amp; cycling tests</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">09</span><div><strong>Surge Generator</strong><span>Lightning surge tests for special specs</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">10</span><div><strong>Inspection Microscope</strong><span>Coating, groove &amp; weld visual checks</span></div></div>
         </div>
       </div>
     </section>
@@ -304,41 +342,41 @@
         </div>
         <div class="fx-table-wrap">
           <div class="fx-table-scroll">
-            <table class="fx-table">
+            <table class="fx-table fx-table--responsive">
               <caption>RXM 0207 / 0309 / 0410 / 0411 series</caption>
               <thead><tr><th>Size / model</th><th>Rated power reference</th><th>Body length L</th><th>Max diameter D</th><th>Cap height D2</th><th>Typical packaging</th></tr></thead>
               <tbody>
               <tr>
                 <td><span class="fx-code">RXM 0207</span></td>
-                <td class="fx-mono">1/4W, 1/2WS, 1WSS</td>
-                <td class="fx-mono">6.1 ± 0.3 mm</td>
-                <td class="fx-mono">2.5 mm</td>
-                <td class="fx-mono">2.6 mm</td>
-                <td>2,000 / 6,500 pcs</td>
+                <td class="fx-mono" data-label="Rated power">1/4W, 1/2WS, 1WSS</td>
+                <td class="fx-mono" data-label="Length L">6.1 ± 0.3 mm</td>
+                <td class="fx-mono" data-label="Max dia. D">2.5 mm</td>
+                <td class="fx-mono" data-label="Cap D2">2.6 mm</td>
+                <td data-label="Packaging">2,000 / 6,500 pcs</td>
               </tr>
               <tr>
                 <td><span class="fx-code">RXM 0309</span></td>
-                <td class="fx-mono">1/2W, 1WS, 2WSS</td>
-                <td class="fx-mono">8.9 ± 0.3 mm</td>
-                <td class="fx-mono">3.4 mm</td>
-                <td class="fx-mono">3.45 mm</td>
-                <td>2,500 pcs</td>
+                <td class="fx-mono" data-label="Rated power">1/2W, 1WS, 2WSS</td>
+                <td class="fx-mono" data-label="Length L">8.9 ± 0.3 mm</td>
+                <td class="fx-mono" data-label="Max dia. D">3.4 mm</td>
+                <td class="fx-mono" data-label="Cap D2">3.45 mm</td>
+                <td data-label="Packaging">2,500 pcs</td>
               </tr>
               <tr>
                 <td><span class="fx-code">RXM 0410</span></td>
-                <td class="fx-mono">1W, 2WS, 3WSS</td>
-                <td class="fx-mono">10 ± 0.5 mm</td>
-                <td class="fx-mono">3.8 mm</td>
-                <td class="fx-mono">4.0 mm</td>
-                <td>2,000 pcs</td>
+                <td class="fx-mono" data-label="Rated power">1W, 2WS, 3WSS</td>
+                <td class="fx-mono" data-label="Length L">10 ± 0.5 mm</td>
+                <td class="fx-mono" data-label="Max dia. D">3.8 mm</td>
+                <td class="fx-mono" data-label="Cap D2">4.0 mm</td>
+                <td data-label="Packaging">2,000 pcs</td>
               </tr>
               <tr>
                 <td><span class="fx-code">RXM 0411</span></td>
-                <td class="fx-mono">1W, 2WS, 3WSS</td>
-                <td class="fx-mono">11 ± 0.5 mm</td>
-                <td class="fx-mono">4.6 mm</td>
-                <td class="fx-mono">4.7 mm</td>
-                <td>1,500 pcs</td>
+                <td class="fx-mono" data-label="Rated power">1W, 2WS, 3WSS</td>
+                <td class="fx-mono" data-label="Length L">11 ± 0.5 mm</td>
+                <td class="fx-mono" data-label="Max dia. D">4.6 mm</td>
+                <td class="fx-mono" data-label="Cap D2">4.7 mm</td>
+                <td data-label="Packaging">1,500 pcs</td>
               </tr>
               </tbody>
             </table>

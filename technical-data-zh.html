@@ -68,7 +68,7 @@
   </script>
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=10">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -188,7 +188,109 @@
       </div>
     </section>
 
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--subtle" id="knp-table">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">WIREWOUND &amp; CEMENT SPECS</p>
+            <h2 class="fx-h2">KNP 绕线分档与 CR 水泥功率选型</h2>
+          </div>
+          <p class="fx-section-desc">整理自 KNP/RX21、NKNP 与 CR 水泥电阻器产品规格书的核心分档与热降额口径，帮助工程师在选型阶段快速核对阻值与耐压边界。</p>
+        </div>
+        <div class="fx-two-grid">
+          <div>
+            <div class="fx-table-wrap">
+              <div class="fx-table-scroll">
+                <table class="fx-table fx-table--responsive">
+                  <caption>KNP / RX21 功率—阻值—绝缘电压分档表</caption>
+                  <thead><tr><th>功率规格</th><th>阻值范围</th><th>绝缘电压</th><th>精度与 TCR</th></tr></thead>
+                  <tbody>
+                    <tr><td><span class="fx-code">1/4W</span></td><td class="fx-mono" data-label="阻值范围">0.1Ω–68Ω</td><td class="fx-mono" data-label="绝缘电压">350V</td><td class="fx-mono-muted" data-label="精度与 TCR">±5% (J) · 三档 TCR</td></tr>
+                    <tr><td><span class="fx-code">1/2W</span></td><td class="fx-mono" data-label="阻值范围">0.1Ω–300Ω</td><td class="fx-mono" data-label="绝缘电压">350V</td><td class="fx-mono-muted" data-label="精度与 TCR">R≥10Ω：±300 ppm/℃</td></tr>
+                    <tr><td><span class="fx-code">1W</span></td><td class="fx-mono" data-label="阻值范围">0.1Ω–470Ω</td><td class="fx-mono" data-label="绝缘电压">350V</td><td class="fx-mono-muted" data-label="精度与 TCR">5Ω&lt;R&lt;10Ω：±500 ppm/℃</td></tr>
+                    <tr><td><span class="fx-code">2W</span></td><td class="fx-mono" data-label="阻值范围">0.1Ω–820Ω</td><td class="fx-mono" data-label="绝缘电压">350V</td><td class="fx-mono-muted" data-label="精度与 TCR">R&lt;5Ω：不规定</td></tr>
+                    <tr><td><span class="fx-code">3W</span></td><td class="fx-mono" data-label="阻值范围">0.1Ω–1.2kΩ</td><td class="fx-mono" data-label="绝缘电压">500V</td><td class="fx-mono-muted" data-label="精度与 TCR">B/P 散装 · T 编带</td></tr>
+                    <tr><td><span class="fx-code">5W</span></td><td class="fx-mono" data-label="阻值范围">0.1Ω–2.2kΩ</td><td class="fx-mono" data-label="绝缘电压">500V</td><td class="fx-mono-muted" data-label="精度与 TCR">阻燃涂漆合金绕线</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="fx-callout">
+              <strong>NKNP 无感线绕补充：</strong>尺寸表覆盖 <code>1/2W、1W、2W、3W、5WS、5W</code> 共 6 档，阻值随功率从 <code>0.1Ω–6.8Ω</code>（1/2W）覆盖至 <code>0.1Ω–43Ω</code>（5W），其中 <code>3W</code> 与 <code>5WS</code> 共用 <code>Φ6.5×18 mm</code> 紧凑本体；标称精度 ±5%（J），TCR 与具体耐压按对应型号承认书确认。
+            </div>
+          </div>
+          <div id="cr-cement">
+            <div class="fx-card" style="height:100%">
+              <div class="fx-card-kicker">CR SERIES · CEMENT POWER (A0)</div>
+              <h3>CR 水泥大功率电阻选型与热降额要点</h3>
+              <p>CR 系列采用陶瓷矩形水泥壳封装，符合 RoHS 测试要求，分为 <strong>CR-L 轴向引线型</strong> 与 <strong>CR-M 立式侧脚型</strong> 两大主结构，按阻值需求内置绕线芯或氧化膜皮膜芯。</p>
+              <ul class="fx-check-list">
+                <li><strong>CR-L 轴向型（10 档功率）：</strong>覆盖 <code>1W、2W、3W、5W、7W、10W、15W、20W、30W、40W</code>；以 1W 为例，绕线芯 <code>0.1Ω–22Ω</code>，膜芯 <code>25Ω–56kΩ</code>。</li>
+                <li><strong>CR-M 立式侧脚型：</strong>覆盖 <code>2W、3W、5W、7W、10W</code>（10W 提供窄身 / 宽身两种外形高度方案，订货时按承认书确认代码）。</li>
+                <li><strong>精度与温度系数（按芯体）：</strong>精度 <code>J ±5% / K ±10%</code>；绕线芯 TCR <code>±300 ppm/℃</code>，皮膜芯 TCR <code>±700 ppm/℃</code>。</li>
+                <li><strong>关键额定环境温度区分：</strong><code>1W–10W</code> 额定周围环境温度为 <strong>70℃</strong>，而 <code>15W 及以上</code> 额定周围环境温度为 <strong>25℃</strong>，高温工况须提前预留降额余量。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fx-section fx-section--white" id="derating">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">DERATING &amp; TOLERANCES</p>
+            <h2 class="fx-h2">已核验系列降功耗曲线与基础公差</h2>
+          </div>
+          <p class="fx-section-desc">以下仅展示产品规格书前后口径完全一致的降功耗曲线（CF/RT、MF/RJ 与 RXM）；其他系列的温度降额边界按具体型号承认书确认。</p>
+        </div>
+        <div class="fx-diagram-box">
+          <img src="assets/images/derating-curve.svg" alt="CF/MF（70℃至125℃）与RXM（70℃至275℃）功率降额曲线图" width="960" height="320" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">CF/RT 碳膜与 MF/RJ 金属膜在 −55℃ 至 +70℃ 保持 100% 额定功率，超过 70℃ 线性降额至 +125℃ 为 0%（CF/RT 参照标准 GB/T 5729-2003，典型轴向公差 ΦD ±0.5 / L ±1.5 / I ±2 / Φd ±0.05 mm）；RXM 双帽晶圆电阻在 70℃ 以下满载，线性降额至 +275℃ 为 0%。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="fx-section fx-section--subtle" id="forming-packaging">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">FORMING &amp; PACKAGING</p>
+            <h2 class="fx-h2">二次成型形态与四大包装体系</h2>
+          </div>
+          <p class="fx-section-desc">按客户产线上料方式与 PCB 装配结构提供卧式/立式成型、套管加工及散装/编带/卷盘包装。</p>
+        </div>
+        <div class="fx-diagram-box">
+          <img src="assets/images/forming-guide.svg" alt="M卧式、F立式、FK立式内K、FBT青蛙腿立式编带与绝缘套管示意图" width="960" height="260" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">非比例工程示意：支持 M 卧式（样件参考 M12.5/M15/M20/M22.5）、F 立式、FK 立式内 K、内弯 / 青蛙腿立式编带及散装 / T52 / F 型套管；实际尺寸、公差与可制造性以双方确认的承认书为准。</p>
+        </div>
+        <div class="fx-four-grid">
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 01</div>
+            <h3>B / P 盒装散装</h3>
+            <p>适配手工插装、样品验证及需单独二次成型的中小批量订单，覆盖 CF、MF、MOF、KNP、NKNP 等轴向系列。</p>
+          </article>
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 02</div>
+            <h3>T 型轴向编带</h3>
+            <p>连续纸带固定轴向引脚，直接导入卧式自动插件机高速连续作业，提升批量一致性与追溯效率。</p>
+          </article>
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 03</div>
+            <h3>FBT 立式编带</h3>
+            <p>涵盖 MF/RJ 1/2W(1WS)、1W(2WS)、2W(3WS)、3W(5WS) 等立式插件规格，并可搭配内弯或青蛙腿脚型。</p>
+          </article>
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 04</div>
+            <h3>压纹载带卷盘</h3>
+            <p>专为 RXM 双端帽晶圆电阻（0207 / 0309 / 0410 / 0411）提供压纹载带卷盘包装，直接适配 SMT 贴片产线。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -232,7 +334,7 @@
       </div>
     </section>
 
-    <section class="fx-section fx-section--white">
+    <section class="fx-section fx-section--subtle">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -266,7 +368,7 @@
       </div>
     </section>
 
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-cta-panel">
           <div>

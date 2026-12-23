@@ -119,7 +119,7 @@
   <meta property="og:locale:alternate" content="zh_CN">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=10">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -239,7 +239,109 @@
       </div>
     </section>
 
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--subtle" id="knp-table">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">WIREWOUND &amp; CEMENT SPECS</p>
+            <h2 class="fx-h2">KNP power bands &amp; CR cement thermal rules</h2>
+          </div>
+          <p class="fx-section-desc">Verified power-to-resistance bands, insulation voltage tiers, and ambient rating rules compiled from KNP/RX21, NKNP, and CR cement resistor specifications.</p>
+        </div>
+        <div class="fx-two-grid">
+          <div>
+            <div class="fx-table-wrap">
+              <div class="fx-table-scroll">
+                <table class="fx-table fx-table--responsive">
+                  <caption>KNP / RX21 Power, Resistance &amp; Insulation Voltage Table</caption>
+                  <thead><tr><th>Power</th><th>Resistance Range</th><th>Insulation</th><th>Tolerance &amp; TCR</th></tr></thead>
+                  <tbody>
+                    <tr><td><span class="fx-code">1/4W</span></td><td class="fx-mono" data-label="Resistance">0.1Ω–68Ω</td><td class="fx-mono" data-label="Insulation">350V</td><td class="fx-mono-muted" data-label="Tolerance &amp; TCR">±5% (J) · 3-band TCR</td></tr>
+                    <tr><td><span class="fx-code">1/2W</span></td><td class="fx-mono" data-label="Resistance">0.1Ω–300Ω</td><td class="fx-mono" data-label="Insulation">350V</td><td class="fx-mono-muted" data-label="Tolerance &amp; TCR">R≥10Ω: ±300 ppm/°C</td></tr>
+                    <tr><td><span class="fx-code">1W</span></td><td class="fx-mono" data-label="Resistance">0.1Ω–470Ω</td><td class="fx-mono" data-label="Insulation">350V</td><td class="fx-mono-muted" data-label="Tolerance &amp; TCR">5Ω&lt;R&lt;10Ω: ±500 ppm/°C</td></tr>
+                    <tr><td><span class="fx-code">2W</span></td><td class="fx-mono" data-label="Resistance">0.1Ω–820Ω</td><td class="fx-mono" data-label="Insulation">350V</td><td class="fx-mono-muted" data-label="Tolerance &amp; TCR">R&lt;5Ω: unspecified</td></tr>
+                    <tr><td><span class="fx-code">3W</span></td><td class="fx-mono" data-label="Resistance">0.1Ω–1.2kΩ</td><td class="fx-mono" data-label="Insulation">500V</td><td class="fx-mono-muted" data-label="Tolerance &amp; TCR">B/P bulk · T taped</td></tr>
+                    <tr><td><span class="fx-code">5W</span></td><td class="fx-mono" data-label="Resistance">0.1Ω–2.2kΩ</td><td class="fx-mono" data-label="Insulation">500V</td><td class="fx-mono-muted" data-label="Tolerance &amp; TCR">Flame-retardant lacquer</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="fx-callout">
+              <strong>NKNP Non-Inductive Note:</strong> Covers 6 verified sizes (<code>1/2W, 1W, 2W, 3W, 5WS, 5W</code>) graded from <code>0.1Ω–6.8Ω</code> (1/2W) up to <code>0.1Ω–43Ω</code> (5W). Both <code>3W</code> and <code>5WS</code> share a compact <code>Φ6.5×18 mm</code> body. Nominal tolerance ±5% (J); TCR and exact limits are confirmed per part acknowledgement.
+            </div>
+          </div>
+          <div id="cr-cement">
+            <div class="fx-card" style="height:100%">
+              <div class="fx-card-kicker">CR SERIES · CEMENT POWER (A0)</div>
+              <h3>CR Cement Power Ratings &amp; Ambient Rules</h3>
+              <p>RoHS-compliant rectangular ceramic cement resistors offered in <strong>CR-L axial</strong> and <strong>CR-M vertical</strong> formats, built with either a wirewound core or metal-oxide film core depending on target resistance.</p>
+              <ul class="fx-check-list">
+                <li><strong>CR-L Axial (10 steps):</strong> <code>1W, 2W, 3W, 5W, 7W, 10W, 15W, 20W, 30W, 40W</code>. Example at 1W: wirewound core <code>0.1Ω–22Ω</code>; film core <code>25Ω–56kΩ</code>.</li>
+                <li><strong>CR-M Vertical Radial:</strong> <code>2W, 3W, 5W, 7W, 10W</code> (10W available in narrow and wide body options confirmed per datasheet).</li>
+                <li><strong>Tolerance &amp; TCR by Core:</strong> <code>J ±5% / K ±10%</code>; wirewound core <code>±300 ppm/°C</code>; film core <code>±700 ppm/°C</code>.</li>
+                <li><strong>Rated Ambient Temperature Split:</strong> <code>1W–10W</code> is rated at <strong>70°C</strong> ambient, while <code>15W and above</code> is rated at <strong>25°C</strong> ambient — factor this into high-ambient thermal derating.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fx-section fx-section--white" id="derating">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">DERATING &amp; TOLERANCES</p>
+            <h2 class="fx-h2">Verified power derating curves &amp; tolerances</h2>
+          </div>
+          <p class="fx-section-desc">Only series whose operating temperature range and derating endpoints are fully consistent across source specifications (CF/RT, MF/RJ, and RXM) are plotted below.</p>
+        </div>
+        <div class="fx-diagram-box">
+          <img src="assets/images/derating-curve.svg" alt="Power derating curves for CF/MF (70C to 125C) and RXM MELF (70C to 275C)" width="960" height="320" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">CF/RT and MF/RJ hold 100% rated power from −55°C to +70°C and derate linearly to 0% at +125°C (CF/RT references GB/T 5729-2003 with typical axial tolerances ΦD ±0.5, L ±1.5, I ±2, Φd ±0.05 mm). RXM MELF holds 100% load to 70°C and derates linearly to 0% at +275°C.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="fx-section fx-section--subtle" id="forming-packaging">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">FORMING &amp; PACKAGING</p>
+            <h2 class="fx-h2">Secondary forming &amp; packaging matrix</h2>
+          </div>
+          <p class="fx-section-desc">Horizontal/vertical bending, insulated sleeving, and bulk, taped, radial FBT, or embossed reel delivery matched to your assembly equipment.</p>
+        </div>
+        <div class="fx-diagram-box">
+          <img src="assets/images/forming-guide.svg" alt="Schematic of M horizontal, F vertical, FK inner-kink, FBT frog-leg radial taping, and insulated sleeving" width="960" height="260" loading="lazy" decoding="async">
+          <p class="fx-diagram-caption">Non-proportional schematic: M horizontal (M12.5/M15/M20/M22.5 pitch references), F vertical, FK vertical inner-kink, inner-bend / frog-leg radial taping, and bulk / T52 / F-type insulated sleeving. Dimensions and manufacturability are confirmed per acknowledgement sheet.</p>
+        </div>
+        <div class="fx-four-grid">
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 01</div>
+            <h3>B / P Bulk Box</h3>
+            <p>Flexible bulk packing for prototyping, manual insertion, and custom lead-formed batches across CF, MF, MOF, KNP, and NKNP.</p>
+          </article>
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 02</div>
+            <h3>T Axial Taping</h3>
+            <p>Continuous axial tape-and-ammo feeding built for high-speed automated axial insertion lines and clean batch traceability.</p>
+          </article>
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 03</div>
+            <h3>FBT Vertical Radial Tape</h3>
+            <p>Supports selected MF/RJ sizes (1/2W(1WS), 1W(2WS), 2W(3WS), 3W(5WS)) and inner-bend / frog-leg radial insertion formats.</p>
+          </article>
+          <article class="fx-card">
+            <div class="fx-card-kicker">PACKAGING 04</div>
+            <h3>Embossed Carrier Reel</h3>
+            <p>Embossed tape-and-reel packaging for RXM dual-cap MELF (0207 / 0309 / 0410 / 0411), ready for automated SMT pick-and-place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -283,7 +385,7 @@
       </div>
     </section>
 
-    <section class="fx-section fx-section--white">
+    <section class="fx-section fx-section--subtle">
       <div class="fx-shell">
         <div class="fx-section-head">
           <div>
@@ -317,7 +419,7 @@
       </div>
     </section>
 
-    <section class="fx-section fx-section--subtle">
+    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-cta-panel">
           <div>

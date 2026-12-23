@@ -162,7 +162,7 @@
   <meta property="og:locale:alternate" content="en_US">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter-Regular-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/flagship.css?v=9">
+  <link rel="stylesheet" href="assets/css/flagship.css?v=10">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -243,36 +243,46 @@
           </div>
           <p class="fx-section-desc">不同产品系列的工序会有所差异。以下为典型制造与质量节点，实际流程以具体产品工艺文件为准。</p>
         </div>
-        <div class="fx-step-grid">
+        <div class="fx-step-grid fx-step-grid--four">
           <article class="fx-step">
-            <span class="fx-step-index">01</span>
-            <h3>来料确认</h3>
-            <p>核对材料与关键参数，建立批次基础信息。</p>
+            <span class="fx-step-index">01 · IQC</span>
+            <h3>来料进厂检验</h3>
+            <p>对压帽白棒、电阻合金线与端帽引线执行进厂核验，建立原料批次台账。</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">02</span>
-            <h3>绕线 / 成膜</h3>
-            <p>按产品结构完成绕制或膜层加工。</p>
+            <span class="fx-step-index">02 · WELDING</span>
+            <h3>白棒碰焊</h3>
+            <p>37 台分功率碰焊机完成端帽与引线高强度精密焊接，控制拉拔力与接触稳定性。</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">03</span>
-            <h3>焊接与切割</h3>
-            <p>自动化设备完成端部连接及尺寸加工。</p>
+            <span class="fx-step-index">03 · WINDING / CUT</span>
+            <h3>绕线 / 成膜刻槽</h3>
+            <p>110 台绕线机与 40 台刻槽机按目标阻值与公差完成精密绕制或螺旋修调。</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">04</span>
-            <h3>涂装与标识</h3>
-            <p>形成绝缘保护，并完成规格标识。</p>
+            <span class="fx-step-index">04 · COATING</span>
+            <h3>阻燃涂装与标识</h3>
+            <p>8 条分功率涂装线完成绝缘阻燃漆包覆、固化烘烤及色环/型号标识。</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">05</span>
-            <h3>成型 / 编带</h3>
-            <p>按装配与自动插件要求完成二次加工。</p>
+            <span class="fx-step-index">05 · FORMING</span>
+            <h3>二次成型与套管</h3>
+            <p>24 台成型专机按图纸执行 M/F/FK 折弯、青蛙腿及绝缘套管加工作业。</p>
           </article>
           <article class="fx-step">
-            <span class="fx-step-index">06</span>
-            <h3>检验与包装</h3>
-            <p>按适用标准检查、包装并记录批次信息。</p>
+            <span class="fx-step-index">06 · PACKAGING</span>
+            <h3>编带与散装包装</h3>
+            <p>按产线需求完成 B/P 散装、T 轴向编带、FBT 立式编带或 RXM 压纹载带卷盘包装。</p>
+          </article>
+          <article class="fx-step">
+            <span class="fx-step-index">07 · OQC &amp; LAB</span>
+            <h3>成品检验与试验</h3>
+            <p>依托 10 类品管仪器开展 2.5× 过载、耐电压、可焊性、TCR 等出货检验与抽试。</p>
+          </article>
+          <article class="fx-step">
+            <span class="fx-step-index">08 · DELIVERY</span>
+            <h3>入库与批次交付</h3>
+            <p>成品按系列分区入库管理，出库复核标签与检验记录，实现全流程可追溯交付。</p>
           </article>
         </div>
       </div>
@@ -316,7 +326,23 @@
           <div class="fx-fact">
             <div class="fx-fact-value">24<small>machines</small></div>
             <div class="fx-fact-label">成型机</div>
-            <p>卧式、立式散装/编带、手工及套管成型。</p>
+            <p>卧式 5、立式散装 5、立式编带 3、手摇 3、套管成型 8。</p>
+          </div>
+        </div>
+        <div class="fx-table-wrap" style="margin-top:28px">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>主要生产装备按功率段配置明细（整理自企业简介资料）</caption>
+              <thead><tr><th>工序装备</th><th>总量</th><th>功率段 / 机型细分配置</th><th>配套检测与辅助</th></tr></thead>
+              <tbody>
+                <tr><td><span class="fx-code">全自动电阻产线</span></td><td class="fx-mono" data-label="总量">8 条</td><td data-label="细分配置">覆盖绕线与膜式核心系列连续化批量生产</td><td data-label="配套检测">独立于 8 条涂装线口径</td></tr>
+                <tr><td><span class="fx-code">绕线机</span></td><td class="fx-mono" data-label="总量">110 台</td><td data-label="细分配置">无引线单头 8 台 + 有引线绕线机 102 台</td><td data-label="配套检测">配套在线测试仪表 4 台</td></tr>
+                <tr><td><span class="fx-code">刻槽机</span></td><td class="fx-mono" data-label="总量">40 台</td><td data-label="细分配置">1/4W (4) · 1/2W (11) · 1W (11) · 2W (9) · 3W (3) · 5W (2)</td><td data-label="配套检测">配 9330 测试仪 1 台</td></tr>
+                <tr><td><span class="fx-code">碰焊机</span></td><td class="fx-mono" data-label="总量">37 台</td><td data-label="细分配置">1/4W (3) · 1/2W (12) · 1W (11) · 2W (6) · 3W (4) · 5W (1)</td><td data-label="配套检测">端帽与引线分档焊接</td></tr>
+                <tr><td><span class="fx-code">涂装线</span></td><td class="fx-mono" data-label="总量">8 条</td><td data-label="细分配置">1/4W–1/2W T60 (1) · 1/2W–1W T60 (2) · 1W–2W T70 (3) · 2W–3W T80 (1) · 3W–5W T94/T90 (1)</td><td data-label="配套检测">9330 测试表 1 台 + 测试仪表 14 台</td></tr>
+                <tr><td><span class="fx-code">成型加工机</span></td><td class="fx-mono" data-label="总量">24 台</td><td data-label="细分配置">卧式 5 台 · 立式散装 5 台 · 立式编带 3 台 · 手摇 3 台 · 套管成型 8 台</td><td data-label="配套检测">配 75P/30P 空压机 2 台、去湿机 1 台、储气罐 2 座</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -345,8 +371,20 @@
           <article class="fx-card">
             <div class="fx-card-kicker">03</div>
             <h3>质量方针与目标</h3>
-            <p>质量方针：诚信服务，客户满意，创新进取，持续改进。内部质量管理目标：客户满意度 80 分以上；月度成品批退率低于 0.5%；准时交付率高于 98%。以上为内部质量管理目标。</p>
+            <p>质量方针：诚信服务，客户满意，创新进取，持续改进。内部质量管理目标：客户满意度 80 分以上；月度成品批退率低于 0.5%；准时交付率高于 98%（以上为内部管理目标值）。</p>
           </article>
+        </div>
+        <div class="fx-lab-grid" aria-label="10 类内部品管检测仪器清单">
+          <div class="fx-lab-item"><span class="fx-lab-num">01</span><div><strong>熔断电阻测试仪</strong><span>恒流源熔断时间验证</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">02</span><div><strong>2546 精密测试仪</strong><span>阻值与电性能抽检</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">03</span><div><strong>TCR 温度系数测试装置</strong><span>高低温阻值漂移测量</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">04</span><div><strong>LCR 测试仪</strong><span>电感 / 电容寄生特性核验</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">05</span><div><strong>直流稳压电源</strong><span>额定负载与稳态通电测试</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">06</span><div><strong>过载测试仪</strong><span>2.5 倍额定电压短时过载</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">07</span><div><strong>可焊性测试仪</strong><span>引脚吃锡润湿与耐焊热核查</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">08</span><div><strong>恒温试验箱</strong><span>温升耐久与热循环环境试验</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">09</span><div><strong>雷击浪涌发生器</strong><span>特殊要求产品抗浪涌冲击</span></div></div>
+          <div class="fx-lab-item"><span class="fx-lab-num">10</span><div><strong>工业显微镜</strong><span>漆层外观、刻槽与焊点检视</span></div></div>
         </div>
       </div>
     </section>
@@ -396,41 +434,41 @@
         </div>
         <div class="fx-table-wrap">
           <div class="fx-table-scroll">
-            <table class="fx-table">
+            <table class="fx-table fx-table--responsive">
               <caption>RXM 0207 / 0309 / 0410 / 0411 系列</caption>
               <thead><tr><th>尺寸型号</th><th>额定功率参考</th><th>本体长度 L</th><th>最大直径 D</th><th>外帽高度 D2</th><th>典型包装</th></tr></thead>
               <tbody>
               <tr>
                 <td><span class="fx-code">RXM 0207</span></td>
-                <td class="fx-mono">1/4W、1/2WS、1WSS</td>
-                <td class="fx-mono">6.1 ± 0.3 mm</td>
-                <td class="fx-mono">2.5 mm</td>
-                <td class="fx-mono">2.6 mm</td>
-                <td>2,000 / 6,500 pcs</td>
+                <td class="fx-mono" data-label="额定功率参考">1/4W、1/2WS、1WSS</td>
+                <td class="fx-mono" data-label="本体长度 L">6.1 ± 0.3 mm</td>
+                <td class="fx-mono" data-label="最大直径 D">2.5 mm</td>
+                <td class="fx-mono" data-label="外帽高度 D2">2.6 mm</td>
+                <td data-label="典型包装">2,000 / 6,500 pcs</td>
               </tr>
               <tr>
                 <td><span class="fx-code">RXM 0309</span></td>
-                <td class="fx-mono">1/2W、1WS、2WSS</td>
-                <td class="fx-mono">8.9 ± 0.3 mm</td>
-                <td class="fx-mono">3.4 mm</td>
-                <td class="fx-mono">3.45 mm</td>
-                <td>2,500 pcs</td>
+                <td class="fx-mono" data-label="额定功率参考">1/2W、1WS、2WSS</td>
+                <td class="fx-mono" data-label="本体长度 L">8.9 ± 0.3 mm</td>
+                <td class="fx-mono" data-label="最大直径 D">3.4 mm</td>
+                <td class="fx-mono" data-label="外帽高度 D2">3.45 mm</td>
+                <td data-label="典型包装">2,500 pcs</td>
               </tr>
               <tr>
                 <td><span class="fx-code">RXM 0410</span></td>
-                <td class="fx-mono">1W、2WS、3WSS</td>
-                <td class="fx-mono">10 ± 0.5 mm</td>
-                <td class="fx-mono">3.8 mm</td>
-                <td class="fx-mono">4.0 mm</td>
-                <td>2,000 pcs</td>
+                <td class="fx-mono" data-label="额定功率参考">1W、2WS、3WSS</td>
+                <td class="fx-mono" data-label="本体长度 L">10 ± 0.5 mm</td>
+                <td class="fx-mono" data-label="最大直径 D">3.8 mm</td>
+                <td class="fx-mono" data-label="外帽高度 D2">4.0 mm</td>
+                <td data-label="典型包装">2,000 pcs</td>
               </tr>
               <tr>
                 <td><span class="fx-code">RXM 0411</span></td>
-                <td class="fx-mono">1W、2WS、3WSS</td>
-                <td class="fx-mono">11 ± 0.5 mm</td>
-                <td class="fx-mono">4.6 mm</td>
-                <td class="fx-mono">4.7 mm</td>
-                <td>1,500 pcs</td>
+                <td class="fx-mono" data-label="额定功率参考">1W、2WS、3WSS</td>
+                <td class="fx-mono" data-label="本体长度 L">11 ± 0.5 mm</td>
+                <td class="fx-mono" data-label="最大直径 D">4.6 mm</td>
+                <td class="fx-mono" data-label="外帽高度 D2">4.7 mm</td>
+                <td data-label="典型包装">1,500 pcs</td>
               </tr>
               </tbody>
             </table>
