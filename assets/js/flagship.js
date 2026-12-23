@@ -129,7 +129,43 @@
       status.textContent = text;
     }
 
-    form.addEventListener("submit", (event) => {
+    const submitButton = form.querySelector('button[type="submit"]');
+
+    function buildPayload() {
+      const product = form.querySelector("#global-product");
+      const productLabel = product?.selectedOptions?.[0]?.textContent?.trim() || "";
+      return {
+        name: field("name"),
+        company: field("company"),
+        email: field("email"),
+        country: field("country"),
+        product: productLabel || field("product"),
+        quantity: field("quantity"),
+        message: field("message"),
+        website: field("website"),
+        language: document.documentElement.lang || (isZh ? "zh-CN" : "en")
+      };
+    }
+
+    async function fallbackToEmail() {
+      const brief = buildBrief();
+      const product = form.querySelector("#global-product");
+      const subject = `${isZh ? "询价" : "RFQ"}: ${product?.selectedOptions?.[0]?.textContent?.trim() || product?.value || "Resistor"}`;
+      if (mailLink) {
+        mailLink.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
+      }
+      setStatus(isZh
+        ? "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。"
+        : "The online form is unavailable. We prepared an email and copied the RFQ summary—please send it from your mail application.");
+      try {
+        await navigator.clipboard.writeText(brief);
+      } catch (error) {
+        // The mailto link still works if clipboard permission is denied.
+      }
+      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
+    }
+
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       if (!form.reportValidity()) return;
       const missing = !field("name") || !field("email") || !field("message");
@@ -137,14 +173,27 @@
         setStatus(isZh ? "请先填写姓名、邮箱和技术需求。" : "Please fill in your name, email, and requirements.");
         return;
       }
-      const brief = buildBrief();
-      const series = form.querySelector("#global-product")?.value || "RFQ";
-      const subject = `${isZh ? "询价" : "RFQ"}: ${series}`;
-      if (mailLink) {
-        mailLink.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
+      if (submitButton) submitButton.disabled = true;
+      setStatus(isZh ? "正在提交询价…" : "Sending your inquiry…");
+      try {
+        const response = await fetch("/rfq.php", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(buildPayload())
+        });
+        let result = null;
+        try { result = await response.json(); } catch (error) { result = null; }
+        if (!response.ok || !result || result.ok !== true) {
+          throw new Error((result && result.message) || "RFQ service error");
+        }
+        setStatus(isZh
+          ? "已收到您的询价，工程团队将在 24 小时内回复。"
+          : "Inquiry received. Our engineering team will reply within 24 hours.");
+      } catch (error) {
+        await fallbackToEmail();
+      } finally {
+        if (submitButton) submitButton.disabled = false;
       }
-      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
-      setStatus(isZh ? "已生成询价邮件，请在邮件客户端中发送。" : "RFQ email prepared. Please send it from your mail client.");
     });
 
     copyButton?.addEventListener("click", async () => {

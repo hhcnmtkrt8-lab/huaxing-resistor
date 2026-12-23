@@ -147,9 +147,9 @@ window.HX_I18N["fr"] = {
     "form.quantity": "Quantité estimée",
     "form.message": "Besoin *",
     "form.messagePlaceholder": "Série/modèle, résistance, puissance, tolérance, dimensions ou mise en forme, quantité estimée et échéance...",
-    "form.submit": "Préparer l'e-mail de devis",
+    "form.submit": "Envoyer la demande",
     "form.copy": "Copier la demande",
-    "form.disclaimer": "Ce site ne stocke pas vos informations. L'envoi ouvre votre messagerie avec la demande adressée à szxyhx@163.com.",
+    "form.disclaimer": "L'envoi transmet votre demande à szxyhx@163.com. Si le service en ligne est indisponible, un résumé e-mail copiable est préparé.",
     "form.opening": "Ouverture de votre messagerie. Si elle ne s'ouvre pas, écrivez à szxyhx@163.com.",
     "form.copied": "Demande copiée",
     "form.copyError": "Copie impossible. Envoyez directement un e-mail.",
@@ -233,3 +233,6 @@ window.HX_I18N["fr"].messages = Object.assign(window.HX_I18N["fr"].messages, {
   "fx.rfq.desc": "Partagez votre série, résistance, puissance, tolérance, mise en forme et volume cible pour un devis direct d'usine."
 });
 window.HX_I18N["fr"].messages["fx.filter.all"] = "Toutes séries (7)";
+window.HX_I18N["fr"].messages["form.sending"] = "Envoi de votre demande…";
+window.HX_I18N["fr"].messages["form.success"] = "Demande reçue. Notre équipe technique répondra sous 24 heures.";
+window.HX_I18N["fr"].messages["form.fallback"] = "Le formulaire en ligne est indisponible. Un e-mail a été préparé et le résumé de la demande a été copié ; envoyez-le depuis votre messagerie.";

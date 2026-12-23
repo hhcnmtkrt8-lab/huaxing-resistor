@@ -38,7 +38,7 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer
 
 ## Contact and RFQ
 
-For a quotation, send name, company, work email, country, product interest, estimated quantity and requirement (resistance, power, tolerance, dimensions, target date) to szxyhx@163.com or use https://hx-ohm.com/index.html#rfq. The website form is a static email form; it does not store submissions.
+For a quotation, send name, company, work email, country, product interest, estimated quantity and requirement (resistance, power, tolerance, dimensions, target date) to szxyhx@163.com or use https://hx-ohm.com/index.html#rfq. The online form sends the inquiry to our factory mailbox and does not store submissions in a database; if the service is unavailable, it prepares a copyable email fallback.
 
 ## Legal
 

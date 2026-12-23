@@ -147,9 +147,9 @@ window.HX_I18N["es-ar"] = {
     "form.quantity": "Cantidad estimada",
     "form.message": "Requisito *",
     "form.messagePlaceholder": "Serie/modelo, resistencia, potencia, tolerancia, dimensiones o conformado, cantidad estimada y fecha objetivo...",
-    "form.submit": "Preparar correo de presupuesto",
+    "form.submit": "Enviar consulta",
     "form.copy": "Copiar consulta",
-    "form.disclaimer": "Este sitio no almacena su información. Al enviar se abrirá su correo con la consulta dirigida a szxyhx@163.com.",
+    "form.disclaimer": "El envío transmite su consulta a szxyhx@163.com. Si el servicio en línea no está disponible, se prepara un resumen de correo copiable.",
     "form.opening": "Abriendo su aplicación de correo. Si no se abre, escriba a szxyhx@163.com.",
     "form.copied": "Consulta copiada",
     "form.copyError": "No se pudo copiar. Envíe el correo directamente.",
@@ -233,3 +233,6 @@ window.HX_I18N["es-ar"].messages = Object.assign(window.HX_I18N["es-ar"].message
   "fx.rfq.desc": "Comparta serie, resistencia, potencia, tolerancia, conformado y volumen objetivo para una cotización directa de fábrica."
 });
 window.HX_I18N["es-ar"].messages["fx.filter.all"] = "Todas las series (7)";
+window.HX_I18N["es-ar"].messages["form.sending"] = "Enviando su solicitud…";
+window.HX_I18N["es-ar"].messages["form.success"] = "Solicitud recibida. Nuestro equipo de ingeniería responderá dentro de 24 horas.";
+window.HX_I18N["es-ar"].messages["form.fallback"] = "El formulario en línea no está disponible. Preparamos un correo y copiamos el resumen de la solicitud; envíelo desde su correo.";

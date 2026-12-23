@@ -147,9 +147,9 @@ window.HX_I18N["zh"] = {
     "form.quantity": "预计用量",
     "form.message": "需求说明 *",
     "form.messagePlaceholder": "系列/型号、阻值、功率、精度、尺寸或成型要求、预计用量与目标交期……",
-    "form.submit": "生成询价邮件",
+    "form.submit": "提交询价",
     "form.copy": "复制询价内容",
-    "form.disclaimer": "本网站不会保存您的信息。提交后将打开邮件应用，并发送至 szxyhx@163.com。",
+    "form.disclaimer": "提交后将直接发送至 szxyhx@163.com；若在线服务不可用，将自动生成可复制的邮件摘要。",
     "form.opening": "正在打开邮件应用，如未自动打开，请直接发送至 szxyhx@163.com。",
     "form.copied": "询价内容已复制",
     "form.copyError": "复制失败，请直接发送邮件。",
@@ -233,3 +233,6 @@ window.HX_I18N["zh"].messages = Object.assign(window.HX_I18N["zh"].messages, {
   "fx.rfq.desc": "发送电阻系列、阻值、功率、精度、尺寸或成型要求及预计用量，由原厂技术人员直接确认选型与报价。"
 });
 window.HX_I18N["zh"].messages["fx.filter.all"] = "全部系列 (7)";
+window.HX_I18N["zh"].messages["form.sending"] = "正在提交询价…";
+window.HX_I18N["zh"].messages["form.success"] = "已收到您的询价，工程团队将在 24 小时内回复。";
+window.HX_I18N["zh"].messages["form.fallback"] = "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。";

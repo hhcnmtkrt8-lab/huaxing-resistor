@@ -56,7 +56,7 @@
 
 ## How to request a quotation
 
-Send the product type, resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity, application/environment and target date to szxyhx@163.com, or use the form at https://hx-ohm.com/index.html#rfq. The website form is a static email form: it prepares an email in your mail app and does not send or store submissions on the site. Specifications, certification scope, pricing and delivery terms are confirmed in a written quotation and confirmed datasheet.
+Send the product type, resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity, application/environment and target date to szxyhx@163.com, or use the form at https://hx-ohm.com/index.html#rfq. The online form sends the inquiry to our factory mailbox and does not store submissions in a database; if the online service is unavailable, the form prepares a copyable email fallback. Specifications, certification scope, pricing and delivery terms are confirmed in a written quotation and confirmed datasheet.
 
 ## Key pages
 

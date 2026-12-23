@@ -6,7 +6,7 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.
 - Phone: +86 755 8178 5561
 - Phone (Chinese site): 0755-81785561 / 0755-81785562 / 0755-81785563
 - Email: szxyhx@163.com
-- RFQ form: https://hx-ohm.com/index.html#rfq
+- RFQ form: https://hx-ohm.com/contact-us.html#inquiry
 - Homepage: https://hx-ohm.com/
 - About: https://hx-ohm.com/about-us.html
 - Terms and privacy: https://hx-ohm.com/terms.html
@@ -20,4 +20,4 @@ Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.
 - Estimated quantity and target delivery date
 - Any drawing, reference part or application constraints
 
-Send the details by email or use the RFQ form on the homepage. The form prepares an email in your mail app; the website does not store submissions. Specification, certification scope, pricing and delivery are confirmed in writing before an order.
+Send the details by email or use the RFQ form on this page. The form submits directly to our factory mailbox and does not store submissions in a database. Specification, certification scope, pricing and delivery are confirmed in writing before an order.

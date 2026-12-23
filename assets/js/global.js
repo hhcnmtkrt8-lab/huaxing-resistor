@@ -34,7 +34,7 @@
     if (loadingLocales.has(locale)) return loadingLocales.get(locale);
     const promise = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = `assets/i18n/${locale}.js?v=4`;
+      script.src = `assets/i18n/${locale}.js?v=6`;
       script.async = true;
       script.onload = () => {
         const data = window.HX_I18N && window.HX_I18N[locale];
@@ -274,18 +274,77 @@
     if (!form) return;
     const status = form.querySelector("[data-global-form-status]");
     const copyButton = form.querySelector("[data-global-copy]");
+    const submitButton = form.querySelector('button[type="submit"]');
 
-    form.addEventListener("submit", (event) => {
+    function localized(key, english) {
+      const value = message(key);
+      return value === key ? english : value;
+    }
+
+    function setStatus(text) {
+      if (!status) return;
+      status.textContent = text;
+      status.classList.add("is-visible");
+    }
+
+    function buildPayload(data) {
+      const select = form.querySelector("#global-product");
+      const option = select && select.selectedOptions ? select.selectedOptions[0] : null;
+      return {
+        name: data.get("name") || "",
+        company: data.get("company") || "",
+        email: data.get("email") || "",
+        country: data.get("country") || "",
+        product: option ? option.textContent.trim() : (data.get("product") || ""),
+        quantity: data.get("quantity") || "",
+        message: data.get("message") || "",
+        website: data.get("website") || "",
+        language: activeLocale || document.documentElement.lang || "en"
+      };
+    }
+
+    async function fallbackToEmail(data) {
+      const subject = mailSubject(data);
+      const body = createMailBody(data);
+      setStatus(localized(
+        "form.fallback",
+        "The online form is unavailable. We prepared an email and copied the RFQ summary—please send it from your mail application."
+      ));
+      try {
+        await navigator.clipboard.writeText(`Subject: ${subject}\n\n${body}`);
+      } catch (error) {
+        // The mailto link remains available if clipboard access is denied.
+      }
+      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       if (!form.reportValidity()) return;
       const data = new FormData(form);
-      const subject = mailSubject(data);
-      const body = createMailBody(data);
-      if (status) {
-        status.textContent = message("form.opening");
-        status.classList.add("is-visible");
+      const payload = buildPayload(data);
+      if (submitButton) submitButton.disabled = true;
+      setStatus(localized("form.sending", "Sending your inquiry…"));
+      try {
+        const response = await fetch("/rfq.php", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        let result = null;
+        try { result = await response.json(); } catch (error) { result = null; }
+        if (!response.ok || !result || result.ok !== true) {
+          throw new Error((result && result.message) || "RFQ service error");
+        }
+        setStatus(localized(
+          "form.success",
+          "Inquiry received. Our engineering team will reply within 24 hours."
+        ));
+      } catch (error) {
+        await fallbackToEmail(data);
+      } finally {
+        if (submitButton) submitButton.disabled = false;
       }
-      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
 
     copyButton?.addEventListener("click", async () => {
@@ -294,10 +353,7 @@
       try {
         await navigator.clipboard.writeText(`Subject: ${mailSubject(data)}\n\n${createMailBody(data)}`);
         copyButton.textContent = message("form.copied");
-        if (status) {
-          status.textContent = message("form.copied");
-          status.classList.add("is-visible");
-        }
+        setStatus(message("form.copied"));
       } catch {
         copyButton.textContent = message("form.copyError");
       }

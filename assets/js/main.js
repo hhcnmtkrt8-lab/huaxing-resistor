@@ -308,6 +308,7 @@
         "",
         `联系人：${data.get("name") || "未填写"}`,
         `公司：${data.get("company") || "未填写"}`,
+        `工作邮箱：${data.get("email") || "未填写"}`,
         `电话/微信：${data.get("contact") || "未填写"}`,
         `产品：${selectedProduct ? selectedProduct.name : "未选择"}`,
         `预计数量：${data.get("quantity") || "待确认"}`,
@@ -319,18 +320,66 @@
       ].join("\n");
     }
 
-    form.addEventListener("submit", (event) => {
+    const status = form.querySelector("[data-form-status]");
+    const submitButton = form.querySelector('button[type="submit"]');
+
+    async function fallbackToEmail(data) {
+      const subject = `华星机电询价｜${data.get("company") || data.get("name") || "新客户"}`;
+      const body = createMailBody(data);
+      if (status) {
+        status.textContent = "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。";
+        status.classList.add("is-visible");
+      }
+      try {
+        await navigator.clipboard.writeText(`主题：${subject}\n\n${body}`);
+      } catch (error) {
+        // The mailto link still works if clipboard access is denied.
+      }
+      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       if (!form.reportValidity()) return;
       const data = new FormData(form);
-      const subject = `华星机电询价｜${data.get("company") || data.get("name") || "新客户"}`;
-      const body = createMailBody(data);
-      const status = form.querySelector("[data-form-status]");
+      const selected = data.get("product");
+      const selectedProduct = productById.get(selected);
+      const payload = {
+        name: data.get("name") || "",
+        company: data.get("company") || "",
+        email: data.get("email") || "",
+        contact: data.get("contact") || "",
+        product: selectedProduct ? selectedProduct.name : (selected || ""),
+        quantity: data.get("quantity") || "",
+        message: data.get("message") || "",
+        website: data.get("website") || "",
+        language: document.documentElement.lang || "zh-CN"
+      };
+      if (submitButton) submitButton.disabled = true;
       if (status) {
-        status.textContent = "正在打开邮件客户端，如未自动打开，请直接发送至 szxyhx@163.com。";
+        status.textContent = "正在提交询价…";
         status.classList.add("is-visible");
       }
-      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      try {
+        const response = await fetch("/rfq.php", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        let result = null;
+        try { result = await response.json(); } catch (error) { result = null; }
+        if (!response.ok || !result || result.ok !== true) {
+          throw new Error((result && result.message) || "RFQ service error");
+        }
+        if (status) {
+          status.textContent = "已收到您的询价，工程团队将在 24 小时内回复。";
+          status.classList.add("is-visible");
+        }
+      } catch (error) {
+        await fallbackToEmail(data);
+      } finally {
+        if (submitButton) submitButton.disabled = false;
+      }
     });
 
     const copyButton = form.querySelector("[data-copy-inquiry]");

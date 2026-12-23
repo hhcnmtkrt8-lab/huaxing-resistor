@@ -147,9 +147,9 @@ window.HX_I18N["vi"] = {
     "form.quantity": "Số lượng dự kiến",
     "form.message": "Yêu cầu *",
     "form.messagePlaceholder": "Dòng/kiểu, điện trở, công suất, sai số, kích thước hoặc uốn chân, số lượng dự kiến và thời gian mong muốn...",
-    "form.submit": "Soạn email yêu cầu báo giá",
+    "form.submit": "Gửi yêu cầu",
     "form.copy": "Sao chép yêu cầu",
-    "form.disclaimer": "Trang web không lưu thông tin của bạn. Khi gửi, ứng dụng email sẽ mở với yêu cầu gửi đến szxyhx@163.com.",
+    "form.disclaimer": "Khi gửi, yêu cầu của bạn sẽ được chuyển đến szxyhx@163.com. Nếu dịch vụ trực tuyến không khả dụng, một bản tóm tắt email có thể sao chép sẽ được chuẩn bị.",
     "form.opening": "Đang mở ứng dụng email. Nếu không mở, vui lòng gửi đến szxyhx@163.com.",
     "form.copied": "Đã sao chép yêu cầu",
     "form.copyError": "Không thể sao chép. Vui lòng gửi email trực tiếp.",
@@ -233,3 +233,6 @@ window.HX_I18N["vi"].messages = Object.assign(window.HX_I18N["vi"].messages, {
   "fx.rfq.desc": "Chia sẻ dòng, điện trở, công suất, dung sai, yêu cầu tạo hình và sản lượng dự kiến để nhận báo giá trực tiếp từ nhà máy."
 });
 window.HX_I18N["vi"].messages["fx.filter.all"] = "Tất cả dòng (7)";
+window.HX_I18N["vi"].messages["form.sending"] = "Đang gửi yêu cầu của bạn…";
+window.HX_I18N["vi"].messages["form.success"] = "Đã nhận yêu cầu. Đội ngũ kỹ thuật sẽ phản hồi trong vòng 24 giờ.";
+window.HX_I18N["vi"].messages["form.fallback"] = "Biểu mẫu trực tuyến tạm thời không khả dụng. Chúng tôi đã chuẩn bị email và sao chép tóm tắt yêu cầu; vui lòng gửi qua ứng dụng email.";

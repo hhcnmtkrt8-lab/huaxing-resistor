@@ -18,7 +18,7 @@ The website links to third-party directory and marketplace profiles for company 
 
 ## Privacy
 
-This website is a static site. The RFQ form prepares an email in your mail app; it does not send or store form data on the website. When you contact us by email or phone, we receive the details you choose to provide and use them only to respond to your inquiry and manage any resulting business relationship. The hosting provider may process standard server logs (such as IP address, request time, user agent and requested URL) for security and performance. We do not set marketing cookies or sell personal information. Third-party links, including directory listings and the web hosting provider, have their own privacy policies. To request access to, correction of, or deletion of contact information you have sent us, email szxyhx@163.com.
+The RFQ form submits the details you enter through our server-side endpoint (`rfq.php`) to our factory mailbox (`szxyhx@163.com`). We do not store form submissions in a database. If the online service is unavailable, the form prepares a copyable email summary for your mail app. When you contact us by email or phone, we receive the details you choose to provide and use them only to respond to your inquiry and manage any resulting business relationship. The hosting provider may process standard server logs (such as IP address, request time, user agent and requested URL) for security and performance. We do not set marketing cookies or sell personal information. Third-party links, including directory listings and the web hosting provider, have their own privacy policies. To request access to, correction of, or deletion of contact information you have sent us, email szxyhx@163.com.
 
 ## Governing law
 
