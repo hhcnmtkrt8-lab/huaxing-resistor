@@ -264,18 +264,18 @@ export const SOLUTIONS_CONTENT = {
 };
 
 export const CROSS_REFERENCE_ROWS = [
-  ["Yageo (国巨)", "CFR-25 / CFR-50 / CFR100", "Carbon Film (1/4W–2W)", "cf", "CF / RT", "全系列尺寸兼容，支持 T52 与 M/F/FK 成型"],
-  ["Yageo (国巨)", "MFR-25 / MFR-50 / MFR100", "Metal Film (±1%, 100ppm)", "mf", "MF / RJ", "±1% / ±100 ppm/°C，支持 FBT 立式编带"],
-  ["Yageo (国巨)", "RSF / MOF Series", "Metal Oxide Flameproof", "mof", "MOF / RY", "0.1Ω–560kΩ 阻燃涂漆，含 WS 小型化"],
-  ["Yageo (国巨)", "KNP / FKN Series", "Flameproof Wirewound", "knp", "KNP / RX21", "110 台自有绕线机，可选阻燃绝缘套管"],
-  ["Yageo (国巨)", "SQP / SQM Series", "Ceramic Cement (1–40W)", "cr", "CR-L / CR-M", "CR-L 卧式 1–40W / CR-M 立式 2–10W"],
-  ["Vishay (威世)", "PR01 / PR02 / PR03", "Power Metal Film (1–3W)", "mof", "MOF / RY (WS)", "高耐压阻燃，交期更快、综合成本优"],
-  ["Vishay (威世)", "AC01 / AC03 / AC05", "Cemented Wirewound", "knp", "KNP / RX21", "高热容抗浪涌绕线，350V/500V 绝缘验证"],
-  ["Vishay (威世)", "MRS25 / MBA0204", "Precision Metal Film", "mf", "MF / RJ", "±1% 精密阻值，支持 E24/E96 快速刻槽"],
-  ["Vishay (威世)", "MMB / MMA MELF", "Cylindrical MELF SMD", "rxm", "RXM MELF", "双帽绕线 UL 1412 不燃，−55~+275°C"],
-  ["KOA Speer", "CF1/4 / CF1/2", "Carbon Film Axial", "cf", "CF / RT", "GB/T 5729 规范，支持 T52/散装/成型"],
-  ["KOA Speer", "MOS1 / MOS2 / MOS3", "Metal Oxide Film", "mof", "MOF / RY", "灰漆不燃涂覆，覆盖 1/4W–5W (WS)"],
-  ["KOA Speer", "BGR / BWR Series", "Ceramic Wirewound", "cr", "CR-L / CR-M", "低阻线绕/高阻皮膜双芯结构，RoHS 合规"],
-  ["RoyalOhm (厚声)", "KNPA / KNPW", "Wirewound / Non-Inductive", "nknp", "KNP / NKNP", "常规与无感绕线全覆盖，支持定制成型"],
-  ["Stackpole", "NSP / NS Series", "Non-Inductive Wirewound", "nknp", "NKNP", "Ayrton-Perry 双向反绕，0.1Ω–43Ω 低感"]
+  ["Yageo (国巨)", "Yageo", "CFR-25 / CFR-50 / CFR100", "Carbon Film (1/4W–2W)", "cf", "CF / RT", "全系列尺寸兼容，支持 T52 与 M/F/FK 成型", "Drop-in axial compatibility with T52 & M/F/FK forming"],
+  ["Yageo (国巨)", "Yageo", "MFR-25 / MFR-50 / MFR100", "Metal Film (±1%, 100ppm)", "mf", "MF / RJ", "±1% / ±100 ppm/°C，支持 FBT 立式编带", "±1% / ±100 ppm/°C precision with FBT radial ammo tape"],
+  ["Yageo (国巨)", "Yageo", "RSF / MOF Series", "Metal Oxide Flameproof", "mof", "MOF / RY", "0.1Ω–560kΩ 阻燃涂漆，含 WS 小型化", "0.1Ω–560kΩ flameproof oxide coating including WS mini"],
+  ["Yageo (国巨)", "Yageo", "KNP / FKN Series", "Flameproof Wirewound", "knp", "KNP / RX21", "110 台自有绕线机，可选阻燃绝缘套管", "110 in-house winders; optional flameproof safety sleeving"],
+  ["Yageo (国巨)", "Yageo", "SQP / SQM Series", "Ceramic Cement (1–40W)", "cr", "CR-L / CR-M", "CR-L 卧式 1–40W / CR-M 立式 2–10W", "CR-L axial 1–40W and CR-M vertical 2–10W ceramic"],
+  ["Vishay (威世)", "Vishay", "PR01 / PR02 / PR03", "Power Metal Film (1–3W)", "mof", "MOF / RY (WS)", "高耐压阻燃，交期更快、综合成本优", "High-voltage flameproof oxide with faster lead times"],
+  ["Vishay (威世)", "Vishay", "AC01 / AC03 / AC05", "Cemented Wirewound", "knp", "KNP / RX21", "高热容抗浪涌绕线，350V/500V 绝缘验证", "High-surge wirewound verified at 350V/500V dielectric"],
+  ["Vishay (威世)", "Vishay", "MRS25 / MBA0204", "Precision Metal Film", "mf", "MF / RJ", "±1% 精密阻值，支持 E24/E96 快速刻槽", "±1% precision E24/E96 values with 3–5 day sampling"],
+  ["Vishay (威世)", "Vishay", "MMB / MMA MELF", "Cylindrical MELF SMD", "rxm", "RXM MELF", "双帽绕线 UL 1412 不燃，−55~+275°C", "Dual-cap UL 1412 flameproof wirewound, −55 to +275°C"],
+  ["KOA Speer", "KOA Speer", "CF1/4 / CF1/2", "Carbon Film Axial", "cf", "CF / RT", "GB/T 5729 规范，支持 T52/散装/成型", "GB/T 5729 & IEC 60115-1 compliant; T52/bulk/formed"],
+  ["KOA Speer", "KOA Speer", "MOS1 / MOS2 / MOS3", "Metal Oxide Film", "mof", "MOF / RY", "灰漆不燃涂覆，覆盖 1/4W–5W (WS)", "Inorganic flameproof grey coat from 1/4W to 5W (WS)"],
+  ["KOA Speer", "KOA Speer", "BGR / BWR Series", "Ceramic Wirewound", "cr", "CR-L / CR-M", "低阻线绕/高阻皮膜双芯结构，RoHS 合规", "Wirewound/film dual-core cement, full RoHS 2.0"],
+  ["RoyalOhm (厚声)", "RoyalOhm", "KNPA / KNPW", "Wirewound / Non-Inductive", "nknp", "KNP / NKNP", "常规与无感绕线全覆盖，支持定制成型", "Standard & non-inductive wirewound + custom forming"],
+  ["Stackpole", "Stackpole", "NSP / NS Series", "Non-Inductive Wirewound", "nknp", "NKNP", "Ayrton-Perry 双向反绕，0.1Ω–43Ω 低感", "Ayrton-Perry bifilar non-inductive winding, 0.1Ω–43Ω"]
 ];

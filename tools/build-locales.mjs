@@ -80,6 +80,73 @@ for (const slug of PRODUCT_SLUGS) {
   };
 }
 
+const SUBPAGE_LEDES = {
+  "tech-matrix": {
+    zh: "系统对照华星 7 大固定电阻系列（CF、MF、MOF、KNP、NKNP、RXM、CR）的功率分档、阻值范围、精度温漂与 IEC 60062 色环编码规范。",
+    en: "Complete engineering comparison across all 7 Huaxing resistor families (CF, MF, MOF, KNP, NKNP, RXM, CR), series selection decision matrix, and IEC 60062 color code chart."
+  },
+  "tech-knp-cr": {
+    zh: "详解 KNP 阻燃绕线、NKNP 无感绕线与 CR 水泥电阻的功率分档、三段式 TCR、电容预充浪涌能量计算公式与 UL 1412 安全熔断规则。",
+    en: "In-depth selection guide comparing KNP wirewound, NKNP non-inductive, and CR ceramic cement resistors, including inrush energy sizing and UL 1412 flameproof rules."
+  },
+  "tech-derating": {
+    zh: "覆盖 −55°C 至 +275°C 的多系列功率降额曲线、表面温升 ΔT 与单脉冲过载曲线，配套定量降额速查表与 PCB 热设计间距规范。",
+    en: "Multi-family power derating curves (−55°C to +275°C), surface temperature rise (ΔT) and single-pulse overload charts, quantitative lookup table, and PCB thermal layout rules."
+  },
+  "tech-tools": {
+    zh: "免费在线硬件选型工具箱：内置功率降额与浪涌能量计算器、IEC 60062 四/五色环实时解码器，以及国巨/威世/KOA 料号平替检索。",
+    en: "Interactive B2B resistor engineering toolkit: live power derating & inrush energy calculator, 4/5-band IEC 60062 color code decoder, and global brand cross-reference lookup."
+  },
+  "tech-app-notes": {
+    zh: "汇总 6 篇一线硬件工程师实战应用笔记：覆盖 1.2/50μs 雷击浪涌选型、RXM 贴片焊盘设计、波峰焊成型防浮高、密闭温升避坑与无感采样。",
+    en: "Six hands-on hardware engineering application notes covering 1.2/50μs lightning surge selection, RXM MELF reflow land patterns, wave-solder forming, thermal margins, and NKNP sensing."
+  },
+  "tech-datasheets": {
+    zh: "一站式浏览与导出华星 8 大系列统一品牌版 A4 工程承认书 PDF，含完整外形尺寸、降额曲线、IEC 60115-1 试验矩阵与审厂文件包。",
+    en: "One-click access to branded A4 print-ready engineering datasheets for all 8 Huaxing resistor series, complete with dimensions, derating curves, and B2B audit documentation."
+  },
+  "qual-process": {
+    zh: "透明呈现从来料白棒/合金丝检验、自动化刻槽绕线、多道阻燃涂装到 100% 机选分档的 8 步制程路径与 IQC/IPQC/FQC/OQC 抽样控制计划。",
+    en: "Transparent 8-step resistor manufacturing workflow from incoming wire and core IQC through automated winding, flameproof coating, 100% inline sorting, and AQL outgoing control."
+  },
+  "qual-equipment": {
+    zh: "公示华星自有 110 台绕线机、40 台刻槽机、37 台碰焊机、8 条涂装线与 24 台成型套管机配置，以及打样/量产交期 SLA 与 CNAS 计量体系。",
+    en: "Full factory equipment inventory (110 winders, 40 trimmers, 37 welders, 8 coating lines, 24 forming units), sampling and mass-production lead-time SLAs, and CNAS metrology."
+  },
+  "qual-lab": {
+    zh: "依托 10 类专业实验室检测装备（含恒流熔断仪、雷击浪涌发生器与高低温箱），执行 10 项 IEC 60115-1 型式试验并提供 24h/72h 8D 闭环响应。",
+    en: "In-house reliability lab equipped with 10 specialized instruments executing 10 IEC 60115-1 / GB/T 5729 qualification tests with 24h containment and 72h root-cause 8D response."
+  },
+  "qual-certs": {
+    zh: "展示 ISO 9001 质量体系、RXM UL 1412 不燃认证、CQC 与年度 SGS RoHS 2.0 / REACH SVHC 211+ 限用物质合规限值清单及审厂文件包。",
+    en: "ISO 9001 quality management, UL 1412 flameproof compliance for RXM MELF, CQC, and annual SGS RoHS 2.0 / REACH SVHC 211+ restricted substance limit matrix."
+  },
+  "qual-packaging": {
+    zh: "提供 T52/T63 轴向编带、FBT 5.0mm 立式编带与 RXM 压纹载带卷盘标准尺寸工程图，以及外箱装箱数、12 个月可焊性仓储与全球出口贸易条款。",
+    en: "EIA-296-E T52/T63 axial tape, IEC 60286-2 FBT radial ammo, and EIA-481-D RXM SMT reel drawings, master carton packing matrix, moisture shelf-life, and global export Incoterms."
+  },
+  "sol-smps": {
+    zh: "针对开关电源、适配器与氮化镓快充的完整电阻 BOM 方案：AC 输入抗雷击 KNP/RXM、反激 RCD 吸收 MOF 与 ±1% 精密反馈 MF。",
+    en: "Complete resistor BOM architecture for SMPS, adapters, and GaN fast chargers: AC surge KNP/RXM, flyback RCD snubber MOF, HV bleeder CF, and ±1% feedback MF."
+  },
+  "sol-ev-drives": {
+    zh: "面向新能源充电桩、储能与工业变频驱动的大功率电阻方案：5W–40W CR 水泥母线预充制动、高压 KNP 绕线与 NKNP 高频无感电流采样。",
+    en: "High-energy resistor solutions for EV chargers, storage, and motor drives: 5–40W CR ceramic pre-charge and braking dump, HV KNP wirewound, and NKNP current sensing."
+  },
+  "sol-led-lighting": {
+    zh: "专为密闭高温 LED 驱动与户外路灯电源打造：UL 1412 贴片抗雷击 RXM MELF、235°C 阻燃小型化 MOF WS 与防烤板 FK 立式架高成型。",
+    en: "Engineered for sealed high-ambient LED drivers and outdoor lighting: UL 1412 SMT RXM MELF surge inputs, 235°C miniaturized MOF WS, and FK anti-scorch vertical forming."
+  },
+  "sol-audio-hifi": {
+    zh: "面向专业功放与高保真无源音箱分频器：NKNP 双向反绕无感电阻消除 20Hz–20kHz 高频相移，配合 MF 超低噪声金属膜与 CR 衰减网络。",
+    en: "Precision audio resistor solutions for Class-AB amplifiers and speaker crossovers: zero-inductance NKNP wirewound, ultra-low-noise MF metal film, and CR power networks."
+  },
+  "sol-appliances": {
+    zh: "聚焦白色家电主控板与智能电表大批量自动化插件：T52 轴向 + FBT 5.0mm 立式编带、防波峰焊浮高 FK 脚型与 1.2/50μs 防雷绕线配套。",
+    en: "High-volume auto-insertion resistor supply for white goods and smart meters: T52 axial and FBT 5.0mm radial ammo tape, anti-tilt FK forming, and surge-verified KNP."
+  }
+};
+
 const SUBPAGE_DEFS = [
   { key: "tech-matrix", section: "technical", path: "technical/spec-matrix.html" },
   { key: "tech-knp-cr", section: "technical", path: "technical/knp-cr-rules.html" },
@@ -1912,13 +1979,14 @@ ${fcards.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-c
   const dLang = L.slug === "zh" ? "zh" : "en";
   const pd = PRODUCT_DEEP[pSlug];
   const dimHeads = pd.dimHeads[dLang];
+  const dimRows = Array.isArray(pd.dimRows) ? pd.dimRows : pd.dimRows[dLang];
   const dimTableHtml = `        <div class="fx-table-wrap">
           <div class="fx-table-scroll">
             <table class="fx-table fx-table--responsive">
               <caption>${esc(meta.code)} — ${esc(dUi.dimTitle)}</caption>
               <thead><tr>${dimHeads.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
               <tbody>
-${pd.dimRows.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}</span></td>${r.slice(1).map((cell, ci) => `<td class="${ci < 4 ? "fx-mono" : ""}" data-label="${esc(dimHeads[ci + 1])}">${esc(cell)}</td>`).join("")}</tr>`).join("\n")}
+${dimRows.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}</span></td>${r.slice(1).map((cell, ci) => `<td class="${ci < 4 ? "fx-mono" : ""}" data-label="${esc(dimHeads[ci + 1])}">${esc(cell)}</td>`).join("")}</tr>`).join("\n")}
               </tbody>
             </table>
           </div>
@@ -2158,7 +2226,9 @@ function renderSubPage(L, def) {
     : isTech
       ? [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
       : [...m.qualityItems, v19.packaging];
-  const [, titleText, subDesc] = menuList.find(([k]) => k === def.key);
+  const [, titleText, shortSubDesc] = menuList.find(([k]) => k === def.key);
+  const richLede = SUBPAGE_LEDES[def.key] ? SUBPAGE_LEDES[def.key][L.slug === "zh" ? "zh" : "en"] : shortSubDesc;
+  const subDesc = (L.slug === "zh" || L.slug === "en") ? richLede : `${shortSubDesc} — ${richLede}`;
   const pageTitle = `${titleText} | ${L.brandName}`;
 
   const dUi = DEEP_UI[L.slug] || DEEP_UI.en;
@@ -2331,7 +2401,7 @@ ${sc.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-
   } else if (def.key === "tech-derating") {
     const dcap = isZhEn ? L.deratingCaption : L.technical.deratingCaption;
     const dtH = SUBPAGE_DEEP.deratingTable.heads[dLang];
-    const dtR = SUBPAGE_DEEP.deratingTable.rows;
+    const dtR = SUBPAGE_DEEP.deratingTable.rows[dLang];
     const pcbG = SUBPAGE_DEEP.pcbGuidelines[dLang];
     const dFaq = SUBPAGE_DEEP.deratingFaqs[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
@@ -2571,7 +2641,7 @@ ${d8C.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card
     const rh = isZhEn ? L.rxmHeads : L.quality.rxmHeads;
     const rn = isZhEn ? L.rxmNote : L.quality.rxmNote;
     const roH = SUBPAGE_DEEP.rohsTable.heads[dLang];
-    const roR = SUBPAGE_DEEP.rohsTable.rows;
+    const roR = SUBPAGE_DEEP.rohsTable.rows[dLang];
     const auC = SUBPAGE_DEEP.auditCards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
@@ -2628,14 +2698,14 @@ ${auC.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card
     </section>`;
   } else if (def.key === "tech-tools") {
     const isZh = dLang === "zh";
-    const xrefRowsHtml = CROSS_REFERENCE_ROWS.map(([brand, part, tech, hxSlug, hxCode, note]) => {
+    const xrefRowsHtml = CROSS_REFERENCE_ROWS.map(([brandZh, brandEn, part, tech, hxSlug, hxCode, noteZh, noteEn]) => {
       const href = ROUTE_MAP[`product-${hxSlug}`][L.slug];
       return `                <tr>
-                  <td><strong>${esc(brand)}</strong></td>
+                  <td><strong>${esc(isZh ? brandZh : brandEn)}</strong></td>
                   <td class="fx-mono" data-label="${isZh ? "原厂系列" : "Legacy Series"}">${esc(part)}</td>
                   <td data-label="${isZh ? "工艺类型" : "Technology"}">${esc(tech)}</td>
                   <td data-label="${isZh ? "华星替代系列" : "Huaxing Series"}"><a class="fx-series-link" href="${href}"><span class="fx-code">${esc(hxCode)}</span></a></td>
-                  <td data-label="${isZh ? "平替优势" : "Drop-in Advantage"}">${esc(note)}</td>
+                  <td data-label="${isZh ? "平替优势" : "Drop-in Advantage"}">${esc(isZh ? noteZh : noteEn)}</td>
                 </tr>`;
     }).join("\n");
 
