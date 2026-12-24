@@ -3628,6 +3628,92 @@ html[dir="rtl"] .fx-page-lede {
   color: #57606a;
 }
 
+/* ---------- GEO Authority Modules (v25): Comparisons, Glossary, E24/E96, Case Studies ---------- */
+.fx-tldr-box {
+  margin: 0 0 22px;
+  padding: 18px 22px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #14181f 0%, #1c222d 100%);
+  border-left: 4px solid #eb9866;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 14.5px;
+  line-height: 1.72;
+}
+.fx-glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.fx-e-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(74px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+.fx-e-chip {
+  padding: 10px 8px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #e4dfd6;
+  background: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0d1117;
+  font-variant-numeric: tabular-nums;
+}
+.fx-e-chip--e24 {
+  border-top: 2px solid var(--copper);
+  background: #faf9f6;
+}
+.fx-case-card {
+  display: grid;
+  gap: 28px;
+  padding: 32px;
+  border-radius: 14px;
+  border: 1px solid #e4dfd6;
+  border-top: 3px solid var(--copper);
+  background: #ffffff;
+  margin-bottom: 28px;
+  box-shadow: 0 14px 34px -18px rgba(13, 17, 23, 0.1);
+}
+@media (min-width: 960px) {
+  .fx-case-card {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: center;
+    gap: 36px;
+  }
+}
+@media (max-width: 640px) {
+  .fx-case-card { padding: 22px 18px; }
+}
+.fx-case-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 20px;
+}
+@media (max-width: 600px) {
+  .fx-case-metrics { grid-template-columns: 1fr; }
+}
+.fx-case-metric {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #14181f;
+  color: #f8fafc;
+}
+.fx-case-metric strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: #f2a97e;
+  margin-bottom: 4px;
+}
+.fx-case-metric span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
 /* ---------- Clean Branded A4 PDF Print Stylesheet ---------- */
 @media print {
   .fx-header,

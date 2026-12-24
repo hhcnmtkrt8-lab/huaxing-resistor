@@ -31,10 +31,11 @@ import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-p
 import { DEEP_UI, PRODUCT_DEEP, RELIABILITY_MATRIX, SUBPAGE_DEEP } from "./i18n-data/deep-content.mjs";
 import { SOLUTION_SLUGS, SOLUTIONS_NAV, SOLUTIONS_CONTENT, CROSS_REFERENCE_ROWS } from "./i18n-data/solutions-data.mjs";
 import { V19_NAV, APP_NOTES, PACKAGING_DATA } from "./i18n-data/knowledge-data.mjs";
+import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_SIZE_ROWS, CASE_STUDIES, BUYER_GUIDE_CARDS } from "./i18n-data/geo-authority-data.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "22";
+const CSS_VER = "25";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -144,6 +145,22 @@ const SUBPAGE_LEDES = {
   "sol-appliances": {
     zh: "聚焦白色家电主控板与智能电表大批量自动化插件：T52 轴向 + FBT 5.0mm 立式编带、防波峰焊浮高 FK 脚型与 1.2/50μs 防雷绕线配套。",
     en: "High-volume auto-insertion resistor supply for white goods and smart meters: T52 axial and FBT 5.0mm radial ammo tape, anti-tilt FK forming, and surge-verified KNP."
+  },
+  "tech-comparisons": {
+    zh: "硬件工程师横向选型对比指南：系统评测 KNP 绕线 vs MOF 氧化膜 vs CF 碳膜、RXM MELF vs 2512 片阻、无感 NKNP 与 CR 水泥 vs 铝壳电阻。",
+    en: "Side-by-side resistor technology comparisons: KNP wirewound vs. MOF oxide vs. CF carbon, RXM MELF vs. 2512 thick-film SMD, NKNP non-inductive, and CR cement vs. aluminum."
+  },
+  "tech-glossary": {
+    zh: "系统收录 RCWV、STOL、TCR、Ayrton-Perry 无感绕法、MELF、UL 1412、FBT 立式编带与 RoHS 2.0 等 20 项固定电阻器核心工程术语。",
+    en: "Authoritative engineering glossary defining 20 core fixed-resistor terms including RCWV, STOL, TCR, Ayrton-Perry winding, MELF, UL 1412, FBT radial tape, and E24/E96."
+  },
+  "tech-e24-e96": {
+    zh: "提供完整的 IEC 60063 标准 E24（±5%）与 E96（±1%）首选阻值速查全表，以及 1/8W 至 40W 插件与 MELF 电阻外形尺寸对照表。",
+    en: "Complete IEC 60063 E24 (±5%) and E96 (±1%) preferred resistance value charts paired with a 1/8W to 40W axial, MELF, and ceramic cement mechanical dimension chart."
+  },
+  "sol-cases": {
+    zh: "精选 65W 氮化镓快充、30kW 充电桩、Hi-Fi 功放与变频空调 4 大脱敏量产实战案例，附海外 B2B 电阻原厂审厂与降本采购指南。",
+    en: "Four anonymized B2B engineering case studies (65W GaN charger, 30kW EV charger, Hi-Fi amp, inverter AC) plus an overseas resistor factory audit & sourcing guide."
   }
 };
 
@@ -211,6 +228,22 @@ const SUBPAGE_SEO_TITLES = {
   "sol-appliances": {
     zh: "白色家电与智能电表自动插件电阻方案（FBT立式编带/FK防倾倒）",
     en: "Smart Appliance & Metering Auto-Insertion Resistor Solutions (FBT / FK)"
+  },
+  "tech-comparisons": {
+    zh: "电阻选型横向对比：KNP绕线 vs MOF氧化膜 · RXM MELF vs 2512片阻",
+    en: "Resistor Comparisons: KNP vs MOF · RXM MELF vs 2512 · NKNP · CR Cement"
+  },
+  "tech-glossary": {
+    zh: "固定电阻器工程术语百科（RCWV・TCR・STOL・UL1412・MELF全解）",
+    en: "Fixed Resistor Engineering Glossary (RCWV, TCR, STOL, UL 1412, MELF)"
+  },
+  "tech-e24-e96": {
+    zh: "E24与E96标准阻值对照表（IEC 60063）及1/8W–40W电阻尺寸速查",
+    en: "E24 & E96 Standard Resistor Values Chart (IEC 60063) & 1/8W–40W Sizes"
+  },
+  "sol-cases": {
+    zh: "电阻工程实战案例库（快充/充电桩/功放/家电）与B2B审厂采购指南",
+    en: "B2B Resistor Case Studies (GaN/EV/Audio/Appliances) & Factory Audit Guide"
   }
 };
 
@@ -220,6 +253,9 @@ const SUBPAGE_DEFS = [
   { key: "tech-derating", section: "technical", path: "technical/derating-curves.html" },
   { key: "tech-tools", section: "technical", path: "technical/tools.html" },
   { key: "tech-app-notes", section: "technical", path: "technical/app-notes.html" },
+  { key: "tech-comparisons", section: "technical", path: "technical/comparisons.html" },
+  { key: "tech-glossary", section: "technical", path: "technical/glossary.html" },
+  { key: "tech-e24-e96", section: "technical", path: "technical/e24-e96-chart.html" },
   { key: "tech-datasheets", section: "technical", path: "technical/datasheets.html" },
   ...APP_NOTES.map((note) => ({ key: `note-${note.slug}`, section: "notes", note, path: `technical/notes/${note.slug}.html` })),
   { key: "qual-process", section: "quality", path: "quality/process.html" },
@@ -227,7 +263,8 @@ const SUBPAGE_DEFS = [
   { key: "qual-lab", section: "quality", path: "quality/testing-lab.html" },
   { key: "qual-certs", section: "quality", path: "quality/certifications.html" },
   { key: "qual-packaging", section: "quality", path: "quality/packaging.html" },
-  ...SOLUTION_SLUGS.map((slug) => ({ key: `sol-${slug}`, section: "solutions", slug, path: `solutions/${slug}.html` }))
+  ...SOLUTION_SLUGS.map((slug) => ({ key: `sol-${slug}`, section: "solutions", slug, path: `solutions/${slug}.html` })),
+  { key: "sol-cases", section: "solutions", path: "solutions/case-studies.html" }
 ];
 
 for (const def of SUBPAGE_DEFS) {
@@ -493,10 +530,11 @@ function renderMultiLevelNav(langKey, navLabels, navAria) {
     .join("\n");
   const sNav = SOLUTIONS_NAV[langKey] || SOLUTIONS_NAV.en;
   const v19 = V19_NAV[langKey] || V19_NAV.en;
-  const techLinks = [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
+  const v25 = V25_NAV[langKey] || V25_NAV.en;
+  const techLinks = [...m.techItems, sNav.toolsMenu, v19.appNotes, v25.comparisons, v25.glossary, v25.e24e96, v19.datasheets]
     .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
-  const solLinks = sNav.items
+  const solLinks = [...sNav.items, v25.cases]
     .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
   const qualLinks = [...m.qualityItems, v19.packaging]
@@ -583,7 +621,7 @@ function renderOrgJsonLd() {
   };
 }
 
-function renderHead(L, pageKey, { title, description, pageType = "WebPage", breadcrumbLabel = "", parentBreadcrumb = null, preloadHero = false, assetPrefix = "../", productSchema = null, ogImage = null, faqSchema = null, webAppSchema = null, articleSchema = null }) {
+function renderHead(L, pageKey, { title, description, pageType = "WebPage", breadcrumbLabel = "", parentBreadcrumb = null, preloadHero = false, assetPrefix = "../", productSchema = null, ogImage = null, faqSchema = null, webAppSchema = null, articleSchema = null, glossarySchema = null }) {
   const canonicalPath = ROUTE_MAP[pageKey][L.slug];
   const canonicalUrl = `${SITE}${canonicalPath}`;
   const homeUrl = `${SITE}${ROUTE_MAP.home[L.slug]}`;
@@ -684,6 +722,21 @@ function renderHead(L, pageKey, { title, description, pageType = "WebPage", brea
       author: { "@id": `${SITE}/#organization` },
       publisher: { "@id": `${SITE}/#organization` },
       mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` }
+    });
+  }
+
+  if (glossarySchema && glossarySchema.length) {
+    graph.push({
+      "@type": "DefinedTermSet",
+      "@id": `${canonicalUrl}#glossary`,
+      name: title,
+      description,
+      url: canonicalUrl,
+      hasDefinedTerm: glossarySchema.map(([term, zhTitle, defEn, defZh]) => ({
+        "@type": "DefinedTerm",
+        name: L.slug === "zh" ? `${term} — ${zhTitle}` : term,
+        description: L.slug === "zh" ? defZh : defEn
+      }))
     });
   }
 
@@ -2363,6 +2416,7 @@ function renderSubPage(L, def) {
   const isNote = def.section === "notes";
   const sNav = SOLUTIONS_NAV[L.slug] || SOLUTIONS_NAV.en;
   const v19 = V19_NAV[L.slug] || V19_NAV.en;
+  const v25 = V25_NAV[L.slug] || V25_NAV.en;
   const dLang = L.slug === "zh" ? "zh" : "en";
   const parentName = isNote ? v19.appNotes[1] : isSol ? sNav.label : isTech ? L.nav.technical : L.nav.quality;
   const parentUrl = isNote ? ROUTE_MAP["tech-app-notes"][L.slug] : isSol ? ROUTE_MAP["sol-smps"][L.slug] : ROUTE_MAP[def.section][L.slug];
@@ -2378,9 +2432,9 @@ function renderSubPage(L, def) {
     pageTitle = `${titleText} | ${L.brandName}`;
   } else {
     const menuList = isSol
-      ? sNav.items
+      ? [...sNav.items, v25.cases]
       : isTech
-        ? [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
+        ? [...m.techItems, sNav.toolsMenu, v19.appNotes, v25.comparisons, v25.glossary, v25.e24e96, v19.datasheets]
         : [...m.qualityItems, v19.packaging];
     const [, rawTitle, shortSubDesc] = menuList.find(([k]) => k === def.key);
     titleText = rawTitle;
@@ -2992,7 +3046,7 @@ ${xrefRowsHtml}
         </div>
       </div>
     </section>`;
-  } else if (def.section === "solutions") {
+  } else if (def.section === "solutions" && def.key !== "sol-cases") {
     const sol = SOLUTIONS_CONTENT[def.slug];
     const isZh = dLang === "zh";
     const bh = sol.bomHeads[dLang];
@@ -3241,6 +3295,160 @@ ${siblingNotes.map((sn) => `          <a href="${ROUTE_MAP[`note-${sn.slug}`][L.
         </div>
       </div>
     </section>`;
+  } else if (def.key === "tech-comparisons") {
+    const isZh = dLang === "zh";
+    const tocHtml = COMPARISONS.map((c) => `          <a href="#${c.id}"><span>${esc(c.code)}</span><strong>${esc(c.title[dLang])}</strong></a>`).join("\n");
+    const blocksHtml = COMPARISONS.map((c) => {
+      const ch = c.heads[dLang];
+      const linksHtml = c.links.map((slug) => {
+        const pm = PRODUCT_META[slug];
+        return `<a class="fx-product-link" href="${ROUTE_MAP[`product-${slug}`][L.slug]}"><span>${esc(pm.code)}</span><span aria-hidden="true">${arrow}</span></a>`;
+      }).join("");
+      return `        <article class="fx-an-article" id="${c.id}">
+          <p class="fx-eyebrow" style="margin-bottom:8px">${esc(c.code)}</p>
+          <h2 class="fx-h2" style="margin-bottom:16px;font-size:clamp(22px,2.4vw,28px)">${esc(c.title[dLang])}</h2>
+          <div class="fx-tldr-box">${esc(c.tldr[dLang])}</div>
+          <div class="fx-table-wrap">
+            <div class="fx-table-scroll">
+              <table class="fx-table fx-table--responsive">
+                <caption>${esc(c.code)}</caption>
+                <thead><tr>${ch.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>
+                <tbody>
+${c.rows.map((r) => `                  <tr><td><strong>${esc(r[0])}</strong></td>${r.slice(1).map((cell, ci) => `<td class="${ci === 0 ? "fx-mono" : ""}" data-label="${esc(ch[ci + 1])}">${esc(cell)}</td>`).join("")}</tr>`).join("\n")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="fx-an-foot">${linksHtml}</div>
+        </article>`;
+    }).join("\n");
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-power-load.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
+        <div class="fx-an-toc" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+${tocHtml}
+        </div>
+${blocksHtml}
+      </div>
+    </section>`;
+  } else if (def.key === "tech-glossary") {
+    const isZh = dLang === "zh";
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">DEFINED TERM SET · 20 CORE TERMS</p>
+            <h2 class="fx-h2">${isZh ? "固定电阻器核心工程术语与 IEC 规范速查" : "20 Core Fixed-Resistor Engineering Terms &amp; Standards"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "每个词条均附带典型工程参数与直达华星相关技术页链接，便于研发与采购快速对齐技术口径。" : "Concise, standards-aligned definitions with practical ratings and direct links to Huaxing datasheets."}</p>
+        </div>
+        <div class="fx-glossary-grid">
+${GLOSSARY_TERMS.map(([term, zhTitle, defEn, defZh, targetKey]) => `          <article class="fx-card">
+            <div class="fx-card-kicker">${esc(term)}</div>
+            <h3>${esc(isZh ? zhTitle : term)}</h3>
+            <p>${esc(isZh ? defZh : defEn)}</p>
+            <div style="margin-top:14px"><a class="fx-product-link" href="${ROUTE_MAP[targetKey][L.slug]}"><span>${isZh ? "查看相关技术页" : "Related Technical Page"}</span><span aria-hidden="true">${arrow}</span></a></div>
+          </article>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "tech-e24-e96") {
+    const isZh = dLang === "zh";
+    const sh = isZh
+      ? ["额定功率 / 封装", "适用华星系列", "典型本体尺寸 (L × ΦD)", "引线规格", "最高工作电压", "标准包装形态"]
+      : ["Power / Package", "Huaxing Series", "Typical Body (L × ΦD)", "Lead Spec", "Max Working V", "Packaging"];
+    bodySections = `    <section class="fx-section fx-section--white" id="e24-table">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">IEC 60063 · ±5% (J) &amp; ±2% (G)</p>
+            <h2 class="fx-h2">${isZh ? "E24 标准阻值序列（每十倍频程 24 个阻值）" : "E24 Preferred Resistance Values (24 Values / Decade)"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "适用于 CF 碳膜、MOF 金属氧化膜、KNP/NKNP 绕线、RXM 晶圆及 CR 水泥电阻的标准阻值倍乘基底。" : "Standard decade multipliers for CF carbon film, MOF oxide, KNP/NKNP wirewound, RXM MELF, and CR cement."}</p>
+        </div>
+        <div class="fx-e-grid">
+${E24_VALUES.map((v) => `          <div class="fx-e-chip fx-e-chip--e24">${esc(v)}</div>`).join("\n")}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="e96-table">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">IEC 60063 · ±1% (F) PRECISION</p>
+            <h2 class="fx-h2">${isZh ? "E96 精密阻值序列（每十倍频程 96 个阻值 · MF 金属膜）" : "E96 Precision Resistance Values (96 Values / Decade · MF Metal Film)"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "适用于 MF / RJ ±1%（±100 ppm/°C）精密金属膜反馈分压与仪表测量电路；华星支持 3–5 天快速刻槽打样。" : "Precision 1% decade multipliers for MF/RJ metal film dividers and instrumentation; 3–5 day helical-trimmed samples."}</p>
+        </div>
+        <div class="fx-e-grid">
+${E96_VALUES.map((v) => `          <div class="fx-e-chip">${esc(v)}</div>`).join("\n")}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="wattage-sizes">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">MECHANICAL SIZE COMPARISON</p>
+            <h2 class="fx-h2">${isZh ? "1/8W 至 40W 插件、MELF 与水泥电阻外形尺寸速查表" : "1/8W to 40W Through-Hole, MELF &amp; Cement Size Comparison"}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>1/8W – 40W Size Guide</caption>
+              <thead><tr>${sh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${WATTAGE_SIZE_ROWS.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}</span></td><td data-label="${esc(sh[1])}">${esc(r[1])}</td><td class="fx-mono" data-label="${esc(sh[2])}">${esc(r[2])}</td><td class="fx-mono" data-label="${esc(sh[3])}">${esc(r[3])}</td><td class="fx-mono" data-label="${esc(sh[4])}">${esc(r[4])}</td><td data-label="${esc(sh[5])}">${esc(r[5])}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "sol-cases") {
+    const isZh = dLang === "zh";
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">VERIFIED B2B CASE STUDIES</p>
+            <h2 class="fx-h2">${isZh ? "4 大行业脱敏量产实战案例（痛点 → 方案 → 量化结果）" : "4 Anonymized B2B Engineering Case Studies"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "从氮化镓快充全贴片升级、充电桩预充抗开裂到功放无感降噪，展示华星电阻在真实产线中的可靠性与降本价值。" : "Real-world manufacturing outcomes across GaN chargers, EV modules, Hi-Fi amplifiers, and high-volume appliance lines."}</p>
+        </div>
+${CASE_STUDIES.map((cs) => `        <article class="fx-case-card">
+          <div class="fx-media-frame">
+            <img src="${assetPrefix}assets/images/${cs.img}" alt="${esc(cs.title[dLang])}" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="fx-eyebrow" style="margin-bottom:8px">${esc(cs.code)}</p>
+            <h3 style="margin:0 0 14px;font-size:clamp(20px,2.2vw,24px);line-height:1.3;color:#0d1117">${esc(cs.title[dLang])}</h3>
+            <p style="margin:0 0 10px;font-size:14.5px;line-height:1.7;color:#4b5563"><strong>${isZh ? "原有痛点：" : "Challenge: "}</strong>${esc(cs.problem[dLang])}</p>
+            <p style="margin:0;font-size:14.5px;line-height:1.7;color:#1f2937"><strong>${isZh ? "华星方案：" : "Solution: "}</strong>${esc(cs.solution[dLang])}</p>
+            <div class="fx-case-metrics">
+${cs.metrics[dLang].map(([val, lbl]) => `              <div class="fx-case-metric"><strong>${esc(val)}</strong><span>${esc(lbl)}</span></div>`).join("\n")}
+            </div>
+            <a class="fx-product-link" href="${ROUTE_MAP[`product-${cs.productSlug}`][L.slug]}"><span>${isZh ? "查看本案采用的华星产品规格页" : "View Featured Huaxing Product"}</span><span aria-hidden="true">${arrow}</span></a>
+          </div>
+        </article>`).join("\n")}
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="buyers-guide">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">B2B PROCUREMENT &amp; AUDIT GUIDE</p>
+            <h2 class="fx-h2">${isZh ? "海外与国内 B2B 采购经理：电阻原厂审厂与降本指南" : "B2B Buyer's Guide: Auditing &amp; Sourcing Fixed Resistors from China"}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid fx-card-grid--two">
+${BUYER_GUIDE_CARDS[dLang].map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
   }
 
   const ogMap = {
@@ -3249,16 +3457,20 @@ ${siblingNotes.map((sn) => `          <a href="${ROUTE_MAP[`note-${sn.slug}`][L.
     "tech-derating": "studio-lab.webp",
     "tech-tools": "studio-smps-board.webp",
     "tech-app-notes": "studio-smps-board.webp",
+    "tech-comparisons": "studio-power-load.webp",
+    "tech-glossary": "studio-qc-audit.webp",
+    "tech-e24-e96": "studio-forming.webp",
     "tech-datasheets": "studio-qc-audit.webp",
     "qual-process": "studio-factory.webp",
     "qual-equipment": "studio-factory.webp",
     "qual-lab": "studio-lab.webp",
     "qual-certs": "studio-qc-audit.webp",
-    "qual-packaging": "studio-packaging-export.webp"
+    "qual-packaging": "studio-packaging-export.webp",
+    "sol-cases": "studio-ev-power.webp"
   };
   const pageOgImg = isNote
     ? (def.note.media && def.note.media.photo ? def.note.media.img : "studio-smps-board.webp")
-    : isSol
+    : (isSol && def.key !== "sol-cases")
       ? SOLUTIONS_CONTENT[def.slug].banner
       : (ogMap[def.key] || "og-cover.jpg");
 
@@ -3269,9 +3481,14 @@ ${siblingNotes.map((sn) => `          <a href="${ROUTE_MAP[`note-${sn.slug}`][L.
     parentBreadcrumb: { name: parentName, url: parentUrl },
     assetPrefix,
     ogImage: pageOgImg,
-    faqSchema: def.key === "tech-derating" ? SUBPAGE_DEEP.deratingFaqs[dLang] : null,
+    faqSchema: def.key === "tech-derating"
+      ? SUBPAGE_DEEP.deratingFaqs[dLang]
+      : def.key === "tech-comparisons"
+        ? COMPARISONS.map((c) => [c.title[dLang], c.tldr[dLang]])
+        : null,
     webAppSchema: def.key === "tech-tools" ? { name: titleText, description: subDesc } : null,
-    articleSchema: isNote ? { headline: titleText, description: subDesc } : null
+    articleSchema: isNote ? { headline: titleText, description: subDesc } : null,
+    glossarySchema: def.key === "tech-glossary" ? GLOSSARY_TERMS : null
   })}
 <body class="flagship-page">
 ${renderHeader(L, def.key, null, assetPrefix)}

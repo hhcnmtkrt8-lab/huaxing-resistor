@@ -25,6 +25,9 @@ const EXTRA_SUBPAGES = [
   "technical/derating-curves.html",
   "technical/tools.html",
   "technical/app-notes.html",
+  "technical/comparisons.html",
+  "technical/glossary.html",
+  "technical/e24-e96-chart.html",
   "technical/datasheets.html",
   "technical/notes/lightning-surge-knp-vs-mof.html",
   "technical/notes/rxm-melf-land-pattern-reflow.html",
@@ -41,7 +44,8 @@ const EXTRA_SUBPAGES = [
   "solutions/ev-drives.html",
   "solutions/led-lighting.html",
   "solutions/audio-hifi.html",
-  "solutions/appliances.html"
+  "solutions/appliances.html",
+  "solutions/case-studies.html"
 ];
 
 const ROOT_PAGES = [

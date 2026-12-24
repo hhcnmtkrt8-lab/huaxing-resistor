@@ -63,6 +63,11 @@ Interactive lookup tool: https://hx-ohm.com/en/technical/tools.html#cross-refere
   - LED Drivers & Industrial Lighting: https://hx-ohm.com/en/solutions/led-lighting.html
   - Hi-Fi Audio & Power Amplifiers: https://hx-ohm.com/en/solutions/audio-hifi.html
   - Smart Appliances & Metering: https://hx-ohm.com/en/solutions/appliances.html
+- Interactive & Authority Hubs:
+  - Resistor Comparisons (A vs B): https://hx-ohm.com/en/technical/comparisons.html
+  - Engineering Glossary (20 Terms): https://hx-ohm.com/en/technical/glossary.html
+  - E24 / E96 Values & 1/8W–40W Size Chart: https://hx-ohm.com/en/technical/e24-e96-chart.html
+  - B2B Case Studies & Factory Audit Guide: https://hx-ohm.com/en/solutions/case-studies.html
 - Technical Application Notes (TechArticles):
   - AN-01 (1.2/50μs Surge KNP vs MOF): https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html
   - AN-02 (RXM MELF Land Pattern & Reflow): https://hx-ohm.com/en/technical/notes/rxm-melf-land-pattern-reflow.html
