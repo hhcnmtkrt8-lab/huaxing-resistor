@@ -30,10 +30,11 @@ import { NAV_MENUS } from "./i18n-data/nav-menus.mjs";
 import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-pages.mjs";
 import { DEEP_UI, PRODUCT_DEEP, RELIABILITY_MATRIX, SUBPAGE_DEEP } from "./i18n-data/deep-content.mjs";
 import { SOLUTION_SLUGS, SOLUTIONS_NAV, SOLUTIONS_CONTENT, CROSS_REFERENCE_ROWS } from "./i18n-data/solutions-data.mjs";
+import { V19_NAV, APP_NOTES, PACKAGING_DATA } from "./i18n-data/knowledge-data.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "18";
+const CSS_VER = "19";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -84,10 +85,13 @@ const SUBPAGE_DEFS = [
   { key: "tech-knp-cr", section: "technical", path: "technical/knp-cr-rules.html" },
   { key: "tech-derating", section: "technical", path: "technical/derating-curves.html" },
   { key: "tech-tools", section: "technical", path: "technical/tools.html" },
+  { key: "tech-app-notes", section: "technical", path: "technical/app-notes.html" },
+  { key: "tech-datasheets", section: "technical", path: "technical/datasheets.html" },
   { key: "qual-process", section: "quality", path: "quality/process.html" },
   { key: "qual-equipment", section: "quality", path: "quality/equipment.html" },
   { key: "qual-lab", section: "quality", path: "quality/testing-lab.html" },
   { key: "qual-certs", section: "quality", path: "quality/certifications.html" },
+  { key: "qual-packaging", section: "quality", path: "quality/packaging.html" },
   ...SOLUTION_SLUGS.map((slug) => ({ key: `sol-${slug}`, section: "solutions", slug, path: `solutions/${slug}.html` }))
 ];
 
@@ -353,13 +357,14 @@ function renderMultiLevelNav(langKey, navLabels, navAria) {
     .map((s) => `            <a href="${ROUTE_MAP[`product-${s}`][langKey]}"><strong>${esc(m.productsItems[s][0])}</strong><span>${esc(m.productsItems[s][1])}</span></a>`)
     .join("\n");
   const sNav = SOLUTIONS_NAV[langKey] || SOLUTIONS_NAV.en;
-  const techLinks = [...m.techItems, sNav.toolsMenu]
+  const v19 = V19_NAV[langKey] || V19_NAV.en;
+  const techLinks = [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
     .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
   const solLinks = sNav.items
     .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
-  const qualLinks = m.qualityItems
+  const qualLinks = [...m.qualityItems, v19.packaging]
     .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
 
@@ -587,6 +592,7 @@ function renderFooter(L, assetPrefix = "../") {
   </footer>
   <script src="${assetPrefix}assets/js/main.js?v=${MAIN_JS_VER}" defer></script>
   <script src="${assetPrefix}assets/js/flagship.js?v=${JS_VER}" defer></script>
+  <script src="${assetPrefix}assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>
 `;
@@ -614,6 +620,17 @@ function renderForm(L, isPageForm = false) {
           <input type="hidden" name="language" value="${esc(L.lang)}">
           <div class="fx-hp" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
           <div class="fx-form-topline"><span>${esc(f.topline)}</span><span>01</span></div>
+          <details class="fx-bom-details" data-bom-builder>
+            <summary>${esc((V19_NAV[L.slug] || V19_NAV.en).bomToggle)}</summary>
+            <div class="fx-bom-body">
+              <div data-bom-rows></div>
+              <div class="fx-bom-actions">
+                <button type="button" class="fx-bom-btn" data-bom-add>${esc((V19_NAV[L.slug] || V19_NAV.en).bomAdd)}</button>
+                <button type="button" class="fx-bom-btn fx-bom-btn--primary" data-bom-apply>${esc((V19_NAV[L.slug] || V19_NAV.en).bomApply)}</button>
+              </div>
+              <p class="fx-bom-status" data-bom-status role="status" aria-live="polite"></p>
+            </div>
+          </details>
           <div class="fx-form-grid">
             <label class="fx-field"><span>${esc(f.name)}</span><input name="name" type="text" autocomplete="name" required></label>
             <label class="fx-field"><span>${esc(f.company)}</span><input name="company" type="text" autocomplete="organization"></label>
@@ -1989,7 +2006,7 @@ ${kpiHtml}
             </div>
             <div class="fx-pd-actions">
               <a class="fx-btn fx-btn--primary" href="${contactUrl}?product=${esc(meta.prodQuery)}#inquiry"><span>${esc(ui.quoteBtn)}</span><span aria-hidden="true">${arrow}</span></a>
-              <a class="fx-btn fx-btn--ghost" href="${techUrl}">${esc(ui.requestSheet)}</a>
+              <button class="fx-btn fx-btn--ghost fx-print-btn" type="button" onclick="window.print()">${esc((V19_NAV[L.slug] || V19_NAV.en).printPdfBtn)}</button>
             </div>
           </div>
         </div>
@@ -2131,11 +2148,16 @@ function renderSubPage(L, def) {
   const isTech = def.section === "technical";
   const isSol = def.section === "solutions";
   const sNav = SOLUTIONS_NAV[L.slug] || SOLUTIONS_NAV.en;
+  const v19 = V19_NAV[L.slug] || V19_NAV.en;
   const parentName = isSol ? sNav.label : isTech ? L.nav.technical : L.nav.quality;
   const parentUrl = isSol ? ROUTE_MAP["sol-smps"][L.slug] : ROUTE_MAP[def.section][L.slug];
   const contactUrl = ROUTE_MAP.contact[L.slug];
 
-  const menuList = isSol ? sNav.items : isTech ? [...m.techItems, sNav.toolsMenu] : m.qualityItems;
+  const menuList = isSol
+    ? sNav.items
+    : isTech
+      ? [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
+      : [...m.qualityItems, v19.packaging];
   const [, titleText, subDesc] = menuList.find(([k]) => k === def.key);
   const pageTitle = `${titleText} | ${L.brandName}`;
 
@@ -2809,6 +2831,128 @@ ${otherSols.map(([rk, t, s]) => `          <article class="fx-card"><div class="
         </div>
       </div>
     </section>`;
+  } else if (def.key === "tech-app-notes") {
+    const isZh = dLang === "zh";
+    const tocHtml = APP_NOTES.map((n) => `          <a href="#${n.id}"><span>${esc(n.code)}</span><strong>${esc(n.title[dLang])}</strong></a>`).join("\n");
+    const articlesHtml = APP_NOTES.map((n) => {
+      const prodHref = ROUTE_MAP[`product-${n.productSlug}`][L.slug];
+      const tableBlock = n.tableHeads
+        ? `\n          <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr>${n.tableHeads[dLang].map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${n.tableRows.map((r) => `<tr><td><strong>${esc(r[0])}</strong></td>${r.slice(1).map((c, idx) => `<td class="${idx === 0 ? "fx-mono" : ""}" data-label="${esc(n.tableHeads[dLang][idx + 1])}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`
+        : "";
+      return `        <article class="fx-an-article" id="${n.id}">
+          <p class="fx-eyebrow" style="margin-bottom:8px">${esc(n.code)}</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">${esc(n.title[dLang])}</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">${esc(n.summary[dLang])}</p>
+          <div class="fx-an-prose">
+${n.body[dLang].map((p) => `            <p>${esc(p)}</p>`).join("\n")}
+          </div>${tableBlock}
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="${prodHref}"><span>${isZh ? "查看相关华星电阻规格页" : "View Related Product Datasheet"}</span><span aria-hidden="true">${arrow}</span></a>
+            <a class="fx-product-link" href="${ROUTE_MAP["tech-tools"][L.slug]}"><span>${esc(sNav.toolsMenu[1])}</span><span aria-hidden="true">${arrow}</span></a>
+          </div>
+        </article>`;
+    }).join("\n");
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-an-toc" aria-label="Application Notes Index">
+${tocHtml}
+        </div>
+${articlesHtml}
+      </div>
+    </section>`;
+  } else if (def.key === "tech-datasheets") {
+    const isZh = dLang === "zh";
+    const dsCards = PRODUCT_SLUGS.map((pSlug) => {
+      const pm = PRODUCT_META[pSlug];
+      const href = ROUTE_MAP[`product-${pSlug}`][L.slug];
+      const pName = pSlug === "forming" ? m.oemFootTitle : m.productsItems[pSlug][0];
+      const pSub = pSlug === "forming" ? m.oemFootSub : m.productsItems[pSlug][1];
+      return `          <article class="fx-card">
+            <div class="fx-card-kicker">${esc(pm.code)} · REV 2026</div>
+            <h3>${esc(pName)}</h3>
+            <p>${esc(pSub)}</p>
+            <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px">
+              <a class="fx-btn fx-btn--primary" style="min-height:38px;padding:8px 16px;font-size:13px" href="${href}"><span>${isZh ? "打开并导出 PDF" : "Open &amp; Print PDF"}</span><span aria-hidden="true">${arrow}</span></a>
+            </div>
+          </article>`;
+    }).join("\n");
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">BRANDED PRINT-READY DATASHEETS</p>
+            <h2 class="fx-h2">${isZh ? "8 大系列统一品牌版工程承认书（一键打印 / 保存 A4 PDF）" : "Branded A4 Engineering Datasheets (One-Click Print / Save PDF)"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "点击任意系列进入完整规格页，点击页面顶部「导出 / 打印 PDF 规格书」即可自动排版为无导航干扰的 A4 规格书 PDF。" : "Open any series below and click 'Export / Print PDF Datasheet' to generate a clean, A4-formatted Huaxing engineering PDF with tables and derating curves."}</p>
+        </div>
+        <div class="fx-card-grid fx-card-grid--two">
+${dsCards}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.auditEyebrow)}</p>
+            <h2 class="fx-h2">${esc(dUi.auditTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${SUBPAGE_DEEP.auditCards[dLang].map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
+  } else if (def.key === "qual-packaging") {
+    const isZh = dLang === "zh";
+    const ch = PACKAGING_DATA.cartonHeads[dLang];
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">EIA-296-E · IEC 60286-2 · EIA-481-D</p>
+            <h2 class="fx-h2">${isZh ? "编带与载带标准尺寸工程图（T52 / FBT / RXM 卷盘）" : "Standard Taping &amp; Reel Dimensional Drawings (T52 / FBT / RXM)"}</h2>
+          </div>
+        </div>
+        <div class="fx-diagram-box" style="margin-top:0">
+          <img src="${assetPrefix}assets/images/packaging-taping.svg" alt="${esc(titleText)}" width="1080" height="420" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="carton-specs">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">CARTON &amp; MOQ STANDARDS</p>
+            <h2 class="fx-h2">${isZh ? "标准盒装 / 卷盘 / 外箱数量与防潮标识规范" : "Standard Box, Reel &amp; Master Carton Packing Matrix"}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>Standard Export Packaging</caption>
+              <thead><tr>${ch.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${PACKAGING_DATA.cartonRows.map(([ser, typ, box, ctn, lbl]) => `                <tr><td><strong>${esc(ser)}</strong></td><td data-label="${esc(ch[1])}">${esc(typ)}</td><td class="fx-mono" data-label="${esc(ch[2])}">${esc(box)}</td><td class="fx-mono" data-label="${esc(ch[3])}">${esc(ctn)}</td><td data-label="${esc(ch[4])}">${esc(lbl)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="export-logistics">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">STORAGE &amp; GLOBAL EXPORT LOGISTICS</p>
+            <h2 class="fx-h2">${isZh ? "防潮仓储规范与全球出口贸易条款" : "Storage Shelf-Life &amp; Global Export Incoterms"}</h2>
+          </div>
+        </div>
+        <div class="fx-card-grid">
+${PACKAGING_DATA.storageCards[dLang].map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
   }
 
   return `${renderHead(L, def.key, {
@@ -3066,6 +3210,29 @@ function patchRootPages() {
     );
     html = html.replace(/assets\/css\/flagship\.css(\?v=\d+)?/g, `assets/css/flagship.css?v=${CSS_VER}`);
     html = html.replace(/assets\/js\/flagship\.js(\?v=\d+)?/g, `assets/js/flagship.js?v=${JS_VER}`);
+
+    // Inject Multi-Line BOM Batch RFQ Builder on root contact/home forms (idempotent)
+    if (["contact.html", "contact-us.html", "zh.html", "index.html"].includes(cfg.file)) {
+      const v19 = V19_NAV[cfg.lang] || V19_NAV.en;
+      if (!html.includes("data-bom-builder")) {
+        const bomHtml = `<details class="fx-bom-details" data-bom-builder>
+            <summary>${esc(v19.bomToggle)}</summary>
+            <div class="fx-bom-body">
+              <div data-bom-rows></div>
+              <div class="fx-bom-actions">
+                <button type="button" class="fx-bom-btn" data-bom-add>${esc(v19.bomAdd)}</button>
+                <button type="button" class="fx-bom-btn fx-bom-btn--primary" data-bom-apply>${esc(v19.bomApply)}</button>
+              </div>
+              <p class="fx-bom-status" data-bom-status role="status" aria-live="polite"></p>
+            </div>
+          </details>
+          <div class="fx-form-grid">`;
+        html = html.replace(/<div class="fx-form-grid">/, bomHtml);
+      }
+      if (!html.includes("assets/js/bom-rfq.js")) {
+        html = html.replace("</body>", '  <script src="assets/js/bom-rfq.js?v=1" defer></script>\n</body>');
+      }
+    }
 
     fs.writeFileSync(filePath, html, "utf8");
   }

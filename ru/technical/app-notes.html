@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инженерные статьи | XIANYANG HUAXING</title>
+  <meta name="description" content="6 руководств: импульсы, пайка MELF и теплоотвод">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#090b0e">
+  <meta name="author" content="Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.">
+  <link rel="canonical" href="https://hx-ohm.com/ru/technical/app-notes.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://hx-ohm.com/technical/app-notes.html">
+  <link rel="alternate" hreflang="en" href="https://hx-ohm.com/en/technical/app-notes.html">
+  <link rel="alternate" hreflang="pt" href="https://hx-ohm.com/pt/technical/app-notes.html">
+  <link rel="alternate" hreflang="es" href="https://hx-ohm.com/es/technical/app-notes.html">
+  <link rel="alternate" hreflang="fr" href="https://hx-ohm.com/fr/technical/app-notes.html">
+  <link rel="alternate" hreflang="ar" href="https://hx-ohm.com/ar/technical/app-notes.html">
+  <link rel="alternate" hreflang="ru" href="https://hx-ohm.com/ru/technical/app-notes.html">
+  <link rel="alternate" hreflang="ko" href="https://hx-ohm.com/ko/technical/app-notes.html">
+  <link rel="alternate" hreflang="ja" href="https://hx-ohm.com/ja/technical/app-notes.html">
+  <link rel="alternate" hreflang="x-default" href="https://hx-ohm.com/en/technical/app-notes.html">
+  <link rel="alternate" type="application/rss+xml" title="Xianyang Huaxing site updates" href="https://hx-ohm.com/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xianyang Huaxing">
+  <meta property="og:title" content="Инженерные статьи | XIANYANG HUAXING">
+  <meta property="og:description" content="6 руководств: импульсы, пайка MELF и теплоотвод">
+  <meta property="og:url" content="https://hx-ohm.com/ru/technical/app-notes.html">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Инженерные статьи | XIANYANG HUAXING">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Инженерные статьи | XIANYANG HUAXING">
+  <meta name="twitter:description" content="6 руководств: импульсы, пайка MELF и теплоотвод">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo-512.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hx-ohm.com/#organization",
+      "name": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
+      "alternateName": [
+        "Xianyang Huaxing",
+        "咸阳华星",
+        "深圳市咸阳华星机电有限公司"
+      ],
+      "url": "https://hx-ohm.com/",
+      "logo": "https://hx-ohm.com/assets/images/logo-512.png",
+      "foundingDate": "2006",
+      "email": "sales@hx-ohm.com",
+      "telephone": "+86-755-81785561",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District",
+        "addressLocality": "Shenzhen",
+        "addressRegion": "Guangdong",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://list.szlcsc.com/brand/12344.html",
+        "https://m.dzsc.com/company/926955/index.html",
+        "https://m.hi1718.com/company/363018/",
+        "http://cps800.com/company/companyinfo_8246.htm",
+        "https://www.tianyancha.com/company/837358091"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hx-ohm.com/#website",
+      "url": "https://hx-ohm.com/",
+      "name": "Xianyang Huaxing",
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "inLanguage": [
+        "zh-CN",
+        "en",
+        "pt",
+        "es",
+        "fr",
+        "ar",
+        "ru",
+        "ko",
+        "ja"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hx-ohm.com/ru/technical/app-notes.html#webpage",
+      "url": "https://hx-ohm.com/ru/technical/app-notes.html",
+      "name": "Инженерные статьи | XIANYANG HUAXING",
+      "description": "6 руководств: импульсы, пайка MELF и теплоотвод",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://hx-ohm.com/#website"
+      },
+      "about": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "author": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "dateModified": "2026-12-24",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://hx-ohm.com/assets/images/og-cover.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://hx-ohm.com/ru/technical/app-notes.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://hx-ohm.com/ru/technical/app-notes.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://hx-ohm.com/ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Техданные",
+          "item": "https://hx-ohm.com/ru/technical-data.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Инженерные статьи",
+          "item": "https://hx-ohm.com/ru/technical/app-notes.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=19">
+</head>
+<body class="flagship-page">
+  <a class="fx-skip" href="#main-content">Перейти к основному содержанию</a>
+  <header class="fx-header">
+    <div class="fx-shell fx-header-inner">
+      <a class="fx-brand" href="/ru/">
+        <span class="fx-brand-mark" aria-hidden="true"><img src="../../assets/images/brand-logo.svg" alt="" width="24" height="24"></span>
+        <span class="fx-brand-copy">
+          <strong>XIANYANG HUAXING</strong><span>HUAXING RESISTORS</span>
+        </span>
+      </a>
+      <nav class="fx-nav" id="primary-nav" aria-label="Основная навигация">
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/products.html">Продукция</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Плёночные серии</div>
+            <a href="/ru/products/cf.html"><strong>CF / RT Углеродистые</strong><span>1/8–5 Вт · 1 Ом–10 МОм общего назначения</span></a>
+            <a href="/ru/products/mf.html"><strong>MF / RJ Металлоплёночные</strong><span>1/8–3 Вт · ±1% прецизионные</span></a>
+            <a href="/ru/products/mof.html"><strong>MOF / RY Металлооксидные</strong><span>1/4–5 Вт · термо- и импульсостойкие</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Проволочные и силовые</div>
+            <a href="/ru/products/knp.html"><strong>KNP / RX21 Проволочные</strong><span>1/4–5 Вт · изоляция 350В/500В</span></a>
+            <a href="/ru/products/nknp.html"><strong>NKNP Безиндуктивные</strong><span>1/2–5 Вт · для ВЧ и импульсов</span></a>
+            <a href="/ru/products/rxm.html"><strong>RXM Проволочные MELF</strong><span>0207–0411 · UL1412 цилиндрические</span></a>
+            <a href="/ru/products/cr.html"><strong>CR Цементные мощные</strong><span>CR-L 1–40 Вт · CR-M 2–10 Вт</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/ru/products/forming.html"><strong>OEM-формовка и лентирование</strong><span>Гибка M/F/FK, изоляционные трубки и подача в ленте →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/solutions/smps.html">Решения</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ru/solutions/smps.html"><strong>Импульсные БП и зарядные</strong><span>Защита от импульсов KNP/RXM · RCD MOF</span></a>
+          <a href="/ru/solutions/ev-drives.html"><strong>Зарядные станции EV и приводы</strong><span>Предзаряд и торможение CR · KNP</span></a>
+          <a href="/ru/solutions/led-lighting.html"><strong>LED-драйверы и освещение</strong><span>SMT UL1412 RXM · огнестойкие MOF</span></a>
+          <a href="/ru/solutions/audio-hifi.html"><strong>Hi-Fi аудио и усилители</strong><span>Безындуктивные NKNP · малошумные MF</span></a>
+          <a href="/ru/solutions/appliances.html"><strong>Бытовая техника и счётчики</strong><span>Радиальная лента FBT · формовка FK</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/technical-data.html">Техданные</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ru/technical/spec-matrix.html"><strong>Сводная таблица 7 серий</strong><span>Мощность, номиналы, допуск и упаковка</span></a>
+          <a href="/ru/technical/knp-cr-rules.html"><strong>Изоляция KNP и нормы CR</strong><span>Ступени KNP и правила 70°C / 25°C</span></a>
+          <a href="/ru/technical/derating-curves.html"><strong>Кривые снижения мощности</strong><span>Подтверждённые кривые CF/MF и RXM</span></a>
+          <a href="/ru/products/forming.html"><strong>Формовка и упаковка</strong><span>24 станка формовки, трубки и ленты</span></a>
+          <a href="/ru/technical/tools.html"><strong>Инженерные калькуляторы</strong><span>Дерейтинг, цветокод и таблица аналогов</span></a>
+          <a href="/ru/technical/app-notes.html"><strong>Инженерные статьи</strong><span>6 руководств: импульсы, пайка MELF и теплоотвод</span></a>
+          <a href="/ru/technical/datasheets.html"><strong>Центр PDF-даташитов</strong><span>Экспорт спецификаций A4 в PDF по всем сериям</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/ru/quality.html">Качество</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Открыть подменю"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/ru/quality/process.html"><strong>8 этапов производства</strong><span>Прослеживаемость от IQC до OQC</span></a>
+          <a href="/ru/quality/equipment.html"><strong>Парк оборудования</strong><span>8 автолиний · 110 намоточных станков</span></a>
+          <a href="/ru/quality/testing-lab.html"><strong>10 систем контроля</strong><span>Перегрузка 2,5×, ТКС, импульс и пайка</span></a>
+          <a href="/ru/quality/certifications.html"><strong>Сертификаты и RoHS</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          <a href="/ru/quality/packaging.html"><strong>Упаковка и логистика</strong><span>Чертежи лент T52/FBT/катушек и Incoterms</span></a>
+          </div>
+        </div>
+        <a href="/ru/about.html">О заводе</a>
+        <a href="/ru/contact.html">Контакты</a>
+      </nav>
+      <div class="fx-actions">
+        <details class="fx-lang-switch">
+          <summary aria-label="Язык: RU"><span>RU</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="fx-lang-panel" role="menu">
+            <a class="fx-lang-link" href="/technical/app-notes.html" hreflang="zh-CN"><span>简体中文</span><em>中文</em></a>
+            <a class="fx-lang-link" href="/en/technical/app-notes.html" hreflang="en"><span>English</span><em>EN</em></a>
+            <a class="fx-lang-link" href="/pt/technical/app-notes.html" hreflang="pt"><span>Português</span><em>PT</em></a>
+            <a class="fx-lang-link" href="/es/technical/app-notes.html" hreflang="es"><span>Español</span><em>ES</em></a>
+            <a class="fx-lang-link" href="/fr/technical/app-notes.html" hreflang="fr"><span>Français</span><em>FR</em></a>
+            <a class="fx-lang-link" href="/ar/technical/app-notes.html" hreflang="ar"><span>العربية</span><em>AR</em></a>
+            <a class="fx-lang-link is-current" href="/ru/technical/app-notes.html" hreflang="ru" aria-current="page"><span>Русский</span><em>RU</em></a>
+            <a class="fx-lang-link" href="/ko/technical/app-notes.html" hreflang="ko"><span>한국어</span><em>KO</em></a>
+            <a class="fx-lang-link" href="/ja/technical/app-notes.html" hreflang="ja"><span>日本語</span><em>JA</em></a>
+          </div>
+        </details>
+        <a class="fx-cta" href="/ru/contact.html#inquiry">Запрос КП</a>
+        <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Открыть меню навигации">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="fx-page-main">
+    <section class="fx-page-hero">
+      <div class="fx-shell">
+        <nav class="fx-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/ru/">Главная</a><span aria-hidden="true">/</span><a href="/ru/technical-data.html">Техданные</a><span aria-hidden="true">/</span><span aria-current="page">Инженерные статьи</span>
+        </nav>
+        <div class="fx-page-hero-grid">
+          <div>
+            <p class="fx-eyebrow">Техданные</p>
+            <h1 class="fx-page-title">Инженерные статьи</h1>
+          </div>
+          <p class="fx-page-lede">6 руководств: импульсы, пайка MELF и теплоотвод</p>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-an-toc" aria-label="Application Notes Index">
+          <a href="#an-01"><span>AN-01 · SURGE PROTECTION</span><strong>1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD</strong></a>
+          <a href="#an-02"><span>AN-02 · SMT REFLOW &amp; LAND PATTERN</span><strong>RXM Dual-Cap MELF SMT PCB Land Pattern &amp; Anti-Roll Reflow Guidelines</strong></a>
+          <a href="#an-03"><span>AN-03 · WAVE SOLDERING &amp; FORMING</span><strong>Eliminating Wave-Solder Tilt &amp; Board Scorching: M / F / FK Lead Forming Guide</strong></a>
+          <a href="#an-04"><span>AN-04 · THERMAL MANAGEMENT</span><strong>Sealed Enclosure Thermal Rise (ΔT): Why 70°C Curves Require a 50% Industrial Margin</strong></a>
+          <a href="#an-05"><span>AN-05 · NON-INDUCTIVE PHYSICS</span><strong>Why High-Frequency MOSFET Current Sensing Requires Non-Inductive NKNP Winding</strong></a>
+          <a href="#an-06"><span>AN-06 · UL 1412 SAFETY COMPLIANCE</span><strong>UL 1412 Flameproof Safety Mechanism: Passing End-Product Safety Audits</strong></a>
+        </div>
+        <article class="fx-an-article" id="an-01">
+          <p class="fx-eyebrow" style="margin-bottom:8px">AN-01 · SURGE PROTECTION</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.</p>
+          <div class="fx-an-prose">
+            <p>Standard 2512 thick-film SMD chips rely on a 10–15μm resistive paste layer with minimal thermal mass. Under a 1.2/50μs (1kV–4kV) lightning surge, localized hot spots vaporize the trimmed path, causing &gt;10% drift or catastrophic open-circuit failure.</p>
+            <p>By contrast, KNP / RX21 wirewound resistors wind heavy-gauge NiCr/CuNi alloy wire onto a high-conductivity alumina core, offering 10–100× higher active thermal mass. Transient energy distributes uniformly along the wire, sustaining 20×–100× rated power over 10μs–10ms pulses.</p>
+            <p>Design rule: (1) Choose KNP wirewound or RXM MELF for low-ohm (0.1–47Ω) AC input surge paths; (2) Choose flameproof MOF oxide for high-ohm (10–220kΩ) flyback RCD snubbers; (3) Never place CF/MF thin-film resistors directly on unprotected AC surge inputs.</p>
+          </div>
+          <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr><th>Metric</th><th>KNP / RX21 Wirewound</th><th>MOF / RY Oxide</th><th>Std 2512 Thick-Film</th></tr></thead><tbody><tr><td><strong>1ms Pulse Factor</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">100× – 160× PR</td><td class="" data-label="MOF / RY Oxide">25× – 35× PR</td><td class="" data-label="Std 2512 Thick-Film">5× – 10× PR</td></tr><tr><td><strong>1.2/50μs 2kV Surge</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">PASS (ΔR ≤ ±2%)</td><td class="" data-label="MOF / RY Oxide">PASS (≥2W, ΔR ≤ ±5%)</td><td class="" data-label="Std 2512 Thick-Film">High Risk of Open</td></tr><tr><td><strong>Flameproof (UL 1412)</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">Yes (Silicone Coat)</td><td class="" data-label="MOF / RY Oxide">Yes (Inorganic Coat)</td><td class="" data-label="Std 2512 Thick-Film">No (Epoxy/Glass)</td></tr><tr><td><strong>Recommended Role</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">AC Inrush / Lightning</td><td class="" data-label="MOF / RY Oxide">HV RCD Snubber</td><td class="" data-label="Std 2512 Thick-Film">Low-Energy Signal</td></tr></tbody></table></div></div>
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="/ru/products/knp.html"><span>View Related Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/ru/technical/tools.html"><span>Инженерные калькуляторы</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="fx-an-article" id="an-02">
+          <p class="fx-eyebrow" style="margin-bottom:8px">AN-02 · SMT REFLOW &amp; LAND PATTERN</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">RXM Dual-Cap MELF SMT PCB Land Pattern &amp; Anti-Roll Reflow Guidelines</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">RXM MELF resistors combine wirewound surge endurance with automated SMT pick-and-place, requiring proper land pattern geometry and reflow control to prevent rolling or tombstoning.</p>
+          <div class="fx-an-prose">
+            <p>Because RXM is cylindrical, oversized pads or uneven solder mask under the body can cause lateral rolling during reflow. Use symmetric rectangular/notched pads with balanced thermal relief on connected copper planes.</p>
+            <p>Pb-free reflow profile: soak at 150–180°C for 60–120s, time above liquidus (&gt;217°C) 40–60s, peak temperature 255–260°C for ≤10s. Use 0.12–0.15mm stencil thickness for clean fillets reaching ≥1/3 of cap height.</p>
+          </div>
+          <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr><th>RXM Size</th><th>Pad Gap A (mm)</th><th>Pad Length B (mm)</th><th>Pad Width C (mm)</th><th>Stencil Thick.</th></tr></thead><tbody><tr><td><strong>RXM 0207</strong></td><td class="fx-mono" data-label="Pad Gap A (mm)">3.0 – 3.4</td><td class="" data-label="Pad Length B (mm)">1.8 – 2.2</td><td class="" data-label="Pad Width C (mm)">2.4 – 2.8</td><td class="" data-label="Stencil Thick.">0.12 – 0.15 mm</td></tr><tr><td><strong>RXM 0309</strong></td><td class="fx-mono" data-label="Pad Gap A (mm)">5.4 – 5.8</td><td class="" data-label="Pad Length B (mm)">2.2 – 2.6</td><td class="" data-label="Pad Width C (mm)">3.2 – 3.6</td><td class="" data-label="Stencil Thick.">0.15 mm</td></tr><tr><td><strong>RXM 0410</strong></td><td class="fx-mono" data-label="Pad Gap A (mm)">6.6 – 7.0</td><td class="" data-label="Pad Length B (mm)">2.4 – 2.8</td><td class="" data-label="Pad Width C (mm)">4.0 – 4.4</td><td class="" data-label="Stencil Thick.">0.15 mm</td></tr><tr><td><strong>RXM 0411</strong></td><td class="fx-mono" data-label="Pad Gap A (mm)">7.8 – 8.2</td><td class="" data-label="Pad Length B (mm)">2.6 – 3.0</td><td class="" data-label="Pad Width C (mm)">4.4 – 4.8</td><td class="" data-label="Stencil Thick.">0.15 – 0.18 mm</td></tr></tbody></table></div></div>
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="/ru/products/rxm.html"><span>View Related Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/ru/technical/tools.html"><span>Инженерные калькуляторы</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="fx-an-article" id="an-03">
+          <p class="fx-eyebrow" style="margin-bottom:8px">AN-03 · WAVE SOLDERING &amp; FORMING</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">Eliminating Wave-Solder Tilt &amp; Board Scorching: M / F / FK Lead Forming Guide</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">Manual lead bending causes inconsistent pitch, wave-solder floating, and FR-4 board scorching. Specifying factory pre-formed profiles solves mechanical seating and thermal clearance in one step.</p>
+          <div class="fx-an-prose">
+            <p>1. Horizontal M-Type: Maintain ≥2.0mm straight lead clearance from the end cap before the bend radius; bending flush against the cap risks cracking the coating or loosening the weld.</p>
+            <p>2. Vertical FK Standoff Kink: A precision stamped kink seats cleanly on the PCB hole rim, locking body elevation at 3.0–5.0mm. It eliminates wave-solder tilting while creating an air gap that prevents 2W–5W bodies from browning FR-4 laminates.</p>
+            <p>3. FBT Radial Ammo (Frog-Leg): Runs directly on radial auto-insertion machines with 5.0mm pitch, cutting PCB footprint by ~60% versus horizontal mounting.</p>
+          </div>
+          <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr><th>Forming Profile</th><th>Best Application</th><th>PCB Clearance</th><th>Anti-Float</th></tr></thead><tbody><tr><td><strong>M Horizontal</strong></td><td class="fx-mono" data-label="Best Application">Low-profile enclosure, vibration</td><td class="" data-label="PCB Clearance">1.0 – 3.0 mm</td><td class="" data-label="Anti-Float">Standard</td></tr><tr><td><strong>F Vertical</strong></td><td class="fx-mono" data-label="Best Application">Compact board footprint</td><td class="" data-label="PCB Clearance">2.0 – 3.0 mm</td><td class="" data-label="Anti-Float">Standard</td></tr><tr><td><strong>FK Inner-Kink</strong></td><td class="fx-mono" data-label="Best Application">2W–5W hot resistors on wave line</td><td class="" data-label="PCB Clearance">3.0 – 6.0 mm</td><td class="" data-label="Anti-Float">Excellent</td></tr><tr><td><strong>FBT Radial Tape</strong></td><td class="fx-mono" data-label="Best Application">High-volume radial AI machines</td><td class="" data-label="PCB Clearance">3.0 – 5.0 mm</td><td class="" data-label="Anti-Float">Excellent</td></tr></tbody></table></div></div>
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="/ru/products/forming.html"><span>View Related Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/ru/technical/tools.html"><span>Инженерные калькуляторы</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="fx-an-article" id="an-04">
+          <p class="fx-eyebrow" style="margin-bottom:8px">AN-04 · THERMAL MANAGEMENT</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">Sealed Enclosure Thermal Rise (ΔT): Why 70°C Curves Require a 50% Industrial Margin</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">Sizing resistors at 25°C bench air often leads to solder fatigue and dried electrolytic capacitors inside sealed enclosures. Designing to true local Ta and 50% margin prevents thermal field failures.</p>
+          <div class="fx-an-prose">
+            <p>Worked Example: A 2W MOF resistor dissipates 1.2W continuously inside a sealed adapter where local internal air reaches Ta = 90°C. Derating linearly from 70°C to 235°C yields (235−90)/(235−70) = 87.9% allowable load (1.76W max).</p>
+            <p>Although 1.2W &lt; 1.76W appears safe on paper, 68% utilization pushes surface ΔT to ~85°C—an absolute surface temperature of 175°C, hot enough to dry out nearby 105°C electrolytic capacitors.</p>
+            <p>Best Practice: Step up to a 3W rating (40% utilization), cutting surface ΔT to ~50°C and extending system MTBF by &gt;3×.</p>
+          </div>
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="/ru/products/cr.html"><span>View Related Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/ru/technical/tools.html"><span>Инженерные калькуляторы</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="fx-an-article" id="an-05">
+          <p class="fx-eyebrow" style="margin-bottom:8px">AN-05 · NON-INDUCTIVE PHYSICS</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">Why High-Frequency MOSFET Current Sensing Requires Non-Inductive NKNP Winding</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">At 65–300kHz switching frequencies, microhenry parasitic inductance in standard helical wirewound resistors creates severe L·di/dt spikes. Learn how NKNP's bifilar winding cancels magnetic flux.</p>
+          <div class="fx-an-prose">
+            <p>During a fast 10A/50ns switching transition (di/dt = 200 A/μs), just 0.5μH of parasitic inductance generates a massive L·di/dt voltage spike across the sense pin—triggering false PWM over-current protection (OCP) or ringing.</p>
+            <p>NKNP utilizes Ayrton-Perry opposing bifilar windings: two equal alloy wires are wound in opposite helical directions on the same ceramic core and terminated in parallel. Their opposing magnetic fields cancel out, preserving wirewound pulse ruggedness with near-pure resistive HF response.</p>
+          </div>
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="/ru/products/nknp.html"><span>View Related Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/ru/technical/tools.html"><span>Инженерные калькуляторы</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="fx-an-article" id="an-06">
+          <p class="fx-eyebrow" style="margin-bottom:8px">AN-06 · UL 1412 SAFETY COMPLIANCE</p>
+          <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">UL 1412 Flameproof Safety Mechanism: Passing End-Product Safety Audits</h2>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">End-product safety audits (IEC 62368-1 / UL 60950) mandate single-fault short-circuit testing. Understand how inorganic flameproof coatings and controlled open-circuit fusing eliminate fire hazards.</p>
+          <div class="fx-an-prose">
+            <p>When a bridge rectifier or primary MOSFET fails short, the input resistor experiences 5×–50× fault overload. Conventional organic-epoxy resistors flame, smoke heavily, and drop glowing embers that fail IEC 62368-1 / UL cheesecloth ignition tests.</p>
+            <p>Huaxing MOF, KNP, and RXM MELF utilize multi-layer high-temp inorganic silicone flameproof coatings: under fault overload, the internal resistive element fuses cleanly to an open circuit inside the intact flameproof shell—zero flame, zero glowing drips, compliant with UL 1412.</p>
+          </div>
+          <div class="fx-an-foot">
+            <a class="fx-product-link" href="/ru/products/mof.html"><span>View Related Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/ru/technical/tools.html"><span>Инженерные калькуляторы</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-cta-panel">
+          <div>
+            <h2>Запросить спецификацию / образцы</h2>
+            <p>6 руководств: импульсы, пайка MELF и теплоотвод</p>
+          </div>
+          <div class="fx-cta-actions">
+            <a class="fx-btn fx-btn--primary" href="/ru/contact.html#inquiry"><span>Запрос КП</span><span aria-hidden="true">→</span></a>
+            <a class="fx-btn fx-btn--ghost" href="/ru/technical-data.html">Техданные</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="fx-footer">
+    <div class="fx-shell fx-footer-inner">
+      <div class="fx-footer-company">© <span data-year>2026</span> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
+      <div class="fx-footer-meta"><a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span><a class="fx-shared-link" href="/terms.html">Условия и конфиденциальность</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">Конфиденциальность</a><span>·</span><span>hx-ohm.com</span></div>
+    </div>
+    <div class="fx-shell fx-footer-nav">
+      <a href="/ru/products.html">Продукция</a>
+      <a href="/ru/technical-data.html">Техданные</a>
+      <a href="/ru/quality.html">Качество</a>
+      <a href="/ru/about.html">О заводе</a>
+      <a href="/ru/contact.html">Контакты</a>
+    </div>
+  </footer>
+  <script src="../../assets/js/main.js?v=10" defer></script>
+  <script src="../../assets/js/flagship.js?v=9" defer></script>
+  <script src="../../assets/js/bom-rfq.js?v=1" defer></script>
+</body>
+</html>

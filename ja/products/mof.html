@@ -168,7 +168,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=18">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=19">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">本文へ移動</a>
@@ -229,6 +229,8 @@
           <a href="/ja/technical/derating-curves.html"><strong>負荷軽減曲線・寸法公差</strong><span>CF/MF・RXM 検証済みディレーティング</span></a>
           <a href="/ja/products/forming.html"><strong>フォーミング・荷姿ガイド</strong><span>加工機24台・チューブ・テーピング仕様</span></a>
           <a href="/ja/technical/tools.html"><strong>オンライン設計ツール</strong><span>ディレーティング計算・色帯解読・代替検索</span></a>
+          <a href="/ja/technical/app-notes.html"><strong>アプリケーションノート</strong><span>サージ・MELFパッド・熱設計の6大技術解説</span></a>
+          <a href="/ja/technical/datasheets.html"><strong>PDFデータシート集</strong><span>全シリーズA4仕様書ワンクリックPDF出力</span></a>
           </div>
         </div>
         <div class="fx-nav-group">
@@ -241,6 +243,7 @@
           <a href="/ja/quality/equipment.html"><strong>主要生産設備・能力</strong><span>自動ライン8本・巻線機110台</span></a>
           <a href="/ja/quality/testing-lab.html"><strong>社内10種試験計測設備</strong><span>2.5倍過負荷・TCR・雷サージ・はんだ性</span></a>
           <a href="/ja/quality/certifications.html"><strong>品質・安全・環境認証</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          <a href="/ja/quality/packaging.html"><strong>包装仕様・輸出物流</strong><span>T52/FBT/リール寸法図・梱包・貿易条件</span></a>
           </div>
         </div>
         <a href="/ja/about.html">会社概要</a>
@@ -291,7 +294,7 @@
             </div>
             <div class="fx-pd-actions">
               <a class="fx-btn fx-btn--primary" href="/ja/contact.html?product=oxide#inquiry"><span>このシリーズを見積依頼</span><span aria-hidden="true">→</span></a>
-              <a class="fx-btn fx-btn--ghost" href="/ja/technical-data.html">承認図・サンプル請求</a>
+              <button class="fx-btn fx-btn--ghost fx-print-btn" type="button" onclick="window.print()">PDF仕様書を印刷 / 保存</button>
             </div>
           </div>
         </div>
@@ -511,5 +514,6 @@
   </footer>
   <script src="../../assets/js/main.js?v=10" defer></script>
   <script src="../../assets/js/flagship.js?v=9" defer></script>
+  <script src="../../assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>

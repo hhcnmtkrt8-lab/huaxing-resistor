@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" role="img" aria-labelledby="pk-title pk-desc">
+  <title id="pk-title">Standard Resistor Packaging &amp; Taping Dimensional Drawings (T52 Axial, FBT Radial, RXM SMT Reel)</title>
+  <desc id="pk-desc">Three-panel engineering dimensional diagram covering T52/T63 axial ammo tape (A=52.4mm, P=5.0mm), FBT 5.0mm vertical radial ammo tape (P0=12.7mm, F=5.0mm), and RXM MELF embossed SMT carrier reel (178/330mm).</desc>
+  <defs>
+    <linearGradient id="pk-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#faf9f6"/>
+    </linearGradient>
+    <linearGradient id="pk-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="420" rx="12" fill="#f4f2ec"/>
+
+  <!-- ==================== PANEL 1: T52 / T63 AXIAL AMMO TAPE ==================== -->
+  <g transform="translate(16,16)">
+    <rect width="340" height="388" rx="10" fill="url(#pk-bg)" stroke="#e2ddd4"/>
+    <rect width="340" height="52" rx="10" fill="#14181f"/>
+    <rect y="40" width="340" height="12" fill="#14181f"/>
+    <text x="18" y="23" fill="#eb9866" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="0.12em">01 · AXIAL AMMO TAPE</text>
+    <text x="18" y="42" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600">T52 / T63 Standard Axial</text>
+
+    <!-- Left & Right carrier paper tapes -->
+    <rect x="46" y="106" width="22" height="168" fill="#e7d3b1" stroke="#b08d57" stroke-width="1"/>
+    <rect x="272" y="106" width="22" height="168" fill="#e7d3b1" stroke="#b08d57" stroke-width="1"/>
+
+    <!-- 3 Horizontal taped resistors -->
+    <g>
+      <!-- Row 1 -->
+      <line x1="57" y1="138" x2="283" y2="138" stroke="#64748b" stroke-width="3"/>
+      <rect x="128" y="125" width="84" height="26" rx="8" fill="url(#pk-body)" stroke="#475569" stroke-width="1.2"/>
+      <rect x="144" y="126" width="5" height="24" fill="#b24e1b"/>
+      <rect x="157" y="126" width="5" height="24" fill="#111827"/>
+      <rect x="170" y="126" width="5" height="24" fill="#dc2626"/>
+      <rect x="192" y="126" width="4" height="24" fill="#d4a017"/>
+      <!-- Row 2 -->
+      <line x1="57" y1="190" x2="283" y2="190" stroke="#64748b" stroke-width="3"/>
+      <rect x="128" y="177" width="84" height="26" rx="8" fill="url(#pk-body)" stroke="#475569" stroke-width="1.2"/>
+      <rect x="144" y="178" width="5" height="24" fill="#b24e1b"/>
+      <rect x="157" y="178" width="5" height="24" fill="#111827"/>
+      <rect x="170" y="178" width="5" height="24" fill="#dc2626"/>
+      <rect x="192" y="178" width="4" height="24" fill="#d4a017"/>
+      <!-- Row 3 -->
+      <line x1="57" y1="242" x2="283" y2="242" stroke="#64748b" stroke-width="3"/>
+      <rect x="128" y="229" width="84" height="26" rx="8" fill="url(#pk-body)" stroke="#475569" stroke-width="1.2"/>
+      <rect x="144" y="230" width="5" height="24" fill="#b24e1b"/>
+      <rect x="157" y="230" width="5" height="24" fill="#111827"/>
+      <rect x="170" y="230" width="5" height="24" fill="#dc2626"/>
+      <rect x="192" y="230" width="4" height="24" fill="#d4a017"/>
+    </g>
+
+    <!-- Dimension A (52.4 / 63.5mm) -->
+    <line x1="68" y1="86" x2="272" y2="86" stroke="#b24e1b" stroke-width="1.2"/>
+    <line x1="68" y1="80" x2="68" y2="104" stroke="#b24e1b" stroke-width="1"/>
+    <line x1="272" y1="80" x2="272" y2="104" stroke="#b24e1b" stroke-width="1"/>
+    <rect x="116" y="76" width="108" height="18" rx="3" fill="#fff7ed" stroke="#b24e1b"/>
+    <text x="170" y="89" text-anchor="middle" fill="#b24e1b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">A = 52.4 / 63.5</text>
+
+    <!-- Dimension P (5.0 / 10.0mm pitch) -->
+    <line x1="308" y1="138" x2="308" y2="190" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="296" y1="138" x2="314" y2="138" stroke="#0f172a" stroke-width="1"/>
+    <line x1="296" y1="190" x2="314" y2="190" stroke="#0f172a" stroke-width="1"/>
+    <text x="316" y="168" fill="#0f172a" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">P</text>
+
+    <!-- Spec summary box -->
+    <rect x="18" y="294" width="304" height="76" rx="6" fill="#f7f5f0" stroke="#e2ddd4"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#334155">
+      <text x="30" y="314"><tspan font-weight="700" fill="#0f172a">T52:</tspan> A = 52.4 ± 1.5 mm (1/8W–2W)</text>
+      <text x="30" y="332"><tspan font-weight="700" fill="#0f172a">T63:</tspan> A = 63.5 ± 1.5 mm (3W–5W)</text>
+      <text x="30" y="350"><tspan font-weight="700" fill="#0f172a">Pitch P:</tspan> 5.0 ± 0.5 mm · |L1−L2| ≤ 1.0</text>
+      <text x="30" y="364" fill="#b24e1b" font-size="8.8">Tape W = 6.0 ± 0.5 mm · EIA-296-E</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 2: FBT 5.0mm RADIAL AMMO ==================== -->
+  <g transform="translate(370,16)">
+    <rect width="340" height="388" rx="10" fill="url(#pk-bg)" stroke="#e2ddd4"/>
+    <rect width="340" height="52" rx="10" fill="#14181f"/>
+    <rect y="40" width="340" height="12" fill="#14181f"/>
+    <text x="18" y="23" fill="#eb9866" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="0.12em">02 · RADIAL VERTICAL TAPE</text>
+    <text x="18" y="42" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600">FBT 5.0mm Radial Ammo</text>
+
+    <!-- Bottom paper carrier strip -->
+    <rect x="26" y="218" width="288" height="46" rx="2" fill="#e7d3b1" stroke="#b08d57" stroke-width="1"/>
+    <!-- Sprocket holes -->
+    <circle cx="70" cy="241" r="6.5" fill="#ffffff" stroke="#b08d57" stroke-width="1.2"/>
+    <circle cx="170" cy="241" r="6.5" fill="#ffffff" stroke="#b08d57" stroke-width="1.2"/>
+    <circle cx="270" cy="241" r="6.5" fill="#ffffff" stroke="#b08d57" stroke-width="1.2"/>
+
+    <!-- Two vertical FBT resistors -->
+    <g>
+      <!-- Unit 1 -->
+      <path d="M104 260 V102 Q104 92 114 92 H126 Q136 92 136 102 V260" fill="none" stroke="#64748b" stroke-width="3.2" stroke-linecap="round"/>
+      <rect x="90" y="114" width="28" height="62" rx="9" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+      <rect x="91" y="128" width="26" height="4" fill="#78350f"/>
+      <rect x="91" y="139" width="26" height="4" fill="#111827"/>
+      <rect x="91" y="150" width="26" height="4" fill="#dc2626"/>
+      <!-- Unit 2 -->
+      <path d="M204 260 V102 Q204 92 214 92 H226 Q236 92 236 102 V260" fill="none" stroke="#64748b" stroke-width="3.2" stroke-linecap="round"/>
+      <rect x="190" y="114" width="28" height="62" rx="9" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+      <rect x="191" y="128" width="26" height="4" fill="#78350f"/>
+      <rect x="191" y="139" width="26" height="4" fill="#111827"/>
+      <rect x="191" y="150" width="26" height="4" fill="#dc2626"/>
+    </g>
+
+    <!-- Pitch P0 (12.7mm) -->
+    <line x1="70" y1="278" x2="170" y2="278" stroke="#b24e1b" stroke-width="1.2"/>
+    <line x1="70" y1="266" x2="70" y2="283" stroke="#b24e1b" stroke-width="1"/>
+    <line x1="170" y1="266" x2="170" y2="283" stroke="#b24e1b" stroke-width="1"/>
+    <text x="120" y="274" text-anchor="middle" fill="#b24e1b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">P0 = 12.7 mm</text>
+
+    <!-- Lead pitch F (5.0mm) -->
+    <line x1="204" y1="80" x2="236" y2="80" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="204" y1="74" x2="204" y2="92" stroke="#0f172a" stroke-width="1"/>
+    <line x1="236" y1="74" x2="236" y2="92" stroke="#0f172a" stroke-width="1"/>
+    <text x="220" y="75" text-anchor="middle" fill="#0f172a" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">F = 5.0</text>
+
+    <!-- Spec summary box -->
+    <rect x="18" y="294" width="304" height="76" rx="6" fill="#f7f5f0" stroke="#e2ddd4"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#334155">
+      <text x="30" y="314"><tspan font-weight="700" fill="#0f172a">Series:</tspan> MF / RJ 1/2W – 3W</text>
+      <text x="30" y="332"><tspan font-weight="700" fill="#0f172a">Feed P0:</tspan> 12.7 ± 0.3 mm · D0 = 4.0 mm</text>
+      <text x="30" y="350"><tspan font-weight="700" fill="#0f172a">Lead F:</tspan> 5.0 ± 0.5 mm · H0 = 16.0 mm</text>
+      <text x="30" y="364" fill="#b24e1b" font-size="8.8">IEC 60286-2 · Radial Auto-Insertion</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 3: RXM MELF EMBOSSED REEL ==================== -->
+  <g transform="translate(724,16)">
+    <rect width="340" height="388" rx="10" fill="url(#pk-bg)" stroke="#e2ddd4"/>
+    <rect width="340" height="52" rx="10" fill="#14181f"/>
+    <rect y="40" width="340" height="12" fill="#14181f"/>
+    <text x="18" y="23" fill="#eb9866" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="0.12em">03 · SMT EMBOSSED REEL</text>
+    <text x="18" y="42" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600">RXM MELF Carrier Tape</text>
+
+    <!-- Reel illustration (left) -->
+    <circle cx="104" cy="172" r="64" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="104" cy="172" r="24" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="104" cy="172" r="7" fill="#14181f"/>
+    <line x1="104" y1="108" x2="104" y2="148" stroke="#cbd5e1" stroke-width="2"/>
+    <line x1="104" y1="196" x2="104" y2="236" stroke="#cbd5e1" stroke-width="2"/>
+    <line x1="40" y1="172" x2="80" y2="172" stroke="#cbd5e1" stroke-width="2"/>
+    <line x1="128" y1="172" x2="168" y2="172" stroke="#cbd5e1" stroke-width="2"/>
+
+    <!-- Embossed carrier strip exiting reel (right) -->
+    <rect x="148" y="198" width="168" height="44" rx="3" fill="#1e293b" stroke="#0f172a"/>
+    <!-- Sprocket holes -->
+    <circle cx="164" cy="206" r="2.2" fill="#faf9f6"/>
+    <circle cx="192" cy="206" r="2.2" fill="#faf9f6"/>
+    <circle cx="220" cy="206" r="2.2" fill="#faf9f6"/>
+    <circle cx="248" cy="206" r="2.2" fill="#faf9f6"/>
+    <circle cx="276" cy="206" r="2.2" fill="#faf9f6"/>
+    <circle cx="304" cy="206" r="2.2" fill="#faf9f6"/>
+    <!-- Embossed pockets with RXM dual-cap MELF resistors -->
+    <g>
+      <rect x="164" y="214" width="38" height="20" rx="4" fill="#334155" stroke="#64748b"/>
+      <rect x="170" y="218" width="26" height="12" rx="3" fill="#0f172a"/>
+      <rect x="170" y="218" width="5" height="12" rx="1" fill="#cbd5e1"/>
+      <rect x="191" y="218" width="5" height="12" rx="1" fill="#cbd5e1"/>
+
+      <rect x="214" y="214" width="38" height="20" rx="4" fill="#334155" stroke="#64748b"/>
+      <rect x="220" y="218" width="26" height="12" rx="3" fill="#0f172a"/>
+      <rect x="220" y="218" width="5" height="12" rx="1" fill="#cbd5e1"/>
+      <rect x="241" y="218" width="5" height="12" rx="1" fill="#cbd5e1"/>
+
+      <rect x="264" y="214" width="38" height="20" rx="4" fill="#334155" stroke="#64748b"/>
+      <rect x="270" y="218" width="26" height="12" rx="3" fill="#0f172a"/>
+      <rect x="270" y="218" width="5" height="12" rx="1" fill="#cbd5e1"/>
+      <rect x="291" y="218" width="5" height="12" rx="1" fill="#cbd5e1"/>
+    </g>
+
+    <!-- Reel Diameter Callout -->
+    <text x="104" y="96" text-anchor="middle" fill="#b24e1b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="700">Ø178 / Ø330 mm REEL</text>
+
+    <!-- Spec summary box -->
+    <rect x="18" y="294" width="304" height="76" rx="6" fill="#f7f5f0" stroke="#e2ddd4"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#334155">
+      <text x="30" y="314"><tspan font-weight="700" fill="#0f172a">0207 / 0309:</tspan> 12mm / 16mm Carrier</text>
+      <text x="30" y="332"><tspan font-weight="700" fill="#0f172a">0410 / 0411:</tspan> 16mm / 24mm Carrier</text>
+      <text x="30" y="350"><tspan font-weight="700" fill="#0f172a">Qty / Reel:</tspan> 1,000 – 2,500 pcs/reel</text>
+      <text x="30" y="364" fill="#b24e1b" font-size="8.8">EIA-481-D · Anti-Static Embossed</text>
+    </g>
+  </g>
+</svg>

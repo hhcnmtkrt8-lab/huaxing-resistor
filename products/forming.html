@@ -168,7 +168,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=18">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=19">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -229,6 +229,8 @@
           <a href="/technical/derating-curves.html"><strong>功率降额曲线与公差</strong><span>CF/MF 与 RXM 实测温度降额曲线</span></a>
           <a href="/products/forming.html"><strong>成型与包装工艺规范</strong><span>24 台成型专机与料带编带参数</span></a>
           <a href="/technical/tools.html"><strong>在线选型工具</strong><span>降额计算器、色环解码与品牌替代</span></a>
+          <a href="/technical/app-notes.html"><strong>工程应用笔记</strong><span>浪涌、焊盘、波峰焊与热设计 6 篇深度指南</span></a>
+          <a href="/technical/datasheets.html"><strong>PDF 规格书中心</strong><span>7 大系列标准品牌版承认书一键导出 PDF</span></a>
           </div>
         </div>
         <div class="fx-nav-group">
@@ -241,6 +243,7 @@
           <a href="/quality/equipment.html"><strong>核心产线与设备台账</strong><span>8 条全自动线 · 110 台绕线机</span></a>
           <a href="/quality/testing-lab.html"><strong>10 类内部检测实验室</strong><span>2.5× 过载、TCR、耐压与雷击浪涌</span></a>
           <a href="/quality/certifications.html"><strong>质量与安规认证</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          <a href="/quality/packaging.html"><strong>包装与外贸物流</strong><span>T52/FBT/卷盘图纸、箱规防潮与出口条款</span></a>
           </div>
         </div>
         <a href="/about.html">关于华星</a>
@@ -291,7 +294,7 @@
             </div>
             <div class="fx-pd-actions">
               <a class="fx-btn fx-btn--primary" href="/contact.html?product=forming#inquiry"><span>立即询价此系列</span><span aria-hidden="true">→</span></a>
-              <a class="fx-btn fx-btn--ghost" href="/technical-data-zh.html">索取承认书 / 样品</a>
+              <button class="fx-btn fx-btn--ghost fx-print-btn" type="button" onclick="window.print()">导出 / 打印 PDF 规格书</button>
             </div>
           </div>
         </div>
@@ -505,5 +508,6 @@
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
   <script src="../assets/js/flagship.js?v=9" defer></script>
+  <script src="../assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>

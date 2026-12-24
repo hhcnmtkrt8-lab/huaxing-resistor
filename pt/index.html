@@ -127,7 +127,7 @@
   </script>
   <link rel="preload" href="../assets/images/hero-flagship.webp" as="image" type="image/webp">
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=18">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=19">
 </head>
 <body class="flagship-home">
   <a class="fx-skip" href="#main-content">Ir para o conteúdo principal</a>
@@ -188,6 +188,8 @@
           <a href="/pt/technical/derating-curves.html"><strong>Curvas de Derating</strong><span>Curvas verificadas CF/MF e RXM</span></a>
           <a href="/pt/products/forming.html"><strong>Guia de Conformação</strong><span>24 máquinas de dobra, tubo e fita</span></a>
           <a href="/pt/technical/tools.html"><strong>Ferramentas Online</strong><span>Derating, código de cores e equivalência</span></a>
+          <a href="/pt/technical/app-notes.html"><strong>Notas de Aplicação</strong><span>6 guias técnicos: surto, pads MELF e térmico</span></a>
+          <a href="/pt/technical/datasheets.html"><strong>Datasheets PDF</strong><span>Exportação A4 em PDF para todas as séries</span></a>
           </div>
         </div>
         <div class="fx-nav-group">
@@ -200,6 +202,7 @@
           <a href="/pt/quality/equipment.html"><strong>Parque Fabril</strong><span>8 linhas automáticas · 110 enroladeiras</span></a>
           <a href="/pt/quality/testing-lab.html"><strong>10 Instrumentos de Lab</strong><span>Sobrecarga 2,5×, TCR, surto e solda</span></a>
           <a href="/pt/quality/certifications.html"><strong>Certificações e RoHS</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          <a href="/pt/quality/packaging.html"><strong>Embalagem e Logística</strong><span>Desenhos T52/FBT/Carretel e Incoterms</span></a>
           </div>
         </div>
         <a href="/pt/about.html">Sobre Nós</a>
@@ -622,6 +625,17 @@
           <input type="hidden" name="language" value="pt">
           <div class="fx-hp" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
           <div class="fx-form-topline"><span>RFQ / CONSULTA TÉCNICA</span><span>01</span></div>
+          <details class="fx-bom-details" data-bom-builder>
+            <summary>Abrir Construtor de BOM em Lote (Adicionar vários itens)</summary>
+            <div class="fx-bom-body">
+              <div data-bom-rows></div>
+              <div class="fx-bom-actions">
+                <button type="button" class="fx-bom-btn" data-bom-add>+ Adicionar Linha</button>
+                <button type="button" class="fx-bom-btn fx-bom-btn--primary" data-bom-apply>Inserir BOM na Mensagem ↓</button>
+              </div>
+              <p class="fx-bom-status" data-bom-status role="status" aria-live="polite"></p>
+            </div>
+          </details>
           <div class="fx-form-grid">
             <label class="fx-field"><span>Nome *</span><input name="name" type="text" autocomplete="name" required></label>
             <label class="fx-field"><span>Empresa</span><input name="company" type="text" autocomplete="organization"></label>
@@ -659,5 +673,6 @@
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
   <script src="../assets/js/flagship.js?v=9" defer></script>
+  <script src="../assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>
