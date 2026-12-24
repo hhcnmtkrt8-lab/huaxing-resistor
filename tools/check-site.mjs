@@ -23,10 +23,16 @@ const EXTRA_SUBPAGES = [
   "technical/spec-matrix.html",
   "technical/knp-cr-rules.html",
   "technical/derating-curves.html",
+  "technical/tools.html",
   "quality/process.html",
   "quality/equipment.html",
   "quality/testing-lab.html",
-  "quality/certifications.html"
+  "quality/certifications.html",
+  "solutions/smps.html",
+  "solutions/ev-drives.html",
+  "solutions/led-lighting.html",
+  "solutions/audio-hifi.html",
+  "solutions/appliances.html"
 ];
 
 const ROOT_PAGES = [

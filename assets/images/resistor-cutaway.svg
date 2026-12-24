@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 380" role="img" aria-labelledby="rc-title rc-desc">
+  <title id="rc-title">Precision Through-Hole Resistor 5-Layer Internal Cutaway Architecture</title>
+  <desc id="rc-desc">Engineering cutaway diagram showing the five precision structural layers of a Huaxing fixed resistor: high-purity alumina ceramic core, resistive alloy wire or vacuum-deposited film, tin-plated steel end caps, oxygen-free tinned copper leads, and flameproof silicone lacquer coating.</desc>
+  <defs>
+    <linearGradient id="rc-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#faf9f6"/>
+    </linearGradient>
+    <linearGradient id="lead-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="cap-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="coat-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="30%" stop-color="#6b7280"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+    <linearGradient id="core-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="50%" stop-color="#e7e5e4"/>
+      <stop offset="100%" stop-color="#d6d3d1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="380" rx="12" fill="#f4f2ec"/>
+  <rect x="16" y="16" width="1048" height="348" rx="10" fill="url(#rc-bg)" stroke="#e2ddd4"/>
+
+  <!-- Header bar -->
+  <rect x="16" y="16" width="1048" height="54" rx="10" fill="#14181f"/>
+  <rect x="16" y="56" width="1048" height="14" fill="#14181f"/>
+  <text x="40" y="40" fill="#eb9866" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.15em">INTERNAL ARCHITECTURE · 5-LAYER CUTAWAY</text>
+  <text x="40" y="59" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="600">Precision Fixed Resistor Structural Anatomy (Film &amp; Wirewound)</text>
+
+  <!-- Subtle engineering centerline -->
+  <line x1="60" y1="205" x2="1020" y2="205" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="8 6"/>
+
+  <!-- Oxygen-Free Tinned Copper Leads -->
+  <rect x="84" y="198" width="190" height="14" rx="3" fill="url(#lead-grad)" stroke="#475569" stroke-width="0.8"/>
+  <rect x="806" y="198" width="190" height="14" rx="3" fill="url(#lead-grad)" stroke="#475569" stroke-width="0.8"/>
+
+  <!-- Left & Right Press-Fit End Caps -->
+  <rect x="268" y="150" width="70" height="110" rx="14" fill="url(#cap-grad)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="742" y="150" width="70" height="110" rx="14" fill="url(#cap-grad)" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Outer Flameproof Silicone Lacquer Body (left & right intact shells) -->
+  <path d="M318 144 H424 L406 266 H318 Q304 266 304 250 V160 Q304 144 318 144 Z" fill="url(#coat-grad)" stroke="#1f2937" stroke-width="1.2"/>
+  <path d="M656 144 H762 Q776 144 776 160 V250 Q776 266 762 266 H674 L656 144 Z" fill="url(#coat-grad)" stroke="#1f2937" stroke-width="1.2"/>
+
+  <!-- Color Bands on Left Intact Coating -->
+  <rect x="334" y="145" width="12" height="120" fill="#b24e1b"/>
+  <rect x="358" y="145" width="12" height="120" fill="#111827"/>
+  <rect x="382" y="145" width="12" height="120" fill="#dc2626"/>
+  <!-- Tolerance Band on Right Intact Coating -->
+  <rect x="720" y="145" width="10" height="120" fill="#d4a017"/>
+
+  <!-- Exposed High-Purity Alumina Ceramic Core (center cutaway) -->
+  <rect x="412" y="162" width="256" height="86" fill="url(#core-grad)" stroke="#a8a29e" stroke-width="1.2"/>
+
+  <!-- Helical Alloy Resistance Wire / Trimmed Film Track on Ceramic Core -->
+  <g stroke="#b24e1b" stroke-width="3.2" fill="none" stroke-linecap="round">
+    <path d="M430 163 L446 247"/>
+    <path d="M454 163 L470 247"/>
+    <path d="M478 163 L494 247"/>
+    <path d="M502 163 L518 247"/>
+    <path d="M526 163 L542 247"/>
+    <path d="M550 163 L566 247"/>
+    <path d="M574 163 L590 247"/>
+    <path d="M598 163 L614 247"/>
+    <path d="M622 163 L638 247"/>
+    <path d="M646 163 L658 228"/>
+  </g>
+  <!-- Highlight sheen on ceramic core -->
+  <rect x="414" y="170" width="252" height="10" fill="#ffffff" opacity="0.35"/>
+
+  <!-- Callout Lines & Badges (Top Row: 1, 2, 3) -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">
+    <!-- 01 Lead -->
+    <polyline points="172,198 172,114 204,114" fill="none" stroke="#14181f" stroke-width="1.2"/>
+    <circle cx="172" cy="198" r="3.5" fill="#b24e1b"/>
+    <text x="212" y="109" fill="#b24e1b">01 · TINNED COPPER LEAD</text>
+    <text x="212" y="123" fill="#475569" font-weight="500" font-size="9.5">Pb-free Sn plating · ≥95% solderability</text>
+
+    <!-- 02 Resistive Element -->
+    <polyline points="536,162 536,114 568,114" fill="none" stroke="#14181f" stroke-width="1.2"/>
+    <circle cx="536" cy="162" r="3.5" fill="#b24e1b"/>
+    <text x="576" y="109" fill="#b24e1b">02 · RESISTIVE ELEMENT</text>
+    <text x="576" y="123" fill="#475569" font-weight="500" font-size="9.5">NiCr alloy wire / helical-trimmed film</text>
+
+    <!-- 03 Flameproof Coating -->
+    <polyline points="740,144 740,114 824,114" fill="none" stroke="#14181f" stroke-width="1.2"/>
+    <circle cx="740" cy="144" r="3.5" fill="#b24e1b"/>
+    <text x="832" y="109" fill="#b24e1b">03 · FLAMEPROOF COAT</text>
+    <text x="832" y="123" fill="#475569" font-weight="500" font-size="9.5">Multi-layer silicone · UL 1412</text>
+
+    <!-- Bottom Row: 04 End Cap & 05 Ceramic Core -->
+    <!-- 04 End Cap -->
+    <polyline points="295,260 295,316 265,316" fill="none" stroke="#14181f" stroke-width="1.2"/>
+    <circle cx="295" cy="260" r="3.5" fill="#b24e1b"/>
+    <text x="257" y="311" text-anchor="end" fill="#b24e1b">04 · PRESS-FIT END CAP</text>
+    <text x="257" y="325" text-anchor="end" fill="#475569" font-weight="500" font-size="9.5">Spot-welded · low contact noise</text>
+
+    <!-- 05 Alumina Core -->
+    <polyline points="560,248 560,316 592,316" fill="none" stroke="#14181f" stroke-width="1.2"/>
+    <circle cx="560" cy="248" r="3.5" fill="#b24e1b"/>
+    <text x="600" y="311" fill="#b24e1b">05 · ALUMINA CERAMIC CORE</text>
+    <text x="600" y="325" fill="#475569" font-weight="500" font-size="9.5">High thermal conductivity &amp; mechanical strength</text>
+  </g>
+</svg>

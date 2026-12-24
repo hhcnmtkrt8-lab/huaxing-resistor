@@ -29,10 +29,11 @@ import ja from "./i18n-data/ja.mjs";
 import { NAV_MENUS } from "./i18n-data/nav-menus.mjs";
 import { PRODUCT_SLUGS, PRODUCT_META, PRODUCT_COPY } from "./i18n-data/product-pages.mjs";
 import { DEEP_UI, PRODUCT_DEEP, RELIABILITY_MATRIX, SUBPAGE_DEEP } from "./i18n-data/deep-content.mjs";
+import { SOLUTION_SLUGS, SOLUTIONS_NAV, SOLUTIONS_CONTENT, CROSS_REFERENCE_ROWS } from "./i18n-data/solutions-data.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "17";
+const CSS_VER = "18";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -82,10 +83,12 @@ const SUBPAGE_DEFS = [
   { key: "tech-matrix", section: "technical", path: "technical/spec-matrix.html" },
   { key: "tech-knp-cr", section: "technical", path: "technical/knp-cr-rules.html" },
   { key: "tech-derating", section: "technical", path: "technical/derating-curves.html" },
+  { key: "tech-tools", section: "technical", path: "technical/tools.html" },
   { key: "qual-process", section: "quality", path: "quality/process.html" },
   { key: "qual-equipment", section: "quality", path: "quality/equipment.html" },
   { key: "qual-lab", section: "quality", path: "quality/testing-lab.html" },
-  { key: "qual-certs", section: "quality", path: "quality/certifications.html" }
+  { key: "qual-certs", section: "quality", path: "quality/certifications.html" },
+  ...SOLUTION_SLUGS.map((slug) => ({ key: `sol-${slug}`, section: "solutions", slug, path: `solutions/${slug}.html` }))
 ];
 
 for (const def of SUBPAGE_DEFS) {
@@ -349,7 +352,11 @@ function renderMultiLevelNav(langKey, navLabels, navAria) {
   const powerLinks = ["knp", "nknp", "rxm", "cr"]
     .map((s) => `            <a href="${ROUTE_MAP[`product-${s}`][langKey]}"><strong>${esc(m.productsItems[s][0])}</strong><span>${esc(m.productsItems[s][1])}</span></a>`)
     .join("\n");
-  const techLinks = m.techItems
+  const sNav = SOLUTIONS_NAV[langKey] || SOLUTIONS_NAV.en;
+  const techLinks = [...m.techItems, sNav.toolsMenu]
+    .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
+    .join("\n");
+  const solLinks = sNav.items
     .map(([routeKey, title, sub]) => `          <a href="${ROUTE_MAP[routeKey][langKey]}"><strong>${esc(title)}</strong><span>${esc(sub)}</span></a>`)
     .join("\n");
   const qualLinks = m.qualityItems
@@ -374,6 +381,15 @@ ${powerLinks}
             <div class="fx-nav-drop-foot">
               <a href="${formingUrl}"><strong>${esc(m.oemFootTitle)}</strong><span>${esc(m.oemFootSub)} ${arrow}</span></a>
             </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="${ROUTE_MAP["sol-smps"][langKey]}">${esc(sNav.label)}</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="${esc(m.expandAria)}">${CHEVRON_SVG}</button>
+          </div>
+          <div class="fx-nav-drop">
+${solLinks}
           </div>
         </div>
         <div class="fx-nav-group">
@@ -2113,11 +2129,13 @@ function renderSubPage(L, def) {
   const assetPrefix = L.slug === "zh" ? "../" : "../../";
   const isZhEn = L.slug === "zh" || L.slug === "en";
   const isTech = def.section === "technical";
-  const parentName = isTech ? L.nav.technical : L.nav.quality;
-  const parentUrl = ROUTE_MAP[def.section][L.slug];
+  const isSol = def.section === "solutions";
+  const sNav = SOLUTIONS_NAV[L.slug] || SOLUTIONS_NAV.en;
+  const parentName = isSol ? sNav.label : isTech ? L.nav.technical : L.nav.quality;
+  const parentUrl = isSol ? ROUTE_MAP["sol-smps"][L.slug] : ROUTE_MAP[def.section][L.slug];
   const contactUrl = ROUTE_MAP.contact[L.slug];
 
-  const menuList = isTech ? m.techItems : m.qualityItems;
+  const menuList = isSol ? sNav.items : isTech ? [...m.techItems, sNav.toolsMenu] : m.qualityItems;
   const [, titleText, subDesc] = menuList.find(([k]) => k === def.key);
   const pageTitle = `${titleText} | ${L.brandName}`;
 
@@ -2586,6 +2604,211 @@ ${auC.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card
         </div>
       </div>
     </section>`;
+  } else if (def.key === "tech-tools") {
+    const isZh = dLang === "zh";
+    const xrefRowsHtml = CROSS_REFERENCE_ROWS.map(([brand, part, tech, hxSlug, hxCode, note]) => {
+      const href = ROUTE_MAP[`product-${hxSlug}`][L.slug];
+      return `                <tr>
+                  <td><strong>${esc(brand)}</strong></td>
+                  <td class="fx-mono" data-label="${isZh ? "原厂系列" : "Legacy Series"}">${esc(part)}</td>
+                  <td data-label="${isZh ? "工艺类型" : "Technology"}">${esc(tech)}</td>
+                  <td data-label="${isZh ? "华星替代系列" : "Huaxing Series"}"><a class="fx-series-link" href="${href}"><span class="fx-code">${esc(hxCode)}</span></a></td>
+                  <td data-label="${isZh ? "平替优势" : "Drop-in Advantage"}">${esc(note)}</td>
+                </tr>`;
+    }).join("\n");
+
+    bodySections = `    <section class="fx-section fx-section--white" id="derating-calculator">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">01 · INTERACTIVE DERATING &amp; SURGE CALCULATOR</p>
+            <h2 class="fx-h2">${isZh ? "功率降额与浪涌能量在线计算器" : "Power Derating &amp; Inrush Surge Calculator"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "输入机箱内局部环境温度 Ta、持续功耗与母线预充电容参数，即时核算允许负载率与推荐功率档位。" : "Enter enclosure ambient temperature Ta, continuous load, and optional bus capacitance to compute allowable load ratio and recommended wattage."}</p>
+        </div>
+        <div class="fx-tool-panel fx-tool-panel--split" id="hx-derating-calc" data-contact-url="${contactUrl}">
+          <div class="fx-tool-controls">
+            <div class="fx-tool-field fx-tool-field--wide">
+              <label for="dc-series">${isZh ? "目标电阻系列" : "Target Resistor Family"}</label>
+              <select id="dc-series">
+                <option value="knp">${isZh ? "KNP/RX21 绕线 · RXM 晶圆 (上限 275°C)" : "KNP/RX21 Wirewound · RXM MELF (Max 275°C)"}</option>
+                <option value="cr">${isZh ? "CR-L / CR-M 水泥电阻 (上限 250°C)" : "CR-L / CR-M Ceramic Cement (Max 250°C)"}</option>
+                <option value="mof">${isZh ? "MOF / RY 金属氧化膜 (上限 235°C)" : "MOF / RY Flameproof Oxide (Max 235°C)"}</option>
+                <option value="cf_mf">${isZh ? "CF / RT 碳膜 · MF / RJ 金属膜 (上限 125°C)" : "CF / RT Carbon · MF / RJ Metal Film (Max 125°C)"}</option>
+              </select>
+            </div>
+            <div class="fx-tool-field fx-tool-field--wide">
+              <label for="dc-temp"><span>${isZh ? "局部环境温度 Ta (°C)" : "Local Ambient Temperature Ta (°C)"}</span><strong id="dc-temp-val">85°C</strong></label>
+              <input id="dc-temp" type="range" min="-55" max="250" step="5" value="85">
+            </div>
+            <div class="fx-tool-field">
+              <label for="dc-power">${isZh ? "持续功耗 P (W)" : "Continuous Load P (W)"}</label>
+              <input id="dc-power" type="number" min="0.05" max="30" step="0.1" value="1.0">
+            </div>
+            <div class="fx-tool-field">
+              <label for="dc-cap">${isZh ? "预充电容 C (μF, 可选)" : "Bus Capacitance C (μF, opt.)"}</label>
+              <input id="dc-cap" type="number" min="0" max="10000" step="10" value="470">
+            </div>
+            <div class="fx-tool-field fx-tool-field--wide">
+              <label for="dc-volt">${isZh ? "母线电压 V (V DC, 可选)" : "Bus Voltage V (V DC, opt.)"}</label>
+              <input id="dc-volt" type="number" min="0" max="1000" step="10" value="380">
+            </div>
+          </div>
+          <div class="fx-tool-result">
+            <div class="fx-tool-metrics">
+              <div class="fx-tool-metric"><span>${isZh ? "允许负载率" : "ALLOWABLE LOAD"}</span><strong id="dc-out-ratio">92.7% PR</strong></div>
+              <div class="fx-tool-metric"><span>${isZh ? "单次浪涌能量" : "PULSE ENERGY"}</span><strong id="dc-out-energy">33.93 J</strong></div>
+              <div class="fx-tool-metric fx-tool-metric--full"><span>${isZh ? "推荐最低功率档位" : "RECOMMENDED RATING"}</span><strong id="dc-out-rec">10W (KNP)</strong></div>
+            </div>
+            <p class="fx-tool-advice" id="dc-out-advice"></p>
+            <a class="fx-btn fx-btn--primary" id="dc-out-cta" href="${contactUrl}#inquiry"><span>${isZh ? "一键询价此推荐规格" : "Request Quote for This Rating"}</span><span aria-hidden="true">${arrow}</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="color-code-decoder">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">02 · IEC 60062 COLOR CODE DECODER</p>
+            <h2 class="fx-h2">${isZh ? "四色环 / 五色环阻值在线解码器" : "Interactive 4-Band &amp; 5-Band Resistor Color Decoder"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "切换 4 色环（碳膜/氧化膜）或 5 色环（±1% 精密金属膜），实时预览本体色环并换算标称阻值。" : "Toggle 4-band (CF/MOF) or 5-band (±1% MF) coding to preview bands and calculate exact resistance."}</p>
+        </div>
+        <div class="fx-tool-panel fx-tool-panel--split" id="hx-color-calc">
+          <div>
+            <div class="fx-mode-pills">
+              <button type="button" class="fx-mode-pill is-active" id="cc-mode-4">${isZh ? "4 色环 (CF ±5%)" : "4-Band (CF ±5%)"}</button>
+              <button type="button" class="fx-mode-pill" id="cc-mode-5">${isZh ? "5 色环 (MF ±1%)" : "5-Band (MF ±1%)"}</button>
+            </div>
+            <div class="fx-resistor-preview" style="margin:14px 0 20px">
+              <svg viewBox="0 0 420 110" role="img" aria-label="Resistor color band preview">
+                <rect x="10" y="50" width="90" height="10" rx="3" fill="#94a3b8"/>
+                <rect x="320" y="50" width="90" height="10" rx="3" fill="#94a3b8"/>
+                <rect id="cc-svg-body" x="96" y="24" width="228" height="62" rx="22" fill="#e7d3b1" stroke="#64748b" stroke-width="2"/>
+                <rect id="cc-svg-b1" x="134" y="25" width="16" height="60" fill="#78350f"/>
+                <rect id="cc-svg-b2" x="168" y="25" width="16" height="60" fill="#18181b"/>
+                <rect id="cc-svg-b3" x="202" y="25" width="16" height="60" fill="#18181b" style="display:none"/>
+                <rect id="cc-svg-mul" x="236" y="25" width="16" height="60" fill="#dc2626"/>
+                <rect id="cc-svg-tol" x="280" y="25" width="14" height="60" fill="#d4a017"/>
+              </svg>
+            </div>
+            <div class="fx-tool-controls">
+              <div class="fx-tool-field"><label for="cc-b1">${isZh ? "第 1 环" : "Band 1"}</label><select id="cc-b1"></select></div>
+              <div class="fx-tool-field"><label for="cc-b2">${isZh ? "第 2 环" : "Band 2"}</label><select id="cc-b2"></select></div>
+              <div class="fx-tool-field" id="cc-b3-wrap" style="display:none"><label for="cc-b3">${isZh ? "第 3 环" : "Band 3"}</label><select id="cc-b3"></select></div>
+              <div class="fx-tool-field"><label for="cc-mul">${isZh ? "倍率环" : "Multiplier"}</label><select id="cc-mul"></select></div>
+              <div class="fx-tool-field"><label for="cc-tol">${isZh ? "精度环" : "Tolerance"}</label><select id="cc-tol"></select></div>
+            </div>
+          </div>
+          <div class="fx-tool-result">
+            <div class="fx-tool-metrics">
+              <div class="fx-tool-metric fx-tool-metric--full"><span>${isZh ? "标称阻值" : "RESISTANCE VALUE"}</span><strong id="cc-out-val">1 kΩ</strong></div>
+              <div class="fx-tool-metric"><span>${isZh ? "阻值精度" : "TOLERANCE"}</span><strong id="cc-out-tol">±5%</strong></div>
+              <div class="fx-tool-metric"><span>IEC 60062</span><strong>E24 / E96</strong></div>
+            </div>
+            <p class="fx-tool-advice" id="cc-out-rec"></p>
+            <a class="fx-btn fx-btn--primary" href="${ROUTE_MAP.products[L.slug]}"><span>${isZh ? "浏览全系电阻规格" : "Browse All Series"}</span><span aria-hidden="true">${arrow}</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="cross-reference">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">03 · GLOBAL BRAND CROSS-REFERENCE</p>
+            <h2 class="fx-h2">${isZh ? "主流品牌电阻料号快速平替查询" : "Global Brand Resistor Cross-Reference Lookup"}</h2>
+          </div>
+          <p class="fx-section-desc">${isZh ? "输入 Yageo、Vishay、KOA、RoyalOhm、Stackpole 型号（如 CFR、PR02、SQP、KNP）即可筛选华星直接兼容替代系列。" : "Filter Yageo, Vishay, KOA, RoyalOhm, or Stackpole series (e.g., CFR, PR02, SQP, KNP) to locate drop-in Huaxing equivalents."}</p>
+        </div>
+        <div class="fx-tool-field fx-xref-bar">
+          <label for="hx-xref-search">${isZh ? "关键词检索" : "Filter by Brand or Series"}</label>
+          <input id="hx-xref-search" type="search" placeholder="${isZh ? "输入品牌或型号，如 Yageo / PR02 / SQP / MELF..." : "Search brand or part, e.g. Yageo / PR02 / SQP / MELF..."}">
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>Cross-Reference Matrix</caption>
+              <thead><tr><th>${isZh ? "参考品牌" : "Reference Brand"}</th><th>${isZh ? "原厂系列" : "Legacy Series"}</th><th>${isZh ? "工艺类型" : "Technology"}</th><th>${isZh ? "华星替代系列" : "Huaxing Series"}</th><th>${isZh ? "平替工程优势" : "Drop-in Advantage"}</th></tr></thead>
+              <tbody id="hx-xref-body">
+${xrefRowsHtml}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  } else if (def.section === "solutions") {
+    const sol = SOLUTIONS_CONTENT[def.slug];
+    const isZh = dLang === "zh";
+    const bh = sol.bomHeads[dLang];
+    const otherSols = sNav.items.filter(([k]) => k !== def.key);
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/${sol.banner}" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(dUi.appEyebrow)}</p>
+            <h2 class="fx-h2">${esc(sol.title[dLang])}</h2>
+          </div>
+          <p class="fx-section-desc">${esc(sol.lead[dLang])}</p>
+        </div>
+        <div class="fx-card-grid">
+${sol.roles[dLang].map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="solution-bom">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">RECOMMENDED BOM ARCHITECTURE</p>
+            <h2 class="fx-h2">${isZh ? "关键电路节点与推荐华星电阻 BOM 清单" : "Recommended Resistor BOM by Circuit Function"}</h2>
+          </div>
+        </div>
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>${esc(sol.title[dLang])}</caption>
+              <thead><tr>${bh.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+              <tbody>
+${sol.bomRows.map(([pos, pSlug, pCode, rating, valZh, valEn]) => `                <tr><td><strong>${esc(pos)}</strong></td><td data-label="${esc(bh[1])}"><a class="fx-series-link" href="${ROUTE_MAP[`product-${pSlug}`][L.slug]}"><span class="fx-code">${esc(pCode)}</span></a></td><td class="fx-mono" data-label="${esc(bh[2])}">${esc(rating)}</td><td data-label="${esc(bh[3])}">${esc(isZh ? valZh : valEn)}</td></tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="cutaway">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">INTERNAL ANATOMY</p>
+            <h2 class="fx-h2">${isZh ? "华星固定电阻五层精密结构剖面图" : "5-Layer Internal Cutaway Architecture"}</h2>
+          </div>
+        </div>
+        <div class="fx-diagram-box" style="margin-top:0">
+          <img src="${assetPrefix}assets/images/resistor-cutaway.svg" alt="5-layer resistor cutaway" width="1080" height="380" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="more-solutions">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(sNav.label)}</p>
+            <h2 class="fx-h2">${isZh ? "探索更多行业应用方案" : "Explore More Industry Solutions"}</h2>
+          </div>
+          <p class="fx-section-action" style="margin-top:0"><a href="${ROUTE_MAP["tech-tools"][L.slug]}"><span>${esc(sNav.toolsMenu[1])}</span><span aria-hidden="true">${arrow}</span></a></p>
+        </div>
+        <div class="fx-card-grid fx-card-grid--two">
+${otherSols.map(([rk, t, s]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(sNav.label)}</div><h3><a class="fx-series-link" href="${ROUTE_MAP[rk][L.slug]}">${esc(t)}</a></h3><p>${esc(s)}</p></article>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
   }
 
   return `${renderHead(L, def.key, {
@@ -2628,7 +2851,7 @@ ${bodySections}
       </div>
     </section>
   </main>
-${renderFooter(L, assetPrefix)}`;
+${renderFooter(L, assetPrefix).replace("</body>", def.key === "tech-tools" ? `  <script src="${assetPrefix}assets/js/eng-tools.js?v=1" defer></script>\n</body>` : "</body>")}`;
 }
 
 function generateSubPages() {
