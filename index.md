@@ -1,45 +1,31 @@
-# Xianyang Huaxing — Precision Resistor Manufacturer
+# Xianyang Huaxing — Precision Resistor Manufacturer (Since 2006)
 
-Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. The company designs and manufactures wirewound, carbon film, metal film, metal oxide film, high-power and custom resistors for power supplies, appliances, communications, instrumentation and lighting applications.
+Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (深圳市咸阳华星机电有限公司) designs and manufactures precision fixed resistors from **1/8W to 40W** in Bao'an, Shenzhen, China.
 
-- Website: https://hx-ohm.com/
-- Company: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (深圳市咸阳华星机电有限公司)
+- Website: https://hx-ohm.com/ (9 languages · 327 pages)
+- Official Email: sales@hx-ohm.com
 - Phone: +86 755 8178 5561
-- Email: szxyhx@163.com
-- Production address: 168 Honghu Road, Yanluo, Bao'an, Shenzhen, China
+- Address: Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District, Shenzhen, China
 
-## Key pages
+## Core Product Series
 
-- [English homepage](https://hx-ohm.com/index.html)
-- [About us](https://hx-ohm.com/about-us.html)
-- [Contact](https://hx-ohm.com/contact-us.html)
-- [Terms and privacy](https://hx-ohm.com/terms.html)
-- [Chinese homepage (default)](https://hx-ohm.com/)
-- [llms.txt](https://hx-ohm.com/llms.txt)
-- [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json)
+- **CF / RT Carbon Film** (1/8W–5W, 1Ω–10MΩ, ±5%): https://hx-ohm.com/en/products/cf.html
+- **MF / RJ Precision Metal Film** (1/8W–3W, ±1%, ±100 ppm/°C, FBT radial): https://hx-ohm.com/en/products/mf.html
+- **MOF / RY Flameproof Metal Oxide** (1/4W–5W WS, 0.1Ω–560kΩ): https://hx-ohm.com/en/products/mof.html
+- **KNP / RX21 Flameproof Wirewound** (1/4W–5W, 0.1Ω–2.2kΩ, 350V/500V): https://hx-ohm.com/en/products/knp.html
+- **NKNP Non-Inductive Wirewound** (1/2W–5W, 0.1Ω–43Ω, Ayrton-Perry): https://hx-ohm.com/en/products/nknp.html
+- **RXM Dual-Cap MELF SMD** (0207–0411, UL 1412, −55°C to +275°C): https://hx-ohm.com/en/products/rxm.html
+- **CR-L / CR-M Ceramic Cement** (1W–40W power & pre-charge): https://hx-ohm.com/en/products/cr.html
+- **OEM Lead Forming, Taping & Sleeving** (M / F / FK, T52 / FBT, 24 units): https://hx-ohm.com/en/products/forming.html
 
-## Products
+## Interactive Engineering Tools & Industry Solutions
 
-1. **Non-inductive wirewound resistor** — low-inductance winding for high-frequency, pulse and high-stability circuits. High power; customizable.
-2. **Wirewound resistor** — alloy wire on an insulated core for dependable power handling and stable electrical performance. Heat resistant; industrial.
-3. **RXM wirewound MELF resistor** — dual-cap cylindrical construction for chargers, power supplies and energy-saving lighting. 0207–0411; 1Ω–100Ω; UL1412.
-4. **Carbon film resistor** — proven, cost-efficient resistor family for general-purpose circuits and volume production. Tape and reel.
-5. **Metal film resistor** — stable temperature behavior and low noise for precision control, sensing and signal circuits.
-6. **Metal oxide film resistor** — built for higher temperatures and demanding loads in power, appliance and industrial electronics. Pulse capable.
-7. **Lead forming and assembly** — project-specific lead bends, forming and taping.
-8. **High-power resistor** — multiple body styles for power applications with demanding thermal loads.
+- **Derating Calculator, Color Code Decoder & Yageo/Vishay Cross-Reference**: https://hx-ohm.com/en/technical/tools.html
+- **Industry Solutions**: [SMPS & Chargers](https://hx-ohm.com/en/solutions/smps.html) · [EV & Drives](https://hx-ohm.com/en/solutions/ev-drives.html) · [LED Lighting](https://hx-ohm.com/en/solutions/led-lighting.html) · [Hi-Fi Audio](https://hx-ohm.com/en/solutions/audio-hifi.html) · [Appliances & Meters](https://hx-ohm.com/en/solutions/appliances.html)
+- **Engineering Application Notes (6 TechArticles)**: https://hx-ohm.com/en/technical/app-notes.html
+- **Print-Ready Branded A4 PDF Datasheets**: https://hx-ohm.com/en/technical/datasheets.html
+- **Packaging Drawings & Export Logistics**: https://hx-ohm.com/en/quality/packaging.html
 
-## Manufacturing and quality
+## Batch BOM Quotation & Samples
 
-- 8 automated resistor lines; 20 years of experience; 4 core resistor families.
-- Quality system covers incoming materials, production, inspection and batch records.
-- Certifications listed: ISO 9001, UL, CQC and RoHS/SVHC. Certificate scope and validity are confirmed per product and model before ordering.
-- Workflow: specify the application → confirm the construction → move from sample to volume.
-
-## Contact and RFQ
-
-For a quotation, send name, company, work email, country, product interest, estimated quantity and requirement (resistance, power, tolerance, dimensions, target date) to szxyhx@163.com or use https://hx-ohm.com/index.html#rfq. The online form sends the inquiry to our factory mailbox and does not store submissions in a database; if the service is unavailable, it prepares a copyable email fallback.
-
-## Legal
-
-Product specifications, certification scope, pricing and delivery are subject to a written quotation and confirmed datasheet. See [Terms and privacy](https://hx-ohm.com/terms.html).
+Submit multi-line BOM inquiries via https://hx-ohm.com/contact-us.html#inquiry (English) or https://hx-ohm.com/contact.html#inquiry (Chinese), or email **sales@hx-ohm.com**. Standard samples ship in 3–5 business days.

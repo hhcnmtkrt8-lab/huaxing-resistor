@@ -1,22 +1,63 @@
 {
-  "source": "https://hx-ohm.com/index.html#faq",
-  "updated": "2026-12-23",
+  "company": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
+  "email": "sales@hx-ohm.com",
+  "updated": "2026-12-24",
   "faqs": [
     {
-      "question": "What resistors does Xianyang Huaxing manufacture?",
-      "answer": "Xianyang Huaxing manufactures non-inductive and standard wirewound resistors, RXM wirewound MELF resistors, carbon film, metal film and metal oxide film resistors, high-power resistors, and custom lead forming and taping."
+      "question": "What resistor families does Xianyang Huaxing manufacture?",
+      "answer": "Huaxing manufactures 7 fixed-resistor families from 1/8W to 40W: CF/RT carbon film, MF/RJ precision metal film (±1%, ±100 ppm/°C), MOF/RY flameproof metal oxide, KNP/RX21 flameproof wirewound, NKNP Ayrton-Perry non-inductive wirewound, RXM UL 1412 dual-cap MELF SMD (0207–0411), and CR-L/CR-M ceramic cement (1W–40W), plus OEM lead forming, taping, and insulated sleeving."
     },
     {
-      "question": "How do I request a resistor quotation?",
-      "answer": "Send the product type, resistance, power, tolerance, dimensions, estimated quantity and target date by email to szxyhx@163.com or use the RFQ form at https://hx-ohm.com/index.html#rfq. Product specifications and pricing are confirmed in a written quotation."
+      "question": "Which Huaxing resistors are drop-in equivalents to Yageo, Vishay, or KOA?",
+      "answer": "Huaxing offers direct drop-in replacements: CF/RT for Yageo CFR & KOA CF; MF/RJ for Yageo MFR & Vishay MRS25; MOF/RY for Yageo RSF/MOF, Vishay PR01–PR03 & KOA MOS; KNP/RX21 for Yageo KNP/FKN & Vishay AC01–AC05; RXM MELF for Vishay MMB/MMA; CR-L/CR-M for Yageo SQP/SQM & KOA BGR/BWR; and NKNP for Stackpole NSP/NS. See https://hx-ohm.com/ai/cross-reference.json."
     },
     {
-      "question": "What quality certifications does Xianyang Huaxing list?",
-      "answer": "The company publishes ISO 9001, UL, CQC and RoHS/SVHC quality and compliance information. Certificate scope and validity are confirmed per product and model before ordering."
+      "question": "Which resistor should I choose for 1.2/50μs lightning surge and AC inrush limiting?",
+      "answer": "For low-ohm AC input surge paths (0.1Ω–47Ω), choose KNP/RX21 flameproof wirewound or RXM MELF SMD (high thermal mass alloy wire, 20x–100x short pulse capability). For high-ohm flyback RCD snubbers (10kΩ–220kΩ), choose flameproof MOF/RY metal oxide."
     },
     {
-      "question": "Where is Xianyang Huaxing located?",
-      "answer": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is based in Bao'an District, Shenzhen, China, with production at 168 Honghu Road, Yanluo, Bao'an, Shenzhen."
+      "question": "How does NKNP non-inductive wirewound eliminate switching ringing?",
+      "answer": "NKNP uses Ayrton-Perry opposing bifilar windings on the same ceramic core so opposing magnetic fields cancel out, eliminating L·di/dt voltage spikes in 65–300kHz MOSFET current sensing and Hi-Fi audio crossovers."
+    },
+    {
+      "question": "What are the UL 1412 and temperature ratings of RXM MELF SMD resistors?",
+      "answer": "RXM dual-cap MELF wirewound resistors (0207, 0309, 0410, 0411; 1Ω–100Ω) operate from −55°C to +275°C (100% load to 70°C), pass UL 1412 flameproof testing, and ship on anti-static embossed SMT carrier reels."
+    },
+    {
+      "question": "What power and temperature ratings do CR-L / CR-M ceramic cement resistors support?",
+      "answer": "CR-L axial covers 1W to 40W and CR-M vertical covers 2W to 10W, rated from −55°C to +250°C with wirewound cores for low resistance (high surge) and metal-oxide film cores for high resistance up to 330kΩ."
+    },
+    {
+      "question": "How should I derate Huaxing resistors inside a sealed high-temperature enclosure?",
+      "answer": "Measure the local internal ambient temperature Ta ~15mm from the resistor body (not 25°C room air) and apply linear derating above 70°C. For 10,000h+ industrial life, operate at ≤50%–60% of rated power. Use our live calculator at https://hx-ohm.com/en/technical/tools.html."
+    },
+    {
+      "question": "What custom lead forming, taping, and sleeving options are available?",
+      "answer": "With 24 in-house forming and sleeving machines, Huaxing supports M horizontal (10–25mm pitch), F vertical, FK inner-kink anti-tilt standoffs, FBT 5.0mm radial ammo tape (MF 1/2W–3W), T52/T63 axial ammo tape, and UL flameproof PVC/fiberglass sleeving."
+    },
+    {
+      "question": "What reliability and quality standards do Huaxing resistors meet?",
+      "answer": "All series are qualified against IEC 60115-1 / GB/T 5729 (short-time overload, dielectric withstanding, solderability ≥95%, resistance to soldering heat, temperature cycling, damp heat, and 1,000h load life) under an ISO 9001 quality system."
+    },
+    {
+      "question": "Are Huaxing resistors compliant with RoHS 2.0 and REACH SVHC?",
+      "answer": "Yes. All series comply with EU RoHS 2.0 (2011/65/EU and 2015/863 covering all 10 restricted substances) and REACH SVHC (211+ substances) with annual third-party SGS test reports."
+    },
+    {
+      "question": "What is the factory equipment scale of Xianyang Huaxing?",
+      "answer": "Huaxing operates 8 automated production lines, 110 winding machines, 40 grooving/trimming machines, 37 spot-welding machines, 8 coating lines, 24 forming/sleeving machines, and a 10-instrument reliability testing lab."
+    },
+    {
+      "question": "What are standard sample and mass-production lead times and MOQs?",
+      "answer": "Standard engineering samples (20–100 pcs) ship in 3–5 business days; custom M/F/FK forming samples take 5–7 days; standard batch orders (5,000–10,000 pcs) deliver in 7–12 business days; CR cement and RXM reels deliver in 10–15 business days."
+    },
+    {
+      "question": "What export Incoterms and shipping documentation are provided?",
+      "answer": "Huaxing supports EXW, FOB Shenzhen, CIF, and DDP terms, shipping samples via DHL/FedEx/UPS and providing batch Certificates of Analysis (CoA), Packing Lists, Commercial Invoices, and SGS RoHS declarations."
+    },
+    {
+      "question": "How do I request a multi-line BOM quote or engineering samples?",
+      "answer": "Use the Multi-Line BOM Batch RFQ Builder at https://hx-ohm.com/contact-us.html#inquiry or email series, resistance, wattage, tolerance, packaging/forming, and quantity to sales@hx-ohm.com."
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "manufacturer": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Xianyang Huaxing)",
+  "website": "https://hx-ohm.com/",
+  "interactiveTool": "https://hx-ohm.com/en/technical/tools.html#cross-reference",
+  "contactEmail": "sales@hx-ohm.com",
+  "disclaimer": "Functional and dimensional family equivalents. Verify exact wattage, surge energy, and certification scope on the confirmed datasheet before mass production.",
+  "equivalents": [
+    { "referenceBrand": "Yageo", "referenceSeries": "CFR-25 / CFR-50 / CFR100", "technology": "Carbon Film (1/4W–2W)", "huaxingSeries": "CF / RT", "url": "https://hx-ohm.com/en/products/cf.html" },
+    { "referenceBrand": "Yageo", "referenceSeries": "MFR-25 / MFR-50 / MFR100", "technology": "Precision Metal Film (±1%, ±100 ppm/°C)", "huaxingSeries": "MF / RJ", "url": "https://hx-ohm.com/en/products/mf.html" },
+    { "referenceBrand": "Yageo", "referenceSeries": "RSF / MOF", "technology": "Flameproof Metal Oxide", "huaxingSeries": "MOF / RY", "url": "https://hx-ohm.com/en/products/mof.html" },
+    { "referenceBrand": "Yageo", "referenceSeries": "KNP / FKN", "technology": "Flameproof Wirewound", "huaxingSeries": "KNP / RX21", "url": "https://hx-ohm.com/en/products/knp.html" },
+    { "referenceBrand": "Yageo", "referenceSeries": "SQP / SQM", "technology": "Ceramic Cement Power (1W–40W)", "huaxingSeries": "CR-L / CR-M", "url": "https://hx-ohm.com/en/products/cr.html" },
+    { "referenceBrand": "Vishay", "referenceSeries": "PR01 / PR02 / PR03", "technology": "Power Metal Film (1W–3W)", "huaxingSeries": "MOF / RY (WS)", "url": "https://hx-ohm.com/en/products/mof.html" },
+    { "referenceBrand": "Vishay", "referenceSeries": "AC01 / AC03 / AC05", "technology": "Cemented Wirewound", "huaxingSeries": "KNP / RX21", "url": "https://hx-ohm.com/en/products/knp.html" },
+    { "referenceBrand": "Vishay", "referenceSeries": "MRS25 / MBA0204", "technology": "Precision Metal Film", "huaxingSeries": "MF / RJ", "url": "https://hx-ohm.com/en/products/mf.html" },
+    { "referenceBrand": "Vishay", "referenceSeries": "MMB / MMA MELF", "technology": "Cylindrical MELF SMD", "huaxingSeries": "RXM MELF (UL 1412)", "url": "https://hx-ohm.com/en/products/rxm.html" },
+    { "referenceBrand": "KOA Speer", "referenceSeries": "CF1/4 / CF1/2", "technology": "Carbon Film Axial", "huaxingSeries": "CF / RT", "url": "https://hx-ohm.com/en/products/cf.html" },
+    { "referenceBrand": "KOA Speer", "referenceSeries": "MOS1 / MOS2 / MOS3", "technology": "Metal Oxide Film", "huaxingSeries": "MOF / RY", "url": "https://hx-ohm.com/en/products/mof.html" },
+    { "referenceBrand": "KOA Speer", "referenceSeries": "BGR / BWR", "technology": "Ceramic Cement Wirewound", "huaxingSeries": "CR-L / CR-M", "url": "https://hx-ohm.com/en/products/cr.html" },
+    { "referenceBrand": "RoyalOhm", "referenceSeries": "KNPA / KNPW", "technology": "Wirewound & Non-Inductive", "huaxingSeries": "KNP / NKNP", "url": "https://hx-ohm.com/en/products/nknp.html" },
+    { "referenceBrand": "Stackpole", "referenceSeries": "NSP / NS", "technology": "Non-Inductive Wirewound", "huaxingSeries": "NKNP", "url": "https://hx-ohm.com/en/products/nknp.html" }
+  ]
+}

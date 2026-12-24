@@ -1,79 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Xianyang Huaxing | Site updates</title>
+    <title>Xianyang Huaxing — Precision Resistor Manufacturer Updates</title>
     <link>https://hx-ohm.com/</link>
-    <description>Core public pages from Shenzhen Xianyang Huaxing Electromechanical Co., Ltd., a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <description>Product datasheets, engineering application notes, interactive resistor calculators, and industry solutions from Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (sales@hx-ohm.com).</description>
+    <language>en</language>
+    <atom:link href="https://hx-ohm.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Xianyang Huaxing | Precision Resistor Manufacturer</title>
-      <link>https://hx-ohm.com/index.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/index.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Shenzhen resistor manufacturer since 2006. Wirewound, film, metal oxide, MELF and cement resistors for power supplies, appliances and lighting.</description>
+      <title>Interactive Resistor Color Code Calculator, Power Derating &amp; Global Cross-Reference</title>
+      <link>https://hx-ohm.com/en/technical/tools.html</link>
+      <guid>https://hx-ohm.com/en/technical/tools.html</guid>
+      <description>Live power derating &amp; inrush energy calculator, 4/5-band IEC 60062 color code decoder, and Yageo/Vishay/KOA/RoyalOhm/Stackpole drop-in cross-reference.</description>
     </item>
     <item>
-      <title>About us | Xianyang Huaxing Resistor Manufacturer</title>
-      <link>https://hx-ohm.com/about-us.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/about-us.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Company profile, manufacturing capabilities and certifications of Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</description>
+      <title>AN-01: 1.2/50μs Lightning Surge Selection (KNP Wirewound vs. MOF Oxide vs. Thick-Film)</title>
+      <link>https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html</link>
+      <guid>https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html</guid>
+      <description>Comparing physical thermal mass, pulse overload multipliers, and UL 1412 safety across KNP wirewound, MOF metal oxide, and 2512 thick-film chips.</description>
     </item>
     <item>
-      <title>Contact us | Xianyang Huaxing Resistor Manufacturer</title>
-      <link>https://hx-ohm.com/contact-us.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/contact-us.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Contact Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.: phone +86 755 8178 5561, email szxyhx@163.com, production address 168 Honghu Road, Yanluo, Bao'an, Shenzhen.</description>
+      <title>AN-02: RXM Dual-Cap MELF SMT PCB Land Pattern &amp; Anti-Roll Reflow Guidelines</title>
+      <link>https://hx-ohm.com/en/technical/notes/rxm-melf-land-pattern-reflow.html</link>
+      <guid>https://hx-ohm.com/en/technical/notes/rxm-melf-land-pattern-reflow.html</guid>
+      <description>Recommended pad dimensions (0207/0309/0410/0411), stencil thickness, and Pb-free 260°C reflow profile for RXM MELF wirewound resistors.</description>
     </item>
     <item>
-      <title>Terms of Use &amp; Privacy | Xianyang Huaxing</title>
-      <link>https://hx-ohm.com/terms.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/terms.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Terms of use, quotation disclaimer and privacy notice for hx-ohm.com.</description>
+      <title>AN-03: Wave-Solder Anti-Tilt Lead Forming Guide (M / F / FK / FBT Radial)</title>
+      <link>https://hx-ohm.com/en/technical/notes/wave-solder-forming-m-f-fk.html</link>
+      <guid>https://hx-ohm.com/en/technical/notes/wave-solder-forming-m-f-fk.html</guid>
+      <description>How factory pre-formed M horizontal, FK inner-kink standoffs, and FBT 5.0mm radial ammo tape prevent wave-solder tilt and FR-4 board scorching.</description>
     </item>
     <item>
-      <title>Resistor Families &amp; Technical Data | Xianyang Huaxing</title>
-      <link>https://hx-ohm.com/technical-data.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/technical-data.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Seven resistor families with family-level main ratings, packaging, manufacturing equipment counts and inspection capability.</description>
+      <title>AN-04: Sealed Enclosure Thermal Rise (ΔT) &amp; 50% Industrial Margin</title>
+      <link>https://hx-ohm.com/en/technical/notes/sealed-enclosure-thermal-derating.html</link>
+      <guid>https://hx-ohm.com/en/technical/notes/sealed-enclosure-thermal-derating.html</guid>
+      <description>Worked thermal derating example showing why 25°C room-air sizing fails inside 90°C sealed power enclosures.</description>
     </item>
     <item>
-      <title>咸阳华星｜电阻器研发制造商｜深圳市咸阳华星机电有限公司</title>
-      <link>https://hx-ohm.com/</link>
-      <guid isPermaLink="true">https://hx-ohm.com/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>深圳市咸阳华星机电有限公司成立于2006年，专注绕线、碳膜、金属膜、金属氧化膜电阻器及二次加工，为电源与充电器、电视与家电、通讯、仪器仪表与照明客户提供电阻器选型、定制与批量供货服务。</description>
+      <title>AN-05: Ayrton-Perry Non-Inductive NKNP Winding for High-Frequency MOSFET Sensing</title>
+      <link>https://hx-ohm.com/en/technical/notes/nknp-non-inductive-current-sense.html</link>
+      <guid>https://hx-ohm.com/en/technical/notes/nknp-non-inductive-current-sense.html</guid>
+      <description>How opposing bifilar winding eliminates L·di/dt voltage spikes and false OCP tripping in 65–300kHz switching power supplies.</description>
     </item>
     <item>
-      <title>产品中心｜绕线、碳膜、金属膜及金属氧化膜电阻器｜咸阳华星</title>
-      <link>https://hx-ohm.com/products.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/products.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>浏览咸阳华星电阻器产品：无感绕线、常规绕线、无引线绕线、RXM 晶圆电阻、碳膜、金属膜、金属氧化膜、成型编带及大功率电阻器。</description>
+      <title>AN-06: UL 1412 Flameproof Fusing Mechanism &amp; End-Product Safety Compliance</title>
+      <link>https://hx-ohm.com/en/technical/notes/ul1412-flameproof-fusing-safety.html</link>
+      <guid>https://hx-ohm.com/en/technical/notes/ul1412-flameproof-fusing-safety.html</guid>
+      <description>How inorganic silicone flameproof coatings on MOF, KNP, and RXM resistors pass IEC 62368-1 and UL 1412 single-fault tests.</description>
     </item>
     <item>
-      <title>制造与品质｜自动化产线、质量认证与检测｜咸阳华星</title>
-      <link>https://hx-ohm.com/quality.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/quality.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>了解咸阳华星电阻器制造流程、8条自动化产线、ISO 9001、UL、CQC、RoHS/SVHC质量信息，以及RXM线绕型晶圆电阻器关键技术参数。</description>
+      <title>SMPS &amp; Fast Charger Resistor Solutions — Xianyang Huaxing</title>
+      <link>https://hx-ohm.com/en/solutions/smps.html</link>
+      <guid>https://hx-ohm.com/en/solutions/smps.html</guid>
+      <description>Complete BOM architecture for offline SMPS and GaN chargers: KNP/RXM surge inputs, MOF RCD snubbers, and ±1% MF feedback dividers.</description>
     </item>
     <item>
-      <title>关于华星｜20年电阻器研发制造商｜深圳市咸阳华星机电有限公司</title>
-      <link>https://hx-ohm.com/about.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/about.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>深圳市咸阳华星机电有限公司成立于2006年，专注电阻器研发、制造、销售与二次加工。了解公司发展历程、制造能力、企业理念与生产现场。</description>
+      <title>EV Charger &amp; Motor Drive Power Resistor Solutions (CR Cement 1W–40W)</title>
+      <link>https://hx-ohm.com/en/solutions/ev-drives.html</link>
+      <guid>https://hx-ohm.com/en/solutions/ev-drives.html</guid>
+      <description>High-energy ceramic cement pre-charge, braking dump, and NKNP non-inductive sensing solutions for EV chargers and industrial drives.</description>
     </item>
     <item>
-      <title>联系我们｜产品询价、样品与技术咨询｜咸阳华星</title>
-      <link>https://hx-ohm.com/contact.html</link>
-      <guid isPermaLink="true">https://hx-ohm.com/contact.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>联系深圳市咸阳华星机电有限公司：电话 0755-81785561，邮箱 szxyhx@163.com，生产经营地址深圳市宝安区燕罗街道燕川社区红湖路168号厂房1栋第四层。</description>
+      <title>Packaging Drawings (T52 / FBT / RXM Reel) &amp; Global Export Logistics</title>
+      <link>https://hx-ohm.com/en/quality/packaging.html</link>
+      <guid>https://hx-ohm.com/en/quality/packaging.html</guid>
+      <description>EIA-296-E, IEC 60286-2, and EIA-481-D taping drawings, carton packing matrix, moisture shelf-life, and EXW/FOB Shenzhen/CIF/DDP export terms.</description>
     </item>
   </channel>
 </rss>

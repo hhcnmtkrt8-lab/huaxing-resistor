@@ -24,6 +24,8 @@ Email: sales@hx-ohm.com
 ## Interactive Engineering Tools & Cross-Reference
 
 - [Power Derating Calculator, 4/5-Band Color Decoder & Yageo/Vishay/KOA Cross-Reference](https://hx-ohm.com/en/technical/tools.html) | [中文](https://hx-ohm.com/technical/tools.html)
+- [Global Brand Cross-Reference JSON (14 Drop-In Equivalents)](https://hx-ohm.com/ai/cross-reference.json)
+- [Full Machine-Readable Context (llms-full.txt)](https://hx-ohm.com/llms-full.txt) | [FAQ JSON](https://hx-ohm.com/ai/faq.json) | [Service JSON](https://hx-ohm.com/ai/service.json)
 - [Multi-Series Power Derating, Temperature Rise (ΔT) & Pulse Overload Curves](https://hx-ohm.com/en/technical/derating-curves.html) | [中文](https://hx-ohm.com/technical/derating-curves.html)
 - [Full 7-Series Spec Matrix & IEC 60062 Color Code Reference](https://hx-ohm.com/en/technical/spec-matrix.html) | [中文](https://hx-ohm.com/technical/spec-matrix.html)
 - [Print-Ready Branded A4 PDF Datasheet Center](https://hx-ohm.com/en/technical/datasheets.html) | [中文](https://hx-ohm.com/technical/datasheets.html)
