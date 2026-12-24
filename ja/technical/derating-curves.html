@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>負荷軽減曲線・寸法公差 | XIANYANG HUAXING</title>
+  <title>負荷軽減曲線・寸法公差 · Resistor Power Derating Curves (-55 to 275°C), ΔT Rise &amp; Pulse Load | XIANYANG HUAXING</title>
   <meta name="description" content="CF/MF・RXM 検証済みディレーティング — Multi-family power derating curves (−55°C to +275°C), surface temperature rise (ΔT) and single-pulse overload charts, quantitative lookup table, and PCB thermal layout rules.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#090b0e">
@@ -22,13 +22,13 @@
   <link rel="alternate" type="application/rss+xml" title="Xianyang Huaxing site updates" href="https://hx-ohm.com/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Xianyang Huaxing">
-  <meta property="og:title" content="負荷軽減曲線・寸法公差 | XIANYANG HUAXING">
+  <meta property="og:title" content="負荷軽減曲線・寸法公差 · Resistor Power Derating Curves (-55 to 275°C), ΔT Rise &amp; Pulse Load | XIANYANG HUAXING">
   <meta property="og:description" content="CF/MF・RXM 検証済みディレーティング — Multi-family power derating curves (−55°C to +275°C), surface temperature rise (ΔT) and single-pulse overload charts, quantitative lookup table, and PCB thermal layout rules.">
   <meta property="og:url" content="https://hx-ohm.com/ja/technical/derating-curves.html">
-  <meta property="og:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/studio-lab.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="負荷軽減曲線・寸法公差 | XIANYANG HUAXING">
+  <meta property="og:image:alt" content="負荷軽減曲線・寸法公差 · Resistor Power Derating Curves (-55 to 275°C), ΔT Rise &amp; Pulse Load | XIANYANG HUAXING">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
@@ -39,9 +39,9 @@
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:locale:alternate" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="負荷軽減曲線・寸法公差 | XIANYANG HUAXING">
+  <meta name="twitter:title" content="負荷軽減曲線・寸法公差 · Resistor Power Derating Curves (-55 to 275°C), ΔT Rise &amp; Pulse Load | XIANYANG HUAXING">
   <meta name="twitter:description" content="CF/MF・RXM 検証済みディレーティング — Multi-family power derating curves (−55°C to +275°C), surface temperature rise (ΔT) and single-pulse overload charts, quantitative lookup table, and PCB thermal layout rules.">
-  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/studio-lab.webp">
   <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../../assets/images/logo-512.png">
   <script type="application/ld+json">
@@ -101,7 +101,7 @@
       "@type": "WebPage",
       "@id": "https://hx-ohm.com/ja/technical/derating-curves.html#webpage",
       "url": "https://hx-ohm.com/ja/technical/derating-curves.html",
-      "name": "負荷軽減曲線・寸法公差 | XIANYANG HUAXING",
+      "name": "負荷軽減曲線・寸法公差 · Resistor Power Derating Curves (-55 to 275°C), ΔT Rise & Pulse Load | XIANYANG HUAXING",
       "description": "CF/MF・RXM 検証済みディレーティング — Multi-family power derating curves (−55°C to +275°C), surface temperature rise (ΔT) and single-pulse overload charts, quantitative lookup table, and PCB thermal layout rules.",
       "inLanguage": "ja",
       "isPartOf": {
@@ -146,6 +146,44 @@
           "position": 3,
           "name": "負荷軽減曲線・寸法公差",
           "item": "https://hx-ohm.com/ja/technical/derating-curves.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hx-ohm.com/ja/technical/derating-curves.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is the curve flat below 70°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Below 70°C ambient, 100% rated power keeps the internal hot-spot below the coating limit. Above 70°C, power must decrease linearly so Ta + ΔT never exceeds Tmax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should ambient temperature Ta be measured in an enclosure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never use 25°C room air! Measure local air temperature ~15mm from the resistor body inside the sealed enclosure (typically 65–90°C)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do single surge pulses follow the steady-state derating curve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Isolated pulses (10μs–100ms) are governed by adiabatic thermal mass (see right-hand pulse curve). Repetitive pulses must also satisfy average steady-state derating."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I estimate surface temperature rise ΔT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use ΔT ≈ P_applied × R_th. Operating a 2W resistor at 50% load (1W) typically keeps ΔT around 45–55°C versus 95–115°C at full load."
+          }
         }
       ]
     }

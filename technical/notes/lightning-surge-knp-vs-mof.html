@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比 | 咸阳华星</title>
+  <meta name="description" content="在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#090b0e">
+  <meta name="author" content="Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.">
+  <link rel="canonical" href="https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="en" href="https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="pt" href="https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="es" href="https://hx-ohm.com/es/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="fr" href="https://hx-ohm.com/fr/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ar" href="https://hx-ohm.com/ar/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ru" href="https://hx-ohm.com/ru/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ko" href="https://hx-ohm.com/ko/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ja" href="https://hx-ohm.com/ja/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="x-default" href="https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" type="application/rss+xml" title="Xianyang Huaxing site updates" href="https://hx-ohm.com/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xianyang Huaxing">
+  <meta property="og:title" content="1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比 | 咸阳华星">
+  <meta property="og:description" content="在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。">
+  <meta property="og:url" content="https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/studio-smps-board.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比 | 咸阳华星">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比 | 咸阳华星">
+  <meta name="twitter:description" content="在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/studio-smps-board.webp">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo-512.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hx-ohm.com/#organization",
+      "name": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
+      "alternateName": [
+        "Xianyang Huaxing",
+        "咸阳华星",
+        "深圳市咸阳华星机电有限公司"
+      ],
+      "url": "https://hx-ohm.com/",
+      "logo": "https://hx-ohm.com/assets/images/logo-512.png",
+      "foundingDate": "2006",
+      "email": "sales@hx-ohm.com",
+      "telephone": "+86-755-81785561",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District",
+        "addressLocality": "Shenzhen",
+        "addressRegion": "Guangdong",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://list.szlcsc.com/brand/12344.html",
+        "https://m.dzsc.com/company/926955/index.html",
+        "https://m.hi1718.com/company/363018/",
+        "http://cps800.com/company/companyinfo_8246.htm",
+        "https://www.tianyancha.com/company/837358091"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hx-ohm.com/#website",
+      "url": "https://hx-ohm.com/",
+      "name": "Xianyang Huaxing",
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "inLanguage": [
+        "zh-CN",
+        "en",
+        "pt",
+        "es",
+        "fr",
+        "ar",
+        "ru",
+        "ko",
+        "ja"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html#webpage",
+      "url": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html",
+      "name": "1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比 | 咸阳华星",
+      "description": "在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://hx-ohm.com/#website"
+      },
+      "about": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "author": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "dateModified": "2026-12-24",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://hx-ohm.com/assets/images/og-cover.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://hx-ohm.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "工程应用笔记",
+          "item": "https://hx-ohm.com/technical/app-notes.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比",
+          "item": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html#article",
+      "headline": "1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比",
+      "description": "在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。",
+      "image": "https://hx-ohm.com/assets/images/studio-smps-board.webp",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html#webpage"
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=22">
+</head>
+<body class="flagship-page">
+  <a class="fx-skip" href="#main-content">跳至主要内容</a>
+  <header class="fx-header">
+    <div class="fx-shell fx-header-inner">
+      <a class="fx-brand" href="/">
+        <span class="fx-brand-mark" aria-hidden="true"><img src="../../assets/images/brand-logo.svg" alt="" width="24" height="24"></span>
+        <span class="fx-brand-copy">
+          <strong>咸阳华星</strong><span>HUAXING RESISTORS</span>
+        </span>
+      </a>
+      <nav class="fx-nav" id="primary-nav" aria-label="主导航">
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/products.html">产品中心</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">膜式电阻系列</div>
+            <a href="/products/cf.html"><strong>CF / RT 碳膜电阻器</strong><span>1/8W–5W · 1Ω–10MΩ 通用批产</span></a>
+            <a href="/products/mf.html"><strong>MF / RJ 金属膜电阻器</strong><span>1/8W–3W · ±1% 低噪声精密</span></a>
+            <a href="/products/mof.html"><strong>MOF / RY 金属氧化膜</strong><span>1/4W–5W · 耐热抗脉冲阻燃</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">绕线与大功率</div>
+            <a href="/products/knp.html"><strong>KNP / RX21 阻燃绕线</strong><span>1/4W–5W · 350V/500V 绝缘</span></a>
+            <a href="/products/nknp.html"><strong>NKNP 无感绕线电阻</strong><span>1/2W–5W · 高频低寄生电感</span></a>
+            <a href="/products/rxm.html"><strong>RXM 晶圆 MELF 电阻</strong><span>0207–0411 · UL1412 贴片</span></a>
+            <a href="/products/cr.html"><strong>CR 水泥大功率电阻</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/products/forming.html"><strong>OEM 二次加工与包装</strong><span>M/F/FK 引脚成型、绝缘套管与自动编带 →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/solutions/smps.html">应用方案</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/solutions/smps.html"><strong>开关电源与快充适配器</strong><span>输入抗浪涌 KNP/RXM · RCD 吸收 MOF</span></a>
+          <a href="/solutions/ev-drives.html"><strong>充电桩与工业变频驱动</strong><span>母线预充制动 CR 水泥 · 高压绕线</span></a>
+          <a href="/solutions/led-lighting.html"><strong>LED 驱动与工业照明</strong><span>UL1412 贴片 RXM · 阻燃氧化膜 MOF</span></a>
+          <a href="/solutions/audio-hifi.html"><strong>功放与专业音响分频</strong><span>NKNP 无感绕线 · MF 低噪精密金属膜</span></a>
+          <a href="/solutions/appliances.html"><strong>智能家电与计量电表</strong><span>FBT 立式编带 · FK 防倾倒自动化插件</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/technical-data-zh.html">技术资料</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/technical/spec-matrix.html"><strong>七大系列选型总表</strong><span>全系列阻值、功率、精度与包装对照</span></a>
+          <a href="/technical/knp-cr-rules.html"><strong>KNP 绝缘与 CR 环温规则</strong><span>绕线分档表与水泥大功率降额边界</span></a>
+          <a href="/technical/derating-curves.html"><strong>功率降额曲线与公差</strong><span>CF/MF 与 RXM 实测温度降额曲线</span></a>
+          <a href="/products/forming.html"><strong>成型与包装工艺规范</strong><span>24 台成型专机与料带编带参数</span></a>
+          <a href="/technical/tools.html"><strong>在线选型工具</strong><span>降额计算器、色环解码与品牌替代</span></a>
+          <a href="/technical/app-notes.html"><strong>工程应用笔记</strong><span>浪涌、焊盘、波峰焊与热设计 6 篇深度指南</span></a>
+          <a href="/technical/datasheets.html"><strong>PDF 规格书中心</strong><span>7 大系列标准品牌版承认书一键导出 PDF</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/quality.html">制造与品质</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/quality/process.html"><strong>八步制造与品控流程</strong><span>IQC 来料至 OQC 批次全追溯</span></a>
+          <a href="/quality/equipment.html"><strong>核心产线与设备台账</strong><span>8 条全自动线 · 110 台绕线机</span></a>
+          <a href="/quality/testing-lab.html"><strong>10 类内部检测实验室</strong><span>2.5× 过载、TCR、耐压与雷击浪涌</span></a>
+          <a href="/quality/certifications.html"><strong>质量与安规认证</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          <a href="/quality/packaging.html"><strong>包装与外贸物流</strong><span>T52/FBT/卷盘图纸、箱规防潮与出口条款</span></a>
+          </div>
+        </div>
+        <a href="/about.html">关于华星</a>
+        <a href="/contact.html">联系我们</a>
+      </nav>
+      <div class="fx-actions">
+        <details class="fx-lang-switch">
+          <summary aria-label="语言切换：中文"><span>中文</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="fx-lang-panel" role="menu">
+            <a class="fx-lang-link is-current" href="/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="zh-CN" aria-current="page"><span>简体中文</span><em>中文</em></a>
+            <a class="fx-lang-link" href="/en/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="en"><span>English</span><em>EN</em></a>
+            <a class="fx-lang-link" href="/pt/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="pt"><span>Português</span><em>PT</em></a>
+            <a class="fx-lang-link" href="/es/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="es"><span>Español</span><em>ES</em></a>
+            <a class="fx-lang-link" href="/fr/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="fr"><span>Français</span><em>FR</em></a>
+            <a class="fx-lang-link" href="/ar/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ar"><span>العربية</span><em>AR</em></a>
+            <a class="fx-lang-link" href="/ru/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ru"><span>Русский</span><em>RU</em></a>
+            <a class="fx-lang-link" href="/ko/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ko"><span>한국어</span><em>KO</em></a>
+            <a class="fx-lang-link" href="/ja/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ja"><span>日本語</span><em>JA</em></a>
+          </div>
+        </details>
+        <a class="fx-cta" href="/contact.html#inquiry">获取报价</a>
+        <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="打开导航菜单">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="fx-page-main">
+    <section class="fx-page-hero">
+      <div class="fx-shell">
+        <nav class="fx-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">首页</a><span aria-hidden="true">/</span><a href="/technical/app-notes.html">工程应用笔记</a><span aria-hidden="true">/</span><span aria-current="page">1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比</span>
+        </nav>
+        <div class="fx-page-hero-grid">
+          <div>
+            <p class="fx-eyebrow">工程应用笔记</p>
+            <h1 class="fx-page-title">1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比</h1>
+          </div>
+          <p class="fx-page-lede">在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。</p>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <article class="fx-an-article" style="margin-bottom:0">
+        <div class="fx-an-media fx-an-media--photo" style="margin-top:0"><img src="../../assets/images/studio-smps-board.webp" alt="1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比" width="1280" height="720" fetchpriority="high" decoding="async"></div>
+          <div class="fx-an-prose" style="margin-top:24px">
+            <p>普通 2512 厚膜贴片电阻的电阻浆料厚度仅约 10–15μm，受限于微小的有效截面积，在面对 1.2/50μs（1kV–4kV）标准雷击组合波时，极易在毫秒级时间内发生局部热点汽化，导致阻值永久性漂移（&gt;±10%）甚至爆裂开路。</p>
+            <p>相比之下，KNP / RX21 绕线电阻采用实心高导热瓷棒与较粗的镍铬/康铜合金丝，有效导电截面积与金属热容比薄膜电阻高出 1–2 个数量级。瞬态浪涌热量能沿整根合金丝均匀分布并快速导入瓷棒，因此在 10μs–10ms 区间可承受 20× 至 100× 额定功率的单脉冲过载。</p>
+            <p>工程选型法则：① AC 输入端低阻（0.1Ω–47Ω）防雷限流首选 KNP 绕线或 RXM 贴片 MELF；② 高压反激 RCD 吸收（10kΩ–220kΩ）因绕线阻值受限，首选阻燃 MOF 金属氧化膜；③ 严禁将 CF 碳膜或 MF 金属膜直接放置在无防护的 AC 输入浪涌路径上。</p>
+          </div>
+        <div class="fx-table-wrap" style="margin-top:24px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><caption>AN-01 · SURGE PROTECTION</caption><thead><tr><th>对比维度</th><th>KNP / RX21 绕线</th><th>MOF / RY 氧化膜</th><th>普通 2512 厚膜片阻</th></tr></thead><tbody><tr><td><strong>1ms Pulse Factor</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">100× – 160× PR</td><td class="" data-label="MOF / RY 氧化膜">25× – 35× PR</td><td class="" data-label="普通 2512 厚膜片阻">5× – 10× PR</td></tr><tr><td><strong>1.2/50μs 2kV Surge</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">PASS (ΔR ≤ ±2%)</td><td class="" data-label="MOF / RY 氧化膜">PASS (≥2W, ΔR ≤ ±5%)</td><td class="" data-label="普通 2512 厚膜片阻">High Risk of Open</td></tr><tr><td><strong>Flameproof (UL 1412)</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">Yes (Silicone Coat)</td><td class="" data-label="MOF / RY 氧化膜">Yes (Inorganic Coat)</td><td class="" data-label="普通 2512 厚膜片阻">No (Epoxy/Glass)</td></tr><tr><td><strong>Recommended Role</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">AC Inrush / Lightning</td><td class="" data-label="MOF / RY 氧化膜">HV RCD Snubber</td><td class="" data-label="普通 2512 厚膜片阻">Low-Energy Signal</td></tr></tbody></table></div></div>
+          <div class="fx-an-foot">
+            <a class="fx-btn fx-btn--primary" href="/products/knp.html"><span>查看推荐华星产品规格页</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">工程应用笔记</p>
+            <h2 class="fx-h2">继续阅读更多工程应用笔记</h2>
+          </div>
+        </div>
+        <div class="fx-an-toc" style="margin-bottom:0">
+          <a href="/technical/notes/rxm-melf-land-pattern-reflow.html"><span>AN-02 · SMT REFLOW &amp; LAND PATTERN</span><strong>RXM 双帽 MELF 贴片电阻 PCB 推荐焊盘（Land Pattern）与防滚动指南</strong></a>
+          <a href="/technical/notes/wave-solder-forming-m-f-fk.html"><span>AN-03 · WAVE SOLDERING &amp; FORMING</span><strong>波峰焊插件电阻浮高与歪斜怎么治？M / F / FK / 青蛙腿成型脚型全图解</strong></a>
+          <a href="/technical/notes/sealed-enclosure-thermal-derating.html"><span>AN-04 · THERMAL MANAGEMENT</span><strong>密闭电源盒内电阻温升 ΔT 避坑指南：从 70°C 曲线到 50% 工业裕量</strong></a>
+          <a href="/technical/notes/nknp-non-inductive-current-sense.html"><span>AN-05 · NON-INDUCTIVE PHYSICS</span><strong>高频 MOSFET 电流采样为何必须用无感绕线？NKNP 双向并绕原理解析</strong></a>
+          <a href="/technical/notes/ul1412-flameproof-fusing-safety.html"><span>AN-06 · UL 1412 SAFETY COMPLIANCE</span><strong>UL 1412 不燃安全熔断机制：阻燃电阻如何保护开关电源通过安规认证</strong></a>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-cta-panel">
+          <div>
+            <h2>索取承认书 / 样品</h2>
+            <p>在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。</p>
+          </div>
+          <div class="fx-cta-actions">
+            <a class="fx-btn fx-btn--primary" href="/contact.html#inquiry"><span>获取报价</span><span aria-hidden="true">→</span></a>
+            <a class="fx-btn fx-btn--ghost" href="/technical/app-notes.html">工程应用笔记</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="fx-footer">
+    <div class="fx-shell fx-footer-inner">
+      <div class="fx-footer-company">© <span data-year>2026</span> 深圳市咸阳华星机电有限公司 · Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
+      <div class="fx-footer-meta"><a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span><a class="fx-shared-link" href="/terms-zh.html">条款与隐私</a><span>·</span><a class="fx-shared-link" href="/terms-zh.html#privacy">隐私政策</a><span>·</span><span>hx-ohm.com</span></div>
+    </div>
+    <div class="fx-shell fx-footer-nav">
+      <a href="/products.html">产品中心</a>
+      <a href="/technical-data-zh.html">技术资料</a>
+      <a href="/quality.html">制造与品质</a>
+      <a href="/about.html">关于华星</a>
+      <a href="/contact.html">联系我们</a>
+    </div>
+  </footer>
+  <script src="../../assets/js/main.js?v=10" defer></script>
+  <script src="../../assets/js/flagship.js?v=9" defer></script>
+  <script src="../../assets/js/bom-rfq.js?v=1" defer></script>
+</body>
+</html>

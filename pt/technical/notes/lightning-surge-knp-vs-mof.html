@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD | XIANYANG HUAXING</title>
+  <meta name="description" content="Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#090b0e">
+  <meta name="author" content="Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.">
+  <link rel="canonical" href="https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://hx-ohm.com/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="en" href="https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="pt" href="https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="es" href="https://hx-ohm.com/es/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="fr" href="https://hx-ohm.com/fr/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ar" href="https://hx-ohm.com/ar/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ru" href="https://hx-ohm.com/ru/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ko" href="https://hx-ohm.com/ko/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="ja" href="https://hx-ohm.com/ja/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" hreflang="x-default" href="https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html">
+  <link rel="alternate" type="application/rss+xml" title="Xianyang Huaxing site updates" href="https://hx-ohm.com/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xianyang Huaxing">
+  <meta property="og:title" content="1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD | XIANYANG HUAXING">
+  <meta property="og:description" content="Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.">
+  <meta property="og:url" content="https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/studio-smps-board.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD | XIANYANG HUAXING">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD | XIANYANG HUAXING">
+  <meta name="twitter:description" content="Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/studio-smps-board.webp">
+  <link rel="icon" href="../../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../assets/images/logo-512.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hx-ohm.com/#organization",
+      "name": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
+      "alternateName": [
+        "Xianyang Huaxing",
+        "咸阳华星",
+        "深圳市咸阳华星机电有限公司"
+      ],
+      "url": "https://hx-ohm.com/",
+      "logo": "https://hx-ohm.com/assets/images/logo-512.png",
+      "foundingDate": "2006",
+      "email": "sales@hx-ohm.com",
+      "telephone": "+86-755-81785561",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District",
+        "addressLocality": "Shenzhen",
+        "addressRegion": "Guangdong",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://list.szlcsc.com/brand/12344.html",
+        "https://m.dzsc.com/company/926955/index.html",
+        "https://m.hi1718.com/company/363018/",
+        "http://cps800.com/company/companyinfo_8246.htm",
+        "https://www.tianyancha.com/company/837358091"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hx-ohm.com/#website",
+      "url": "https://hx-ohm.com/",
+      "name": "Xianyang Huaxing",
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "inLanguage": [
+        "zh-CN",
+        "en",
+        "pt",
+        "es",
+        "fr",
+        "ar",
+        "ru",
+        "ko",
+        "ja"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html#webpage",
+      "url": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html",
+      "name": "1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD | XIANYANG HUAXING",
+      "description": "Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.",
+      "inLanguage": "pt",
+      "isPartOf": {
+        "@id": "https://hx-ohm.com/#website"
+      },
+      "about": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "author": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "dateModified": "2026-12-24",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://hx-ohm.com/assets/images/og-cover.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://hx-ohm.com/pt/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Notas de Aplicação",
+          "item": "https://hx-ohm.com/pt/technical/app-notes.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD",
+          "item": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html#article",
+      "headline": "1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD",
+      "description": "Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.",
+      "image": "https://hx-ohm.com/assets/images/studio-smps-board.webp",
+      "inLanguage": "pt",
+      "datePublished": "2026-04-01",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://hx-ohm.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://hx-ohm.com/pt/technical/notes/lightning-surge-knp-vs-mof.html#webpage"
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="../../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../assets/css/flagship.css?v=22">
+</head>
+<body class="flagship-page">
+  <a class="fx-skip" href="#main-content">Ir para o conteúdo principal</a>
+  <header class="fx-header">
+    <div class="fx-shell fx-header-inner">
+      <a class="fx-brand" href="/pt/">
+        <span class="fx-brand-mark" aria-hidden="true"><img src="../../../assets/images/brand-logo.svg" alt="" width="24" height="24"></span>
+        <span class="fx-brand-copy">
+          <strong>XIANYANG HUAXING</strong><span>HUAXING RESISTORS</span>
+        </span>
+      </a>
+      <nav class="fx-nav" id="primary-nav" aria-label="Navegação principal">
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/pt/products.html">Produtos</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Abrir submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop fx-nav-drop--mega">
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Séries de Filme</div>
+            <a href="/pt/products/cf.html"><strong>CF / RT Filme de Carbono</strong><span>1/8W–5W · 1Ω–10MΩ uso geral</span></a>
+            <a href="/pt/products/mf.html"><strong>MF / RJ Filme Metálico</strong><span>1/8W–3W · ±1% baixo ruído</span></a>
+            <a href="/pt/products/mof.html"><strong>MOF / RY Óxido Metálico</strong><span>1/4W–5W · antichama e surto</span></a>
+            </div>
+            <div class="fx-nav-drop-col">
+              <div class="fx-nav-drop-label">Fio Enrolado e Potência</div>
+            <a href="/pt/products/knp.html"><strong>KNP / RX21 Fio Enrolado</strong><span>1/4W–5W · isolação 350V/500V</span></a>
+            <a href="/pt/products/nknp.html"><strong>NKNP Não Indutivo</strong><span>1/2W–5W · baixa indutância</span></a>
+            <a href="/pt/products/rxm.html"><strong>RXM MELF de Fio</strong><span>0207–0411 · UL1412 dupla tampa</span></a>
+            <a href="/pt/products/cr.html"><strong>CR Cimento de Potência</strong><span>CR-L 1–40W · CR-M 2–10W</span></a>
+            </div>
+            <div class="fx-nav-drop-foot">
+              <a href="/pt/products/forming.html"><strong>Conformação OEM e Fita</strong><span>Dobras M/F/FK, tubos isolantes e embalagem automática →</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/pt/solutions/smps.html">Soluções</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Abrir submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/pt/solutions/smps.html"><strong>Fontes SMPS e Carregadores</strong><span>Surto AC KNP/RXM · Snubber RCD MOF</span></a>
+          <a href="/pt/solutions/ev-drives.html"><strong>Carregadores EV e Inversores</strong><span>Pré-carga e frenagem CR Cimento · KNP</span></a>
+          <a href="/pt/solutions/led-lighting.html"><strong>Drivers LED e Iluminação</strong><span>SMT UL1412 RXM · MOF antichama</span></a>
+          <a href="/pt/solutions/audio-hifi.html"><strong>Áudio Hi-Fi e Amplificadores</strong><span>NKNP não indutivo · MF baixo ruído</span></a>
+          <a href="/pt/solutions/appliances.html"><strong>Eletrodomésticos e Medidores</strong><span>Fita radial FBT · Conformação FK</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/pt/technical-data.html">Dados Técnicos</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Abrir submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/pt/technical/spec-matrix.html"><strong>Tabela das 7 Séries</strong><span>Potência, resistência, TCR e embalagem</span></a>
+          <a href="/pt/technical/knp-cr-rules.html"><strong>Isolação KNP e Regras CR</strong><span>Faixas KNP e regime térmico CR</span></a>
+          <a href="/pt/technical/derating-curves.html"><strong>Curvas de Derating</strong><span>Curvas verificadas CF/MF e RXM</span></a>
+          <a href="/pt/products/forming.html"><strong>Guia de Conformação</strong><span>24 máquinas de dobra, tubo e fita</span></a>
+          <a href="/pt/technical/tools.html"><strong>Ferramentas Online</strong><span>Derating, código de cores e equivalência</span></a>
+          <a href="/pt/technical/app-notes.html"><strong>Notas de Aplicação</strong><span>6 guias técnicos: surto, pads MELF e térmico</span></a>
+          <a href="/pt/technical/datasheets.html"><strong>Datasheets PDF</strong><span>Exportação A4 em PDF para todas as séries</span></a>
+          </div>
+        </div>
+        <div class="fx-nav-group">
+          <div class="fx-nav-trigger">
+            <a href="/pt/quality.html">Qualidade</a>
+            <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Abrir submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="fx-nav-drop">
+          <a href="/pt/quality/process.html"><strong>Processo em 8 Etapas</strong><span>Do IQC ao OQC com rastreabilidade</span></a>
+          <a href="/pt/quality/equipment.html"><strong>Parque Fabril</strong><span>8 linhas automáticas · 110 enroladeiras</span></a>
+          <a href="/pt/quality/testing-lab.html"><strong>10 Instrumentos de Lab</strong><span>Sobrecarga 2,5×, TCR, surto e solda</span></a>
+          <a href="/pt/quality/certifications.html"><strong>Certificações e RoHS</strong><span>ISO 9001 · UL · CQC · RoHS/SVHC</span></a>
+          <a href="/pt/quality/packaging.html"><strong>Embalagem e Logística</strong><span>Desenhos T52/FBT/Carretel e Incoterms</span></a>
+          </div>
+        </div>
+        <a href="/pt/about.html">Sobre Nós</a>
+        <a href="/pt/contact.html">Contato</a>
+      </nav>
+      <div class="fx-actions">
+        <details class="fx-lang-switch">
+          <summary aria-label="Idioma: PT"><span>PT</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="fx-lang-panel" role="menu">
+            <a class="fx-lang-link" href="/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="zh-CN"><span>简体中文</span><em>中文</em></a>
+            <a class="fx-lang-link" href="/en/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="en"><span>English</span><em>EN</em></a>
+            <a class="fx-lang-link is-current" href="/pt/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="pt" aria-current="page"><span>Português</span><em>PT</em></a>
+            <a class="fx-lang-link" href="/es/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="es"><span>Español</span><em>ES</em></a>
+            <a class="fx-lang-link" href="/fr/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="fr"><span>Français</span><em>FR</em></a>
+            <a class="fx-lang-link" href="/ar/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ar"><span>العربية</span><em>AR</em></a>
+            <a class="fx-lang-link" href="/ru/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ru"><span>Русский</span><em>RU</em></a>
+            <a class="fx-lang-link" href="/ko/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ko"><span>한국어</span><em>KO</em></a>
+            <a class="fx-lang-link" href="/ja/technical/notes/lightning-surge-knp-vs-mof.html" hreflang="ja"><span>日本語</span><em>JA</em></a>
+          </div>
+        </details>
+        <a class="fx-cta" href="/pt/contact.html#inquiry">Orçamento</a>
+        <button class="fx-nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Abrir menu de navegação">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="fx-page-main">
+    <section class="fx-page-hero">
+      <div class="fx-shell">
+        <nav class="fx-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/pt/">Início</a><span aria-hidden="true">/</span><a href="/pt/technical/app-notes.html">Notas de Aplicação</a><span aria-hidden="true">/</span><span aria-current="page">1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD</span>
+        </nav>
+        <div class="fx-page-hero-grid">
+          <div>
+            <p class="fx-eyebrow">Notas de Aplicação</p>
+            <h1 class="fx-page-title">1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD</h1>
+          </div>
+          <p class="fx-page-lede">Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.</p>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <article class="fx-an-article" style="margin-bottom:0">
+        <div class="fx-an-media fx-an-media--photo" style="margin-top:0"><img src="../../../assets/images/studio-smps-board.webp" alt="1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD" width="1280" height="720" fetchpriority="high" decoding="async"></div>
+          <div class="fx-an-prose" style="margin-top:24px">
+            <p>Standard 2512 thick-film SMD chips rely on a 10–15μm resistive paste layer with minimal thermal mass. Under a 1.2/50μs (1kV–4kV) lightning surge, localized hot spots vaporize the trimmed path, causing &gt;10% drift or catastrophic open-circuit failure.</p>
+            <p>By contrast, KNP / RX21 wirewound resistors wind heavy-gauge NiCr/CuNi alloy wire onto a high-conductivity alumina core, offering 10–100× higher active thermal mass. Transient energy distributes uniformly along the wire, sustaining 20×–100× rated power over 10μs–10ms pulses.</p>
+            <p>Design rule: (1) Choose KNP wirewound or RXM MELF for low-ohm (0.1–47Ω) AC input surge paths; (2) Choose flameproof MOF oxide for high-ohm (10–220kΩ) flyback RCD snubbers; (3) Never place CF/MF thin-film resistors directly on unprotected AC surge inputs.</p>
+          </div>
+        <div class="fx-table-wrap" style="margin-top:24px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><caption>AN-01 · SURGE PROTECTION</caption><thead><tr><th>Metric</th><th>KNP / RX21 Wirewound</th><th>MOF / RY Oxide</th><th>Std 2512 Thick-Film</th></tr></thead><tbody><tr><td><strong>1ms Pulse Factor</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">100× – 160× PR</td><td class="" data-label="MOF / RY Oxide">25× – 35× PR</td><td class="" data-label="Std 2512 Thick-Film">5× – 10× PR</td></tr><tr><td><strong>1.2/50μs 2kV Surge</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">PASS (ΔR ≤ ±2%)</td><td class="" data-label="MOF / RY Oxide">PASS (≥2W, ΔR ≤ ±5%)</td><td class="" data-label="Std 2512 Thick-Film">High Risk of Open</td></tr><tr><td><strong>Flameproof (UL 1412)</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">Yes (Silicone Coat)</td><td class="" data-label="MOF / RY Oxide">Yes (Inorganic Coat)</td><td class="" data-label="Std 2512 Thick-Film">No (Epoxy/Glass)</td></tr><tr><td><strong>Recommended Role</strong></td><td class="fx-mono" data-label="KNP / RX21 Wirewound">AC Inrush / Lightning</td><td class="" data-label="MOF / RY Oxide">HV RCD Snubber</td><td class="" data-label="Std 2512 Thick-Film">Low-Energy Signal</td></tr></tbody></table></div></div>
+          <div class="fx-an-foot">
+            <a class="fx-btn fx-btn--primary" href="/pt/products/knp.html"><span>View Recommended Product Datasheet</span><span aria-hidden="true">→</span></a>
+            <a class="fx-product-link" href="/pt/technical/tools.html"><span>Ferramentas Online</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">Notas de Aplicação</p>
+            <h2 class="fx-h2">More Engineering Application Notes</h2>
+          </div>
+        </div>
+        <div class="fx-an-toc" style="margin-bottom:0">
+          <a href="/pt/technical/notes/rxm-melf-land-pattern-reflow.html"><span>AN-02 · SMT REFLOW &amp; LAND PATTERN</span><strong>RXM Dual-Cap MELF SMT PCB Land Pattern &amp; Anti-Roll Reflow Guidelines</strong></a>
+          <a href="/pt/technical/notes/wave-solder-forming-m-f-fk.html"><span>AN-03 · WAVE SOLDERING &amp; FORMING</span><strong>Eliminating Wave-Solder Tilt &amp; Board Scorching: M / F / FK Lead Forming Guide</strong></a>
+          <a href="/pt/technical/notes/sealed-enclosure-thermal-derating.html"><span>AN-04 · THERMAL MANAGEMENT</span><strong>Sealed Enclosure Thermal Rise (ΔT): Why 70°C Curves Require a 50% Industrial Margin</strong></a>
+          <a href="/pt/technical/notes/nknp-non-inductive-current-sense.html"><span>AN-05 · NON-INDUCTIVE PHYSICS</span><strong>Why High-Frequency MOSFET Current Sensing Requires Non-Inductive NKNP Winding</strong></a>
+          <a href="/pt/technical/notes/ul1412-flameproof-fusing-safety.html"><span>AN-06 · UL 1412 SAFETY COMPLIANCE</span><strong>UL 1412 Flameproof Safety Mechanism: Passing End-Product Safety Audits</strong></a>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-cta-panel">
+          <div>
+            <h2>Solicitar Datasheet / Amostra</h2>
+            <p>Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.</p>
+          </div>
+          <div class="fx-cta-actions">
+            <a class="fx-btn fx-btn--primary" href="/pt/contact.html#inquiry"><span>Orçamento</span><span aria-hidden="true">→</span></a>
+            <a class="fx-btn fx-btn--ghost" href="/pt/technical/app-notes.html">Notas de Aplicação</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="fx-footer">
+    <div class="fx-shell fx-footer-inner">
+      <div class="fx-footer-company">© <span data-year>2026</span> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.</div>
+      <div class="fx-footer-meta"><a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span><a class="fx-shared-link" href="/terms.html">Termos e Privacidade</a><span>·</span><a class="fx-shared-link" href="/terms.html#privacy">Política de Privacidade</a><span>·</span><span>hx-ohm.com</span></div>
+    </div>
+    <div class="fx-shell fx-footer-nav">
+      <a href="/pt/products.html">Produtos</a>
+      <a href="/pt/technical-data.html">Dados Técnicos</a>
+      <a href="/pt/quality.html">Qualidade</a>
+      <a href="/pt/about.html">Sobre Nós</a>
+      <a href="/pt/contact.html">Contato</a>
+    </div>
+  </footer>
+  <script src="../../../assets/js/main.js?v=10" defer></script>
+  <script src="../../../assets/js/flagship.js?v=9" defer></script>
+  <script src="../../../assets/js/bom-rfq.js?v=1" defer></script>
+</body>
+</html>

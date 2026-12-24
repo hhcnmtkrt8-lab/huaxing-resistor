@@ -25,7 +25,7 @@
   <meta property="og:title" content="CF / RT 碳膜电阻器 | 咸阳华星">
   <meta property="og:description" content="覆盖 1/8W 至 5W 的成熟通用型轴向碳膜电阻器，参考 GB/T 5729-2003 规范，工作温度 −55°C 至 +125°C（70°C 基准降额），兼顾批量成本与长期一致性。">
   <meta property="og:url" content="https://hx-ohm.com/products/cf.html">
-  <meta property="og:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/series-cf.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CF / RT 碳膜电阻器 | 咸阳华星">
@@ -41,7 +41,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CF / RT 碳膜电阻器 | 咸阳华星">
   <meta name="twitter:description" content="覆盖 1/8W 至 5W 的成熟通用型轴向碳膜电阻器，参考 GB/T 5729-2003 规范，工作温度 −55°C 至 +125°C（70°C 基准降额），兼顾批量成本与长期一致性。">
-  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/series-cf.webp">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/images/logo-512.png">
   <script type="application/ld+json">
@@ -163,6 +163,44 @@
         "@id": "https://hx-ohm.com/#organization"
       },
       "url": "https://hx-ohm.com/products/cf.html"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hx-ohm.com/products/cf.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "CF 碳膜与 MF 金属膜在实际选型中如何取舍？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "若电路允许 ±5% 容差且对温漂无严苛要求（如 LED 限流、普通偏置、泄放），选 CF 碳膜最具成本优势；若用于采样反馈、基准分压或音频低噪路径，建议选 MF 金属膜（±1%、±100 ppm/°C）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CF 系列的色环识别规则是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CF 碳膜默认采用 IEC 60062 四色环标识（前两位有效数字 + 倍率环 + 金色 ±5% 容差环），米黄色涂漆底色高对比度，便于产线 AOI 光学识别。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "长期工作温度超过 70°C 时如何降额？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CF/RT 额定基准温度为 70°C，在 70°C 至 125°C 区间须按线性公式降额至 0%。例如在 95°C 机箱内部，允许最大持续功率约为额定值的 54%，建议按 2× 功率余量选型。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持按客户 PCB 孔距做卧式 M 型或立式 F 型成型吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持。华星配备 24 台专用成型与套管机，可按图纸定制 M10–M22.5 卧式跨距、F/FK 立式防倾倒脚型以及 T52 轴向编带。"
+          }
+        }
+      ]
     }
   ]
 }

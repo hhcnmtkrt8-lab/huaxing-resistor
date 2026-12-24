@@ -93,6 +93,7 @@ export const V19_NAV = {
 export const APP_NOTES = [
   {
     id: "an-01",
+    slug: "lightning-surge-knp-vs-mof",
     code: "AN-01 · SURGE PROTECTION",
     productSlug: "knp",
     media: { img: "studio-smps-board.webp", photo: true, w: 1280, h: 720 },
@@ -129,6 +130,7 @@ export const APP_NOTES = [
   },
   {
     id: "an-02",
+    slug: "rxm-melf-land-pattern-reflow",
     code: "AN-02 · SMT REFLOW & LAND PATTERN",
     productSlug: "rxm",
     media: { img: "studio-led-melf.webp", photo: true, w: 1280, h: 720 },
@@ -163,6 +165,7 @@ export const APP_NOTES = [
   },
   {
     id: "an-03",
+    slug: "wave-solder-forming-m-f-fk",
     code: "AN-03 · WAVE SOLDERING & FORMING",
     productSlug: "forming",
     media: { img: "forming-guide.svg", photo: false, w: 960, h: 260 },
@@ -199,6 +202,7 @@ export const APP_NOTES = [
   },
   {
     id: "an-04",
+    slug: "sealed-enclosure-thermal-derating",
     code: "AN-04 · THERMAL MANAGEMENT",
     productSlug: "cr",
     media: { img: "thermal-pulse-curves.svg", photo: false, w: 1080, h: 440 },
@@ -225,6 +229,7 @@ export const APP_NOTES = [
   },
   {
     id: "an-05",
+    slug: "nknp-non-inductive-current-sense",
     code: "AN-05 · NON-INDUCTIVE PHYSICS",
     productSlug: "nknp",
     media: { img: "studio-audio-amp.webp", photo: true, w: 1280, h: 720 },
@@ -249,6 +254,7 @@ export const APP_NOTES = [
   },
   {
     id: "an-06",
+    slug: "ul1412-flameproof-fusing-safety",
     code: "AN-06 · UL 1412 SAFETY COMPLIANCE",
     productSlug: "mof",
     media: { img: "resistor-cutaway.svg", photo: false, w: 1080, h: 380 },

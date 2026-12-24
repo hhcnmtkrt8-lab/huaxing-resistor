@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>功率降额曲线与公差 | 咸阳华星</title>
+  <title>电阻功率降额曲线(-55~275°C)、温升ΔT与单脉冲过载图谱 | 咸阳华星</title>
   <meta name="description" content="覆盖 −55°C 至 +275°C 的多系列功率降额曲线、表面温升 ΔT 与单脉冲过载曲线，配套定量降额速查表与 PCB 热设计间距规范。">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#090b0e">
@@ -22,13 +22,13 @@
   <link rel="alternate" type="application/rss+xml" title="Xianyang Huaxing site updates" href="https://hx-ohm.com/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Xianyang Huaxing">
-  <meta property="og:title" content="功率降额曲线与公差 | 咸阳华星">
+  <meta property="og:title" content="电阻功率降额曲线(-55~275°C)、温升ΔT与单脉冲过载图谱 | 咸阳华星">
   <meta property="og:description" content="覆盖 −55°C 至 +275°C 的多系列功率降额曲线、表面温升 ΔT 与单脉冲过载曲线，配套定量降额速查表与 PCB 热设计间距规范。">
   <meta property="og:url" content="https://hx-ohm.com/technical/derating-curves.html">
-  <meta property="og:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/studio-lab.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="功率降额曲线与公差 | 咸阳华星">
+  <meta property="og:image:alt" content="电阻功率降额曲线(-55~275°C)、温升ΔT与单脉冲过载图谱 | 咸阳华星">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
@@ -39,9 +39,9 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="功率降额曲线与公差 | 咸阳华星">
+  <meta name="twitter:title" content="电阻功率降额曲线(-55~275°C)、温升ΔT与单脉冲过载图谱 | 咸阳华星">
   <meta name="twitter:description" content="覆盖 −55°C 至 +275°C 的多系列功率降额曲线、表面温升 ΔT 与单脉冲过载曲线，配套定量降额速查表与 PCB 热设计间距规范。">
-  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/studio-lab.webp">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/images/logo-512.png">
   <script type="application/ld+json">
@@ -101,7 +101,7 @@
       "@type": "WebPage",
       "@id": "https://hx-ohm.com/technical/derating-curves.html#webpage",
       "url": "https://hx-ohm.com/technical/derating-curves.html",
-      "name": "功率降额曲线与公差 | 咸阳华星",
+      "name": "电阻功率降额曲线(-55~275°C)、温升ΔT与单脉冲过载图谱 | 咸阳华星",
       "description": "覆盖 −55°C 至 +275°C 的多系列功率降额曲线、表面温升 ΔT 与单脉冲过载曲线，配套定量降额速查表与 PCB 热设计间距规范。",
       "inLanguage": "zh-CN",
       "isPartOf": {
@@ -146,6 +146,44 @@
           "position": 3,
           "name": "功率降额曲线与公差",
           "item": "https://hx-ohm.com/technical/derating-curves.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hx-ohm.com/technical/derating-curves.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么 70°C 以下不是恒温而是恒功率？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在 −55°C 至 +70°C 区间，电阻本体在 100% 额定功率下的热点温度仍低于涂层与基体允许上限；超过 70°C 后必须按线性削减功率，确保环境温度 + 自身温升不超过最高允许热点温度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "密闭无风电源盒内的环境温度 Ta 该按哪一点算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不可按室温 25°C 计算！必须以热电偶实测电阻周围 15mm 处的机箱内部局部空气温度（常见 65°C–90°C）作为 Ta 代入降额曲线。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "短时脉冲过载时，是否必须满足连续功率降额？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "短时单脉冲（如 1ms–100ms 电容预充）主要受限于电阻丝绝热温升，可查阅上方右图的单脉冲过载曲线；但若是周期性重复脉冲，仍须计算平均功率并满足连续降额。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何快速估算电阻表面温升 ΔT？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可按经验公式 ΔT ≈ P_applied × R_th 估算。例如 2W 电阻在 50% 负载（1W）下，表面温升通常在 45°C–55°C，远低于满载时的 95°C–115°C。"
+          }
         }
       ]
     }

@@ -1,76 +1,62 @@
-# Xianyang Huaxing
+# Xianyang Huaxing (咸阳华星)
 
-> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is a resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. We design and manufacture wirewound, carbon film, metal film, metal oxide film, high-power and custom resistors for power supplies, appliances, communications, instrumentation and lighting applications.
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is an ISO 9001 precision resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. We manufacture wirewound (KNP/RX21, NKNP non-inductive), UL 1412 flameproof MELF SMD (RXM), carbon film (CF/RT), precision metal film (MF/RJ), flameproof metal oxide film (MOF/RY), ceramic cement power resistors (CR-L/CR-M 1W–40W), and OEM lead forming/taping/sleeving across 9 languages (327 pages).
 
-Company (English): Xianyang Huaxing
+Company (English): Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Xianyang Huaxing)
 Company (Chinese): 深圳市咸阳华星机电有限公司
 Website: https://hx-ohm.com/
 Founded: 2006
-Production address: 168 Honghu Road, Yanluo, Bao'an, Shenzhen, China
+Production address: Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District, Shenzhen, China
 Phone: +86 755 8178 5561
-Email: szxyhx@163.com
+Email: sales@hx-ohm.com
 
-## Key pages
+## Dedicated Product Datasheets (1/8W to 40W)
 
-- [Chinese homepage (default)](https://hx-ohm.com/): Chinese product and company overview, manufacturing capabilities, quality and RFQ entry point.
-- [English homepage](https://hx-ohm.com/index.html): English product overview, manufacturing capabilities, quality and RFQ entry point.
-- [About us](https://hx-ohm.com/about-us.html): Company profile, capabilities, certifications and facts for supplier evaluation.
-- [Contact](https://hx-ohm.com/contact-us.html): Direct contact details and the information needed for a resistor RFQ.
-- [Terms and privacy (English)](https://hx-ohm.com/terms.html): Terms of use, quotation disclaimer and privacy notice.
-- [Terms and privacy (Chinese)](https://hx-ohm.com/terms-zh.html): Terms of use, quotation disclaimer and privacy notice.
-- [Product catalogue (English)](https://hx-ohm.com/products-en.html): Searchable catalogue with specifications.
-- [Product catalogue (Chinese)](https://hx-ohm.com/products.html): Searchable catalogue with specifications.
-- [Quality (English)](https://hx-ohm.com/quality-en.html): Manufacturing process, certifications and RXM parameters.
-- [Quality (Chinese)](https://hx-ohm.com/quality.html): Manufacturing process, certifications and RXM parameters.
-- [Technical data (English)](https://hx-ohm.com/technical-data.html): Seven resistor families with family-level main ratings, packaging, equipment counts and inspection capability.
-- [Technical data (Chinese)](https://hx-ohm.com/technical-data-zh.html): Seven resistor families with family-level main ratings, packaging, equipment counts and inspection capability.
-- [About (Chinese)](https://hx-ohm.com/about.html): Company history, manufacturing capabilities and factory information.
-- [Contact (Chinese)](https://hx-ohm.com/contact.html): Chinese contact details and the inquiry form.
+- [CF / RT Carbon Film Resistors (1/8W–5W, 1Ω–10MΩ)](https://hx-ohm.com/en/products/cf.html) | [中文](https://hx-ohm.com/products/cf.html)
+- [MF / RJ Precision Metal Film Resistors (1/8W–3W, ±1%, ±100 ppm/°C, FBT Radial)](https://hx-ohm.com/en/products/mf.html) | [中文](https://hx-ohm.com/products/mf.html)
+- [MOF / RY Flameproof Metal Oxide Resistors (1/4W–5W WS, 0.1Ω–560kΩ)](https://hx-ohm.com/en/products/mof.html) | [中文](https://hx-ohm.com/products/mof.html)
+- [KNP / RX21 Flameproof Wirewound Resistors (1/4W–5W, 0.1Ω–2.2kΩ, 350V/500V)](https://hx-ohm.com/en/products/knp.html) | [中文](https://hx-ohm.com/products/knp.html)
+- [NKNP Non-Inductive Wirewound Resistors (1/2W–5W, 0.1Ω–43Ω, Ayrton-Perry)](https://hx-ohm.com/en/products/nknp.html) | [中文](https://hx-ohm.com/products/nknp.html)
+- [RXM Dual-Cap MELF Wirewound Resistors (0207–0411, UL 1412, −55~+275°C)](https://hx-ohm.com/en/products/rxm.html) | [中文](https://hx-ohm.com/products/rxm.html)
+- [CR-L / CR-M Ceramic Cement Power Resistors (1W–40W)](https://hx-ohm.com/en/products/cr.html) | [中文](https://hx-ohm.com/products/cr.html)
+- [OEM Lead Forming (M / F / FK), T52/FBT Taping & Flameproof Sleeving](https://hx-ohm.com/en/products/forming.html) | [中文](https://hx-ohm.com/products/forming.html)
 
-## Products
+## Interactive Engineering Tools & Cross-Reference
 
-- [Non-inductive wirewound resistor](https://hx-ohm.com/products-en.html): Low-inductance winding for high-frequency, pulse and high-stability circuits.
-- [Wirewound resistor](https://hx-ohm.com/products-en.html): Alloy wire on an insulated core for high power and industrial applications.
-- [RXM wirewound MELF resistor](https://hx-ohm.com/products-en.html): 0207–0411, 1Ω–100Ω, UL1412.
-- [Carbon film resistor](https://hx-ohm.com/products-en.html): Cost-efficient general-purpose through-hole resistors.
-- [Metal film resistor](https://hx-ohm.com/products-en.html): Low-noise, stable precision resistors.
-- [Metal oxide film resistor](https://hx-ohm.com/products-en.html): Heat-resistant, pulse-capable resistors.
-- [Lead forming and assembly](https://hx-ohm.com/products-en.html): Custom lead bending, forming and taping.
-- [High-power resistor](https://hx-ohm.com/products-en.html): Multiple body styles for power applications with demanding thermal loads.
+- [Power Derating Calculator, 4/5-Band Color Decoder & Yageo/Vishay/KOA Cross-Reference](https://hx-ohm.com/en/technical/tools.html) | [中文](https://hx-ohm.com/technical/tools.html)
+- [Multi-Series Power Derating, Temperature Rise (ΔT) & Pulse Overload Curves](https://hx-ohm.com/en/technical/derating-curves.html) | [中文](https://hx-ohm.com/technical/derating-curves.html)
+- [Full 7-Series Spec Matrix & IEC 60062 Color Code Reference](https://hx-ohm.com/en/technical/spec-matrix.html) | [中文](https://hx-ohm.com/technical/spec-matrix.html)
+- [Print-Ready Branded A4 PDF Datasheet Center](https://hx-ohm.com/en/technical/datasheets.html) | [中文](https://hx-ohm.com/technical/datasheets.html)
 
-## Capabilities
+## Industry Application Solutions
 
-- 8 automated resistor production lines.
-- Primary production equipment: 110 winding machines, 8 coating lines, 40 grooving machines, 37 welding machines and 24 forming machines; actual lead time and capacity depend on model mix, specifications and order schedule.
-- 4 core resistor families: wirewound, carbon film, metal film, metal oxide film.
-- Custom resistance, power, tolerance, lead forming, taping and packaging.
-- Quality documentation on request; certification scope and validity are confirmed per product and model before ordering.
-- ISO 9001, UL, CQC and RoHS/SVHC compliance information is published on the website; always verify the certificate for the exact part number.
+- [SMPS & Fast Charger Resistor BOM Solutions](https://hx-ohm.com/en/solutions/smps.html)
+- [EV Charger, Storage & Motor Drive Power Solutions](https://hx-ohm.com/en/solutions/ev-drives.html)
+- [LED Driver & Industrial Lighting UL 1412 Solutions](https://hx-ohm.com/en/solutions/led-lighting.html)
+- [Hi-Fi Audio & Amplifier Crossover Solutions](https://hx-ohm.com/en/solutions/audio-hifi.html)
+- [Smart Appliance & Metering Auto-Insertion Solutions](https://hx-ohm.com/en/solutions/appliances.html)
 
-## For agents
+## Engineering Application Notes (TechArticles)
 
-- [Markdown homepage](https://hx-ohm.com/index.md): Token-efficient Markdown representation of the homepage.
-- [Full site context](https://hx-ohm.com/llms-full.txt): Extended, verified company, product, quality and contact context for language models.
-- [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json): Discovery metadata for the site MCP endpoint.
-- [MCP endpoint](https://hx-ohm.com/mcp.php): Streamable HTTP MCP server (JSON-RPC) exposing read-only company, product and contact tools plus an RFQ preparation tool.
-- [AI usage preferences](https://hx-ohm.com/.well-known/ai.txt): AI crawler and usage preferences for this site.
-- [Machine-readable summary](https://hx-ohm.com/ai/summary.json): Site name, description, verified company links and available resources.
-- [FAQ JSON](https://hx-ohm.com/ai/faq.json): Structured answers to common product, quotation, certification and location questions.
-- [Service capabilities JSON](https://hx-ohm.com/ai/service.json): Custom resistor manufacturing, forming, taping and packaging capabilities.
-- [RSS updates](https://hx-ohm.com/feed.xml): Feed of the core public pages.
-- Request Markdown with `Accept: text/markdown` on the homepage.
-- The homepage registers WebMCP tools in browsers that support `navigator.modelContext.registerTool()`.
+- [AN-01: 1.2/50μs Lightning Surge Selection (KNP vs MOF vs Thick-Film)](https://hx-ohm.com/en/technical/notes/lightning-surge-knp-vs-mof.html)
+- [AN-02: RXM MELF SMT PCB Land Pattern & Anti-Roll Reflow Guidelines](https://hx-ohm.com/en/technical/notes/rxm-melf-land-pattern-reflow.html)
+- [AN-03: Wave-Solder Anti-Tilt Lead Forming Guide (M / F / FK / FBT)](https://hx-ohm.com/en/technical/notes/wave-solder-forming-m-f-fk.html)
+- [AN-04: Sealed Enclosure Thermal Rise (ΔT) & 50% Industrial Margin](https://hx-ohm.com/en/technical/notes/sealed-enclosure-thermal-derating.html)
+- [AN-05: Ayrton-Perry Non-Inductive NKNP Winding for HF MOSFET Sensing](https://hx-ohm.com/en/technical/notes/nknp-non-inductive-current-sense.html)
+- [AN-06: UL 1412 Flameproof Fusing & End-Product Safety Compliance](https://hx-ohm.com/en/technical/notes/ul1412-flameproof-fusing-safety.html)
 
-## Contact and quotations
+## Manufacturing, Quality & Export Logistics
 
-For a quotation, send the required resistance, power rating, tolerance, dimensions or assembly constraints, estimated quantity and target date to szxyhx@163.com, or use the RFQ form at https://hx-ohm.com/index.html#rfq. Specification and certification details must be confirmed in writing before an order.
+- [8-Step Process & IQC/IPQC/FQC/OQC Control Plan](https://hx-ohm.com/en/quality/process.html)
+- [Factory Equipment (110 Winders, 40 Trimmers, 37 Welders, 24 Formers) & SLA](https://hx-ohm.com/en/quality/equipment.html)
+- [Reliability Testing Lab (IEC 60115-1 / GB/T 5729) & 8D SLA](https://hx-ohm.com/en/quality/testing-lab.html)
+- [Certifications (ISO 9001, UL 1412, CQC) & RoHS 2.0 / REACH SVHC Matrix](https://hx-ohm.com/en/quality/certifications.html)
+- [T52/FBT/RXM Taping Drawings, Carton Matrix & Export Incoterms](https://hx-ohm.com/en/quality/packaging.html)
 
-## Terms
+## Contact & Batch BOM RFQ
 
-Content is for general information. Product specifications, certification scope, pricing and delivery terms are subject to a written quotation and confirmed datasheet. See https://hx-ohm.com/terms.html.
+For samples, datasheets, or multi-line BOM quotations, email sales@hx-ohm.com or use the Multi-Line BOM RFQ Builder at https://hx-ohm.com/contact-us.html#inquiry (English) or https://hx-ohm.com/contact.html#inquiry (Chinese).
 
-## Optional
+## Sitemap & Multilingual Coverage
 
-- [Privacy Policy](https://hx-ohm.com/terms.html#privacy)
-- [Sitemap](https://hx-ohm.com/sitemap.xml)
-- [MCP server card](https://hx-ohm.com/.well-known/mcp/server-card.json)
+- Full 9-language sitemap (`zh-CN`, `en`, `pt`, `es`, `fr`, `ar`, `ru`, `ko`, `ja`): https://hx-ohm.com/sitemap.xml

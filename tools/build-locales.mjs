@@ -147,6 +147,73 @@ const SUBPAGE_LEDES = {
   }
 };
 
+const SUBPAGE_SEO_TITLES = {
+  "tech-matrix": {
+    zh: "7大电阻系列参数矩阵与IEC 60062色环对照表",
+    en: "7-Series Resistor Spec Matrix & IEC 60062 Color Code Chart"
+  },
+  "tech-knp-cr": {
+    zh: "KNP绕线・NKNP无感与CR水泥电阻选型规则及浪涌计算",
+    en: "KNP Wirewound, NKNP Non-Inductive & CR Cement Selection Rules"
+  },
+  "tech-derating": {
+    zh: "电阻功率降额曲线(-55~275°C)、温升ΔT与单脉冲过载图谱",
+    en: "Resistor Power Derating Curves (-55 to 275°C), ΔT Rise & Pulse Load"
+  },
+  "tech-tools": {
+    zh: "电阻色环在线计算器・功率降额与Yageo/Vishay料号平替查询",
+    en: "Resistor Color Code Calculator, Power Derating & Yageo/Vishay Cross-Reference"
+  },
+  "tech-app-notes": {
+    zh: "电阻工程应用笔记：1.2/50μs浪涌、RXM贴片焊盘与波峰焊成型指南",
+    en: "Resistor Engineering Application Notes: Surge, RXM MELF Pads & Wave Forming"
+  },
+  "tech-datasheets": {
+    zh: "电阻器PDF规格书与工程承认书下载中心（CF/MF/MOF/KNP/RXM/CR）",
+    en: "Resistor PDF Datasheet & Approval Sheet Center (CF/MF/MOF/KNP/RXM/CR)"
+  },
+  "qual-process": {
+    zh: "电阻器8步制造工艺流程与IQC/IPQC/FQC/OQC抽样控制计划",
+    en: "8-Step Resistor Manufacturing Process & IQC/IPQC/OQC Control Plan"
+  },
+  "qual-equipment": {
+    zh: "电阻制造设备清单（110台绕线机/40台刻槽机）与打样量产交期SLA",
+    en: "Resistor Factory Equipment (110 Winders, 40 Trimmers) & Lead-Time SLA"
+  },
+  "qual-lab": {
+    zh: "电阻可靠性检测实验室：IEC 60115-1十项试验标准与8D响应",
+    en: "Resistor Reliability Testing Lab: IEC 60115-1 Standards & 8D SLA"
+  },
+  "qual-certs": {
+    zh: "ISO 9001・UL 1412不燃认证・CQC与RoHS 2.0/REACH合规清单",
+    en: "ISO 9001, UL 1412 Flameproof, CQC & RoHS 2.0 / REACH Compliance"
+  },
+  "qual-packaging": {
+    zh: "电阻编带尺寸图（T52/FBT/RXM卷盘）、外箱规范与外贸出口条款",
+    en: "Resistor Taping Drawings (T52/FBT/RXM Reel), Cartons & Export Logistics"
+  },
+  "sol-smps": {
+    zh: "开关电源与快充适配器电阻BOM方案（KNP抗浪涌/MOF吸收/UL1412）",
+    en: "SMPS & Fast Charger Resistor BOM Solutions (KNP Surge / MOF / UL1412)"
+  },
+  "sol-ev-drives": {
+    zh: "新能源充电桩与工业变频驱动大功率电阻方案（CR水泥预充制动）",
+    en: "EV Charger & Motor Drive Power Resistor Solutions (CR Cement Pre-Charge)"
+  },
+  "sol-led-lighting": {
+    zh: "LED驱动电源与工业照明电阻方案（UL1412贴片RXM/阻燃MOF）",
+    en: "LED Driver & Industrial Lighting Resistor Solutions (UL1412 RXM / MOF)"
+  },
+  "sol-audio-hifi": {
+    zh: "专业功放与高保真音响分频电阻方案（NKNP无感绕线/MF低噪）",
+    en: "Hi-Fi Audio & Amplifier Crossover Resistor Solutions (NKNP / MF)"
+  },
+  "sol-appliances": {
+    zh: "白色家电与智能电表自动插件电阻方案（FBT立式编带/FK防倾倒）",
+    en: "Smart Appliance & Metering Auto-Insertion Resistor Solutions (FBT / FK)"
+  }
+};
+
 const SUBPAGE_DEFS = [
   { key: "tech-matrix", section: "technical", path: "technical/spec-matrix.html" },
   { key: "tech-knp-cr", section: "technical", path: "technical/knp-cr-rules.html" },
@@ -154,6 +221,7 @@ const SUBPAGE_DEFS = [
   { key: "tech-tools", section: "technical", path: "technical/tools.html" },
   { key: "tech-app-notes", section: "technical", path: "technical/app-notes.html" },
   { key: "tech-datasheets", section: "technical", path: "technical/datasheets.html" },
+  ...APP_NOTES.map((note) => ({ key: `note-${note.slug}`, section: "notes", note, path: `technical/notes/${note.slug}.html` })),
   { key: "qual-process", section: "quality", path: "quality/process.html" },
   { key: "qual-equipment", section: "quality", path: "quality/equipment.html" },
   { key: "qual-lab", section: "quality", path: "quality/testing-lab.html" },
@@ -515,10 +583,12 @@ function renderOrgJsonLd() {
   };
 }
 
-function renderHead(L, pageKey, { title, description, pageType = "WebPage", breadcrumbLabel = "", parentBreadcrumb = null, preloadHero = false, assetPrefix = "../", productSchema = null }) {
+function renderHead(L, pageKey, { title, description, pageType = "WebPage", breadcrumbLabel = "", parentBreadcrumb = null, preloadHero = false, assetPrefix = "../", productSchema = null, ogImage = null, faqSchema = null, webAppSchema = null, articleSchema = null }) {
   const canonicalPath = ROUTE_MAP[pageKey][L.slug];
   const canonicalUrl = `${SITE}${canonicalPath}`;
   const homeUrl = `${SITE}${ROUTE_MAP.home[L.slug]}`;
+  const resolvedOgImg = ogImage || (productSchema ? productSchema.image : (preloadHero ? "hero-flagship.webp" : "og-cover.jpg"));
+  const ogImgUrl = `${SITE}/assets/images/${resolvedOgImg}${resolvedOgImg === "og-cover.jpg" ? `?v=${OG_VER}` : ""}`;
 
   const graph = [
     renderOrgJsonLd(),
@@ -575,6 +645,48 @@ function renderHead(L, pageKey, { title, description, pageType = "WebPage", brea
     });
   }
 
+  if (faqSchema && faqSchema.length) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      mainEntity: faqSchema.map(([q, a]) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a }
+      }))
+    });
+  }
+
+  if (webAppSchema) {
+    graph.push({
+      "@type": "WebApplication",
+      "@id": `${canonicalUrl}#webapp`,
+      name: webAppSchema.name,
+      description: webAppSchema.description,
+      url: canonicalUrl,
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      provider: { "@id": `${SITE}/#organization` }
+    });
+  }
+
+  if (articleSchema) {
+    graph.push({
+      "@type": "TechArticle",
+      "@id": `${canonicalUrl}#article`,
+      headline: articleSchema.headline,
+      description: articleSchema.description,
+      image: ogImgUrl,
+      inLanguage: L.lang,
+      datePublished: "2026-04-01",
+      dateModified: DATE_MODIFIED,
+      author: { "@id": `${SITE}/#organization` },
+      publisher: { "@id": `${SITE}/#organization` },
+      mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` }
+    });
+  }
+
   const ldJson = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2);
   const altOg = LANG_MENU.filter((m) => m.key !== L.slug)
     .map((m) => `  <meta property="og:locale:alternate" content="${m.og}">`)
@@ -598,7 +710,7 @@ ${renderHreflangBlock(pageKey)}
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${canonicalUrl}">
-  <meta property="og:image" content="${SITE}/assets/images/og-cover.jpg?v=${OG_VER}">
+  <meta property="og:image" content="${ogImgUrl}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="${esc(title)}">
@@ -607,7 +719,7 @@ ${altOg}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
-  <meta name="twitter:image" content="${SITE}/assets/images/og-cover.jpg?v=${OG_VER}">
+  <meta name="twitter:image" content="${ogImgUrl}">
   <link rel="icon" href="${assetPrefix}assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="${assetPrefix}assets/images/logo-512.png">
   <script type="application/ld+json">
@@ -2065,6 +2177,8 @@ ${relRows.map(([item, cond, crit, scope]) => `                <tr><td><strong>${
     breadcrumbLabel: meta.code,
     parentBreadcrumb: { name: L.nav.products, url: productsUrl },
     assetPrefix,
+    ogImage: meta.img,
+    faqSchema: pd.faqs[dLang],
     productSchema: { name: titleText, description: leadText, image: meta.img, code: meta.code }
   })}
 <body class="flagship-page">
@@ -2241,28 +2355,42 @@ function renderSubPage(L, def) {
   const m = NAV_MENUS[L.slug];
   const ui = m.ui;
   const arrow = L.dir === "rtl" ? "←" : "→";
-  const assetPrefix = L.slug === "zh" ? "../" : "../../";
+  const depth = (L.slug === "zh" ? 0 : 1) + def.path.split("/").length - 1;
+  const assetPrefix = "../".repeat(depth);
   const isZhEn = L.slug === "zh" || L.slug === "en";
   const isTech = def.section === "technical";
   const isSol = def.section === "solutions";
+  const isNote = def.section === "notes";
   const sNav = SOLUTIONS_NAV[L.slug] || SOLUTIONS_NAV.en;
   const v19 = V19_NAV[L.slug] || V19_NAV.en;
-  const parentName = isSol ? sNav.label : isTech ? L.nav.technical : L.nav.quality;
-  const parentUrl = isSol ? ROUTE_MAP["sol-smps"][L.slug] : ROUTE_MAP[def.section][L.slug];
+  const dLang = L.slug === "zh" ? "zh" : "en";
+  const parentName = isNote ? v19.appNotes[1] : isSol ? sNav.label : isTech ? L.nav.technical : L.nav.quality;
+  const parentUrl = isNote ? ROUTE_MAP["tech-app-notes"][L.slug] : isSol ? ROUTE_MAP["sol-smps"][L.slug] : ROUTE_MAP[def.section][L.slug];
   const contactUrl = ROUTE_MAP.contact[L.slug];
 
-  const menuList = isSol
-    ? sNav.items
-    : isTech
-      ? [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
-      : [...m.qualityItems, v19.packaging];
-  const [, titleText, shortSubDesc] = menuList.find(([k]) => k === def.key);
-  const richLede = SUBPAGE_LEDES[def.key] ? SUBPAGE_LEDES[def.key][L.slug === "zh" ? "zh" : "en"] : shortSubDesc;
-  const subDesc = (L.slug === "zh" || L.slug === "en") ? richLede : `${shortSubDesc} — ${richLede}`;
-  const pageTitle = `${titleText} | ${L.brandName}`;
+  let titleText = "";
+  let subDesc = "";
+  let pageTitle = "";
+
+  if (isNote) {
+    titleText = def.note.title[dLang];
+    subDesc = def.note.summary[dLang];
+    pageTitle = `${titleText} | ${L.brandName}`;
+  } else {
+    const menuList = isSol
+      ? sNav.items
+      : isTech
+        ? [...m.techItems, sNav.toolsMenu, v19.appNotes, v19.datasheets]
+        : [...m.qualityItems, v19.packaging];
+    const [, rawTitle, shortSubDesc] = menuList.find(([k]) => k === def.key);
+    titleText = rawTitle;
+    const richLede = SUBPAGE_LEDES[def.key] ? SUBPAGE_LEDES[def.key][dLang] : shortSubDesc;
+    subDesc = (L.slug === "zh" || L.slug === "en") ? richLede : `${shortSubDesc} — ${richLede}`;
+    const seoTitle = SUBPAGE_SEO_TITLES[def.key] ? SUBPAGE_SEO_TITLES[def.key][dLang] : titleText;
+    pageTitle = `${(L.slug === "zh" || L.slug === "en") ? seoTitle : `${titleText} · ${seoTitle}`} | ${L.brandName}`;
+  }
 
   const dUi = DEEP_UI[L.slug] || DEEP_UI.en;
-  const dLang = L.slug === "zh" ? "zh" : "en";
   let bodySections = "";
 
   if (def.key === "tech-matrix") {
@@ -2963,6 +3091,7 @@ ${otherSols.map(([rk, t, s]) => `          <article class="fx-card"><div class="
 ${n.body[dLang].map((p) => `            <p>${esc(p)}</p>`).join("\n")}
           </div>${tableBlock}
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="${ROUTE_MAP[`note-${n.slug}`][L.slug]}"><span>${isZh ? "阅读独立专题全文" : "Read Standalone Article"}</span><span aria-hidden="true">${arrow}</span></a>
             <a class="fx-product-link" href="${prodHref}"><span>${isZh ? "查看相关华星电阻规格页" : "View Related Product Datasheet"}</span><span aria-hidden="true">${arrow}</span></a>
             <a class="fx-product-link" href="${ROUTE_MAP["tech-tools"][L.slug]}"><span>${esc(sNav.toolsMenu[1])}</span><span aria-hidden="true">${arrow}</span></a>
           </div>
@@ -3075,14 +3204,74 @@ ${PACKAGING_DATA.storageCards[dLang].map(([k, t, d]) => `          <article clas
         </div>
       </div>
     </section>`;
+  } else if (isNote) {
+    const n = def.note;
+    const isZh = dLang === "zh";
+    const prodHref = ROUTE_MAP[`product-${n.productSlug}`][L.slug];
+    const mediaBlock = n.media
+      ? `\n        <div class="fx-an-media${n.media.photo ? " fx-an-media--photo" : ""}" style="margin-top:0"><img src="${assetPrefix}assets/images/${n.media.img}" alt="${esc(n.title[dLang])}" width="${n.media.w}" height="${n.media.h}" fetchpriority="high" decoding="async"></div>`
+      : "";
+    const tableBlock = n.tableHeads
+      ? `\n        <div class="fx-table-wrap" style="margin-top:24px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><caption>${esc(n.code)}</caption><thead><tr>${n.tableHeads[dLang].map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${n.tableRows.map((r) => `<tr><td><strong>${esc(r[0])}</strong></td>${r.slice(1).map((c, idx) => `<td class="${idx === 0 ? "fx-mono" : ""}" data-label="${esc(n.tableHeads[dLang][idx + 1])}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`
+      : "";
+    const siblingNotes = APP_NOTES.filter((x) => x.slug !== n.slug);
+    bodySections = `    <section class="fx-section fx-section--white">
+      <div class="fx-shell">
+        <article class="fx-an-article" style="margin-bottom:0">${mediaBlock}
+          <div class="fx-an-prose" style="margin-top:24px">
+${n.body[dLang].map((p) => `            <p>${esc(p)}</p>`).join("\n")}
+          </div>${tableBlock}
+          <div class="fx-an-foot">
+            <a class="fx-btn fx-btn--primary" href="${prodHref}"><span>${isZh ? "查看推荐华星产品规格页" : "View Recommended Product Datasheet"}</span><span aria-hidden="true">${arrow}</span></a>
+            <a class="fx-product-link" href="${ROUTE_MAP["tech-tools"][L.slug]}"><span>${esc(sNav.toolsMenu[1])}</span><span aria-hidden="true">${arrow}</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">${esc(v19.appNotes[1])}</p>
+            <h2 class="fx-h2">${isZh ? "继续阅读更多工程应用笔记" : "More Engineering Application Notes"}</h2>
+          </div>
+        </div>
+        <div class="fx-an-toc" style="margin-bottom:0">
+${siblingNotes.map((sn) => `          <a href="${ROUTE_MAP[`note-${sn.slug}`][L.slug]}"><span>${esc(sn.code)}</span><strong>${esc(sn.title[dLang])}</strong></a>`).join("\n")}
+        </div>
+      </div>
+    </section>`;
   }
+
+  const ogMap = {
+    "tech-matrix": "studio-power-load.webp",
+    "tech-knp-cr": "studio-power-load.webp",
+    "tech-derating": "studio-lab.webp",
+    "tech-tools": "studio-smps-board.webp",
+    "tech-app-notes": "studio-smps-board.webp",
+    "tech-datasheets": "studio-qc-audit.webp",
+    "qual-process": "studio-factory.webp",
+    "qual-equipment": "studio-factory.webp",
+    "qual-lab": "studio-lab.webp",
+    "qual-certs": "studio-qc-audit.webp",
+    "qual-packaging": "studio-packaging-export.webp"
+  };
+  const pageOgImg = isNote
+    ? (def.note.media && def.note.media.photo ? def.note.media.img : "studio-smps-board.webp")
+    : isSol
+      ? SOLUTIONS_CONTENT[def.slug].banner
+      : (ogMap[def.key] || "og-cover.jpg");
 
   return `${renderHead(L, def.key, {
     title: pageTitle,
     description: subDesc,
     breadcrumbLabel: titleText,
     parentBreadcrumb: { name: parentName, url: parentUrl },
-    assetPrefix
+    assetPrefix,
+    ogImage: pageOgImg,
+    faqSchema: def.key === "tech-derating" ? SUBPAGE_DEEP.deratingFaqs[dLang] : null,
+    webAppSchema: def.key === "tech-tools" ? { name: titleText, description: subDesc } : null,
+    articleSchema: isNote ? { headline: titleText, description: subDesc } : null
   })}
 <body class="flagship-page">
 ${renderHeader(L, def.key, null, assetPrefix)}

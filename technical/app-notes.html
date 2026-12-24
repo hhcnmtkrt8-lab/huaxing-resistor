@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>工程应用笔记 | 咸阳华星</title>
+  <title>电阻工程应用笔记：1.2/50μs浪涌、RXM贴片焊盘与波峰焊成型指南 | 咸阳华星</title>
   <meta name="description" content="汇总 6 篇一线硬件工程师实战应用笔记：覆盖 1.2/50μs 雷击浪涌选型、RXM 贴片焊盘设计、波峰焊成型防浮高、密闭温升避坑与无感采样。">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#090b0e">
@@ -22,13 +22,13 @@
   <link rel="alternate" type="application/rss+xml" title="Xianyang Huaxing site updates" href="https://hx-ohm.com/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Xianyang Huaxing">
-  <meta property="og:title" content="工程应用笔记 | 咸阳华星">
+  <meta property="og:title" content="电阻工程应用笔记：1.2/50μs浪涌、RXM贴片焊盘与波峰焊成型指南 | 咸阳华星">
   <meta property="og:description" content="汇总 6 篇一线硬件工程师实战应用笔记：覆盖 1.2/50μs 雷击浪涌选型、RXM 贴片焊盘设计、波峰焊成型防浮高、密闭温升避坑与无感采样。">
   <meta property="og:url" content="https://hx-ohm.com/technical/app-notes.html">
-  <meta property="og:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta property="og:image" content="https://hx-ohm.com/assets/images/studio-smps-board.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="工程应用笔记 | 咸阳华星">
+  <meta property="og:image:alt" content="电阻工程应用笔记：1.2/50μs浪涌、RXM贴片焊盘与波峰焊成型指南 | 咸阳华星">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
@@ -39,9 +39,9 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="工程应用笔记 | 咸阳华星">
+  <meta name="twitter:title" content="电阻工程应用笔记：1.2/50μs浪涌、RXM贴片焊盘与波峰焊成型指南 | 咸阳华星">
   <meta name="twitter:description" content="汇总 6 篇一线硬件工程师实战应用笔记：覆盖 1.2/50μs 雷击浪涌选型、RXM 贴片焊盘设计、波峰焊成型防浮高、密闭温升避坑与无感采样。">
-  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/og-cover.jpg?v=20261223">
+  <meta name="twitter:image" content="https://hx-ohm.com/assets/images/studio-smps-board.webp">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/images/logo-512.png">
   <script type="application/ld+json">
@@ -101,7 +101,7 @@
       "@type": "WebPage",
       "@id": "https://hx-ohm.com/technical/app-notes.html#webpage",
       "url": "https://hx-ohm.com/technical/app-notes.html",
-      "name": "工程应用笔记 | 咸阳华星",
+      "name": "电阻工程应用笔记：1.2/50μs浪涌、RXM贴片焊盘与波峰焊成型指南 | 咸阳华星",
       "description": "汇总 6 篇一线硬件工程师实战应用笔记：覆盖 1.2/50μs 雷击浪涌选型、RXM 贴片焊盘设计、波峰焊成型防浮高、密闭温升避坑与无感采样。",
       "inLanguage": "zh-CN",
       "isPartOf": {
@@ -293,6 +293,7 @@
           </div>
           <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr><th>对比维度</th><th>KNP / RX21 绕线</th><th>MOF / RY 氧化膜</th><th>普通 2512 厚膜片阻</th></tr></thead><tbody><tr><td><strong>1ms Pulse Factor</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">100× – 160× PR</td><td class="" data-label="MOF / RY 氧化膜">25× – 35× PR</td><td class="" data-label="普通 2512 厚膜片阻">5× – 10× PR</td></tr><tr><td><strong>1.2/50μs 2kV Surge</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">PASS (ΔR ≤ ±2%)</td><td class="" data-label="MOF / RY 氧化膜">PASS (≥2W, ΔR ≤ ±5%)</td><td class="" data-label="普通 2512 厚膜片阻">High Risk of Open</td></tr><tr><td><strong>Flameproof (UL 1412)</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">Yes (Silicone Coat)</td><td class="" data-label="MOF / RY 氧化膜">Yes (Inorganic Coat)</td><td class="" data-label="普通 2512 厚膜片阻">No (Epoxy/Glass)</td></tr><tr><td><strong>Recommended Role</strong></td><td class="fx-mono" data-label="KNP / RX21 绕线">AC Inrush / Lightning</td><td class="" data-label="MOF / RY 氧化膜">HV RCD Snubber</td><td class="" data-label="普通 2512 厚膜片阻">Low-Energy Signal</td></tr></tbody></table></div></div>
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="/technical/notes/lightning-surge-knp-vs-mof.html"><span>阅读独立专题全文</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/products/knp.html"><span>查看相关华星电阻规格页</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
           </div>
@@ -308,6 +309,7 @@
           </div>
           <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr><th>RXM 封装</th><th>焊盘间距 A (mm)</th><th>单焊盘长 B (mm)</th><th>焊盘宽 C (mm)</th><th>钢网推荐厚度</th></tr></thead><tbody><tr><td><strong>RXM 0207</strong></td><td class="fx-mono" data-label="焊盘间距 A (mm)">3.0 – 3.4</td><td class="" data-label="单焊盘长 B (mm)">1.8 – 2.2</td><td class="" data-label="焊盘宽 C (mm)">2.4 – 2.8</td><td class="" data-label="钢网推荐厚度">0.12 – 0.15 mm</td></tr><tr><td><strong>RXM 0309</strong></td><td class="fx-mono" data-label="焊盘间距 A (mm)">5.4 – 5.8</td><td class="" data-label="单焊盘长 B (mm)">2.2 – 2.6</td><td class="" data-label="焊盘宽 C (mm)">3.2 – 3.6</td><td class="" data-label="钢网推荐厚度">0.15 mm</td></tr><tr><td><strong>RXM 0410</strong></td><td class="fx-mono" data-label="焊盘间距 A (mm)">6.6 – 7.0</td><td class="" data-label="单焊盘长 B (mm)">2.4 – 2.8</td><td class="" data-label="焊盘宽 C (mm)">4.0 – 4.4</td><td class="" data-label="钢网推荐厚度">0.15 mm</td></tr><tr><td><strong>RXM 0411</strong></td><td class="fx-mono" data-label="焊盘间距 A (mm)">7.8 – 8.2</td><td class="" data-label="单焊盘长 B (mm)">2.6 – 3.0</td><td class="" data-label="焊盘宽 C (mm)">4.4 – 4.8</td><td class="" data-label="钢网推荐厚度">0.15 – 0.18 mm</td></tr></tbody></table></div></div>
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="/technical/notes/rxm-melf-land-pattern-reflow.html"><span>阅读独立专题全文</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/products/rxm.html"><span>查看相关华星电阻规格页</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
           </div>
@@ -324,6 +326,7 @@
           </div>
           <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr><th>成型脚型</th><th>推荐场景</th><th>距板间隙</th><th>防波峰焊浮高</th></tr></thead><tbody><tr><td><strong>M Horizontal</strong></td><td class="fx-mono" data-label="推荐场景">Low-profile enclosure, vibration</td><td class="" data-label="距板间隙">1.0 – 3.0 mm</td><td class="" data-label="防波峰焊浮高">Standard</td></tr><tr><td><strong>F Vertical</strong></td><td class="fx-mono" data-label="推荐场景">Compact board footprint</td><td class="" data-label="距板间隙">2.0 – 3.0 mm</td><td class="" data-label="防波峰焊浮高">Standard</td></tr><tr><td><strong>FK Inner-Kink</strong></td><td class="fx-mono" data-label="推荐场景">2W–5W hot resistors on wave line</td><td class="" data-label="距板间隙">3.0 – 6.0 mm</td><td class="" data-label="防波峰焊浮高">Excellent</td></tr><tr><td><strong>FBT Radial Tape</strong></td><td class="fx-mono" data-label="推荐场景">High-volume radial AI machines</td><td class="" data-label="距板间隙">3.0 – 5.0 mm</td><td class="" data-label="防波峰焊浮高">Excellent</td></tr></tbody></table></div></div>
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="/technical/notes/wave-solder-forming-m-f-fk.html"><span>阅读独立专题全文</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/products/forming.html"><span>查看相关华星电阻规格页</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
           </div>
@@ -339,6 +342,7 @@
             <p>正确做法：直接升级至 3W（或 3WS）档位，使实际负载率降至 40%，表面温升 ΔT 骤降至 ~50°C，整机 MTBF 寿命提升 3 倍以上。</p>
           </div>
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="/technical/notes/sealed-enclosure-thermal-derating.html"><span>阅读独立专题全文</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/products/cr.html"><span>查看相关华星电阻规格页</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
           </div>
@@ -353,6 +357,7 @@
             <p>NKNP 无感绕线电阻采用 Ayrton-Perry 交叉双向并绕工艺：将两根等长合金丝沿相反螺旋方向紧密绕在同一根瓷棒上并并联焊于两端帽。工作时两股等大电流产生的轴向磁场方向相反、相互抵消，使残余电感骤降至极低水平，兼具线绕电阻的高浪涌能力与纯阻高频响应。</p>
           </div>
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="/technical/notes/nknp-non-inductive-current-sense.html"><span>阅读独立专题全文</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/products/nknp.html"><span>查看相关华星电阻规格页</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
           </div>
@@ -367,6 +372,7 @@
             <p>华星 MOF 金属氧化膜、KNP 阻燃绕线与 RXM 双帽 MELF 均采用多道高温烧结的无机阻燃硅酮涂漆：在异常大过载下，内部金属膜或合金丝在漆层保护下迅速熔断形成干净开路，外部涂漆不起明火、不喷溅灼热颗粒，顺利通过 UL 1412 不燃性试验。</p>
           </div>
           <div class="fx-an-foot">
+            <a class="fx-product-link" href="/technical/notes/ul1412-flameproof-fusing-safety.html"><span>阅读独立专题全文</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/products/mof.html"><span>查看相关华星电阻规格页</span><span aria-hidden="true">→</span></a>
             <a class="fx-product-link" href="/technical/tools.html"><span>在线选型工具</span><span aria-hidden="true">→</span></a>
           </div>
