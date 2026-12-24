@@ -35,7 +35,7 @@ import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_S
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "25";
+const CSS_VER = "26";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -279,6 +279,20 @@ for (const def of SUBPAGE_DEFS) {
     ko: `/ko/${def.path}`,
     ja: `/ja/${def.path}`
   };
+}
+
+const PHOTO_UPGRADE_MAP = {
+  "series-cf.webp": "studio-packaging-export.webp",
+  "series-mf.webp": "pillar-film-melf.webp",
+  "series-mof.webp": "studio-smps-board.webp",
+  "series-knp.webp": "studio-power-load.webp",
+  "series-nknp.webp": "studio-audio-amp.webp",
+  "series-rxm.webp": "studio-led-melf.webp",
+  "series-cr.webp": "studio-ev-power.webp",
+  "pillar-wirewound.webp": "studio-power-load.webp"
+};
+function upgradeImg(name) {
+  return PHOTO_UPGRADE_MAP[name] || name;
 }
 
 const RXM_ROWS = [
@@ -901,7 +915,7 @@ function renderHome(L) {
   const pillarsHtml = h.pillars
     .map(
       (p) => `          <article class="fx-pillar-card" data-jump-filter="${esc(p.filter)}" tabindex="0" role="link">
-            <div class="fx-pillar-frame"><img src="../assets/images/${esc(p.img)}" alt="${esc(p.alt)}" width="1152" height="864" loading="lazy" decoding="async"></div>
+            <div class="fx-pillar-frame"><img src="../assets/images/${esc(upgradeImg(p.img))}" alt="${esc(p.alt)}" width="1280" height="720" loading="lazy" decoding="async"></div>
             <div class="fx-pillar-body">
               <div class="fx-pillar-meta"><span>${esc(p.metaL)}</span><span>${esc(p.metaR)}</span></div>
               <h3>${esc(p.title)}</h3>
@@ -1179,7 +1193,7 @@ function renderProducts(L) {
     .map((slug) => {
       const meta = PRODUCT_META[slug];
       const row = L.seriesRows.find((r) => r.id === `series-${slug}`);
-      const cardData = p.cards.find((c) => c.img === meta.img);
+      const cardData = p.cards.find((c) => upgradeImg(c.img) === meta.img);
       const detailHref = ROUTE_MAP[`product-${slug}`][L.slug];
       const desc = cardData ? cardData.desc : `${row.construction} · ${row.power} · ${row.resistance}`;
       const tags = cardData ? cardData.tags : [row.power, row.resistance, row.tol.split(";")[0]];
@@ -2031,7 +2045,7 @@ function renderProductDetail(L, pSlug) {
     titleText = pSlug === "forming" ? ui.oemTitle : m.productsItems[pSlug][0];
     const cardMatch = pSlug === "forming"
       ? { desc: ui.oemDesc }
-      : L.products.cards.find((c) => c.img === meta.img);
+      : L.products.cards.find((c) => upgradeImg(c.img) === meta.img);
     leadText = cardMatch ? cardMatch.desc : (row ? `${row.construction} · ${row.power} · ${row.resistance}` : ui.oemDesc);
     highlights = pSlug === "forming"
       ? L.home.formingCards.slice(0, 3)
@@ -3722,6 +3736,12 @@ function patchRootPages() {
     );
     html = html.replace(/<span>·<\/span><a href="llms\.txt">llms\.txt<\/a>/g, "");
     html = html.replace(/szxyhx@163\.com/g, "sales@hx-ohm.com");
+
+    // Upgrade legacy 2D brochure illustrations & off-brand golden aluminum pillar to photorealistic studio photography
+    for (const [oldImg, newImg] of Object.entries(PHOTO_UPGRADE_MAP)) {
+      html = html.replace(new RegExp(`assets/images/${oldImg.replace(".", "\\.")}`, "g"), `assets/images/${newImg}`);
+    }
+    html = html.replace(/width="655" height="491"/g, 'width="1280" height="720"');
 
     // Upgrade about gallery images to modern studio renders
     if (cfg.file === "about.html" || cfg.file === "about-us.html") {

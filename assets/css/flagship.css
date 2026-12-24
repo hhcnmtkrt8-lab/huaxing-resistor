@@ -3714,6 +3714,94 @@ html[dir="rtl"] .fx-page-lede {
   color: rgba(255, 255, 255, 0.72);
 }
 
+/* ==========================================================================
+   PHOTOGRAPHY, ASPECT-RATIO & TACTILE FINISH OVERHAUL v26
+   Eliminates 21:9 / 4:3 destructive cropping and upgrades studio vitrine framing.
+   ========================================================================== */
+
+/* 1. Native 16:9 Architectural Vitrine Banners (no more 21:9 top/bottom chopping) */
+.fx-visual-banner {
+  padding: 8px;
+  border-radius: 16px;
+  background: linear-gradient(155deg, #171c26 0%, #0e1218 100%);
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  box-shadow: 0 24px 56px -22px rgba(11, 14, 20, 0.34);
+}
+.fx-visual-banner img {
+  aspect-ratio: 16 / 9;
+  max-height: 540px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.03) saturate(1.05);
+}
+.fx-an-media--photo {
+  padding: 6px;
+  background: #14181f;
+  border-radius: 14px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+}
+.fx-an-media--photo img {
+  aspect-ratio: 16 / 9;
+  max-height: 460px;
+  border-radius: 9px;
+  object-fit: cover;
+  filter: contrast(1.03) saturate(1.05);
+}
+
+/* 2. Dark Obsidian Hardware Showcase Vitrine on All 72 Product Detail Pages */
+.fx-pd-stage {
+  padding: 12px;
+  background: linear-gradient(155deg, #171c26 0%, #0d1117 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  box-shadow: 0 32px 68px -18px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+.fx-pd-stage img {
+  aspect-ratio: 16 / 10;
+  border-radius: 10px;
+  object-fit: cover;
+  filter: contrast(1.03) saturate(1.05);
+}
+.fx-pd-badges {
+  margin-top: 12px;
+}
+.fx-pd-badges span {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f4b288;
+  font-weight: 600;
+}
+
+/* 3. Unified 16:10 Studio Aspect Ratio for Product Cards, Pillars, Gallery & Thumbnails */
+.fx-product-media,
+.fx-pillar-frame,
+.fx-gallery-item,
+.fx-ds-thumb,
+.fx-sol-mini-img {
+  aspect-ratio: 16 / 10;
+  background: #12161e;
+}
+.fx-product-media img,
+.fx-pillar-frame img,
+.fx-gallery-item img,
+.fx-ds-thumb img,
+.fx-sol-mini-img img,
+.fx-media-frame img {
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.03) saturate(1.05);
+}
+.fx-media-frame {
+  padding: 6px;
+  background: #14181f;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+}
+.fx-media-frame img {
+  border-radius: 10px;
+}
+
 /* ---------- Clean Branded A4 PDF Print Stylesheet ---------- */
 @media print {
   .fx-header,
