@@ -34,7 +34,7 @@ import { V19_NAV, APP_NOTES, PACKAGING_DATA } from "./i18n-data/knowledge-data.m
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "19";
+const CSS_VER = "20";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
