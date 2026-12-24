@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=20">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=22">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Перейти к основному содержанию</a>
@@ -285,6 +285,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-01 · SURGE PROTECTION</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">Input lightning surges and bulk-capacitor inrush are the #1 cause of resistor field failures in SMPS and outdoor lighting. This note compares physical thermal mass and pulse endurance across technologies.</p>
+          <div class="fx-an-media fx-an-media--photo"><img src="../../assets/images/studio-smps-board.webp" alt="1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD" width="1280" height="720" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>Standard 2512 thick-film SMD chips rely on a 10–15μm resistive paste layer with minimal thermal mass. Under a 1.2/50μs (1kV–4kV) lightning surge, localized hot spots vaporize the trimmed path, causing &gt;10% drift or catastrophic open-circuit failure.</p>
             <p>By contrast, KNP / RX21 wirewound resistors wind heavy-gauge NiCr/CuNi alloy wire onto a high-conductivity alumina core, offering 10–100× higher active thermal mass. Transient energy distributes uniformly along the wire, sustaining 20×–100× rated power over 10μs–10ms pulses.</p>
@@ -300,6 +301,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-02 · SMT REFLOW &amp; LAND PATTERN</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">RXM Dual-Cap MELF SMT PCB Land Pattern &amp; Anti-Roll Reflow Guidelines</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">RXM MELF resistors combine wirewound surge endurance with automated SMT pick-and-place, requiring proper land pattern geometry and reflow control to prevent rolling or tombstoning.</p>
+          <div class="fx-an-media fx-an-media--photo"><img src="../../assets/images/studio-led-melf.webp" alt="RXM Dual-Cap MELF SMT PCB Land Pattern &amp; Anti-Roll Reflow Guidelines" width="1280" height="720" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>Because RXM is cylindrical, oversized pads or uneven solder mask under the body can cause lateral rolling during reflow. Use symmetric rectangular/notched pads with balanced thermal relief on connected copper planes.</p>
             <p>Pb-free reflow profile: soak at 150–180°C for 60–120s, time above liquidus (&gt;217°C) 40–60s, peak temperature 255–260°C for ≤10s. Use 0.12–0.15mm stencil thickness for clean fillets reaching ≥1/3 of cap height.</p>
@@ -314,6 +316,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-03 · WAVE SOLDERING &amp; FORMING</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">Eliminating Wave-Solder Tilt &amp; Board Scorching: M / F / FK Lead Forming Guide</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">Manual lead bending causes inconsistent pitch, wave-solder floating, and FR-4 board scorching. Specifying factory pre-formed profiles solves mechanical seating and thermal clearance in one step.</p>
+          <div class="fx-an-media"><img src="../../assets/images/forming-guide.svg" alt="Eliminating Wave-Solder Tilt &amp; Board Scorching: M / F / FK Lead Forming Guide" width="960" height="260" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>1. Horizontal M-Type: Maintain ≥2.0mm straight lead clearance from the end cap before the bend radius; bending flush against the cap risks cracking the coating or loosening the weld.</p>
             <p>2. Vertical FK Standoff Kink: A precision stamped kink seats cleanly on the PCB hole rim, locking body elevation at 3.0–5.0mm. It eliminates wave-solder tilting while creating an air gap that prevents 2W–5W bodies from browning FR-4 laminates.</p>
@@ -329,6 +332,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-04 · THERMAL MANAGEMENT</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">Sealed Enclosure Thermal Rise (ΔT): Why 70°C Curves Require a 50% Industrial Margin</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">Sizing resistors at 25°C bench air often leads to solder fatigue and dried electrolytic capacitors inside sealed enclosures. Designing to true local Ta and 50% margin prevents thermal field failures.</p>
+          <div class="fx-an-media"><img src="../../assets/images/thermal-pulse-curves.svg" alt="Sealed Enclosure Thermal Rise (ΔT): Why 70°C Curves Require a 50% Industrial Margin" width="1080" height="440" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>Worked Example: A 2W MOF resistor dissipates 1.2W continuously inside a sealed adapter where local internal air reaches Ta = 90°C. Derating linearly from 70°C to 235°C yields (235−90)/(235−70) = 87.9% allowable load (1.76W max).</p>
             <p>Although 1.2W &lt; 1.76W appears safe on paper, 68% utilization pushes surface ΔT to ~85°C—an absolute surface temperature of 175°C, hot enough to dry out nearby 105°C electrolytic capacitors.</p>
@@ -343,6 +347,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-05 · NON-INDUCTIVE PHYSICS</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">Why High-Frequency MOSFET Current Sensing Requires Non-Inductive NKNP Winding</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">At 65–300kHz switching frequencies, microhenry parasitic inductance in standard helical wirewound resistors creates severe L·di/dt spikes. Learn how NKNP's bifilar winding cancels magnetic flux.</p>
+          <div class="fx-an-media fx-an-media--photo"><img src="../../assets/images/studio-audio-amp.webp" alt="Why High-Frequency MOSFET Current Sensing Requires Non-Inductive NKNP Winding" width="1280" height="720" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>During a fast 10A/50ns switching transition (di/dt = 200 A/μs), just 0.5μH of parasitic inductance generates a massive L·di/dt voltage spike across the sense pin—triggering false PWM over-current protection (OCP) or ringing.</p>
             <p>NKNP utilizes Ayrton-Perry opposing bifilar windings: two equal alloy wires are wound in opposite helical directions on the same ceramic core and terminated in parallel. Their opposing magnetic fields cancel out, preserving wirewound pulse ruggedness with near-pure resistive HF response.</p>
@@ -356,6 +361,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-06 · UL 1412 SAFETY COMPLIANCE</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">UL 1412 Flameproof Safety Mechanism: Passing End-Product Safety Audits</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">End-product safety audits (IEC 62368-1 / UL 60950) mandate single-fault short-circuit testing. Understand how inorganic flameproof coatings and controlled open-circuit fusing eliminate fire hazards.</p>
+          <div class="fx-an-media"><img src="../../assets/images/resistor-cutaway.svg" alt="UL 1412 Flameproof Safety Mechanism: Passing End-Product Safety Audits" width="1080" height="380" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>When a bridge rectifier or primary MOSFET fails short, the input resistor experiences 5×–50× fault overload. Conventional organic-epoxy resistors flame, smoke heavily, and drop glowing embers that fail IEC 62368-1 / UL cheesecloth ignition tests.</p>
             <p>Huaxing MOF, KNP, and RXM MELF utilize multi-layer high-temp inorganic silicone flameproof coatings: under fault overload, the internal resistive element fuses cleanly to an open circuit inside the intact flameproof shell—zero flame, zero glowing drips, compliant with UL 1412.</p>

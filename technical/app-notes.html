@@ -153,7 +153,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=20">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=22">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -285,6 +285,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-01 · SURGE PROTECTION</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">在开关电源与户外照明输入端，雷击浪涌与母线大电容开机冲击是导致电阻早期失效的首要原因。本文从物理热容与脉冲能量密度出发，给出可落地的工程选型准则。</p>
+          <div class="fx-an-media fx-an-media--photo"><img src="../assets/images/studio-smps-board.webp" alt="1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比" width="1280" height="720" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>普通 2512 厚膜贴片电阻的电阻浆料厚度仅约 10–15μm，受限于微小的有效截面积，在面对 1.2/50μs（1kV–4kV）标准雷击组合波时，极易在毫秒级时间内发生局部热点汽化，导致阻值永久性漂移（&gt;±10%）甚至爆裂开路。</p>
             <p>相比之下，KNP / RX21 绕线电阻采用实心高导热瓷棒与较粗的镍铬/康铜合金丝，有效导电截面积与金属热容比薄膜电阻高出 1–2 个数量级。瞬态浪涌热量能沿整根合金丝均匀分布并快速导入瓷棒，因此在 10μs–10ms 区间可承受 20× 至 100× 额定功率的单脉冲过载。</p>
@@ -300,6 +301,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-02 · SMT REFLOW &amp; LAND PATTERN</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">RXM 双帽 MELF 贴片电阻 PCB 推荐焊盘（Land Pattern）与防滚动指南</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">RXM 晶圆贴片电阻兼具绕线抗浪涌与全自动 SMT 效率，但圆柱外形要求合理的焊盘开窗与回流曲线，避免贴装滚动、立碑或虚焊。</p>
+          <div class="fx-an-media fx-an-media--photo"><img src="../assets/images/studio-led-melf.webp" alt="RXM 双帽 MELF 贴片电阻 PCB 推荐焊盘（Land Pattern）与防滚动指南" width="1280" height="720" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>由于 RXM 为圆柱体结构，在高速贴片机贴装及回流焊锡膏熔融瞬间，若焊盘过宽或丝印油墨不平整，元件可能出现轻微横向滚动。推荐在两个焊盘内侧采用标准圆弧/矩形焊盘对称设计，并确保两焊盘下方走线铜箔对称以均衡热容。</p>
             <p>无铅回流焊工艺窗口：预热区 150°C–180°C（60–120 秒），液相线以上（&gt;217°C）维持 40–60 秒，峰值温度控制在 255°C–260°C（≤10 秒）。钢网厚度推荐 0.12mm–0.15mm，确保端帽两侧形成饱满的 1/3 爬锡高度。</p>
@@ -314,6 +316,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-03 · WAVE SOLDERING &amp; FORMING</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">波峰焊插件电阻浮高与歪斜怎么治？M / F / FK / 青蛙腿成型脚型全图解</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">手工弯脚不仅效率低且一致性差，还常因电阻本体紧贴 FR-4 基板导致长期烤黄碳化。选对预成型脚型可一步解决机械定位与散热间隙问题。</p>
+          <div class="fx-an-media"><img src="../assets/images/forming-guide.svg" alt="波峰焊插件电阻浮高与歪斜怎么治？M / F / FK / 青蛙腿成型脚型全图解" width="960" height="260" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>1. 卧式 M 型成型：引线折弯处距离电阻本体端帽应保留 ≥ 2.0mm 直线过渡段，严禁紧贴端帽根部硬折，否则会拉裂涂漆甚至造成端帽松动、阻值漂移。</p>
             <p>2. 立式 FK 内折防倾倒脚：在垂直引线下端冲压出精准内折台阶（Standoff Kink），插装后自动卡在 PCB 焊盘孔上方 3.0–5.0mm 处。既防止过波峰焊时电阻歪斜碰触邻近高压器件，又形成底部空气对流通道，防止 2W–5W 功率电阻烤焦电路板。</p>
@@ -329,6 +332,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-04 · THERMAL MANAGEMENT</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">密闭电源盒内电阻温升 ΔT 避坑指南：从 70°C 曲线到 50% 工业裕量</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">许多工程师按 25°C 实验室室温选型，量产装入密闭塑胶电源壳后却出现焊点脱锡或周边电解电容鼓包。掌握实际局部环境温度 Ta 与降额裕量是关键。</p>
+          <div class="fx-an-media"><img src="../assets/images/thermal-pulse-curves.svg" alt="密闭电源盒内电阻温升 ΔT 避坑指南：从 70°C 曲线到 50% 工业裕量" width="1080" height="440" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>案例核算：假设一颗 2W MOF 电阻在电路中持续消耗 1.2W 功耗，密闭充电器外壳内部实测局部空气温度 Ta = 90°C。按 70°C→235°C 线性降额公式计算，90°C 时允许最大负载率为 (235−90)/(235−70) = 87.9%，即理论最大功率 1.76W。</p>
             <p>虽然 1.2W &lt; 1.76W 看似“未超标”，但实际利用高达 68%，此时电阻表面温升 ΔT 约 85°C，表面绝对温度高达 90 + 85 = 175°C——足以烤干 10mm 内的 105°C 铝电解电容！</p>
@@ -343,6 +347,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-05 · NON-INDUCTIVE PHYSICS</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">高频 MOSFET 电流采样为何必须用无感绕线？NKNP 双向并绕原理解析</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">在 65kHz–300kHz 高频开关电源与功放电路中，传统螺旋绕线电阻的微亨级寄生电感会产生剧烈 di/dt 电压尖峰。解析 NKNP 如何从物理结构消除电感。</p>
+          <div class="fx-an-media fx-an-media--photo"><img src="../assets/images/studio-audio-amp.webp" alt="高频 MOSFET 电流采样为何必须用无感绕线？NKNP 双向并绕原理解析" width="1280" height="720" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>当开关管以 10A/50ns（di/dt = 200 A/μs）的斜率关断时，即使采样电阻仅有 0.5μH 的寄生电感，也会在采样脚叠加 V = L × di/dt = 100V 的虚假尖峰电压（经 RC 滤波前极易触发 PWM 芯片误过流保护 OCP，导致电源打嗝或输出功率上不去）。</p>
             <p>NKNP 无感绕线电阻采用 Ayrton-Perry 交叉双向并绕工艺：将两根等长合金丝沿相反螺旋方向紧密绕在同一根瓷棒上并并联焊于两端帽。工作时两股等大电流产生的轴向磁场方向相反、相互抵消，使残余电感骤降至极低水平，兼具线绕电阻的高浪涌能力与纯阻高频响应。</p>
@@ -356,6 +361,7 @@
           <p class="fx-eyebrow" style="margin-bottom:8px">AN-06 · UL 1412 SAFETY COMPLIANCE</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">UL 1412 不燃安全熔断机制：阻燃电阻如何保护开关电源通过安规认证</h2>
           <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">整机安规测试（IEC 62368-1 / UL 60950）中必做异常短路故障试验。了解无机阻燃硅树脂涂漆与可控熔断如何消除火灾隐患。</p>
+          <div class="fx-an-media"><img src="../assets/images/resistor-cutaway.svg" alt="UL 1412 不燃安全熔断机制：阻燃电阻如何保护开关电源通过安规认证" width="1080" height="380" loading="lazy" decoding="async"></div>
           <div class="fx-an-prose">
             <p>当电源后端整流桥或主开关管击穿短路时，输入限流电阻会瞬间承受 5× 至 50× 额定功率的严重过载。普通有机环氧漆电阻在此工况下会剧烈冒烟、爆燃并产生灼热滴落物，引燃下方 PCB 基板或安规试验用医用纱布，直接导致安规认证失败。</p>
             <p>华星 MOF 金属氧化膜、KNP 阻燃绕线与 RXM 双帽 MELF 均采用多道高温烧结的无机阻燃硅酮涂漆：在异常大过载下，内部金属膜或合金丝在漆层保护下迅速熔断形成干净开路，外部涂漆不起明火、不喷溅灼热颗粒，顺利通过 UL 1412 不燃性试验。</p>

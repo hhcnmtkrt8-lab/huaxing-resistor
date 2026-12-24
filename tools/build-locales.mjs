@@ -34,7 +34,7 @@ import { V19_NAV, APP_NOTES, PACKAGING_DATA } from "./i18n-data/knowledge-data.m
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "20";
+const CSS_VER = "22";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -2014,6 +2014,21 @@ ${relRows.map(([item, cond, crit, scope]) => `                <tr><td><strong>${
     .map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card-kicker">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`)
     .join("\n");
 
+  const sceneMap = {
+    cf: "studio-packaging-export.webp",
+    mf: "studio-audio-amp.webp",
+    mof: "studio-smps-board.webp",
+    knp: "studio-smps-board.webp",
+    nknp: "studio-audio-amp.webp",
+    rxm: "studio-led-melf.webp",
+    cr: "studio-ev-power.webp",
+    forming: "studio-packaging-export.webp"
+  };
+  const sceneImg = sceneMap[pSlug] || "studio-power-load.webp";
+  const appBulletsHtml = pd.apps[dLang]
+    .map(([, t, d]) => `            <li><strong>${esc(t)}</strong> — ${esc(d)}</li>`)
+    .join("\n");
+
   const faqsHtml = pd.faqs[dLang]
     .map(([q, a], idx) => `          <details class="fx-faq-item"${idx === 0 ? " open" : ""}><summary>${esc(q)}</summary><div class="fx-faq-body">${esc(a)}</div></details>`)
     .join("\n");
@@ -2140,6 +2155,9 @@ ${pnSegsHtml}
           <p class="fx-section-desc">${esc(dUi.relDesc)}</p>
         </div>
 ${relTableHtml}
+        <div class="fx-diagram-box" style="margin-top:28px">
+          <img src="${assetPrefix}assets/images/resistor-cutaway.svg" alt="${esc(titleText)} internal architecture" width="1080" height="380" loading="lazy" decoding="async">
+        </div>
       </div>
     </section>
     <section class="fx-section fx-section--subtle" id="applications">
@@ -2148,6 +2166,18 @@ ${relTableHtml}
           <div>
             <p class="fx-eyebrow">${esc(dUi.appEyebrow)}</p>
             <h2 class="fx-h2">${esc(dUi.appTitle)}</h2>
+          </div>
+        </div>
+        <div class="fx-media-split" style="margin-top:0;margin-bottom:32px">
+          <div class="fx-media-frame">
+            <img src="${assetPrefix}assets/images/${sceneImg}" alt="${esc(titleText)}" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+          <div class="fx-media-copy">
+            <h3>${esc(titleText)}</h3>
+            <p>${esc(leadText)}</p>
+            <ul class="fx-media-bullets">
+${appBulletsHtml}
+            </ul>
           </div>
         </div>
         <div class="fx-card-grid">
@@ -2645,6 +2675,9 @@ ${d8C.map(([k, t, d]) => `          <article class="fx-card"><div class="fx-card
     const auC = SUBPAGE_DEEP.auditCards[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-qc-audit.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-card-grid fx-card-grid--two">
 ${cc.map(([k, t, d], i) => `          <article class="fx-card"><div class="fx-cert-card-head"><img class="fx-cert-badge" src="${assetPrefix}assets/images/${CERT_BADGES[i]}" alt="${esc(k)}" width="58" height="58" loading="lazy"><div><div class="fx-card-kicker" style="margin-bottom:4px">${esc(k)}</div><h3>${esc(t)}</h3></div></div><p>${esc(d)}</p></article>`).join("\n")}
         </div>
@@ -2836,6 +2869,13 @@ ${xrefRowsHtml}
     const isZh = dLang === "zh";
     const bh = sol.bomHeads[dLang];
     const otherSols = sNav.items.filter(([k]) => k !== def.key);
+    const uniqueSlugs = [...new Set(sol.bomRows.map((r) => r[1]))];
+    const lineupHtml = uniqueSlugs.map((ps) => {
+      const pm = PRODUCT_META[ps];
+      const href = ROUTE_MAP[`product-${ps}`][L.slug];
+      const pName = ps === "forming" ? m.oemFootTitle : m.productsItems[ps][0];
+      return `          <a class="fx-sol-mini" href="${href}"><div class="fx-sol-mini-img"><img src="${assetPrefix}assets/images/${esc(pm.img)}" alt="${esc(pName)}" width="${pm.w}" height="${pm.h}" loading="lazy" decoding="async"></div><div class="fx-sol-mini-body"><strong>${esc(pm.code)}</strong><span>${esc(pName)}</span></div></a>`;
+    }).join("\n");
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="fx-visual-banner">
@@ -2860,6 +2900,9 @@ ${sol.roles[dLang].map(([k, t, d]) => `          <article class="fx-card"><div c
             <p class="fx-eyebrow">RECOMMENDED BOM ARCHITECTURE</p>
             <h2 class="fx-h2">${isZh ? "关键电路节点与推荐华星电阻 BOM 清单" : "Recommended Resistor BOM by Circuit Function"}</h2>
           </div>
+        </div>
+        <div class="fx-sol-lineup" style="margin-top:0;margin-bottom:28px">
+${lineupHtml}
         </div>
         <div class="fx-table-wrap">
           <div class="fx-table-scroll">
@@ -2909,10 +2952,13 @@ ${otherSols.map(([rk, t, s]) => `          <article class="fx-card"><div class="
       const tableBlock = n.tableHeads
         ? `\n          <div class="fx-table-wrap" style="margin-top:20px"><div class="fx-table-scroll"><table class="fx-table fx-table--responsive"><thead><tr>${n.tableHeads[dLang].map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${n.tableRows.map((r) => `<tr><td><strong>${esc(r[0])}</strong></td>${r.slice(1).map((c, idx) => `<td class="${idx === 0 ? "fx-mono" : ""}" data-label="${esc(n.tableHeads[dLang][idx + 1])}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`
         : "";
+      const mediaBlock = n.media
+        ? `\n          <div class="fx-an-media${n.media.photo ? " fx-an-media--photo" : ""}"><img src="${assetPrefix}assets/images/${n.media.img}" alt="${esc(n.title[dLang])}" width="${n.media.w}" height="${n.media.h}" loading="lazy" decoding="async"></div>`
+        : "";
       return `        <article class="fx-an-article" id="${n.id}">
           <p class="fx-eyebrow" style="margin-bottom:8px">${esc(n.code)}</p>
           <h2 class="fx-h2" style="margin-bottom:14px;font-size:clamp(22px,2.4vw,28px)">${esc(n.title[dLang])}</h2>
-          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">${esc(n.summary[dLang])}</p>
+          <p style="font-size:15.5px;font-weight:500;color:var(--ink-strong);margin:0 0 18px;line-height:1.7">${esc(n.summary[dLang])}</p>${mediaBlock}
           <div class="fx-an-prose">
 ${n.body[dLang].map((p) => `            <p>${esc(p)}</p>`).join("\n")}
           </div>${tableBlock}
@@ -2937,12 +2983,15 @@ ${articlesHtml}
       const href = ROUTE_MAP[`product-${pSlug}`][L.slug];
       const pName = pSlug === "forming" ? m.oemFootTitle : m.productsItems[pSlug][0];
       const pSub = pSlug === "forming" ? m.oemFootSub : m.productsItems[pSlug][1];
-      return `          <article class="fx-card">
-            <div class="fx-card-kicker">${esc(pm.code)} · REV 2026</div>
-            <h3>${esc(pName)}</h3>
-            <p>${esc(pSub)}</p>
-            <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px">
-              <a class="fx-btn fx-btn--primary" style="min-height:38px;padding:8px 16px;font-size:13px" href="${href}"><span>${isZh ? "打开并导出 PDF" : "Open &amp; Print PDF"}</span><span aria-hidden="true">${arrow}</span></a>
+      return `          <article class="fx-ds-card">
+            <div class="fx-ds-thumb"><img src="${assetPrefix}assets/images/${esc(pm.img)}" alt="${esc(pName)}" width="${pm.w}" height="${pm.h}" loading="lazy" decoding="async"></div>
+            <div>
+              <div class="fx-card-kicker">${esc(pm.code)} · REV 2026</div>
+              <h3 style="margin:0 0 8px;font-size:18px;color:#0d1117">${esc(pName)}</h3>
+              <p style="margin:0;font-size:14px;color:#4b5563;line-height:1.65">${esc(pSub)}</p>
+              <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px">
+                <a class="fx-btn fx-btn--primary" style="min-height:38px;padding:8px 16px;font-size:13px" href="${href}"><span>${isZh ? "打开并导出 PDF" : "Open &amp; Print PDF"}</span><span aria-hidden="true">${arrow}</span></a>
+              </div>
             </div>
           </article>`;
     }).join("\n");
@@ -2978,6 +3027,9 @@ ${SUBPAGE_DEEP.auditCards[dLang].map(([k, t, d]) => `          <article class="f
     const ch = PACKAGING_DATA.cartonHeads[dLang];
     bodySections = `    <section class="fx-section fx-section--white">
       <div class="fx-shell">
+        <div class="fx-visual-banner">
+          <img src="${assetPrefix}assets/images/studio-packaging-export.webp" alt="${esc(titleText)}" width="1280" height="720" fetchpriority="high" decoding="async">
+        </div>
         <div class="fx-section-head">
           <div>
             <p class="fx-eyebrow">EIA-296-E · IEC 60286-2 · EIA-481-D</p>

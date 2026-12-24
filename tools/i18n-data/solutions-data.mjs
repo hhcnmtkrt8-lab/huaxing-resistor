@@ -109,7 +109,7 @@ export const SOLUTIONS_NAV = {
 
 export const SOLUTIONS_CONTENT = {
   smps: {
-    banner: "studio-power-load.webp",
+    banner: "studio-smps-board.webp",
     title: { zh: "开关电源与快充适配器解决方案", en: "SMPS & Fast Charger Resistor Solutions" },
     lead: {
       zh: "覆盖 AC 输入抗雷击浪涌、反激 RCD 缓冲吸收、高压母线泄放与精密电压反馈四大关键回路，助力适配器、PC/服务器电源与氮化镓快充一次通过安规与可靠性测试。",
@@ -140,7 +140,7 @@ export const SOLUTIONS_CONTENT = {
     ]
   },
   "ev-drives": {
-    banner: "studio-power-load.webp",
+    banner: "studio-ev-power.webp",
     title: { zh: "新能源充电桩、储能与工业变频驱动方案", en: "EV Chargers, Storage & Motor Drive Solutions" },
     lead: {
       zh: "针对高能量母线预充、伺服电机刹车制动泄放及高压电流采样场景，提供 1W 至 40W 陶瓷水泥电阻与高耐压阻燃绕线方案。",
@@ -171,7 +171,7 @@ export const SOLUTIONS_CONTENT = {
     ]
   },
   "led-lighting": {
-    banner: "studio-forming.webp",
+    banner: "studio-led-melf.webp",
     title: { zh: "LED 驱动电源与工业照明解决方案", en: "LED Driver & Industrial Lighting Solutions" },
     lead: {
       zh: "针对户外路灯、工矿灯与商业球泡驱动板的高温密闭、雷击浪涌与超窄长条 PCB 空间挑战，提供全自动贴片 RXM 与阻燃 MOF/KNP 组合方案。",
@@ -202,7 +202,7 @@ export const SOLUTIONS_CONTENT = {
     ]
   },
   "audio-hifi": {
-    banner: "studio-lab.webp",
+    banner: "studio-audio-amp.webp",
     title: { zh: "专业功放与高保真音响分频解决方案", en: "Hi-Fi Audio & Power Amplifier Solutions" },
     lead: {
       zh: "音频功率放大器与无源音箱分频器对寄生电感、电流噪声与热稳定性极为敏感。华星 NKNP 无感绕线与 MF 低噪声金属膜助力还原纯净声场。",
@@ -232,7 +232,7 @@ export const SOLUTIONS_CONTENT = {
     ]
   },
   appliances: {
-    banner: "studio-factory.webp",
+    banner: "studio-packaging-export.webp",
     title: { zh: "白色家电、智能电表与大批量自动插件方案", en: "Smart Appliances & Metering Auto-Insertion Solutions" },
     lead: {
       zh: "围绕空调、洗衣机、厨电主控板与智能电表的高良率自动化制造需求，将高一致性电阻本体与 T52/FBT 编带、M/F/FK 成型和阻燃套管深度整合。",

@@ -95,6 +95,7 @@ export const APP_NOTES = [
     id: "an-01",
     code: "AN-01 · SURGE PROTECTION",
     productSlug: "knp",
+    media: { img: "studio-smps-board.webp", photo: true, w: 1280, h: 720 },
     title: {
       zh: "1.2/50μs 雷击浪涌选型实战：KNP 绕线、MOF 氧化膜与厚膜片阻对比",
       en: "1.2/50μs Lightning Surge Selection: KNP Wirewound vs. MOF Oxide vs. Thick-Film SMD"
@@ -130,6 +131,7 @@ export const APP_NOTES = [
     id: "an-02",
     code: "AN-02 · SMT REFLOW & LAND PATTERN",
     productSlug: "rxm",
+    media: { img: "studio-led-melf.webp", photo: true, w: 1280, h: 720 },
     title: {
       zh: "RXM 双帽 MELF 贴片电阻 PCB 推荐焊盘（Land Pattern）与防滚动指南",
       en: "RXM Dual-Cap MELF SMT PCB Land Pattern & Anti-Roll Reflow Guidelines"
@@ -163,6 +165,7 @@ export const APP_NOTES = [
     id: "an-03",
     code: "AN-03 · WAVE SOLDERING & FORMING",
     productSlug: "forming",
+    media: { img: "forming-guide.svg", photo: false, w: 960, h: 260 },
     title: {
       zh: "波峰焊插件电阻浮高与歪斜怎么治？M / F / FK / 青蛙腿成型脚型全图解",
       en: "Eliminating Wave-Solder Tilt & Board Scorching: M / F / FK Lead Forming Guide"
@@ -198,6 +201,7 @@ export const APP_NOTES = [
     id: "an-04",
     code: "AN-04 · THERMAL MANAGEMENT",
     productSlug: "cr",
+    media: { img: "thermal-pulse-curves.svg", photo: false, w: 1080, h: 440 },
     title: {
       zh: "密闭电源盒内电阻温升 ΔT 避坑指南：从 70°C 曲线到 50% 工业裕量",
       en: "Sealed Enclosure Thermal Rise (ΔT): Why 70°C Curves Require a 50% Industrial Margin"
@@ -223,6 +227,7 @@ export const APP_NOTES = [
     id: "an-05",
     code: "AN-05 · NON-INDUCTIVE PHYSICS",
     productSlug: "nknp",
+    media: { img: "studio-audio-amp.webp", photo: true, w: 1280, h: 720 },
     title: {
       zh: "高频 MOSFET 电流采样为何必须用无感绕线？NKNP 双向并绕原理解析",
       en: "Why High-Frequency MOSFET Current Sensing Requires Non-Inductive NKNP Winding"
@@ -246,6 +251,7 @@ export const APP_NOTES = [
     id: "an-06",
     code: "AN-06 · UL 1412 SAFETY COMPLIANCE",
     productSlug: "mof",
+    media: { img: "resistor-cutaway.svg", photo: false, w: 1080, h: 380 },
     title: {
       zh: "UL 1412 不燃安全熔断机制：阻燃电阻如何保护开关电源通过安规认证",
       en: "UL 1412 Flameproof Safety Mechanism: Passing End-Product Safety Audits"
