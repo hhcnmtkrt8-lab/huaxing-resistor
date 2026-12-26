@@ -145,7 +145,7 @@ export default {
     rfqTitle: "Fale direto com a engenharia",
     rfqDesc: "Envie série, resistência, potência, tolerância, conformação desejada e quantidade estimada para receber proposta direta da fábrica.",
     contactLabels: { phone: "Telefone", email: "E-mail", factory: "Planta Fabril" },
-    addressText: "Edifício 1, 4º andar, 168 Honghu Road, Yanluo, Bao'an, Shenzhen, China"
+    addressText: "Edifício 1, 4º andar, Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, China"
   },
   seriesRows: [
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Filme de Carbono", construction: "Filme de carbono, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J); +350 a −1000 ppm/°C", pack: "Fita T; caixa B/P" },
@@ -183,7 +183,7 @@ export default {
     sla2: "Suporte a amostras, conformação sob desenho e ficha de aprovação",
     submit: "Enviar cotação",
     copy: "Copiar resumo",
-    note: "Os pedidos são enviados diretamente para szxyhx@163.com. Caso o serviço online esteja indisponível, o resumo é copiado para envio por e-mail."
+    note: "Os pedidos são enviados diretamente para sales@hx-ohm.com. Caso o serviço online esteja indisponível, o resumo é copiado para envio por e-mail."
   },
   products: {
     title: "Produtos | Xianyang Huaxing Fabricante de Resistores",
@@ -265,7 +265,7 @@ export default {
     deratingDesc: "Exibimos apenas as curvas cujo limite térmico e ponto final coincidem integralmente nos documentos de origem (CF/RT, MF/RJ e RXM).",
     deratingCaption: "CF/RT e MF/RJ operam a 100% de −55°C até +70°C, reduzindo linearmente até 0% em +125°C (CF/RT sob GB/T 5729-2003, tolerâncias axiais ΦD ±0,5 / L ±1,5 / I ±2 / Φd ±0,05 mm). RXM MELF opera a 100% até 70°C com derating linear até +275°C.",
     howToTitle: "Como usar esta referência",
-    howToBody: "Defina a família adequada e envie resistência, potência, tolerância, restrições de montagem, volume estimado e prazo para szxyhx@163.com ou pelo formulário de cotação.",
+    howToBody: "Defina a família adequada e envie resistência, potência, tolerância, restrições de montagem, volume estimado e prazo para sales@hx-ohm.com ou pelo formulário de cotação.",
     ctaTitle: "Precisa de ficha técnica ou amostras?",
     ctaDesc: "Envie a série, o valor ôhmico e o formato de embalagem para confirmarmos os documentos e o envio de amostras.",
     ctaPrimary: "Solicitar cotação",
@@ -403,16 +403,16 @@ export default {
   },
   contact: {
     title: "Contato | Solicite Cotação na Xianyang Huaxing",
-    description: "Fale direto com a fábrica Xianyang Huaxing em Shenzhen: +86 755 8178 5561, szxyhx@163.com. Envie série, resistência, potência, tolerância e quantidade.",
+    description: "Fale direto com a fábrica Xianyang Huaxing em Shenzhen: +86 757 2778 3601, sales@hx-ohm.com. Envie série, resistência, potência, tolerância e quantidade.",
     eyebrow: "CONTATO",
     h1a: "Converse direto com",
     h1b: "nossa engenharia.",
     lede: "Compartilhe condições de trabalho, quantidade estimada e desenho ou código de referência. Retornamos com a construção recomendada e próximos passos.",
     cards: [
-      { label: "Telefone", main: "+86 755 8178 5561", href: "tel:+8675581785561", sub: "Também 81785562 / 81785563 · Fax 0755-81785565" },
-      { label: "E-mail", main: "szxyhx@163.com", href: "mailto:szxyhx@163.com", sub: "Datasheets, desenhos e cotações" },
+      { label: "Telefone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Também 81785562 / 81785563 · Fax 0755-81785565" },
+      { label: "E-mail", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "Datasheets, desenhos e cotações" },
       { label: "Atendimento · WhatsApp / WeChat", main: "Conectar com vendas técnicas →", href: "#inquiry", sub: "Informe seu WhatsApp ou WeChat no formulário abaixo para retorno em até 1 dia útil." },
-      { label: "Planta Fabril", main: "Edifício 1, 4º andar", href: "", sub: "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China" }
+      { label: "Planta Fabril", main: "Edifício 1, 4º andar", href: "", sub: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, China" }
     ],
     checklistEyebrow: "CHECKLIST DE COTAÇÃO",
     checklistTitle: "O que enviar para agilizar o orçamento",

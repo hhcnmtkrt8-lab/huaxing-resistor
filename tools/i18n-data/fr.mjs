@@ -183,7 +183,7 @@ export default {
     sla2: "Échantillons, cambrage sur plan et fiches d'approbation disponibles",
     submit: "Envoyer la demande",
     copy: "Copier le résumé",
-    note: "Votre demande est transmise à szxyhx@163.com. Si le service en ligne est indisponible, un récapitulatif copiable est généré automatiquement."
+    note: "Votre demande est transmise à sales@hx-ohm.com. Si le service en ligne est indisponible, un récapitulatif copiable est généré automatiquement."
   },
   products: {
     title: "Produits | Xianyang Huaxing Fabricant de Résistances",
@@ -265,7 +265,7 @@ export default {
     deratingDesc: "Seules les séries dont la plage de température et le point final concordent intégralement dans les spécifications sources (CF/RT, MF/RJ et RXM) sont tracées ci-dessous.",
     deratingCaption: "CF/RT et MF/RJ tiennent 100% de la puissance de −55°C à +70°C avec décroissance linéaire jusqu'à 0% à +125°C (CF/RT selon GB/T 5729-2003, tolérances axiales ΦD ±0,5 / L ±1,5 / I ±2 / Φd ±0,05 mm). RXM MELF tient 100% jusqu'à 70°C et décroît linéairement jusqu'à +275°C.",
     howToTitle: "Comment exploiter cette référence",
-    howToBody: "Sélectionnez d'abord la structure, puis envoyez valeur, puissance, tolérance, contraintes de pose, volume et délai à szxyhx@163.com ou via le formulaire de devis.",
+    howToBody: "Sélectionnez d'abord la structure, puis envoyez valeur, puissance, tolérance, contraintes de pose, volume et délai à sales@hx-ohm.com ou via le formulaire de devis.",
     ctaTitle: "Besoin d'une fiche technique ou d'échantillons ?",
     ctaDesc: "Indiquez série, valeur ohmique et conditionnement ; nous confirmons les documents en vigueur et l'envoi d'échantillons.",
     ctaPrimary: "Demander un devis",
@@ -403,14 +403,14 @@ export default {
   },
   contact: {
     title: "Contact | Demander un Devis chez Xianyang Huaxing",
-    description: "Contact direct usine Xianyang Huaxing à Shenzhen : +86 755 8178 5561, szxyhx@163.com. Transmettez série, valeur, puissance, tolérance et quantité.",
+    description: "Contact direct usine Xianyang Huaxing à Shenzhen : +86 757 2778 3601, sales@hx-ohm.com. Transmettez série, valeur, puissance, tolérance et quantité.",
     eyebrow: "CONTACT",
     h1a: "Parlez directement à",
     h1b: "l'équipe technique.",
     lede: "Transmettez vos conditions de fonctionnement, quantités prévues et plans ou références. Nous revenons avec la construction adaptée et les étapes suivantes.",
     cards: [
-      { label: "Téléphone", main: "+86 755 8178 5561", href: "tel:+8675581785561", sub: "Aussi 81785562 / 81785563 · Fax 0755-81785565" },
-      { label: "E-mail", main: "szxyhx@163.com", href: "mailto:szxyhx@163.com", sub: "Fiches techniques, plans et devis" },
+      { label: "Téléphone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Aussi 81785562 / 81785563 · Fax 0755-81785565" },
+      { label: "E-mail", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "Fiches techniques, plans et devis" },
       { label: "Contact Direct · WhatsApp / WeChat", main: "Joindre l'ingénierie commerciale →", href: "#inquiry", sub: "Indiquez votre WhatsApp ou WeChat dans le formulaire ci-dessous pour un retour sous 1 jour ouvré." },
       { label: "Site de Production", main: "Bâtiment 1, 4e étage", href: "", sub: "168 Honghu Road, Yanluo, Bao'an, Shenzhen, Chine" }
     ],

@@ -183,7 +183,7 @@ export default {
     sla2: "샘플 확인, 도면 포밍 가공 및 승인원 대응 지원",
     submit: "견적 문의 전송",
     copy: "문의 요약 복사",
-    note: "제출 내용은 szxyhx@163.com으로 전송되며, 온라인 전송 장애 시 복사용 메일 요약이 자동 생성됩니다."
+    note: "제출 내용은 sales@hx-ohm.com으로 전송되며, 온라인 전송 장애 시 복사용 메일 요약이 자동 생성됩니다."
   },
   products: {
     title: "제품소개 | Xianyang Huaxing 저항기 제조사",
@@ -265,7 +265,7 @@ export default {
     deratingDesc: "원본 사양서 내 온도 범위와 종점이 완전히 일치하는 시리즈(CF/RT, MF/RJ, RXM)의 디레이팅 곡선만 제공합니다.",
     deratingCaption: "CF/RT 및 MF/RJ는 −55°C~+70°C에서 100% 정격을 유지하며 +125°C까지 선형 경감합니다(CF/RT는 GB/T 5729-2003 준용, 축방향 공차 ΦD ±0.5 / L ±1.5 / I ±2 / Φd ±0.05 mm). RXM MELF는 70°C까지 100% 유지 후 +275°C까지 선형 경감합니다.",
     howToTitle: "기술자료 활용 방법",
-    howToBody: "적합한 구조를 먼저 선택한 뒤 저항값, 전력, 오차, 실장 제약, 예상 물량 및 납기를 szxyhx@163.com 또는 온라인 견적 양식으로 전달해 주세요.",
+    howToBody: "적합한 구조를 먼저 선택한 뒤 저항값, 전력, 오차, 실장 제약, 예상 물량 및 납기를 sales@hx-ohm.com 또는 온라인 견적 양식으로 전달해 주세요.",
     ctaTitle: "세부 승인원이나 샘플이 필요하신가요?",
     ctaDesc: "시리즈, 목표 저항값, 포장 형태를 알려주시면 최신 기술문서와 샘플 일정을 안내해 드립니다.",
     ctaPrimary: "견적 문의하기",
@@ -403,14 +403,14 @@ export default {
   },
   contact: {
     title: "견적문의 | Xianyang Huaxing 공장 직통 상담",
-    description: "선전 Xianyang Huaxing 저항기 공장 직통 연락처: +86 755 8178 5561, szxyhx@163.com. 시리즈, 저항값, 전력, 오차 및 수량을 보내주세요.",
+    description: "선전 Xianyang Huaxing 저항기 공장 직통 연락처: +86 757 2778 3601, sales@hx-ohm.com. 시리즈, 저항값, 전력, 오차 및 수량을 보내주세요.",
     eyebrow: "견적 및 기술 문의",
     h1a: "공장 엔지니어에게",
     h1b: "직접 문의하세요.",
     lede: "회로 조건, 예상 물량, 도면 또는 참고 품번을 보내주시면 적합한 구조와 기술 검토 결과를 빠르게 안내해 드립니다.",
     cards: [
-      { label: "전화", main: "+86 755 8178 5561", href: "tel:+8675581785561", sub: "직통 81785562 / 81785563 · 팩스 0755-81785565" },
-      { label: "이메일", main: "szxyhx@163.com", href: "mailto:szxyhx@163.com", sub: "승인원, 도면 및 견적 요청" },
+      { label: "전화", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "직통 81785562 / 81785563 · 팩스 0755-81785565" },
+      { label: "이메일", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "승인원, 도면 및 견적 요청" },
       { label: "실시간 상담 · WhatsApp / 위챗", main: "담당 기술영업 연결 →", href: "#inquiry", sub: "아래 양식에 WhatsApp 또는 위챗 ID를 남겨주시면 영업일 1일 이내 연락드립니다." },
       { label: "생산 공장", main: "1동 4층", href: "", sub: "중국 선전시 바오안구 옌뤄가도 옌촨 홍후로 168호" }
     ],
