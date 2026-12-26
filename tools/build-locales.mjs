@@ -35,7 +35,7 @@ import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_S
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "27";
+const CSS_VER = "28";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -826,7 +826,7 @@ function renderFooter(L, assetPrefix = "../") {
   return `  <footer class="fx-footer">
     <div class="fx-shell fx-footer-inner">
       <div class="fx-footer-company">© <span data-year>2026</span> ${esc(L.footer.company)}</div>
-      <div class="fx-footer-meta"><a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span><a class="fx-shared-link" href="${termsUrl}">${esc(L.footer.terms)}</a><span>·</span><a class="fx-shared-link" href="${termsUrl}#privacy">${esc(L.footer.privacy)}</a><span>·</span><span>hx-ohm.com</span></div>
+      <div class="fx-footer-meta"><a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span><a class="fx-shared-link" href="${termsUrl}">${esc(L.footer.terms)}</a><span>·</span><span>hx-ohm.com</span></div>
     </div>
     <div class="fx-shell fx-footer-nav">
       <a href="${ROUTE_MAP.products[L.slug]}">${esc(L.nav.products)}</a>
@@ -2647,7 +2647,9 @@ function renderSubPage(L, def) {
     const richLede = SUBPAGE_LEDES[def.key] ? SUBPAGE_LEDES[def.key][dLang] : shortSubDesc;
     subDesc = (L.slug === "zh" || L.slug === "en") ? richLede : `${shortSubDesc} — ${richLede}`;
     const seoTitle = SUBPAGE_SEO_TITLES[def.key] ? SUBPAGE_SEO_TITLES[def.key][dLang] : titleText;
-    pageTitle = `${(L.slug === "zh" || L.slug === "en") ? seoTitle : `${titleText} · ${seoTitle}`} | ${L.brandName}`;
+    pageTitle = (L.slug === "zh" || L.slug === "en")
+      ? `${seoTitle} | ${L.brandName}`
+      : `${titleText} — ${shortSubDesc} | ${L.brandName}`;
   }
 
   const dUi = DEEP_UI[L.slug] || DEEP_UI.en;
@@ -3927,6 +3929,7 @@ function patchRootPages() {
       '<a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a><span>·</span>'
     );
     html = html.replace(/<span>·<\/span><a href="llms\.txt">llms\.txt<\/a>/g, "");
+    html = html.replace(/<span>·<\/span><a[^>]*href="(?:\/)?terms(?:-zh)?\.html#privacy"[^>]*>[^<]*<\/a>/g, "");
     html = html.replace(/szxyhx@163\.com/g, "sales@hx-ohm.com");
 
     // Upgrade legacy 2D brochure illustrations & off-brand golden aluminum pillar to photorealistic studio photography

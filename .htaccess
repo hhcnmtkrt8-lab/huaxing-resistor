@@ -13,6 +13,15 @@ AddCharset UTF-8 .json
   RewriteEngine On
   RewriteBase /
 
+  # Canonical domain enforcement: 301 redirect www.hx-ohm.com to https://hx-ohm.com
+  RewriteCond %{HTTP_HOST} ^www\.hx-ohm\.com$ [NC]
+  RewriteRule ^(.*)$ https://hx-ohm.com/$1 [R=301,L]
+
+  # Enforce HTTPS on apex domain (proxy-safe)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^(.*)$ https://hx-ohm.com/$1 [R=301,L]
+
   # Hardening: never expose deployment metadata, local working files or editable docs.
   # These are exact matches; link-acquisition Markdown notices below must stay reachable.
   # /.well-known/ and /ai/ are intentionally not blocked.
