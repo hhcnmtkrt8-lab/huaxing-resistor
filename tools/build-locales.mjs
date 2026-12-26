@@ -35,11 +35,11 @@ import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_S
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "26";
+const CSS_VER = "27";
 const JS_VER = "9";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
-const DATE_MODIFIED = "2026-12-24";
+const DATE_MODIFIED = "2026-12-26";
 
 const NEW_LOCALES = [pt, es, fr, ar, ru, ko, ja];
 const LOCALE_BY_KEY = Object.fromEntries(NEW_LOCALES.map((l) => [l.slug, l]));
@@ -1141,6 +1141,174 @@ ${certsHtml}
         </div>
       </div>
     </section>
+    <section class="fx-section fx-section--white" id="industry-solutions">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">INDUSTRY SOLUTIONS</p>
+            <h2 class="fx-h2">Five core application sectors &amp; proven BOMs</h2>
+          </div>
+          <p class="fx-section-desc">Resistor architectures matched to real circuit surge, thermal derating, and safety boundaries—from 65W GaN chargers to 30kW EV DC charging piles.</p>
+        </div>
+        <div class="fx-sol-grid">
+          <a class="fx-sol-card" href="solutions/smps.html">
+            <div class="fx-sol-media">
+              <img src="../assets/images/application-1.webp" alt="Power supplies and GaN fast charger resistor solutions" loading="lazy">
+              <span class="fx-sol-tag">01 · SMPS &amp; GAN</span>
+            </div>
+            <div class="fx-sol-body">
+              <h3>Power Supplies &amp; Fast Chargers</h3>
+              <p>AC input 1.2/50μs surge limiting, flyback RCD snubbers, X-cap bleeders, and secondary TL431 ±1% feedback with UL 1412 flameproof compliance.</p>
+              <div class="fx-sol-meta"><span>KNP · RXM · MOF · MF</span><span>→</span></div>
+            </div>
+          </a>
+          <a class="fx-sol-card" href="solutions/ev-drives.html">
+            <div class="fx-sol-media">
+              <img src="../assets/images/application-2.webp" alt="EV charging piles, energy storage and industrial drive resistors" loading="lazy">
+              <span class="fx-sol-tag">02 · EV &amp; DRIVES</span>
+            </div>
+            <div class="fx-sol-body">
+              <h3>EV Chargers, ESS &amp; Servo Drives</h3>
+              <p>DC-bus pre-charge, braking dummy loads, and IGBT/SiC current sensing using 1–40W wirewound-core cement and non-inductive wirewound series.</p>
+              <div class="fx-sol-meta"><span>CR-L/M · NKNP · KNP</span><span>→</span></div>
+            </div>
+          </a>
+          <a class="fx-sol-card" href="solutions/led-lighting.html">
+            <div class="fx-sol-media">
+              <img src="../assets/images/application-3.webp" alt="LED driver and outdoor industrial lighting resistors" loading="lazy">
+              <span class="fx-sol-tag">03 · LED LIGHTING</span>
+            </div>
+            <div class="fx-sol-body">
+              <h3>LED Drivers &amp; Industrial Lighting</h3>
+              <p>Engineered for 85–105°C enclosed driver housings and outdoor lightning surges with 235°C/275°C ratings and FK standoff forming.</p>
+              <div class="fx-sol-meta"><span>RXM · MOF WS · KNP</span><span>→</span></div>
+            </div>
+          </a>
+          <a class="fx-sol-card" href="solutions/audio-hifi.html">
+            <div class="fx-sol-media">
+              <img src="../assets/images/application-4.webp" alt="Audio amplifier and Hi-Fi crossover non-inductive resistors" loading="lazy">
+              <span class="fx-sol-tag">04 · AUDIO &amp; HI-FI</span>
+            </div>
+            <div class="fx-sol-body">
+              <h3>Audio Amplifiers &amp; Crossovers</h3>
+              <p>Ayrton-Perry opposing bifilar winding eliminates 20Hz–20kHz phase shift and high-frequency ringing, paired with low-noise metal film gain stages.</p>
+              <div class="fx-sol-meta"><span>NKNP · MF · CR-L</span><span>→</span></div>
+            </div>
+          </a>
+          <a class="fx-sol-card" href="solutions/appliances.html">
+            <div class="fx-sol-media">
+              <img src="../assets/images/application-5.webp" alt="Smart home appliances and metering PCB resistors" loading="lazy">
+              <span class="fx-sol-tag">05 · APPLIANCES</span>
+            </div>
+            <div class="fx-sol-body">
+              <h3>Smart Appliances &amp; Metering</h3>
+              <p>T52 axial and FBT 5.0mm vertical auto-insertion taping, frog-leg/FK anti-tilt forming, and ≥1.5kV insulated sleeving for high wave-solder yield.</p>
+              <div class="fx-sol-meta"><span>CF · MF FBT · KNP</span><span>→</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="case-studies">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">MASS PRODUCTION PROOF</p>
+            <h2 class="fx-h2">Quantified B2B mass-production case studies</h2>
+          </div>
+          <p class="fx-section-desc">Real engineering outcomes delivered with power supply, EV charging, pro-audio, and HVAC appliance manufacturers.</p>
+        </div>
+        <div class="fx-case-grid">
+          <article class="fx-case-card">
+            <span class="fx-case-kpi">−3 Operators/Line · 2kV Surge</span>
+            <h3>65W GaN Fast Charger: Axial to SMD MELF</h3>
+            <p>Replacing a manual-insertion 1W axial wirewound with <strong>RXM 0309 dual-cap MELF</strong> moved assembly onto automated SMT lines while passing 1.2/50μs 2kV surge and UL 1412 flameproof testing.</p>
+            <div class="fx-case-spec">Part: RXM 0309 · 1WS · UL 1412 Flameproof</div>
+          </article>
+          <article class="fx-case-card">
+            <span class="fx-case-kpi">10,000+ Cycles · −62% BOM Cost</span>
+            <h3>30kW EV DC Charger: Cement vs. Aluminum-Housed</h3>
+            <p>Switching DC-bus pre-charge to <strong>CR-L 20W wirewound-core cement</strong> achieved 10,000+ surge cycles with zero failures, ΔR &lt; 0.8%, and 62% lower unit cost than aluminum-housed resistors.</p>
+            <div class="fx-case-spec">Part: CR-L 20W · Wirewound Core ±300 ppm/°C</div>
+          </article>
+          <article class="fx-case-card">
+            <span class="fx-case-kpi">Zero 250kHz Ringing · Flat Phase</span>
+            <h3>Class-AB Pro Amplifier: Non-Inductive Ballast</h3>
+            <p>Adopting <strong>NKNP 3W 0.22Ω</strong> with Ayrton-Perry opposing bifilar winding eliminated 250kHz switching ringing and phase shift across 20Hz–20kHz.</p>
+            <div class="fx-case-spec">Part: NKNP 3W · 0.22Ω ±5%</div>
+          </article>
+          <article class="fx-case-card">
+            <span class="fx-case-kpi">−55% PCB Footprint · 99.94% Yield</span>
+            <h3>Inverter AC Control Board: FBT 5.0mm Radial</h3>
+            <p>Converting horizontal resistors to <strong>MF 1W FBT 5.0mm vertical radial tape</strong> cut PCB area by 55% and sustained 99.94% high-speed auto-insertion yield.</p>
+            <div class="fx-case-spec">Part: MF 1W · ±1% · FBT 5.0mm Ammo</div>
+          </article>
+        </div>
+        <p class="fx-section-action"><a href="solutions/case-studies.html"><span>Case Studies</span><span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="cross-reference">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">BRAND CROSS-REFERENCE</p>
+            <h2 class="fx-h2">Drop-in cross-reference for global resistor brands</h2>
+          </div>
+          <p class="fx-section-desc">Engineering-verified replacements for Yageo, Vishay, KOA Speer, RoyalOhm, and Stackpole—reducing lead-time risk and BOM cost.</p>
+        </div>
+        <div class="fx-xref-wrap">
+          <table class="fx-xref-table">
+            <thead>
+              <tr>
+                <th>Huaxing Series</th>
+                <th>Technology</th>
+                <th>Reference Global Families</th>
+                <th>Key Ratings</th>
+                <th>Direct Factory Edge</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="fx-xref-hx">CF / RT</td><td>Carbon Film</td><td>Yageo CFR · RoyalOhm CFR · Stackpole CF</td><td>1/8W–5W · 1Ω–10MΩ · ±2%/±5%</td><td>Stocked standard values · T52/T63 ammo</td></tr>
+              <tr><td class="fx-xref-hx">MF / RJ</td><td>Metal Film</td><td>Yageo MFR · Vishay MBA/MBB · KOA MF</td><td>1/8W–3W · ±1%/±0.5% · ±100 ppm/°C</td><td>40 in-house groovers · FBT 5.0mm radial</td></tr>
+              <tr><td class="fx-xref-hx">MOF / RY</td><td>Metal Oxide Film</td><td>Yageo RSF · KOA MOS · RoyalOhm MOR</td><td>1/4W–5W (incl. WS) · +235°C · Flameproof</td><td>6×–35× pulse &amp; thermal shock endurance</td></tr>
+              <tr><td class="fx-xref-hx">KNP / NKNP</td><td>Wirewound / Non-Inductive</td><td>Yageo KNP/NKN · Vishay AC · RoyalOhm KNP</td><td>1/4W–5W · 0.1Ω–2.2kΩ · UL Certified</td><td>110 winding machines · Custom fusing</td></tr>
+              <tr><td class="fx-xref-hx">RXM MELF</td><td>Wirewound SMD MELF</td><td>Vishay MMA/MMB (surge) · Custom MELF</td><td>0207–0411 · 1Ω–100Ω · UL 1412 · +275°C</td><td>EIA-481-D reel · 1kV–2kV+ 1.2/50μs surge</td></tr>
+              <tr><td class="fx-xref-hx">CR-L / CR-M</td><td>Cement Power</td><td>Yageo SQP/SQM · RoyalOhm PRW · KOA BWR</td><td>Axial 1–40W / Vertical 2–10W · Dual-Core</td><td>RoHS alumina case · Custom forming</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fx-section-action"><a href="technical/tools.html"><span>Cross-Reference Matrix</span><span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+    <section class="fx-section fx-section--subtle" id="factory-proof">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">FACTORY &amp; QUALITY SLA</p>
+            <h2 class="fx-h2">Bao'an factory floor &amp; audited quality commitments</h2>
+          </div>
+          <p class="fx-section-desc">20 years of in-house winding, grooving, welding, coating, and forming control—backed by lot-traceable CoA reports.</p>
+        </div>
+        <div class="fx-factory-grid">
+          <figure class="fx-factory-fig"><img src="../assets/images/factory-winding.webp" alt="110 winding machines" loading="lazy"><figcaption><strong>110 Winding Machines</strong>8 leadless + 102 leaded winders with 4 inline resistance monitors.</figcaption></figure>
+          <figure class="fx-factory-fig"><img src="../assets/images/factory-welding.webp" alt="37 welders and 40 groovers" loading="lazy"><figcaption><strong>37 Welders + 40 Groovers</strong>Automated spiral trimming and end-cap welding from 1/4W to 5W.</figcaption></figure>
+          <figure class="fx-factory-fig"><img src="../assets/images/factory-cut.webp" alt="8 graded coating lines" loading="lazy"><figcaption><strong>8 Graded Coating Lines</strong>T60–T94 curing tunnels and flameproof lacquer with 14 test meters.</figcaption></figure>
+          <figure class="fx-factory-fig"><img src="../assets/images/factory-taping.webp" alt="24 forming and taping units" loading="lazy"><figcaption><strong>24 Forming &amp; Taping Units</strong>Ready M12.5–M22.5 molds with zero tooling fee and 3–5 day samples.</figcaption></figure>
+        </div>
+        <div class="fx-kpi-strip">
+          <div class="fx-kpi-box"><div class="fx-kpi-val">&lt; 0.5%</div><div class="fx-kpi-lbl">Monthly finished-lot rejection ceiling; 100% 4-wire auto-sorted</div></div>
+          <div class="fx-kpi-box"><div class="fx-kpi-val">&gt; 98%</div><div class="fx-kpi-lbl">On-time volume delivery under EXW / FOB Shenzhen / CIF / DDP</div></div>
+          <div class="fx-kpi-box"><div class="fx-kpi-val">24h / 72h / 7d</div><div class="fx-kpi-lbl">8D SLA: 24h containment, 72h lab root cause, 7-day closure</div></div>
+          <div class="fx-kpi-box"><div class="fx-kpi-val">12 Months</div><div class="fx-kpi-lbl">Solderability storage (15–35°C, ≤70% RH); vacuum + HIC for SMT</div></div>
+        </div>
+        <div class="fx-badge-wall">
+          <div class="fx-badge-item"><img src="../assets/images/badge-iso9001.svg" alt="ISO 9001" loading="lazy"><div><strong>ISO 9001 Quality System</strong><span>Certified since 2008 with full lot traceability</span></div></div>
+          <div class="fx-badge-item"><img src="../assets/images/badge-ul1412.svg" alt="UL 1412" loading="lazy"><div><strong>UL / UL 1412 Flameproof</strong><span>Wirewound safety &amp; MELF flameproof verified</span></div></div>
+          <div class="fx-badge-item"><img src="../assets/images/badge-cqc.svg" alt="CQC" loading="lazy"><div><strong>CQC Product Safety</strong><span>Certs CQC23001411224 / 26 / 28</span></div></div>
+          <div class="fx-badge-item"><img src="../assets/images/badge-rohs.svg" alt="RoHS 2.0" loading="lazy"><div><strong>SGS RoHS 2.0 &amp; REACH</strong><span>Annual audit; SVHC 211+ &lt;0.1% w/w</span></div></div>
+        </div>
+      </div>
+    </section>
     <section class="fx-section fx-section--subtle" id="selection-guide">
       <div class="fx-shell">
         <div class="fx-section-head">
@@ -1152,6 +1320,29 @@ ${certsHtml}
         </div>
         <div class="fx-step-grid fx-step-grid--four">
 ${stepsHtml}
+        </div>
+      </div>
+    </section>
+    <section class="fx-section fx-section--white" id="home-faq">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">TOOLS &amp; BUYER FAQ</p>
+            <h2 class="fx-h2">Engineering tools &amp; buyer frequently asked questions</h2>
+          </div>
+          <p class="fx-section-desc">Free online calculators, A-vs-B engineering comparisons, and answers on samples, CoA reports, and export logistics.</p>
+        </div>
+        <div class="fx-res-grid">
+          <a class="fx-res-card" href="technical/tools.html"><strong>Derating &amp; Color Code Tool →</strong><span>Calculate ambient power derating, 1.2/50μs surge margin, and 4/5-band codes.</span></a>
+          <a class="fx-res-card" href="technical/comparisons.html"><strong>A-vs-B Series Comparisons →</strong><span>Carbon vs. Metal Film, MOF vs. Wirewound, and KNP vs. NKNP trade-offs.</span></a>
+          <a class="fx-res-card" href="technical/e24-e96-chart.html"><strong>E24 / E96 &amp; Dimension Chart →</strong><span>Standard resistance series and mechanical outlines from 1/8W to 40W.</span></a>
+          <a class="fx-res-card" href="technical/glossary.html"><strong>20-Term Resistor Glossary →</strong><span>TCR, pulse overload, dielectric withstand, and Ayrton-Perry winding.</span></a>
+        </div>
+        <div class="fx-home-faq">
+          <details open><summary>What is the sample lead time and tooling fee for lead forming?</summary><p>Standard values and M12.5/M15/M20/M22.5 horizontal molds carry zero tooling fee with 3–5 business day sample turnaround, shipped with bilingual approval sheets.</p></details>
+          <details><summary>What quality and compliance documents ship with orders?</summary><p>We provide lot-specific CoA reports (100% 4-wire sorted, CNAS-calibrated bridges), ISO 9001 / UL / CQC certificates, and annual SGS RoHS 2.0 &amp; REACH SVHC 211+ declarations.</p></details>
+          <details><summary>How do I verify a drop-in replacement for Yageo, Vishay, or KOA?</summary><p>Send your BOM or reference part numbers to sales@hx-ohm.com or via the RFQ form below. Our factory engineers reply within 24 weekday hours with a parameter match and sample plan.</p></details>
+          <details><summary>What packaging and export Incoterms are supported?</summary><p>B/P bulk, T52/T63 axial ammo (EIA-296-E), FBT 5.0mm radial ammo (IEC 60286-2), and RXM SMT carrier reels (EIA-481-D vacuum + HIC). Export terms include EXW, FOB Shenzhen, CIF, and DDP.</p></details>
         </div>
       </div>
     </section>
