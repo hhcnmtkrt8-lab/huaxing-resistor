@@ -61,7 +61,9 @@ const ROOT_PAGES = [
   "en/quality/audit-pack.html",
   "en/solutions/vishay-vr-alternative.html",
   "en/solutions/yageo-sqp-alternative.html",
-  "en/solutions/firstohm-swm-alternative.html"
+  "en/solutions/firstohm-swm-alternative.html",
+  "solutions/wholesale-distributors.html",
+  "en/solutions/wholesale-distributors.html"
 ];
 
 const PRODUCT_PAGES = [
