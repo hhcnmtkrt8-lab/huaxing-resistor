@@ -56,7 +56,12 @@ const ROOT_PAGES = [
   "about.html", "about-us.html",
   "contact.html", "contact-us.html",
   "terms.html", "terms-zh.html",
-  "404.html"
+  "404.html",
+  "quality/audit-pack.html",
+  "en/quality/audit-pack.html",
+  "en/solutions/vishay-vr-alternative.html",
+  "en/solutions/yageo-sqp-alternative.html",
+  "en/solutions/firstohm-swm-alternative.html"
 ];
 
 const PRODUCT_PAGES = [

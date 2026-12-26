@@ -198,7 +198,7 @@
 }
   </script>
   <link rel="preload" href="../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/flagship.css?v=28">
+  <link rel="stylesheet" href="../assets/css/flagship.css?v=29">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">跳至主要内容</a>
@@ -417,6 +417,51 @@
           <div class="fx-pn-seg"><div class="fx-pn-code">J</div><div class="fx-pn-label">阻值精度</div><div class="fx-pn-desc">F (±1%) / G (±2%) / J (±5%)</div></div>
           <div class="fx-pn-seg"><div class="fx-pn-code">10M</div><div class="fx-pn-label">标称阻值</div><div class="fx-pn-desc">10kΩ ~ 1000MΩ</div></div>
           <div class="fx-pn-seg"><div class="fx-pn-code">T52</div><div class="fx-pn-label">包装/成型</div><div class="fx-pn-desc">T52/T63 编带 / B 散装 / 成型</div></div>
+        <div class="fx-pn-builder" data-series="RI40">
+          <div class="fx-pn-builder-head">
+            <h3>交互式标准料号生成器（Orderable Part Number Builder）</h3>
+            <button type="button" class="fx-print-btn fx-print-btn--light" data-fx-print>🖨 导出 / 打印 PDF 规格书</button>
+          </div>
+          <div class="fx-pn-controls">
+            <div class="fx-pn-field">
+              <label>功率 / 封装</label>
+              <select data-pn="power">
+                <option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option>
+              </select>
+            </div>
+            <div class="fx-pn-field">
+              <label>标称阻值</label>
+              <input type="text" data-pn="value" value="10M" placeholder="e.g. 10R, 4K7, 10M">
+            </div>
+            <div class="fx-pn-field">
+              <label>允许偏差</label>
+              <select data-pn="tol">
+                <option value="F">F (±1%)</option>
+                <option value="G">G (±2%)</option>
+                <option value="J" selected>J (±5%)</option>
+                <option value="K">K (±10%)</option>
+              </select>
+            </div>
+            <div class="fx-pn-field">
+              <label>包装 / 成型</label>
+              <select data-pn="pack">
+                <option value="T52" selected>T52 Axial Ammo</option>
+                <option value="T63">T63 Axial Ammo</option>
+                <option value="FBT">FBT 5.0mm Radial</option>
+                <option value="M15">M15 Horizontal Form</option>
+                <option value="FK">FK Vertical Standoff</option>
+                <option value="B">B / P Bulk Box</option>
+              </select>
+            </div>
+          </div>
+          <div class="fx-pn-output-bar">
+            <span class="fx-pn-code">RI40-1W-10K-J-T52</span>
+            <div class="fx-pn-actions">
+              <button type="button" class="fx-pn-btn" data-pn-copy>复制料号</button>
+              <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="/contact.html" href="/contact.html">一键询价 →</a>
+            </div>
+          </div>
+        </div>
         </div>
       </div>
     </section>
@@ -563,7 +608,7 @@
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=10" defer></script>
+  <script src="../assets/js/flagship.js?v=11" defer></script>
   <script src="../assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>

@@ -35,8 +35,8 @@ import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_S
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "28";
-const JS_VER = "10";
+const CSS_VER = "29";
+const JS_VER = "11";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
 const DATE_MODIFIED = "2026-12-26";
@@ -2454,9 +2454,62 @@ ${dimRows.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}
           </div>
         </div>`;
 
+  const pnSeriesCode = pSlug === "forming" ? "KNP" : pSlug.toUpperCase();
+  const isZh = L.slug === "zh";
+  const pnBuilderHtml = `
+        <div class="fx-pn-builder" data-series="${esc(pnSeriesCode)}">
+          <div class="fx-pn-builder-head">
+            <h3>${isZh ? "交互式标准料号生成器（Orderable Part Number Builder）" : "Interactive Orderable Part Number Builder"}</h3>
+            <button type="button" class="fx-print-btn fx-print-btn--light" data-fx-print>${isZh ? "🖨 导出 / 打印 PDF 规格书" : "🖨 Export / Print PDF Datasheet"}</button>
+          </div>
+          <div class="fx-pn-controls">
+            <div class="fx-pn-field">
+              <label>${isZh ? "功率 / 封装" : "Power / Size"}</label>
+              <select data-pn="power">
+                ${pSlug === "rxm"
+                  ? `<option value="0207">0207 (1/4W–1WSS)</option><option value="0309" selected>0309 (1/2W–2WSS)</option><option value="0410">0410 (1W–3WSS)</option><option value="0411">0411 (1W–3WSS)</option>`
+                  : pSlug === "cr"
+                    ? `<option value="5W">5W</option><option value="10W" selected>10W</option><option value="15W">15W</option><option value="20W">20W</option><option value="30W">30W</option><option value="40W">40W</option>`
+                    : `<option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option>`}
+              </select>
+            </div>
+            <div class="fx-pn-field">
+              <label>${isZh ? "标称阻值" : "Resistance"}</label>
+              <input type="text" data-pn="value" value="${pSlug === "ri40" ? "10M" : pSlug === "nknp" ? "0R22" : "10K"}" placeholder="e.g. 10R, 4K7, 10M">
+            </div>
+            <div class="fx-pn-field">
+              <label>${isZh ? "允许偏差" : "Tolerance"}</label>
+              <select data-pn="tol">
+                <option value="F">F (±1%)</option>
+                <option value="G">G (±2%)</option>
+                <option value="J" selected>J (±5%)</option>
+                <option value="K">K (±10%)</option>
+              </select>
+            </div>
+            <div class="fx-pn-field">
+              <label>${isZh ? "包装 / 成型" : "Packaging / Forming"}</label>
+              <select data-pn="pack">
+                <option value="T52" selected>T52 Axial Ammo</option>
+                <option value="T63">T63 Axial Ammo</option>
+                <option value="FBT">FBT 5.0mm Radial</option>
+                <option value="M15">M15 Horizontal Form</option>
+                <option value="FK">FK Vertical Standoff</option>
+                <option value="B">B / P Bulk Box</option>
+              </select>
+            </div>
+          </div>
+          <div class="fx-pn-output-bar">
+            <span class="fx-pn-code">${esc(pnSeriesCode)}-1W-10K-J-T52</span>
+            <div class="fx-pn-actions">
+              <button type="button" class="fx-pn-btn" data-pn-copy>${isZh ? "复制料号" : "Copy P/N"}</button>
+              <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="${contactUrl}" href="${contactUrl}">${isZh ? "一键询价 →" : "Request Quote →"}</a>
+            </div>
+          </div>
+        </div>`;
+
   const pnSegsHtml = pd.pnSegments[dLang]
     .map(([code, label, desc]) => `          <div class="fx-pn-seg"><div class="fx-pn-code">${esc(code)}</div><div class="fx-pn-label">${esc(label)}</div><div class="fx-pn-desc">${esc(desc)}</div></div>`)
-    .join("\n");
+    .join("\n") + pnBuilderHtml;
 
   const relHeads = RELIABILITY_MATRIX.heads[dLang];
   const relRows = RELIABILITY_MATRIX.rows[dLang].slice(0, 8);

@@ -206,7 +206,7 @@
 }
   </script>
   <link rel="preload" href="../../assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/flagship.css?v=28">
+  <link rel="stylesheet" href="../../assets/css/flagship.css?v=29">
 </head>
 <body class="flagship-page">
   <a class="fx-skip" href="#main-content">Skip to content</a>
@@ -425,6 +425,51 @@
           <div class="fx-pn-seg"><div class="fx-pn-code">J</div><div class="fx-pn-label">Tolerance</div><div class="fx-pn-desc">J (±5%) / G (±2%)</div></div>
           <div class="fx-pn-seg"><div class="fx-pn-code">10R</div><div class="fx-pn-label">Resistance</div><div class="fx-pn-desc">0.1Ω to 2.2kΩ</div></div>
           <div class="fx-pn-seg"><div class="fx-pn-code">FK-SL</div><div class="fx-pn-label">Forming/Sleeve</div><div class="fx-pn-desc">Tape / FK Standoff / Sleeve</div></div>
+        <div class="fx-pn-builder" data-series="KNP">
+          <div class="fx-pn-builder-head">
+            <h3>Interactive Orderable Part Number Builder</h3>
+            <button type="button" class="fx-print-btn fx-print-btn--light" data-fx-print>🖨 Export / Print PDF Datasheet</button>
+          </div>
+          <div class="fx-pn-controls">
+            <div class="fx-pn-field">
+              <label>Power / Size</label>
+              <select data-pn="power">
+                <option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option>
+              </select>
+            </div>
+            <div class="fx-pn-field">
+              <label>Resistance</label>
+              <input type="text" data-pn="value" value="10K" placeholder="e.g. 10R, 4K7, 10M">
+            </div>
+            <div class="fx-pn-field">
+              <label>Tolerance</label>
+              <select data-pn="tol">
+                <option value="F">F (±1%)</option>
+                <option value="G">G (±2%)</option>
+                <option value="J" selected>J (±5%)</option>
+                <option value="K">K (±10%)</option>
+              </select>
+            </div>
+            <div class="fx-pn-field">
+              <label>Packaging / Forming</label>
+              <select data-pn="pack">
+                <option value="T52" selected>T52 Axial Ammo</option>
+                <option value="T63">T63 Axial Ammo</option>
+                <option value="FBT">FBT 5.0mm Radial</option>
+                <option value="M15">M15 Horizontal Form</option>
+                <option value="FK">FK Vertical Standoff</option>
+                <option value="B">B / P Bulk Box</option>
+              </select>
+            </div>
+          </div>
+          <div class="fx-pn-output-bar">
+            <span class="fx-pn-code">KNP-1W-10K-J-T52</span>
+            <div class="fx-pn-actions">
+              <button type="button" class="fx-pn-btn" data-pn-copy>Copy P/N</button>
+              <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="/contact-us.html" href="/contact-us.html">Request Quote →</a>
+            </div>
+          </div>
+        </div>
         </div>
       </div>
     </section>
@@ -572,7 +617,7 @@
     </div>
   </footer>
   <script src="../../assets/js/main.js?v=10" defer></script>
-  <script src="../../assets/js/flagship.js?v=10" defer></script>
+  <script src="../../assets/js/flagship.js?v=11" defer></script>
   <script src="../../assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>

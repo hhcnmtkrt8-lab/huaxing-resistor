@@ -553,3 +553,67 @@
     initXrefSearch();
   }
 })();
+
+// v30 Orderable Part Number Builder + Print-to-PDF Datasheet (CSP-compliant)
+(function () {
+  function initV30Tools() {
+    // 1. Print-to-PDF Datasheet / Audit Pack buttons
+    document.querySelectorAll('[data-fx-print]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        window.print();
+      });
+    });
+
+    // 2. Orderable Part Number Builder
+    document.querySelectorAll('.fx-pn-builder').forEach(function (box) {
+      var series = box.getAttribute('data-series') || 'RI40';
+      var selPower = box.querySelector('[data-pn="power"]');
+      var inpVal = box.querySelector('[data-pn="value"]');
+      var selTol = box.querySelector('[data-pn="tol"]');
+      var selPack = box.querySelector('[data-pn="pack"]');
+      var out = box.querySelector('.fx-pn-code');
+      var copyBtn = box.querySelector('[data-pn-copy]');
+      var rfqBtn = box.querySelector('[data-pn-rfq]');
+
+      function updatePN() {
+        var p = selPower ? selPower.value : '1W';
+        var v = (inpVal ? inpVal.value : '10K').trim().toUpperCase().replace(/\s+/g, '') || '10K';
+        var t = selTol ? selTol.value : 'J';
+        var pk = selPack ? selPack.value : 'T52';
+        var pn = series + '-' + p + '-' + v + '-' + t + '-' + pk;
+        if (out) out.textContent = pn;
+        if (rfqBtn) {
+          var base = rfqBtn.getAttribute('data-base-href') || '../../contact.html';
+          rfqBtn.setAttribute('href', base + '?part=' + encodeURIComponent(pn));
+        }
+        return pn;
+      }
+
+      [selPower, inpVal, selTol, selPack].forEach(function (el) {
+        if (el) {
+          el.addEventListener('change', updatePN);
+          el.addEventListener('input', updatePN);
+        }
+      });
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var pn = updatePN();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(pn).then(function () {
+              var orig = copyBtn.textContent;
+              copyBtn.textContent = '✓ Copied';
+              setTimeout(function () { copyBtn.textContent = orig; }, 1600);
+            });
+          }
+        });
+      }
+      updatePN();
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initV30Tools);
+  } else {
+    initV30Tools();
+  }
+})();
