@@ -45,7 +45,12 @@ const EXTRA_SUBPAGES = [
   "solutions/led-lighting.html",
   "solutions/audio-hifi.html",
   "solutions/appliances.html",
-  "solutions/case-studies.html"
+  "solutions/case-studies.html",
+  "quality/audit-pack.html",
+  "solutions/wholesale-distributors.html",
+  "solutions/vishay-vr-alternative.html",
+  "solutions/yageo-sqp-alternative.html",
+  "solutions/firstohm-swm-alternative.html"
 ];
 
 const ROOT_PAGES = [
@@ -56,14 +61,7 @@ const ROOT_PAGES = [
   "about.html", "about-us.html",
   "contact.html", "contact-us.html",
   "terms.html", "terms-zh.html",
-  "404.html",
-  "quality/audit-pack.html",
-  "en/quality/audit-pack.html",
-  "en/solutions/vishay-vr-alternative.html",
-  "en/solutions/yageo-sqp-alternative.html",
-  "en/solutions/firstohm-swm-alternative.html",
-  "solutions/wholesale-distributors.html",
-  "en/solutions/wholesale-distributors.html"
+  "404.html"
 ];
 
 const PRODUCT_PAGES = [
