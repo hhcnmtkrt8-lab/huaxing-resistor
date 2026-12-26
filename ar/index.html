@@ -682,9 +682,26 @@
         <div class="fx-section-head">
           <div>
             <p class="fx-eyebrow">BRAND CROSS-REFERENCE</p>
-            <h2 class="fx-h2">Drop-in cross-reference for global resistor brands</h2>
+            <h2 class="fx-h2">Interactive 8-Series Global Brand Cross-Reference</h2>
           </div>
-          <p class="fx-section-desc">Engineering-verified replacements for Yageo, Vishay, KOA Speer, RoyalOhm, and Stackpole—reducing lead-time risk and BOM cost.</p>
+          <p class="fx-section-desc">Search any Vishay, Yageo, KOA Speer, TE (Neohm), Ohmite, Stackpole, Firstohm, or RoyalOhm family to find your direct Huaxing equivalent and request free samples.</p>
+        </div>
+        <div class="fx-xref-toolbar">
+          <div class="fx-xref-search-wrap">
+            <svg class="fx-xref-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" class="fx-xref-search" placeholder="Search brand or series: VR37, SQP, PR02, KNP, SWM, MOX..." aria-label="Search global resistor cross-reference">
+          </div>
+          <div class="fx-xref-chips" role="tablist" aria-label="Filter by global brand">
+            <button type="button" class="fx-xref-chip is-active" data-brand="all">All Brands</button>
+            <button type="button" class="fx-xref-chip" data-brand="vishay">Vishay</button>
+            <button type="button" class="fx-xref-chip" data-brand="yageo">Yageo</button>
+            <button type="button" class="fx-xref-chip" data-brand="koa">KOA Speer</button>
+            <button type="button" class="fx-xref-chip" data-brand="te">TE (Neohm)</button>
+            <button type="button" class="fx-xref-chip" data-brand="ohmite">Ohmite</button>
+            <button type="button" class="fx-xref-chip" data-brand="stackpole">Stackpole</button>
+            <button type="button" class="fx-xref-chip" data-brand="firstohm">Firstohm</button>
+            <button type="button" class="fx-xref-chip" data-brand="royalohm">RoyalOhm</button>
+          </div>
         </div>
         <div class="fx-xref-wrap">
           <table class="fx-xref-table">
@@ -692,23 +709,82 @@
               <tr>
                 <th>Huaxing Series</th>
                 <th>Technology</th>
-                <th>Reference Global Families</th>
+                <th>Equivalent Global Families</th>
                 <th>Key Ratings</th>
                 <th>Direct Factory Edge</th>
+                <th>Action</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td class="fx-xref-hx">CF / RT</td><td>Carbon Film</td><td>Yageo CFR · RoyalOhm CFR · Stackpole CF</td><td>1/8W–5W · 1Ω–10MΩ · ±2%/±5%</td><td>Stocked standard values · T52/T63 ammo</td></tr>
-              <tr><td class="fx-xref-hx">MF / RJ</td><td>Metal Film</td><td>Yageo MFR · Vishay MBA/MBB · KOA MF</td><td>1/8W–3W · ±1%/±0.5% · ±100 ppm/°C</td><td>40 in-house groovers · FBT 5.0mm radial</td></tr>
-              <tr><td class="fx-xref-hx">MOF / RY</td><td>Metal Oxide Film</td><td>Yageo RSF · KOA MOS · RoyalOhm MOR</td><td>1/4W–5W (incl. WS) · +235°C · Flameproof</td><td>6×–35× pulse &amp; thermal shock endurance</td></tr>
-              <tr><td class="fx-xref-hx">RI40 / MG</td><td>High-Voltage Metal Glaze</td><td>Vishay VR25/VR37 · KOA RKH · HV Glaze Series</td><td>Max 5000V · 10 kV Surge · 10kΩ–1000MΩ</td><td>In-house 10 kV lightning surge lab verified</td></tr>
-              <tr><td class="fx-xref-hx">KNP / NKNP</td><td>Wirewound / Non-Inductive</td><td>Yageo KNP/NKN · Vishay AC · RoyalOhm KNP</td><td>1/4W–5W · 0.1Ω–2.2kΩ · UL Certified</td><td>110 winding machines · Custom fusing</td></tr>
-              <tr><td class="fx-xref-hx">RXM MELF</td><td>Wirewound SMD MELF</td><td>Vishay MMA/MMB (surge) · Custom MELF</td><td>0207–0411 · 1Ω–100Ω · UL 1412 · +275°C</td><td>EIA-481-D reel · 1kV–2kV+ 1.2/50μs surge</td></tr>
-              <tr><td class="fx-xref-hx">CR-L / CR-M</td><td>Cement Power</td><td>Yageo SQP/SQM · RoyalOhm PRW · KOA BWR</td><td>Axial 1–40W / Vertical 2–10W · Dual-Core</td><td>RoHS alumina case · Custom forming</td></tr>
+              <tr data-brands="yageo koa stackpole te royalohm">
+                <td class="fx-xref-hx">CF / RT</td>
+                <td>Carbon Film</td>
+                <td><strong>Yageo</strong> CFR · <strong>KOA</strong> CF/CFS · <strong>Stackpole</strong> CF/CFM · <strong>TE</strong> CFR · <strong>RoyalOhm</strong> CFR</td>
+                <td>1/8W–5W · 1Ω–10MΩ · ±2%/±5%</td>
+                <td>Stocked standard values · T52/T63 ammo</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="CF/RT Carbon Film">Sample →</button></td>
+              </tr>
+              <tr data-brands="vishay yageo koa te stackpole">
+                <td class="fx-xref-hx">MF / RJ</td>
+                <td>Metal Film</td>
+                <td><strong>Vishay</strong> MBA/MBB/MRS25/CMF · <strong>Yageo</strong> MFR · <strong>KOA</strong> MF/MFS · <strong>TE</strong> LR/YR · <strong>Stackpole</strong> RNF</td>
+                <td>1/8W–3W · ±1%/±0.5% · ±100 ppm/°C</td>
+                <td>40 in-house groovers · FBT 5.0mm radial</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="MF/RJ Metal Film">Sample →</button></td>
+              </tr>
+              <tr data-brands="yageo koa vishay te stackpole royalohm">
+                <td class="fx-xref-hx">MOF / RY</td>
+                <td>Metal Oxide Film</td>
+                <td><strong>Yageo</strong> RSF/WS · <strong>KOA</strong> MOS/MOSX · <strong>Vishay</strong> PR01/PR02/PR03 · <strong>TE</strong> ROX · <strong>Stackpole</strong> RSMF</td>
+                <td>1/4W–5W (incl. WS) · +235°C · Flameproof</td>
+                <td>6×–35× pulse &amp; thermal shock endurance</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="MOF/RY Metal Oxide">Sample →</button></td>
+              </tr>
+              <tr data-brands="vishay koa te ohmite stackpole">
+                <td class="fx-xref-hx">RI40 / MG</td>
+                <td>High-Voltage Glaze</td>
+                <td><strong>Vishay</strong> VR25/VR37/VR68 · <strong>KOA</strong> RK92/RKH · <strong>TE</strong> HVR · <strong>Ohmite</strong> MOX/Mini-Mox · <strong>Stackpole</strong> HVC</td>
+                <td>Max 5000V · 10 kV Surge · 10kΩ–1000MΩ</td>
+                <td>In-house 10 kV surge lab · Short lead time</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="RI40/MG High-Voltage Glaze">Sample →</button></td>
+              </tr>
+              <tr data-brands="yageo vishay te koa stackpole royalohm">
+                <td class="fx-xref-hx">KNP / RX21</td>
+                <td>Flameproof Wirewound</td>
+                <td><strong>Yageo</strong> KNP/FKN · <strong>Vishay</strong> AC01/AC03/AC05/PAC · <strong>TE</strong> EP/FRN · <strong>KOA</strong> BWR/RF · <strong>Stackpole</strong> WW</td>
+                <td>1/4W–5W (incl. WS) · 0.1Ω–2.2kΩ · UL Certified</td>
+                <td>110 winding machines · Custom fusing &amp; forming</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="KNP/RX21 Wirewound">Sample →</button></td>
+              </tr>
+              <tr data-brands="yageo vishay ohmite stackpole">
+                <td class="fx-xref-hx">NKNP</td>
+                <td>Non-Inductive Wirewound</td>
+                <td><strong>Yageo</strong> NKN · <strong>Vishay Dale</strong> NS-2B/NS-5 · <strong>Ohmite</strong> 20/40 Non-Inductive · <strong>Stackpole</strong> NS/NWW</td>
+                <td>1/2W–5W · 0.1Ω–43Ω · Ayrton-Perry Winding</td>
+                <td>Eliminates >50kHz ringing · −40%+ cost vs. OEM</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="NKNP Non-Inductive">Sample →</button></td>
+              </tr>
+              <tr data-brands="vishay te stackpole firstohm">
+                <td class="fx-xref-hx">RXM MELF</td>
+                <td>Wirewound SMD MELF</td>
+                <td><strong>Firstohm</strong> SWM/SWM-F · <strong>TE</strong> SMW1/SMW2/SMW3 · <strong>Vishay</strong> MMB/SMM (surge) · <strong>Stackpole</strong> SMR/SMW</td>
+                <td>0207–0411 · 1Ω–100Ω · UL 1412 · +275°C</td>
+                <td>EIA-481-D reel · 1kV–2kV+ 1.2/50μs surge</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="RXM Wirewound MELF">Sample →</button></td>
+              </tr>
+              <tr data-brands="yageo te koa ohmite royalohm">
+                <td class="fx-xref-hx">CR-L / CR-M</td>
+                <td>Cement Power</td>
+                <td><strong>Yageo</strong> SQP/SQM/SQZ · <strong>TE</strong> SQP/SQM/SQW · <strong>KOA</strong> BWR/BGR · <strong>Ohmite</strong> TWW/TW · <strong>RoyalOhm</strong> PRW/PRM</td>
+                <td>Axial 1–40W / Vertical 2–10W · Dual-Core</td>
+                <td>RoHS alumina case · Custom forming · Factory direct</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="CR-L/CR-M Cement Power">Sample →</button></td>
+              </tr>
             </tbody>
           </table>
+          <div class="fx-xref-empty">No exact match? Email your BOM or reference part numbers to <strong>sales@hx-ohm.com</strong> for a 24-hour engineering cross-reference sheet.</div>
         </div>
-        <p class="fx-section-action"><a href="technical/tools.html"><span>Cross-Reference Matrix</span><span aria-hidden="true">→</span></a></p>
+        <p class="fx-section-action"><a href="technical/tools.html"><span>Explore full engineering tools</span><span aria-hidden="true">→</span></a></p>
       </div>
     </section>
     <section class="fx-section fx-section--subtle" id="factory-proof">
@@ -868,7 +944,7 @@
     </div>
   </footer>
   <script src="../assets/js/main.js?v=10" defer></script>
-  <script src="../assets/js/flagship.js?v=9" defer></script>
+  <script src="../assets/js/flagship.js?v=10" defer></script>
   <script src="../assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>

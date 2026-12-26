@@ -496,3 +496,60 @@
     init();
   }
 })();
+
+// v28 Interactive Global Brand Cross-Reference Search & RFQ Prefill
+(function () {
+  function initXrefSearch() {
+    var sec = document.getElementById('cross-reference');
+    if (!sec) return;
+    var input = sec.querySelector('.fx-xref-search');
+    var chips = sec.querySelectorAll('.fx-xref-chip');
+    var rows = sec.querySelectorAll('.fx-xref-table tbody tr');
+    var empty = sec.querySelector('.fx-xref-empty');
+    if (!rows.length) return;
+
+    var activeBrand = 'all';
+
+    function applyFilter() {
+      var q = (input ? input.value : '').trim().toLowerCase();
+      var shown = 0;
+      rows.forEach(function (tr) {
+        var text = tr.textContent.toLowerCase();
+        var brands = (tr.getAttribute('data-brands') || '').toLowerCase();
+        var okBrand = activeBrand === 'all' || brands.indexOf(activeBrand) !== -1;
+        var okQuery = !q || text.indexOf(q) !== -1 || brands.indexOf(q) !== -1;
+        var show = okBrand && okQuery;
+        tr.style.display = show ? '' : 'none';
+        if (show) shown++;
+      });
+      if (empty) empty.style.display = shown === 0 ? 'block' : 'none';
+    }
+
+    if (input) input.addEventListener('input', applyFilter);
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        activeBrand = (chip.getAttribute('data-brand') || 'all').toLowerCase();
+        chips.forEach(function (c) { c.classList.toggle('is-active', c === chip); });
+        applyFilter();
+      });
+    });
+
+    sec.querySelectorAll('.fx-xref-cta-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var series = btn.getAttribute('data-series') || '';
+        var rfq = document.getElementById('rfq');
+        if (rfq) rfq.scrollIntoView({ behavior: 'smooth' });
+        var msg = document.querySelector('#rfq textarea, #rfq input[name="requirements"], #rfq input[name="message"]');
+        if (msg && series) {
+          msg.value = 'Cross-Reference Equivalent Sample Request: ' + series + ' — ';
+          msg.focus();
+        }
+      });
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initXrefSearch);
+  } else {
+    initXrefSearch();
+  }
+})();

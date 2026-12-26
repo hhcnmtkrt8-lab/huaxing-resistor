@@ -818,75 +818,109 @@
         <div class="fx-section-head">
           <div>
             <p class="fx-eyebrow">BRAND CROSS-REFERENCE</p>
-            <h2 class="fx-h2">主流国际品牌电阻快速替代对照</h2>
+            <h2 class="fx-h2">八大系列 × 国际大牌电阻交叉替代速查器</h2>
           </div>
-          <p class="fx-section-desc">支持 Yageo、Vishay、KOA Speer、RoyalOhm、Stackpole 等常见料号点对点参数核对与免费样品验证，缩短长交期风险。</p>
+          <p class="fx-section-desc">输入 Vishay、Yageo、KOA Speer、TE (Neohm)、Ohmite、Stackpole、Firstohm 或 RoyalOhm 料号系列，实时匹配华星对应系列并一键申请免费替代样品。</p>
+        </div>
+        <div class="fx-xref-toolbar">
+          <div class="fx-xref-search-wrap">
+            <svg class="fx-xref-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" class="fx-xref-search" placeholder="搜索大牌或料号，如 VR37 / SQP / PR02 / KNP / SWM / MOX..." aria-label="搜索国际品牌替代料号">
+          </div>
+          <div class="fx-xref-chips" role="tablist" aria-label="按国际品牌筛选">
+            <button type="button" class="fx-xref-chip is-active" data-brand="all">全部品牌</button>
+            <button type="button" class="fx-xref-chip" data-brand="vishay">Vishay</button>
+            <button type="button" class="fx-xref-chip" data-brand="yageo">Yageo</button>
+            <button type="button" class="fx-xref-chip" data-brand="koa">KOA Speer</button>
+            <button type="button" class="fx-xref-chip" data-brand="te">TE (Neohm)</button>
+            <button type="button" class="fx-xref-chip" data-brand="ohmite">Ohmite</button>
+            <button type="button" class="fx-xref-chip" data-brand="stackpole">Stackpole</button>
+            <button type="button" class="fx-xref-chip" data-brand="firstohm">Firstohm</button>
+            <button type="button" class="fx-xref-chip" data-brand="royalohm">RoyalOhm</button>
+          </div>
         </div>
         <div class="fx-xref-wrap">
           <table class="fx-xref-table">
             <thead>
               <tr>
-                <th>华星对应系列</th>
+                <th>华星系列</th>
                 <th>工艺类型</th>
-                <th>可替代国际品牌参考系列</th>
+                <th>可替代国际大牌具体系列</th>
                 <th>核心参数匹配</th>
-                <th>原厂交付优势</th>
+                <th>原厂交付与出海优势</th>
+                <th>快速对接</th>
               </tr>
             </thead>
             <tbody>
-              <tr>
+              <tr data-brands="yageo koa stackpole te royalohm">
                 <td class="fx-xref-hx">CF / RT</td>
                 <td>碳膜电阻</td>
-                <td>Yageo CFR · RoyalOhm CFR · Stackpole CF</td>
+                <td><strong>Yageo</strong> CFR · <strong>KOA</strong> CF/CFS · <strong>Stackpole</strong> CF/CFM · <strong>TE</strong> CFR · <strong>RoyalOhm</strong> CFR</td>
                 <td>1/8W–5W · 1Ω–10MΩ · ±2%/±5%</td>
-                <td>常规阻值常备库存 · T52/T63 编带直发</td>
+                <td>常规阻值常备现货 · T52/T63 编带直发</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="CF/RT 碳膜替代">申请替代样 →</button></td>
               </tr>
-              <tr>
+              <tr data-brands="vishay yageo koa te stackpole">
                 <td class="fx-xref-hx">MF / RJ</td>
                 <td>精密金属膜</td>
-                <td>Yageo MFR · Vishay MBA/MBB · KOA MF</td>
+                <td><strong>Vishay</strong> MBA/MBB/MRS25/CMF · <strong>Yageo</strong> MFR · <strong>KOA</strong> MF/MFS · <strong>TE</strong> LR/YR · <strong>Stackpole</strong> RNF</td>
                 <td>1/8W–3W · ±1%/±0.5% · ±100 ppm/℃</td>
-                <td>40 台刻槽机自主微调 · 支持 FBT 5.0mm</td>
+                <td>40 台刻槽机自主微调 · 支持 FBT 5.0mm 立式编带</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="MF/RJ 金属膜替代">申请替代样 →</button></td>
               </tr>
-              <tr>
+              <tr data-brands="yageo koa vishay te stackpole royalohm">
                 <td class="fx-xref-hx">MOF / RY</td>
                 <td>金属氧化膜</td>
-                <td>Yageo RSF · KOA MOS · RoyalOhm MOR</td>
+                <td><strong>Yageo</strong> RSF/WS · <strong>KOA</strong> MOS/MOSX · <strong>Vishay</strong> PR01/PR02/PR03 · <strong>TE</strong> ROX · <strong>Stackpole</strong> RSMF</td>
                 <td>1/4W–5W (含 WS) · 耐温 235℃ · 阻燃漆</td>
-                <td>高脉冲耐受 · 6×–35× 浪涌验证</td>
+                <td>6×–35× 浪涌验证 · 交期远快于欧美大牌</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="MOF/RY 氧化膜替代">申请替代样 →</button></td>
               </tr>
-              <tr>
+              <tr data-brands="vishay koa te ohmite stackpole">
                 <td class="fx-xref-hx">RI40 / MG</td>
                 <td>高压玻璃釉</td>
-                <td>Vishay VR25/VR37 · KOA RKH · 高压厚膜系列</td>
+                <td><strong>Vishay</strong> VR25/VR37/VR68 · <strong>KOA</strong> RK92/RKH · <strong>TE</strong> HVR · <strong>Ohmite</strong> MOX/Mini-Mox · <strong>Stackpole</strong> HVC</td>
                 <td>最高耐压 5000V · 抗浪涌 10 kV · 10kΩ–1000MΩ</td>
-                <td>粉漆/灰漆高压结构 · 厂内 10 kV 浪涌发生器验证</td>
+                <td>厂内 10 kV 雷击浪涌实验室实测 · 替代欧美长交期高压料</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="RI40/MG 高压玻璃釉替代">申请替代样 →</button></td>
               </tr>
-              <tr>
-                <td class="fx-xref-hx">KNP / NKNP</td>
-                <td>阻燃 / 无感绕线</td>
-                <td>Yageo KNP/NKN · Vishay AC · RoyalOhm KNP</td>
-                <td>1/4W–5W · 0.1Ω–2.2kΩ · UL 认证</td>
-                <td>110 台绕线集群 · 支持熔断与无感定制</td>
+              <tr data-brands="yageo vishay te koa stackpole royalohm">
+                <td class="fx-xref-hx">KNP / RX21</td>
+                <td>阻燃绕线</td>
+                <td><strong>Yageo</strong> KNP/FKN · <strong>Vishay</strong> AC01/AC03/AC05/PAC · <strong>TE</strong> EP/FRN · <strong>KOA</strong> BWR/RF · <strong>Stackpole</strong> WW</td>
+                <td>1/4W–5W (含 WS) · 0.1Ω–2.2kΩ · UL 认证</td>
+                <td>110 台绕线集群 · 支持安全熔断与非标成型定制</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="KNP/RX21 绕线替代">申请替代样 →</button></td>
               </tr>
-              <tr>
+              <tr data-brands="yageo vishay ohmite stackpole">
+                <td class="fx-xref-hx">NKNP</td>
+                <td>无感绕线</td>
+                <td><strong>Yageo</strong> NKN · <strong>Vishay Dale</strong> NS-2B/NS-5 · <strong>Ohmite</strong> 20/40 无感型 · <strong>Stackpole</strong> NS/NWW</td>
+                <td>1/2W–5W · 0.1Ω–43Ω · Ayrton-Perry 无感</td>
+                <td>消除 >50kHz 振铃与音频相移 · 成本较欧美直降 40%+</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="NKNP 无感绕线替代">申请替代样 →</button></td>
+              </tr>
+              <tr data-brands="vishay te stackpole firstohm">
                 <td class="fx-xref-hx">RXM MELF</td>
                 <td>双帽贴片绕线</td>
-                <td>Vishay MMA/MMB (浪涌位) · 定制绕线 MELF</td>
-                <td>0207–0411 · 1Ω–100Ω · UL 1412 · 275℃</td>
-                <td>压纹载带卷盘 · 1kV–2kV+ 1.2/50μs 浪涌</td>
+                <td><strong>Firstohm</strong> SWM/SWM-F · <strong>TE</strong> SMW1/SMW2/SMW3 · <strong>Vishay</strong> MMB/SMM (浪涌升级) · <strong>Stackpole</strong> SMR/SMW</td>
+                <td>0207–0411 · 1Ω–100Ω · UL 1412 · +275℃</td>
+                <td>EIA-481-D 载带卷盘 · 1kV–2kV+ 1.2/50μs 浪涌</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="RXM MELF 贴片绕线替代">申请替代样 →</button></td>
               </tr>
-              <tr>
+              <tr data-brands="yageo te koa ohmite royalohm">
                 <td class="fx-xref-hx">CR-L / CR-M</td>
                 <td>水泥功率电阻</td>
-                <td>Yageo SQP/SQM · RoyalOhm PRW · KOA BWR</td>
-                <td>卧式 1–40W / 立式 2–10W · 双芯可选</td>
-                <td>RoHS 陶瓷壳 · 支持无感与非标引脚成型</td>
+                <td><strong>Yageo</strong> SQP/SQM/SQZ · <strong>TE</strong> SQP/SQM/SQW · <strong>KOA</strong> BWR/BGR · <strong>Ohmite</strong> TWW/TW · <strong>RoyalOhm</strong> PRW/PRM</td>
+                <td>卧式 1–40W / 立式 2–10W · 绕线/皮膜双芯</td>
+                <td>RoHS 陶瓷壳 · 支持无感与非标引脚成型 · 佛山工厂直发</td>
+                <td><button type="button" class="fx-xref-cta-btn" data-series="CR-L/CR-M 水泥电阻替代">申请替代样 →</button></td>
               </tr>
             </tbody>
           </table>
+          <div class="fx-xref-empty">未找到匹配系列？请直接发送原厂 BOM 或完整料号至 <strong>sales@hx-ohm.com</strong>，24 小时内由工程师出具一对一替代方案。</div>
         </div>
-        <p class="fx-section-action"><a href="technical/tools.html"><span>查看完整交叉替代料号表</span><span aria-hidden="true">→</span></a></p>
+        <p class="fx-section-action"><a href="technical/tools.html"><span>使用完整工程师选型工具</span><span aria-hidden="true">→</span></a></p>
       </div>
     </section>
     <section class="fx-section fx-section--subtle" id="factory-proof">
@@ -1106,7 +1140,7 @@
     </div>
   </footer>
   <script src="assets/js/main.js?v=10" defer></script>
-  <script src="assets/js/flagship.js?v=9" defer></script>
+  <script src="assets/js/flagship.js?v=10" defer></script>
   <script src="assets/js/bom-rfq.js?v=1" defer></script>
 </body>
 </html>
