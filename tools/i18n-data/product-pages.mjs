@@ -2,7 +2,7 @@
  * Dedicated 8-product page definitions (shared verified specs + 9-language editorial highlights).
  * Slugs: cf, mf, mof, knp, nknp, rxm, cr, forming
  */
-export const PRODUCT_SLUGS = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr", "forming"];
+export const PRODUCT_SLUGS = ["cf", "mf", "mof", "ri40", "knp", "nknp", "rxm", "cr", "forming"];
 
 export const PRODUCT_META = {
   cf: {
@@ -39,7 +39,19 @@ export const PRODUCT_META = {
     prodQuery: "oxide",
     diagram: null,
     badges: ["1/4W–5W (WS)", "0.1Ω–560kΩ", "±2% / ±5%", "±350 ppm/°C"],
-    related: ["knp", "mf", "cr"]
+    related: ["ri40", "knp", "mf"]
+  },
+  ri40: {
+    code: "RI40 / MG",
+    cat: "film",
+    img: "studio-smps-board.webp",
+    render: false,
+    w: 1280,
+    h: 720,
+    prodQuery: "oxide",
+    diagram: null,
+    badges: ["Max 5000V", "10 kV Surge", "10kΩ–1000MΩ", "Vishay VR37 Eq."],
+    related: ["mof", "knp", "cr"]
   },
   knp: {
     code: "KNP / RX21",
@@ -135,6 +147,15 @@ export const PRODUCT_COPY = {
         ["03 · 双精度档位", "±2% (G) / ±5% (J)", "全系列标称温漂 ±350 ppm/°C，支持 T 型轴向编带、B/P 散装及各类成型套管加工。"]
       ]
     },
+    ri40: {
+      title: "RI40 / MG 高压玻璃釉电阻器",
+      lead: "粉漆/灰漆高压金属玻璃釉结构，最高使用电压达 5000V，抗雷击浪涌最高 10 kV，阻值覆盖 10kΩ–1000MΩ（可定制 100Ω–10GΩ），直接对标替代 Vishay VR25/VR37/VR68、TE HVR 与 Ohmite MOX。",
+      highlights: [
+        ["01 · 5000V 高压与 10 kV 浪涌", "厂内 10 kV 浪涌实验室实测", "专用金属玻璃釉导电膜层，专为高压泄放、防雷击保护、医疗/测试高压分压及光伏逆变器设计。"],
+        ["02 · 超宽阻值覆盖", "10kΩ–1000MΩ 标准供货", "覆盖 1/4W 至 5W 常用功率段，具备极佳的电压系数稳定性与长期耐湿热可靠性。"],
+        ["03 · 国际大牌短交期替代", "点对点替代 Vishay VR37 / Ohmite MOX", "佛山顺德自有工厂直发，大幅缩短欧美高压插件电阻 16–26 周长交期，支持 T52/T63 编带与成型。"]
+      ]
+    },
     knp: {
       title: "KNP / RX21 阻燃涂装绕线电阻器",
       lead: "优质电阻合金丝精密绕制并覆以阻燃绝缘漆，按功率分档覆盖 1/4W–5W（含 WS）与 0.1Ω–2.2kΩ，绝缘耐压 350V（1/4W–2W）至 500V（3W–5W）。",
@@ -207,6 +228,15 @@ export const PRODUCT_COPY = {
         ["01 · THERMAL & PULSE", "Built for Thermal Shock", "Metal oxide film with flame-retardant coating handles snubber, SMPS and lighting thermal stress."],
         ["02 · MINIATURE WS SIZES", "Compact Board Footprint", "Available in both standard and miniature WS bodies to save PCB area without sacrificing dissipation."],
         ["03 · DUAL TOLERANCE", "±2% (G) / ±5% (J) · ±350 ppm", "Consistent ±350 ppm/°C TCR with T axial tape, B/P bulk and drawing-based lead forming."]
+      ]
+    },
+    ri40: {
+      title: "RI40 / MG High-Voltage Metal Glaze Resistor",
+      lead: "High-voltage metal glaze resistors rated up to 5000V working voltage and 10 kV lightning surge across 10kΩ–1000MΩ (custom up to 10GΩ)—direct drop-in alternative to Vishay VR25/VR37/VR68, TE HVR, and Ohmite MOX.",
+      highlights: [
+        ["01 · 5000V & 10 kV SURGE", "In-House 10 kV Lab Verified", "Thick metal-glaze resistive film withstands repetitive high-voltage pulses in bleeders, surge arrestors, and medical/HV dividers."],
+        ["02 · ULTRA-WIDE OHMIC RANGE", "10kΩ–1000MΩ Standard", "Covers 1/4W to 5W ratings with stable voltage coefficient and flameproof pink/grey lacquer protection."],
+        ["03 · SHORT-LEAD ALTERNATIVE", "Replaces Vishay VR37 & Ohmite MOX", "Direct Foshan Shunde factory supply eliminates 16–26 week European HV resistor lead times, with T52/T63 ammo and custom forming."]
       ]
     },
     knp: {

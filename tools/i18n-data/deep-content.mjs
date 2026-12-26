@@ -435,6 +435,60 @@ export const PRODUCT_DEEP = {
       ]
     }
   },
+  ri40: {
+    dimHeads: {
+      zh: ["额定功率", "本体长 L (mm)", "本体径 ΦD (mm)", "引线径 Φd (mm)", "最高工作电压", "最高抗浪涌电压", "阻值范围"],
+      en: ["Rated Power", "Body L (mm)", "Dia ΦD (mm)", "Lead Φd (mm)", "Max Working V", "Max Surge V", "Resistance Range"]
+    },
+    dimRows: [
+      ["1/4W", "6.5 ± 0.5", "2.4 ± 0.3", "0.55 ± 0.05", "1600V", "4 kV", "10kΩ–100MΩ"],
+      ["1/2W", "9.5 ± 0.5", "3.5 ± 0.5", "0.65 ± 0.05", "2500V", "6 kV", "10kΩ–220MΩ"],
+      ["1W", "11.5 ± 1.0", "4.5 ± 0.5", "0.75 ± 0.05", "3500V", "8 kV", "10kΩ–500MΩ"],
+      ["2W", "15.5 ± 1.0", "5.2 ± 0.5", "0.78 ± 0.05", "4000V", "10 kV", "10kΩ–1000MΩ"],
+      ["3W", "17.5 ± 1.0", "6.0 ± 0.5", "0.80 ± 0.05", "5000V", "10 kV", "10kΩ–1000MΩ"],
+      ["5W", "24.5 ± 1.5", "8.0 ± 0.5", "0.80 ± 0.05", "5000V", "10 kV", "10kΩ–1000MΩ"]
+    ],
+    pnSegments: {
+      zh: [
+        ["RI40", "系列代码", "高压玻璃釉固定电阻"],
+        ["1W", "功率代码", "1/4W ~ 5W"],
+        ["J", "阻值精度", "F (±1%) / G (±2%) / J (±5%)"],
+        ["10M", "标称阻值", "10kΩ ~ 1000MΩ"],
+        ["T52", "包装/成型", "T52/T63 编带 / B 散装 / 成型"]
+      ],
+      en: [
+        ["RI40", "Series", "High-Voltage Metal Glaze"],
+        ["1W", "Power Grade", "1/4W to 5W"],
+        ["J", "Tolerance", "F (±1%) / G (±2%) / J (±5%)"],
+        ["10M", "Resistance", "10kΩ to 1000MΩ"],
+        ["T52", "Packaging", "T52/T63 Tape / Bulk / Forming"]
+      ]
+    },
+    apps: {
+      zh: [
+        ["01 · 高压泄放与防雷保护", "最高 5000V / 10 kV 浪涌", "适用于电源输入防雷、X/Y 电容高压泄放及光伏逆变器直流母线分压。"],
+        ["02 · 医疗与高压测试设备", "低电压系数高阻稳定", "替代 Vishay VR25/VR37/VR68 与 Ohmite MOX，满足医疗高压电源与静电发生器长期稳定需求。"],
+        ["03 · 智能电表与工业计量", "耐湿热抗脉冲漂移小", "通过厂内 10 kV 雷击浪涌发生器验证，保障户外计量与高压检测回路可靠运行。"]
+      ],
+      en: [
+        ["01 · HV Bleeder & Surge", "Up to 5000V / 10 kV Pulse", "Ideal for AC surge arrestors, X-cap bleeders, and solar inverter DC-bus voltage dividers."],
+        ["02 · Medical & HV Test Gear", "Low Voltage Coefficient", "Direct alternative to Vishay VR25/VR37/VR68 and Ohmite MOX with short factory lead times."],
+        ["03 · Smart Metering & Grid", "10 kV Lab Verified", "Verified on our in-house 10 kV lightning surge generator for harsh utility and industrial grids."]
+      ]
+    },
+    faqs: {
+      zh: [
+        ["RI40 可以直接替代 Vishay VR25 / VR37 / VR68 吗？", "可以。RI40 覆盖 1/4W 至 5W、最高 5000V 工作电压与 10 kV 抗雷击浪涌，常规封装尺寸与阻值段（10kΩ–1000MΩ）可直接对标替代 Vishay VR 系列与 TE HVR 系列。"],
+        ["10 kV 雷击浪涌是如何验证的？", "我司佛山顺德实验室配备专用 10 kV 雷击浪涌发生器，可按 IEC 60115-1 / 客户浪涌波形要求出具批次测试数据与承认书。"],
+        ["支持定制超高阻值或非标成型吗？", "支持。除常规 10kΩ–1000MΩ 外可定制更宽阻值范围，并支持 M/F/FK 成型及 ≥1.5kV 绝缘套管。"]
+      ],
+      en: [
+        ["Can RI40 replace Vishay VR25 / VR37 / VR68 or Ohmite MOX?", "Yes. RI40 covers 1/4W–5W up to 5000V working voltage and 10 kV surge across 10kΩ–1000MΩ, matching standard axial footprints with much shorter factory lead times."],
+        ["How is the 10 kV surge rating verified?", "Our Foshan Shunde reliability lab operates an in-house 10 kV lightning surge generator and provides lot-specific test reports and bilingual approval sheets."],
+        ["Are custom lead forming and sleeving available?", "Yes—T52/T63 axial ammo, B/P bulk, M/F/FK forming, and ≥1.5kV flame-retardant insulating sleeves are supported."]
+      ]
+    }
+  },
   knp: {
     dimHeads: {
       zh: ["功率等级", "本体长 L (mm)", "本体径 ΦD (mm)", "引线径 Φd (mm)", "阻值范围", "绝缘耐压", "温度系数 (TCR)"],

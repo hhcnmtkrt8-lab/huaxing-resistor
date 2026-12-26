@@ -18,7 +18,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SUB_LOCALES = ["pt", "es", "fr", "ar", "ru", "ko", "ja"];
 const SUB_FILES = ["index.html", "products.html", "technical-data.html", "quality.html", "about.html", "contact.html"];
-const PRODUCT_SLUGS = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr", "forming"];
+const PRODUCT_SLUGS = ["cf", "mf", "mof", "ri40", "knp", "nknp", "rxm", "cr", "forming"];
 const EXTRA_SUBPAGES = [
   "technical/spec-matrix.html",
   "technical/knp-cr-rules.html",

@@ -1311,7 +1311,7 @@ ${certsHtml}
                 <td><button type="button" class="fx-xref-cta-btn" data-series="MOF/RY Metal Oxide">Sample →</button></td>
               </tr>
               <tr data-brands="vishay koa te ohmite stackpole">
-                <td class="fx-xref-hx">RI40 / MG</td>
+                <td class="fx-xref-hx"><a href="products/ri40.html" style="color:inherit;text-decoration:underline">RI40 / MG</a></td>
                 <td>High-Voltage Glaze</td>
                 <td><strong>Vishay</strong> VR25/VR37/VR68 · <strong>KOA</strong> RK92/RKH · <strong>TE</strong> HVR · <strong>Ohmite</strong> MOX/Mini-Mox · <strong>Stackpole</strong> HVC</td>
                 <td>Max 5000V · 10 kV Surge · 10kΩ–1000MΩ</td>
@@ -2297,7 +2297,20 @@ function renderProductDetail(L, pSlug) {
   const techUrl = ROUTE_MAP.technical[L.slug];
   const isZhEn = L.slug === "zh" || L.slug === "en";
 
-  const row = pSlug !== "forming" ? L.seriesRows.find((r) => r.id === `series-${pSlug}`) : null;
+  const row = pSlug !== "forming"
+    ? (L.seriesRows.find((r) => r.id === `series-${pSlug}`) || (pSlug === "ri40" ? {
+        id: "series-ri40",
+        code: "RI40 / MG",
+        name: L.slug === "zh" ? "高压玻璃釉电阻器" : "High-Voltage Metal Glaze Resistor",
+        construction: L.slug === "zh" ? "粉漆/灰漆高压玻璃釉结构" : "Pink/Grey High-Voltage Metal Glaze",
+        power: "1/4W–5W (Max 5000V)",
+        resistance: "10kΩ–1000MΩ",
+        tol: "±1% / ±2% / ±5%",
+        tcr: "±200 ppm/°C",
+        pack: "T52 / T63 / B·P",
+        notes: L.slug === "zh" ? "最高耐压 5000V · 10 kV 雷击浪涌 · 替代 Vishay VR37" : "Max 5000V · 10 kV Surge · Vishay VR37 Alternative"
+      } : null))
+    : null;
   const customCopy = PRODUCT_COPY[L.slug]?.[pSlug];
 
   let titleText;
@@ -2322,6 +2335,8 @@ function renderProductDetail(L, pSlug) {
 
   if (pSlug === "forming") {
     kpis = ["24 Units", "M / F / FK", "T52 / F Sleeve", "B/P · T · FBT"];
+  } else if (pSlug === "ri40") {
+    kpis = ["1/4W–5W (5000V)", "10kΩ–1000MΩ", "±1% / ±2% / ±5%", "T52/T63 · B/P"];
   } else {
     kpis = [row.power, row.resistance, row.tol, row.pack];
   }
