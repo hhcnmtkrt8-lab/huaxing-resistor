@@ -77,7 +77,19 @@ const ROOT_PAGES = [
   "solutions/iec-61000-4-5-surge-resistors.html",
   "en/solutions/iec-61000-4-5-surge-resistors.html",
   "solutions/iec-62368-1-bleeder-resistors.html",
-  "en/solutions/iec-62368-1-bleeder-resistors.html"
+  "en/solutions/iec-62368-1-bleeder-resistors.html",
+  "solutions/ohmite-mox-alternative.html",
+  "en/solutions/ohmite-mox-alternative.html",
+  "solutions/koa-mos-alternative.html",
+  "en/solutions/koa-mos-alternative.html",
+  "solutions/ohmite-tww-alternative.html",
+  "en/solutions/ohmite-tww-alternative.html",
+  "solutions/fbt-5mm-vertical-taped-resistors.html",
+  "en/solutions/fbt-5mm-vertical-taped-resistors.html",
+  "solutions/preformed-axial-resistors.html",
+  "en/solutions/preformed-axial-resistors.html",
+  "solutions/insulated-sleeve-resistors.html",
+  "en/solutions/insulated-sleeve-resistors.html"
 ];
 
 const PRODUCT_PAGES = [
