@@ -782,9 +782,9 @@
 (function () {
   function prefillRfqFromUrl() {
     var params = new URLSearchParams(window.location.search);
-    var ref = params.get('ref');
-    var part = params.get('part');
-    var forming = params.get('forming');
+    var ref = (params.get('ref') || '').slice(0, 80);
+    var part = (params.get('part') || '').slice(0, 80);
+    var forming = (params.get('forming') || '').slice(0, 80);
     if (!ref && !part && !forming) return;
     var msg = document.querySelector('textarea[name="requirements"], textarea[name="message"], textarea');
     if (msg && !msg.value.trim()) {
