@@ -34,7 +34,7 @@ export const DEEP_UI = {
     colorTitle: "四色环 / 五色环阻值标识与容差对照表",
     colorDesc: "碳膜、金属膜与氧化膜轴向电阻默认采用 IEC 60062 色环标识；高功率绕线与水泥电阻采用阻燃丝印直标。",
     decisionEyebrow: "SERIES SELECTION MATRIX",
-    decisionTitle: "七大电阻系列工程选型决策对照",
+    decisionTitle: "八大电阻系列工程选型决策对照",
     compareEyebrow: "POWER RESISTOR COMPARISON",
     compareTitle: "KNP 绕线 · NKNP 无感 · CR 水泥工程参数横评",
     surgeEyebrow: "INRUSH & PULSE SIZING",
@@ -224,7 +224,7 @@ export const DEEP_UI = {
     pulseChartEyebrow: "온도 상승 및 펄스 곡선", pulseChartTitle: "표면 온도 상승(ΔT) 및 단일 펄스 과부하 특성 곡선", pulseChartDesc: "자연 대류 조건의 표면 온도 상승과 펄스 폭별 과부하 배율 비교.",
     pcbEyebrow: "PCB 열설계 가이드", pcbTitle: "PCB 방열 설계 및 실장 간격 가이드라인",
     colorEyebrow: "색띠 코드 IEC 60062", colorTitle: "4색띠 / 5색띠 저항값 및 허용오차 대조표", colorDesc: "축형 피막 저항기 표준 색띠 판독 기준입니다.",
-    decisionEyebrow: "시리즈 선정 매트릭스", decisionTitle: "7대 저항 시리즈 엔지니어링 선정 비교표",
+    decisionEyebrow: "시리즈 선정 매트릭스", decisionTitle: "8대 저항 시리즈 엔지니어링 선정 비교표",
     compareEyebrow: "전력 저항 비교", compareTitle: "KNP 권선 · NKNP 무유도 · CR 시멘트 사양 비교",
     surgeEyebrow: "서지 에너지 계산", surgeTitle: "돌입 전류(Inrush) 및 펄스 에너지 설계 가이드",
     qcPlanEyebrow: "품질 관리 계획", qcPlanTitle: "IQC · IPQC · FQC · OQC 전 공정 검사 계획",
@@ -246,7 +246,7 @@ export const DEEP_UI = {
     pulseChartEyebrow: "温度上昇・パルス特性", pulseChartTitle: "表面温度上昇(ΔT)および単一パルス過負荷特性曲線", pulseChartDesc: "自然空冷時の表面温度上昇とパルス幅別サージ耐量倍率の比較。",
     pcbEyebrow: "PCB熱設計ガイドライン", pcbTitle: "基板熱設計および実装クリアランス指針",
     colorEyebrow: "カラーコード IEC 60062", colorTitle: "4バンド / 5バンド抵抗カラーコード対照表", colorDesc: "アキシャル皮膜抵抗器の国際標準カラーコード表です。",
-    decisionEyebrow: "シリーズ選定マトリクス", decisionTitle: "7シリーズ技術選定・比較マトリクス",
+    decisionEyebrow: "シリーズ選定マトリクス", decisionTitle: "8シリーズ技術選定・比較マトリクス",
     compareEyebrow: "電力抵抗比較", compareTitle: "KNP巻線・NKNP無誘導・CRセメント比較表",
     surgeEyebrow: "サージ・突入電流設計", surgeTitle: "突入エネルギーおよびパルス耐量設計ガイド",
     qcPlanEyebrow: "品質管理計画", qcPlanTitle: "IQC・IPQC・FQC・OQC 工程別検査コントロールプラン",
@@ -1041,12 +1041,12 @@ export const SUBPAGE_DEEP = {
   },
   metroCards: {
     zh: [
-      ["01 · 第三方周期计量", "CNAS 溯源校准", "全厂 2546 / 9330 数字电桥、恒流源熔断仪及温控箱每年送审第三方 CNAS 认证计量院校准，确保基准阻值零漂移。"],
+      ["01 · 第三方周期计量", "第三方 CNAS 认可实验室测试报告", "第三方 CNAS 认可实验室测试报告可按需提供。"],
       ["02 · 班前标准电阻点检", "日检防偏移机制", "每条刻槽、绕线及分选线开班前必须使用标准样件（0.1Ω / 100Ω / 10kΩ）校验测试仪表，异常立即锁机复校。"],
       ["03 · 设备 TPM 预防保养", "220+ 台专机稳定运行", "对 110 台绕线机、40 台刻槽机、37 台碰焊机与 24 台成型机执行周检/月保计划，保障旺季交期达成率 ≥ 98%。"]
     ],
     en: [
-      ["01 · Annual CNAS Calibration", "Traceable Metrology", "All 2546/9330 digital bridges, fusing testers, and thermal chambers undergo annual third-party CNAS-traceable calibration."],
+      ["01 · Third-Party CNAS-Accredited Lab Reports", "Traceable Metrology", "Third-party CNAS-accredited lab test reports are available on request."],
       ["02 · Daily Golden-Sample Check", "Pre-Shift Verification", "Every trimming, winding, and sorting line verifies bridge accuracy with golden reference resistors before each shift."],
       ["03 · Preventive TPM Maintenance", "220+ Machines Ready", "Scheduled weekly/monthly maintenance across 110 winders, 40 trimmers, 37 welders, and 24 formers sustains ≥98% OTD."]
     ]

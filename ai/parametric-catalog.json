@@ -15,7 +15,10 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "1-2"
+      "lead_time_weeks": "1-2",
+      "builder_rules": [
+        "CF"
+      ]
     },
     {
       "code": "MF/RJ",
@@ -37,7 +40,10 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "1-2"
+      "lead_time_weeks": "1-2",
+      "builder_rules": [
+        "MF"
+      ]
     },
     {
       "code": "MOF/RY",
@@ -54,7 +60,10 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "2-3"
+      "lead_time_weeks": "2-3",
+      "builder_rules": [
+        "MOF"
+      ]
     },
     {
       "code": "RI40/MG",
@@ -69,7 +78,10 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "2-3"
+      "lead_time_weeks": "2-3",
+      "builder_rules": [
+        "RI40"
+      ]
     },
     {
       "code": "KNP/RX21",
@@ -86,7 +98,10 @@
         "ISO 9001",
         "RoHS 2.0"
       ],
-      "lead_time_weeks": "2-3"
+      "lead_time_weeks": "2-3",
+      "builder_rules": [
+        "KNP"
+      ]
     },
     {
       "code": "NKNP",
@@ -100,7 +115,11 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "2-3"
+      "lead_time_weeks": "2-3",
+      "builder_rules": [
+        "NKNP"
+      ],
+      "temp_c": "-55 to +275"
     },
     {
       "code": "RXM",
@@ -122,13 +141,16 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "2-3"
+      "lead_time_weeks": "2-3",
+      "builder_rules": [
+        "RXM"
+      ]
     },
     {
       "code": "CR-L/CR-M",
       "type": "Ceramic Cement Power",
       "power_w": "Axial 1-40W / Vertical 2-10W",
-      "resistance": "0.1ohm-56kohm+",
+      "resistance": "0.1ohm-330kohm",
       "tolerance": "+-5%/+-10%",
       "derating_ambient_c": "70C (1-10W) / 25C (15W+)",
       "certs": [
@@ -136,7 +158,381 @@
         "RoHS 2.0",
         "REACH"
       ],
-      "lead_time_weeks": "2-3"
+      "lead_time_weeks": "2-3",
+      "builder_rules": [
+        "CR-L",
+        "CR-M"
+      ],
+      "temp_c": "-55 to +250"
     }
-  ]
+  ],
+  "site": {
+    "version": "v45",
+    "html_pages": 477,
+    "sitemap_urls": 476,
+    "languages": [
+      "zh-CN",
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "ar",
+      "ru",
+      "ko",
+      "ja"
+    ]
+  },
+  "builder_rules": {
+    "CF": {
+      "power": [
+        "1/8W",
+        "1/4W",
+        "1/2W",
+        "1W",
+        "2W",
+        "3W",
+        "5W"
+      ],
+      "tolerance": [
+        "G",
+        "J"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 1,
+      "max_ohm": 10000000,
+      "power_ohm_ranges": {
+        "1/8W": [
+          1,
+          1000000
+        ],
+        "1/4W": [
+          1,
+          10000000
+        ],
+        "1/2W": [
+          1,
+          10000000
+        ],
+        "1W": [
+          1,
+          10000000
+        ],
+        "2W": [
+          1,
+          10000000
+        ],
+        "3W": [
+          1,
+          1000000
+        ],
+        "5W": [
+          1,
+          1000000
+        ]
+      }
+    },
+    "MF": {
+      "power": [
+        "1/8W",
+        "1/4W",
+        "1/2W",
+        "1W",
+        "2W",
+        "3W"
+      ],
+      "tolerance": [
+        "D",
+        "F"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 1,
+      "max_ohm": 1000000
+    },
+    "MOF": {
+      "power": [
+        "1/4W",
+        "1/2W",
+        "1W",
+        "2W",
+        "3W",
+        "5W"
+      ],
+      "tolerance": [
+        "G",
+        "J"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 0.1,
+      "max_ohm": 560000
+    },
+    "RI40": {
+      "power": [
+        "1/4W",
+        "1/2W",
+        "1W",
+        "2W",
+        "3W",
+        "5W"
+      ],
+      "tolerance": [
+        "F",
+        "G",
+        "J"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 10000,
+      "max_ohm": 1000000000,
+      "power_ohm_ranges": {
+        "1/4W": [
+          10000,
+          100000000
+        ],
+        "1/2W": [
+          10000,
+          220000000
+        ],
+        "1W": [
+          10000,
+          500000000
+        ],
+        "2W": [
+          10000,
+          1000000000
+        ],
+        "3W": [
+          10000,
+          1000000000
+        ],
+        "5W": [
+          10000,
+          1000000000
+        ]
+      }
+    },
+    "KNP": {
+      "power": [
+        "1/4W",
+        "1/2W",
+        "1W",
+        "2W",
+        "3W",
+        "5W"
+      ],
+      "tolerance": [
+        "G",
+        "J"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 0.1,
+      "max_ohm": 2200,
+      "power_ohm_ranges": {
+        "1/4W": [
+          0.1,
+          68
+        ],
+        "1/2W": [
+          0.1,
+          300
+        ],
+        "1W": [
+          0.1,
+          470
+        ],
+        "2W": [
+          0.1,
+          820
+        ],
+        "3W": [
+          0.1,
+          1200
+        ],
+        "5W": [
+          0.1,
+          2200
+        ]
+      }
+    },
+    "NKNP": {
+      "power": [
+        "1/2W",
+        "1W",
+        "2W",
+        "3W",
+        "5W"
+      ],
+      "tolerance": [
+        "J"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 0.1,
+      "max_ohm": 43,
+      "power_ohm_ranges": {
+        "1/2W": [
+          0.1,
+          6.8
+        ],
+        "1W": [
+          0.1,
+          12
+        ],
+        "2W": [
+          0.1,
+          22
+        ],
+        "3W": [
+          0.1,
+          33
+        ],
+        "5W": [
+          0.1,
+          43
+        ]
+      }
+    },
+    "RXM": {
+      "power": [
+        "0207",
+        "0309",
+        "0410",
+        "0411"
+      ],
+      "tolerance": [
+        "F",
+        "G",
+        "J"
+      ],
+      "packaging": [
+        "REEL"
+      ],
+      "min_ohm": 1,
+      "max_ohm": 100
+    },
+    "CR-L": {
+      "power": [
+        "1W",
+        "2W",
+        "3W",
+        "5W",
+        "7W",
+        "10W",
+        "15W",
+        "20W",
+        "30W",
+        "40W"
+      ],
+      "tolerance": [
+        "J",
+        "K"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 0.1,
+      "max_ohm": 330000
+    },
+    "CR-M": {
+      "power": [
+        "2W",
+        "3W",
+        "5W",
+        "10W"
+      ],
+      "tolerance": [
+        "J",
+        "K"
+      ],
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT",
+        "M15",
+        "FK",
+        "B"
+      ],
+      "min_ohm": 0.1,
+      "max_ohm": 330000
+    }
+  },
+  "rxm_package_specs": [
+    {
+      "package": "0207",
+      "power": "1/4W, 1/2WS, 1WSS",
+      "body_length_mm": "6.1 ± 0.3",
+      "max_diameter_mm": "2.5",
+      "cap_height_mm": "2.6",
+      "packaging": "2,000 / 6,500 pcs"
+    },
+    {
+      "package": "0309",
+      "power": "1/2W, 1WS, 2WSS",
+      "body_length_mm": "8.9 ± 0.3",
+      "max_diameter_mm": "3.4",
+      "cap_height_mm": "3.45",
+      "packaging": "2,500 pcs"
+    },
+    {
+      "package": "0410",
+      "power": "1W, 2WS, 3WSS",
+      "body_length_mm": "10 ± 0.5",
+      "max_diameter_mm": "3.8",
+      "cap_height_mm": "4.0",
+      "packaging": "2,000 pcs"
+    },
+    {
+      "package": "0411",
+      "power": "1W, 2WS, 3WSS",
+      "body_length_mm": "11 ± 0.5",
+      "max_diameter_mm": "4.6",
+      "cap_height_mm": "4.7",
+      "packaging": "1,500 pcs"
+    }
+  ],
+  "rxm_package_specs_note": "Factory-confirmed Table A. Use this table as the single RXM dimension/power and packaging source."
 }

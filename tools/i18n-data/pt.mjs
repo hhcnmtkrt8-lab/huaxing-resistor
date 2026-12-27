@@ -37,7 +37,7 @@ export default {
     cta2: "Solicitar Cotação",
     stats: [
       ["1/8W — 40W", "Cobertura completa de potência"],
-      ["7 Séries", "CF / MF / MOF / KNP / NKNP / RXM / CR"],
+      ["8 Séries", "CF / MF / MOF / RI40 / KNP / NKNP / RXM / CR"],
       ["8 Linhas · 20 Anos", "8 linhas automáticas · 20 anos de fábrica"],
       ["ISO · UL · CQC", "ISO 9001 / UL1412 / CQC / RoHS"]
     ],
@@ -78,9 +78,9 @@ export default {
     ],
     pillarsAction: "Ver catálogo completo de produtos",
     selectorEyebrow: "MATRIZ PARAMÉTRICA",
-    selectorTitle: "Tabela rápida de seleção — 7 séries",
+    selectorTitle: "Tabela rápida de seleção — 8 séries",
     selectorDesc: "Dados consolidados das especificações técnicas de fábrica. Clique em «Cotar» em qualquer série para preencher o formulário abaixo.",
-    filters: { all: "Todas (7)", film: "Filme", wirewound: "Fio Enrolado", power: "MELF e Potência" },
+    filters: { all: "Todas (8)", film: "Filme", wirewound: "Fio Enrolado", power: "MELF e Potência" },
     searchPlaceholder: "Buscar série, ôhmico ou potência...",
     tableHeads: ["Série / Modelo", "Construção", "Potência / Invólucro", "Faixa Ôhmica", "Tolerância e TCR", "Embalagem", "Ação"],
     quoteBtn: "Cotar",
@@ -101,7 +101,7 @@ export default {
     mfgEyebrow: "FABRICAÇÃO E QUALIDADE",
     mfgTitle1: "Consistência nasce no processo,",
     mfgTitle2: "nunca na triagem final.",
-    mfgDesc: "Nossa planta própria em Bao'an, Shenzhen reúne linhas de enrolamento, corte helicoidal, solda, pintura antichama e conformação, apoiadas por 10 categorias de instrumentos internos de ensaio.",
+    mfgDesc: "Nossa planta própria em Shunde, Foshan reúne linhas de enrolamento, corte helicoidal, solda, pintura antichama e conformação, apoiadas por 10 categorias de instrumentos internos de ensaio.",
     mfgTargets: [
       ["< 0,5%", "Meta mensal de rejeição de lote"],
       ["> 98%", "Meta de entrega no prazo"],
@@ -148,13 +148,13 @@ export default {
     addressText: "Edifício 1, 4º andar, Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, China"
   },
   seriesRows: [
-    { cat: "film", id: "series-cf", code: "CF / RT", name: "Filme de Carbono", construction: "Filme de carbono, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J); +350 a −1000 ppm/°C", pack: "Fita T; caixa B/P" },
-    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Filme Metálico", construction: "Filme metálico, baixo ruído", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%; ±100 ppm/°C", pack: "Fita T; B/P; FBT vertical" },
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "Filme de Carbono", construction: "Filme de carbono, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 a −1000 ppm/°C", pack: "Fita T; caixa B/P" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Filme Metálico", construction: "Filme metálico, baixo ruído", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "Fita T; B/P; FBT vertical" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Filme de Óxido Metálico", construction: "Óxido metálico, antichama", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "Fita T; caixa B/P" },
-    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Fio Enrolado Antichama", construction: "Liga enrolada, verniz antichama", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–2,2kΩ (por potência)", tol: "±5% (J); ±300 / ±500 ppm/°C", pack: "Caixa B/P; fita T" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Fio Enrolado Antichama", construction: "Liga enrolada, verniz antichama", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–2,2kΩ (por potência)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "Caixa B/P; fita T" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Fio Enrolado Não Indutivo", construction: "Enrolamento não indutivo", power: "1/2W–5W (incl. 5WS)", resistance: "0,1Ω–43Ω (por potência)", tol: "±5% (J); conforme ficha", pack: "Fita T; caixa B/P" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "MELF de Fio (UL1412)", construction: "Cilíndrico MELF dupla tampa", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Fita embossada em carretel" },
-    { cat: "power", id: "series-cr", code: "CR", name: "Resistor de Cimento", construction: "Núcleo fio ou filme, corpo cerâmico", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0,1Ω–56kΩ (por núcleo)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "Conforme ficha técnica" }
+    { cat: "power", id: "series-cr", code: "CR", name: "Resistor de Cimento", construction: "Núcleo fio ou filme, corpo cerâmico", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0,1Ω–330kΩ (por núcleo)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "Conforme ficha técnica" }
   ],
   form: {
     topline: "RFQ / CONSULTA TÉCNICA",
@@ -227,14 +227,14 @@ export default {
   },
   technical: {
     title: "Dados Técnicos | Xianyang Huaxing",
-    description: "Especificações das 7 séries de resistores Xianyang Huaxing, tabela de isolação KNP, derating térmico CF/MF e RXM, regras CR e guia de conformação.",
+    description: "Especificações das 8 séries de resistores Xianyang Huaxing, tabela de isolação KNP, derating térmico CF/MF e RXM, regras CR e guia de conformação.",
     eyebrow: "REFERÊNCIA TÉCNICA",
-    h1a: "Sete famílias de resistores,",
+    h1a: "Oito famílias de resistores,",
     h1b: "uma base técnica.",
     lede: "Faixas nominais, tabelas de isolação, curvas de derating confirmadas, conformação de terminais e capacidade fabril para consulta de engenharia.",
     intro1: "Do filme de carbono ao fio não indutivo e ao MELF de dupla tampa, todas as famílias seguem o mesmo critério de confirmação em engenharia.",
     intro2: "Os números abaixo representam parâmetros de família segundo nossa documentação técnica. Potência exata, TCR, dimensões e quantidade por embalagem variam conforme o código do item e são confirmados na ficha de aprovação.",
-    mainTableH2: "Visão geral das 7 séries",
+    mainTableH2: "Visão geral das 8 séries",
     mainTableCaption: "Parâmetros principais por família — documentação técnica de fábrica",
     knpEyebrow: "FIO ENROLADO E CIMENTO",
     knpTitle: "Faixas de potência KNP e regras térmicas CR",
@@ -301,7 +301,7 @@ export default {
     ],
     equipEyebrow: "PARQUE FABRIL",
     equipTitle: "Equipamentos que sustentam a entrega",
-    equipDesc: "Distribuição real das máquinas por faixa de potência na planta de Bao'an, Shenzhen.",
+    equipDesc: "Distribuição real das máquinas por faixa de potência na planta de Shunde, Foshan.",
     equipCaption: "Detalhamento de máquinas por potência (perfil fabril)",
     equipHeads: ["Equipamento", "Total", "Distribuição por Potência / Tipo", "Instrumentação e Utilidades"],
     equipRows: [
@@ -336,7 +336,7 @@ export default {
     certTitle: "Qualidade e conformidade ambiental",
     certDesc: "Abrangência e validade são confirmadas para cada modelo antes do pedido.",
     certCards: [
-      ["ISO 9001", "Sistema de Gestão da Qualidade", "Certificação ISO 9000 obtida em dezembro de 2008, com aprimoramento contínuo dos controles de processo."],
+      ["ISO 9001", "Sistema de Gestão da Qualidade", "Sistema de gestão da qualidade ISO 9001 desde 2006, com aprimoramento contínuo dos controles de processo."],
       ["UL", "Segurança para Fio Enrolado", "Resistores de fio enrolado aprovados em certificação de segurança UL em fevereiro de 2013."],
       ["CQC", "Certificação de Produto CQC", "Registros públicos das séries CQC23001411224, 11226 e 11228 disponíveis para verificação por projeto."],
       ["SGS", "RoHS / SVHC", "Ensaios ambientais periódicos de RoHS e SVHC para as quatro famílias principais de resistores."]
@@ -353,10 +353,10 @@ export default {
     eyebrow: "SOBRE A HUAXING",
     h1a: "Vinte anos focados",
     h1b: "em precisão resistiva.",
-    lede: "Fundada em 2006 em Bao'an, Shenzhen, a Shenzhen Xianyang Huaxing dedica-se ao desenvolvimento, fabricação e conformação sob medida de resistores.",
+    lede: "Fundada em 2006 em Shenzhen, a Shenzhen Xianyang Huaxing dedica-se ao desenvolvimento, fabricação e conformação sob medida de resistores.",
     storyTitle: "Confiança construída na constância fabril.",
-    storyP1: "Fundada em 2006 em Bao'an, Shenzhen, a Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. é uma fabricante especializada em pesquisa, produção em escala e conformação secundária de resistores.",
-    storyP2: "Operamos 8 linhas automáticas, 110 enroladeiras (incluindo 8 de cabeça única sem terminais), 40 cortadoras, 37 máquinas de solda, 8 linhas de pintura e 24 conformadoras nas sete famílias: filme de carbono, filme metálico, óxido metálico, fio antichama, fio não indutivo, MELF RXM e cimento CR.",
+    storyP1: "Fundada em 2006 em Shenzhen, a Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. é uma fabricante especializada em pesquisa, produção em escala e conformação secundária de resistores.",
+    storyP2: "Operamos 8 linhas automáticas, 110 enroladeiras (incluindo 8 de cabeça única sem terminais), 40 cortadoras, 37 máquinas de solda, 8 linhas de pintura e 24 conformadoras nas oito famílias: filme de carbono, filme metálico, óxido metálico, vidro metálico de alta tensão (RI40), fio antichama, fio não indutivo, MELF RXM e cimento CR.",
     storyP3: "Validar construção, material, derating térmico e embalagem de acordo com as condições reais do circuito — com apoio de 10 categorias internas de instrumentos — é como acompanhamos cada cliente da amostra inicial à produção seriada.",
     tenets: [
       ["PROPÓSITO", "Qualidade Sólida · Atendimento Íntegro"],
@@ -366,9 +366,9 @@ export default {
     factsEyebrow: "DADOS DA FÁBRICA",
     factsTitle: "Panorama da empresa",
     facts: [
-      ["2006", "", "Ano de fundação", "Planta própria em Bao'an, Shenzhen."],
+      ["2006", "", "Ano de fundação", "Planta própria em Shunde, Foshan."],
       ["8", "linhas", "Linhas automáticas", "Produção contínua para fio e filme."],
-      ["7", "séries", "Famílias de resistores", "CF, MF, MOF, KNP, NKNP, RXM e CR."],
+      ["8", "séries", "Famílias de resistores", "CF, MF, MOF, RI40, KNP, NKNP, RXM e CR."],
       ["20", "anos", "Experiência industrial", "Da peça padrão à conformação sob desenho."],
       ["110", "máq.", "Enroladeiras", "8 sem terminais + 102 com terminais."],
       ["ISO · UL · CQC", "", "Qualidade e conformidade", "ISO 9001, UL, CQC e RoHS/SVHC por projeto."]
@@ -376,8 +376,8 @@ export default {
     milestonesEyebrow: "TRAJETÓRIA",
     milestonesTitle: "Marcos históricos",
     milestones: [
-      ["2006", "Fundação da fábrica", "Início das operações de engenharia e produção de resistores em Bao'an, Shenzhen."],
-      ["2008.12", "Sistema de qualidade", "Aprovação na certificação ISO 9000, estruturando controles do recebimento à expedição."],
+      ["2006", "Fundação da fábrica", "Início das operações de engenharia e produção de resistores em Shenzhen."],
+      ["Since 2006", "Sistema de qualidade", "Aprovação na certificação ISO 9001, estruturando controles do recebimento à expedição."],
       ["2013.02", "Certificação UL em fio", "Resistores de fio enrolado certificados pela UL em fevereiro de 2013, junto a ensaios RoHS/SVHC."],
       ["2021–2026", "Documentação e automação", "Padronização das especificações RXM (2021) e CR cimento (2023 A0) e expansão da conformação OEM."]
     ],
@@ -409,7 +409,7 @@ export default {
     h1b: "nossa engenharia.",
     lede: "Compartilhe condições de trabalho, quantidade estimada e desenho ou código de referência. Retornamos com a construção recomendada e próximos passos.",
     cards: [
-      { label: "Telefone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Também 81785562 / 81785563 · Fax 0755-81785565" },
+      { label: "Telefone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Vendas e exportação: +86-757-27783601" },
       { label: "E-mail", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "Datasheets, desenhos e cotações" },
       { label: "Atendimento · WhatsApp / WeChat", main: "Conectar com vendas técnicas →", href: "#inquiry", sub: "Informe seu WhatsApp ou WeChat no formulário abaixo para retorno em até 1 dia útil." },
       { label: "Planta Fabril", main: "Edifício 1, 4º andar", href: "", sub: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, China" }

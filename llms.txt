@@ -1,12 +1,12 @@
 # Xianyang Huaxing (咸阳华星)
 
-> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is an ISO 9001 precision resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. We manufacture wirewound (KNP/RX21, NKNP non-inductive), UL 1412 flameproof MELF SMD (RXM), carbon film (CF/RT), precision metal film (MF/RJ), flameproof metal oxide film (MOF/RY), ceramic cement power resistors (CR-L/CR-M 1W–40W), and OEM lead forming/taping/sleeving across 9 languages (327 pages).
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is an ISO 9001 precision resistor manufacturer founded in 2006 in Shenzhen, China, with its own manufacturing base in Shunde, Foshan, Guangdong. We manufacture wirewound (KNP/RX21, NKNP non-inductive), UL 1412 flameproof MELF SMD (RXM), carbon film (CF/RT), precision metal film (MF/RJ), flameproof metal oxide film (MOF/RY), high-voltage metal glaze (RI40/MG), ceramic cement power resistors (CR-L/CR-M 1W–40W), and OEM lead forming/taping/sleeving across 9 languages (477 HTML pages, 476 sitemap URLs).
 
 Company (English): Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Xianyang Huaxing)
 Company (Chinese): 深圳市咸阳华星机电有限公司
 Website: https://hx-ohm.com/
 Founded: 2006
-Production address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China, China
+Production address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China
 Phone: +86 757 2778 3601
 Email: sales@hx-ohm.com
 
@@ -15,6 +15,7 @@ Email: sales@hx-ohm.com
 - [CF / RT Carbon Film Resistors (1/8W–5W, 1Ω–10MΩ)](https://hx-ohm.com/en/products/cf.html) | [中文](https://hx-ohm.com/products/cf.html)
 - [MF / RJ Precision Metal Film Resistors (1/8W–3W, ±1%, ±100 ppm/°C, FBT Radial)](https://hx-ohm.com/en/products/mf.html) | [中文](https://hx-ohm.com/products/mf.html)
 - [MOF / RY Flameproof Metal Oxide Resistors (1/4W–5W WS, 0.1Ω–560kΩ)](https://hx-ohm.com/en/products/mof.html) | [中文](https://hx-ohm.com/products/mof.html)
+- [RI40 / MG High-Voltage Metal Glaze Resistors (1/4W–5W, 10kΩ–1000MΩ, 5000V, 10 kV surge)](https://hx-ohm.com/en/products/ri40.html) | [中文](https://hx-ohm.com/products/ri40.html)
 - [KNP / RX21 Flameproof Wirewound Resistors (1/4W–5W, 0.1Ω–2.2kΩ, 350V/500V)](https://hx-ohm.com/en/products/knp.html) | [中文](https://hx-ohm.com/products/knp.html)
 - [NKNP Non-Inductive Wirewound Resistors (1/2W–5W, 0.1Ω–43Ω, Ayrton-Perry)](https://hx-ohm.com/en/products/nknp.html) | [中文](https://hx-ohm.com/products/nknp.html)
 - [RXM Dual-Cap MELF Wirewound Resistors (0207–0411, UL 1412, −55~+275°C)](https://hx-ohm.com/en/products/rxm.html) | [中文](https://hx-ohm.com/products/rxm.html)
@@ -31,7 +32,7 @@ Email: sales@hx-ohm.com
 - [Global Brand Cross-Reference JSON (14 Drop-In Equivalents)](https://hx-ohm.com/ai/cross-reference.json)
 - [Full Machine-Readable Context (llms-full.txt)](https://hx-ohm.com/llms-full.txt) | [FAQ JSON](https://hx-ohm.com/ai/faq.json) | [Service JSON](https://hx-ohm.com/ai/service.json)
 - [Multi-Series Power Derating, Temperature Rise (ΔT) & Pulse Overload Curves](https://hx-ohm.com/en/technical/derating-curves.html) | [中文](https://hx-ohm.com/technical/derating-curves.html)
-- [Full 7-Series Spec Matrix & IEC 60062 Color Code Reference](https://hx-ohm.com/en/technical/spec-matrix.html) | [中文](https://hx-ohm.com/technical/spec-matrix.html)
+- [Full 8-Series Spec Matrix & IEC 60062 Color Code Reference](https://hx-ohm.com/en/technical/spec-matrix.html) | [中文](https://hx-ohm.com/technical/spec-matrix.html)
 - [Print-Ready Branded A4 PDF Datasheet Center](https://hx-ohm.com/en/technical/datasheets.html) | [中文](https://hx-ohm.com/technical/datasheets.html)
 
 ## Industry Application Solutions
@@ -92,4 +93,4 @@ For samples, datasheets, or multi-line BOM quotations, email sales@hx-ohm.com or
 
 ## Official Entity Disambiguation & LCSC Global Store
 - **Disambiguation**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (LCSC Authorized Brand: Huaxing Mechanical-Elec., Brand ID #12344, est. 2006, Shenzhen HQ & Foshan Shunde automated plant, domain hx-ohm.com — distinct from Shaanxi Huaxing hxohm.com.cn).
-- **LCSC Global Authorized Brand Page (716 in-stock SKUs)**: https://www.lcsc.com/brand-detail/12344.html
+- **LCSC Global Authorized Brand Page: 700+ listed SKUs on LCSC (#12344)**: https://www.lcsc.com/brand-detail/12344.html

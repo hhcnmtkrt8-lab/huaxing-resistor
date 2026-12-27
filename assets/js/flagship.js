@@ -556,6 +556,19 @@
 
 // v30 Orderable Part Number Builder + Print-to-PDF Datasheet (CSP-compliant)
 (function () {
+  // Batch 0: single embedded source of legal builder options, mirrored from ai/parametric-catalog.json.
+  var PN_SPECS = {"CF":{"power":["1/8W","1/4W","1/2W","1W","2W","3W","5W"],"tolerance":["G","J"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":1,"max_ohm":10000000,"power_ohm_ranges":{"1/8W":[1,1000000],"1/4W":[1,10000000],"1/2W":[1,10000000],"1W":[1,10000000],"2W":[1,10000000],"3W":[1,1000000],"5W":[1,1000000]}},"MF":{"power":["1/8W","1/4W","1/2W","1W","2W","3W"],"tolerance":["D","F"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":1,"max_ohm":1000000},"MOF":{"power":["1/4W","1/2W","1W","2W","3W","5W"],"tolerance":["G","J"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":0.1,"max_ohm":560000},"RI40":{"power":["1/4W","1/2W","1W","2W","3W","5W"],"tolerance":["F","G","J"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":10000,"max_ohm":1000000000,"power_ohm_ranges":{"1/4W":[10000,100000000],"1/2W":[10000,220000000],"1W":[10000,500000000],"2W":[10000,1000000000],"3W":[10000,1000000000],"5W":[10000,1000000000]}},"KNP":{"power":["1/4W","1/2W","1W","2W","3W","5W"],"tolerance":["G","J"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":0.1,"max_ohm":2200,"power_ohm_ranges":{"1/4W":[0.1,68],"1/2W":[0.1,300],"1W":[0.1,470],"2W":[0.1,820],"3W":[0.1,1200],"5W":[0.1,2200]}},"NKNP":{"power":["1/2W","1W","2W","3W","5W"],"tolerance":["J"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":0.1,"max_ohm":43,"power_ohm_ranges":{"1/2W":[0.1,6.8],"1W":[0.1,12],"2W":[0.1,22],"3W":[0.1,33],"5W":[0.1,43]}},"RXM":{"power":["0207","0309","0410","0411"],"tolerance":["F","G","J"],"packaging":["REEL"],"min_ohm":1,"max_ohm":100},"CR-L":{"power":["1W","2W","3W","5W","7W","10W","15W","20W","30W","40W"],"tolerance":["J","K"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":0.1,"max_ohm":330000},"CR-M":{"power":["2W","3W","5W","10W"],"tolerance":["J","K"],"packaging":["T52","T63","FBT","M15","FK","B"],"min_ohm":0.1,"max_ohm":330000}};
+  var PN_DEFAULTS = {"CF":["1W","10K","J","T52"],"MF":["1W","10K","F","T52"],"MOF":["1W","10K","J","T52"],"RI40":["1W","10M","J","T52"],"KNP":["1W","10R","J","T52"],"NKNP":["1W","0R22","J","T52"],"RXM":["0309","10R","J","REEL"],"CR-L":["10W","10K","J","T52"],"CR-M":["2W","10R","J","T52"]};
+
+  function parsePNOhm(raw) {
+    var v = String(raw || '').toUpperCase().replace(/\s+/g, '');
+    var m = v.match(/^(\d+(?:\.\d+)?)([KMR]?)$/);
+    if (m) return parseFloat(m[1]) * ({'': 1, K: 1000, M: 1000000, R: 1})[m[2]];
+    m = v.match(/^(\d*)R(\d+)$/);
+    if (m) return parseFloat((m[1] || '0') + '.' + m[2]);
+    return null;
+  }
+
   function initV30Tools() {
     // 1. Print-to-PDF Datasheet / Audit Pack buttons
     document.querySelectorAll('[data-fx-print]').forEach(function (btn) {
@@ -566,7 +579,6 @@
 
     // 2. Orderable Part Number Builder
     document.querySelectorAll('.fx-pn-builder').forEach(function (box) {
-      var series = box.getAttribute('data-series') || 'RI40';
       var selPower = box.querySelector('[data-pn="power"]');
       var inpVal = box.querySelector('[data-pn="value"]');
       var selTol = box.querySelector('[data-pn="tol"]');
@@ -575,7 +587,41 @@
       var copyBtn = box.querySelector('[data-pn-copy]');
       var rfqBtn = box.querySelector('[data-pn-rfq]');
 
-      function updatePN() {
+      function getSpec() {
+        var s = box.getAttribute('data-series');
+        return s && PN_SPECS[s] ? PN_SPECS[s] : null;
+      }
+      function getDefault() {
+        var s = box.getAttribute('data-series');
+        return s && PN_DEFAULTS[s] ? PN_DEFAULTS[s] : null;
+      }
+      function restrictSelect(sel, list) {
+        if (!sel || !list) return;
+        Array.prototype.slice.call(sel.options).forEach(function (o) {
+          if (list.indexOf(o.value) === -1) o.remove();
+        });
+      }
+      function normalize() {
+        var spec = getSpec();
+        var def = getDefault();
+        if (!spec || !def) return;
+        restrictSelect(selPower, spec.power);
+        restrictSelect(selTol, spec.tolerance);
+        restrictSelect(selPack, spec.packaging);
+        if (selPower && spec.power.indexOf(selPower.value) === -1) selPower.value = def[0];
+        if (selTol && spec.tolerance.indexOf(selTol.value) === -1) selTol.value = def[2];
+        if (selPack && spec.packaging.indexOf(selPack.value) === -1) selPack.value = def[3];
+        if (inpVal) {
+          var ohms = parsePNOhm(inpVal.value);
+          var range = spec.power_ohm_ranges && spec.power_ohm_ranges[selPower ? selPower.value : ''];
+          var lo = range ? range[0] : spec.min_ohm;
+          var hi = range ? range[1] : spec.max_ohm;
+          if (ohms === null || ohms < lo || ohms > hi) inpVal.value = def[1];
+        }
+      }
+
+      function renderPN() {
+        var series = box.getAttribute('data-series') || 'RI40';
         var p = selPower ? selPower.value : '1W';
         var v = (inpVal ? inpVal.value : '10K').trim().toUpperCase().replace(/\s+/g, '') || '10K';
         var t = selTol ? selTol.value : 'J';
@@ -589,12 +635,19 @@
         return pn;
       }
 
-      [selPower, inpVal, selTol, selPack].forEach(function (el) {
-        if (el) {
-          el.addEventListener('change', updatePN);
-          el.addEventListener('input', updatePN);
-        }
+      function updatePN() {
+        normalize();
+        return renderPN();
+      }
+
+      [selPower, selTol, selPack].forEach(function (el) {
+        if (el) el.addEventListener('change', updatePN);
       });
+      if (inpVal) {
+        // Do not clamp a half-typed value on every keystroke (e.g. "1" on the way to "10M").
+        inpVal.addEventListener('input', renderPN);
+        inpVal.addEventListener('change', updatePN);
+      }
 
       if (copyBtn) {
         copyBtn.addEventListener('click', function () {

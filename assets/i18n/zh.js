@@ -17,9 +17,9 @@ window.HX_I18N["zh"] = {
     "nav.contact": "联系我们",
     "nav.quote": "获取报价",
     "hero.kicker": "2006 年起专注电阻器制造",
-    "hero.title1": "七大电阻系列，",
+    "hero.title1": "八大电阻系列，",
     "hero.title2": "按工况选型。",
-    "hero.lede": "绕线、碳膜、金属膜、金属氧化膜等七大系列，覆盖 1/8W 至 40W 功率范围；服务于电源与充电器、电视与家电、通讯、仪器仪表和照明应用，支持引脚成型、编带与 OEM 配套。",
+    "hero.lede": "绕线、碳膜、金属膜、金属氧化膜等八大系列，覆盖 1/8W 至 40W 功率范围；服务于电源与充电器、电视与家电、通讯、仪器仪表和照明应用，支持引脚成型、编带与 OEM 配套。",
     "hero.ctaPrimary": "获取报价",
     "hero.ctaSecondary": "查看技术资料",
     "hero.metric1": "全自动生产线",
@@ -45,7 +45,7 @@ window.HX_I18N["zh"] = {
     "products.title1": "真正适合现场的",
     "products.title2": "那一颗电阻器。",
     "products.lede": "按结构与应用选择产品。工程师会结合阻值、功率、精度、安装空间和包装方式，整理成可直接生产的规格。",
-    "products.technicalLink": "查看完整七大系列技术资料",
+    "products.technicalLink": "查看完整八大系列技术资料",
     "filters.all": "全部产品",
     "filters.wirewound": "绕线电阻器",
     "filters.film": "膜式电阻器",
@@ -135,7 +135,7 @@ window.HX_I18N["zh"] = {
     "rfq.phone": "电话",
     "rfq.email": "邮箱",
     "rfq.factory": "生产地址",
-    "rfq.address": "中国深圳市宝安区燕罗街道燕川社区红湖路168号",
+    "rfq.address": "中国广东省佛山市顺德区杏坛镇高赞村二环路8号顺德智富园36栋601",
     "rfq.directLabel": "工厂直接联系",
     "rfq.directText": "表单会直接在您的邮件应用中生成询价邮件，也可直接发送邮件联系我们。",
     "form.name": "联系人 *",
@@ -163,7 +163,7 @@ window.HX_I18N["zh"] = {
     "footer.company": "公司",
     "footer.chinese": "完整中文站点",
     "footer.contact": "联系方式",
-    "footer.address": "中国深圳市宝安区燕罗街道燕川社区红湖路168号",
+    "footer.address": "中国广东省佛山市顺德区杏坛镇高赞村二环路8号顺德智富园36栋601",
     "footer.rights": "版权所有。",
     "nav.about": "关于我们",
     "footer.about": "关于我们",
@@ -196,7 +196,7 @@ window.HX_I18N["zh"].messages = Object.assign(window.HX_I18N["zh"].messages, {
   "fx.pillar3.title": "大功率水泥与引脚二次成型",
   "fx.pillar3.desc": "最高 40W 水泥壳封装与 24 台专业成型设备支持，按图纸定制卧式/立式折弯、套管及批量编带包装。",
   "fx.pillar.view": "筛选对应参数",
-  "fx.selector.title": "七大系列工程师快速选型表",
+  "fx.selector.title": "八大系列工程师快速选型表",
   "fx.selector.desc": "数据整理自公司产品技术资料。点击任意系列右侧“选型询价”，即可自动带入底部工程询价单。",
   "fx.filter.power": "晶圆与大功率",
   "fx.table.series": "系列 / 型号",
@@ -212,7 +212,7 @@ window.HX_I18N["zh"].messages = Object.assign(window.HX_I18N["zh"].messages, {
   "fx.searchPlaceholder": "搜索型号、阻值或功率...",
   "fx.mfg.title1": "一致性由设备与工艺决定，",
   "fx.mfg.title2": "而非事后挑选。",
-  "fx.mfg.desc": "深圳宝安自有工厂配置独立绕线、涂装、刻槽、焊接与成型产线；内置 10 类品质检测仪器，执行 2.5 倍额定电压过载、介电耐压、可焊性、温度系数及熔断/雷击浪涌专项测试。",
+  "fx.mfg.desc": "佛山顺德智富园自有工厂配置独立绕线、涂装、刻槽、焊接与成型产线；内置 10 类品质检测仪器，执行 2.5 倍额定电压过载、介电耐压、可焊性、温度系数及熔断/雷击浪涌专项测试。",
   "fx.mfg.target1": "月度成品批退目标",
   "fx.mfg.target2": "准时交付目标",
   "fx.mfg.target3": "额定电压过载测试",
@@ -232,7 +232,7 @@ window.HX_I18N["zh"].messages = Object.assign(window.HX_I18N["zh"].messages, {
   "fx.rfq.title": "直接对接工厂工程团队",
   "fx.rfq.desc": "发送电阻系列、阻值、功率、精度、尺寸或成型要求及预计用量，由原厂技术人员直接确认选型与报价。"
 });
-window.HX_I18N["zh"].messages["fx.filter.all"] = "全部系列 (7)";
+window.HX_I18N["zh"].messages["fx.filter.all"] = "全部系列 (8)";
 window.HX_I18N["zh"].messages["form.sending"] = "正在提交询价…";
 window.HX_I18N["zh"].messages["form.success"] = "已收到您的询价，工程团队将在 24 小时内回复。";
 window.HX_I18N["zh"].messages["form.fallback"] = "在线提交暂时不可用，已为您准备好邮件并复制询价摘要，请通过邮件客户端发送。";

@@ -912,7 +912,7 @@ html[lang="zh-CN"] .fx-hero-title em { font-family: var(--font-display); font-st
   .fx-pillars-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 }
 
-/* ---------- Seven-series selector ---------- */
+/* ---------- Eight-series selector ---------- */
 .fx-selector-bar { display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px; }
 .fx-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .fx-filter-btn {

@@ -65,7 +65,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan",
-        "addressLocality": "Shenzhen",
+        "addressLocality": "Foshan",
         "addressRegion": "Guangdong",
         "addressCountry": "CN"
       },
@@ -264,7 +264,7 @@
             <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="展开子菜单"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
           <div class="fx-nav-drop">
-          <a href="/technical/spec-matrix.html"><strong>七大系列选型总表</strong><span>全系列阻值、功率、精度与包装对照</span></a>
+          <a href="/technical/spec-matrix.html"><strong>八大系列选型总表</strong><span>全系列阻值、功率、精度与包装对照</span></a>
           <a href="/technical/knp-cr-rules.html"><strong>KNP 绝缘与 CR 环温规则</strong><span>绕线分档表与水泥大功率降额边界</span></a>
           <a href="/technical/derating-curves.html"><strong>功率降额曲线与公差</strong><span>CF/MF 与 RXM 实测温度降额曲线</span></a>
           <a href="/products/forming.html"><strong>成型与包装工艺规范</strong><span>24 台成型专机与料带编带参数</span></a>
@@ -273,7 +273,7 @@
           <a href="/technical/comparisons.html"><strong>电阻横向对比指南</strong><span>KNP vs MOF · RXM vs 2512 · 无感与水泥横评</span></a>
           <a href="/technical/glossary.html"><strong>工程术语百科</strong><span>RCWV、TCR、STOL、UL1412 等 20 项核心词条</span></a>
           <a href="/technical/e24-e96-chart.html"><strong>E24/E96 阻值与尺寸表</strong><span>IEC 60063 标准阻值全表与 1/8W–40W 尺寸速查</span></a>
-          <a href="/technical/datasheets.html"><strong>PDF 规格书中心</strong><span>7 大系列标准品牌版承认书一键导出 PDF</span></a>
+          <a href="/technical/datasheets.html"><strong>PDF 规格书中心</strong><span>8 大系列标准品牌版承认书一键导出 PDF</span></a>
           </div>
         </div>
         <div class="fx-nav-group">
@@ -323,7 +323,7 @@
         <div class="fx-pd-grid">
           <div class="fx-pd-stage fx-pd-stage--photo">
             <img src="../assets/images/studio-packaging-export.webp" alt="CF / RT 碳膜电阻器" width="1280" height="720" fetchpriority="high" decoding="async">
-            <div class="fx-pd-badges"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±5% (J)</span><span>GB/T 5729-2003</span></div>
+            <div class="fx-pd-badges"><span>1/8W–5W</span><span>1Ω–10MΩ</span><span>±2% (G) / ±5% (J)</span><span>GB/T 5729-2003</span></div>
           </div>
           <div class="fx-pd-info">
             <p class="fx-eyebrow">CF / RT</p>
@@ -332,7 +332,7 @@
             <div class="fx-pd-kpis">
             <div class="fx-pd-kpi"><span>功率 / 规格</span><strong>1/8W–5W</strong></div>
             <div class="fx-pd-kpi"><span>阻值范围</span><strong>1Ω–10MΩ</strong></div>
-            <div class="fx-pd-kpi"><span>精度 / 温漂</span><strong>±5% (J)；+350 至 −1000 ppm/°C</strong></div>
+            <div class="fx-pd-kpi"><span>精度 / 温漂</span><strong>±2% (G) / ±5% (J)；+350 至 −1000 ppm/°C</strong></div>
             <div class="fx-pd-kpi"><span>包装形态</span><strong>T 编带；B/P 散装</strong></div>
             </div>
             <div class="fx-pd-actions">
@@ -360,7 +360,7 @@
                 <tr>
                   <td class="fx-mono" data-label="功率 / 规格">1/8W–5W</td>
                   <td class="fx-mono" data-label="阻值范围">1Ω–10MΩ</td>
-                  <td class="fx-mono-muted" data-label="精度 / 温漂">±5% (J)；+350 至 −1000 ppm/°C</td>
+                  <td class="fx-mono-muted" data-label="精度 / 温漂">±2% (G) / ±5% (J)；+350 至 −1000 ppm/°C</td>
                   <td data-label="包装形态">T 编带；B/P 散装</td>
                 </tr>
               </tbody>
@@ -441,8 +441,7 @@
             <div class="fx-pn-field">
               <label>功率 / 封装</label>
               <select data-pn="power">
-                <option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option>
-              </select>
+                <option value="1/8W">1/8W</option><option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option></select>
             </div>
             <div class="fx-pn-field">
               <label>标称阻值</label>
@@ -451,22 +450,12 @@
             <div class="fx-pn-field">
               <label>允许偏差</label>
               <select data-pn="tol">
-                <option value="F">F (±1%)</option>
-                <option value="G">G (±2%)</option>
-                <option value="J" selected>J (±5%)</option>
-                <option value="K">K (±10%)</option>
-              </select>
+                <option value="G">G (±2%)</option><option value="J" selected>J (±5%)</option></select>
             </div>
             <div class="fx-pn-field">
               <label>包装 / 成型</label>
               <select data-pn="pack">
-                <option value="T52" selected>T52 Axial Ammo</option>
-                <option value="T63">T63 Axial Ammo</option>
-                <option value="FBT">FBT 5.0mm Radial</option>
-                <option value="M15">M15 Horizontal Form</option>
-                <option value="FK">FK Vertical Standoff</option>
-                <option value="B">B / P Bulk Box</option>
-              </select>
+                <option value="T52" selected>T52 Axial Ammo</option><option value="T63">T63 Axial Ammo</option><option value="FBT">FBT 5.0mm Radial</option><option value="M15">M15 Horizontal Form</option><option value="FK">FK Vertical Standoff</option><option value="B">B / P Bulk Box</option></select>
             </div>
           </div>
           <div class="fx-pn-output-bar">
@@ -477,6 +466,7 @@
             </div>
           </div>
         </div>
+
         </div>
       </div>
     </section>

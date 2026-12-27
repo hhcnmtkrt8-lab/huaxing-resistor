@@ -1,11 +1,10 @@
 # Contact Xianyang Huaxing
 
 Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.
-168 Honghu Road, Yanluo, Bao'an, Shenzhen, China
+Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China
 
-- Phone: +86 755 8178 5561
-- Phone (Chinese site): 0755-81785561 / 0755-81785562 / 0755-81785563
-- Email: szxyhx@163.com
+- Phone: +86-757-27783601
+- Email: sales@hx-ohm.com
 - RFQ form: https://hx-ohm.com/contact-us.html#inquiry
 - Homepage: https://hx-ohm.com/
 - About: https://hx-ohm.com/about-us.html

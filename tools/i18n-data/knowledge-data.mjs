@@ -9,7 +9,7 @@
 export const V19_NAV = {
   zh: {
     appNotes: ["tech-app-notes", "工程应用笔记", "浪涌、焊盘、波峰焊与热设计 6 篇深度指南"],
-    datasheets: ["tech-datasheets", "PDF 规格书中心", "7 大系列标准品牌版承认书一键导出 PDF"],
+    datasheets: ["tech-datasheets", "PDF 规格书中心", "8 大系列标准品牌版承认书一键导出 PDF"],
     packaging: ["qual-packaging", "包装与外贸物流", "T52/FBT/卷盘图纸、箱规防潮与出口条款"],
     printPdfBtn: "导出 / 打印 PDF 规格书",
     bomToggle: "展开多型号 BOM 批量询价栏（一次提交 2–20 个规格）",

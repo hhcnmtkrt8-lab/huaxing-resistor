@@ -1,11 +1,11 @@
 {
   "company": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
   "email": "sales@hx-ohm.com",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "faqs": [
     {
       "question": "What resistor families does Xianyang Huaxing manufacture?",
-      "answer": "Huaxing manufactures 7 fixed-resistor families from 1/8W to 40W: CF/RT carbon film, MF/RJ precision metal film (±1%, ±100 ppm/°C), MOF/RY flameproof metal oxide, KNP/RX21 flameproof wirewound, NKNP Ayrton-Perry non-inductive wirewound, RXM UL 1412 dual-cap MELF SMD (0207–0411), and CR-L/CR-M ceramic cement (1W–40W), plus OEM lead forming, taping, and insulated sleeving."
+      "answer": "Huaxing manufactures 8 fixed-resistor families from 1/8W to 40W: CF/RT carbon film, MF/RJ precision metal film (±0.5%/±1%, ±100 ppm/°C), MOF/RY flameproof metal oxide, RI40/MG high-voltage metal glaze (1/4W–5W, 10kΩ–1000MΩ), KNP/RX21 flameproof wirewound, NKNP Ayrton-Perry non-inductive wirewound, RXM UL 1412 dual-cap MELF SMD (0207–0411), and CR-L/CR-M ceramic cement (1W–40W), plus OEM lead forming, taping, and insulated sleeving."
     },
     {
       "question": "Which Huaxing resistors are drop-in equivalents to Yageo, Vishay, or KOA?",

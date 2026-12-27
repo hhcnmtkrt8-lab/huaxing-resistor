@@ -37,7 +37,7 @@ export default {
     cta2: "Demander un Devis",
     stats: [
       ["1/8W — 40W", "Plage de puissance complète"],
-      ["7 Séries", "CF / MF / MOF / KNP / NKNP / RXM / CR"],
+      ["8 Séries", "CF / MF / MOF / RI40 / KNP / NKNP / RXM / CR"],
       ["8 Lignes · 20 Ans", "8 lignes automatisées · 20 ans d'usine"],
       ["ISO · UL · CQC", "ISO 9001 / UL1412 / CQC / RoHS"]
     ],
@@ -78,9 +78,9 @@ export default {
     ],
     pillarsAction: "Consulter tout le catalogue produits",
     selectorEyebrow: "MATRICE PARAMÉTRIQUE",
-    selectorTitle: "Tableau de sélection rapide — 7 séries",
+    selectorTitle: "Tableau de sélection rapide — 8 séries",
     selectorDesc: "Données synthétisées à partir de nos spécifications d'usine. Cliquez sur « Devis » sur la série souhaitée pour pré-remplir le formulaire ci-dessous.",
-    filters: { all: "Toutes (7)", film: "Couche", wirewound: "Bobinées", power: "MELF & Puissance" },
+    filters: { all: "Toutes (8)", film: "Couche", wirewound: "Bobinées", power: "MELF & Puissance" },
     searchPlaceholder: "Rechercher série, valeur ou puissance...",
     tableHeads: ["Série / Modèle", "Structure", "Puissance / Format", "Plage Ohmique", "Tolérance & TCR", "Conditionnement", "Action"],
     quoteBtn: "Devis",
@@ -101,7 +101,7 @@ export default {
     mfgEyebrow: "FABRICATION & QUALITÉ",
     mfgTitle1: "La régularité se construit en ligne,",
     mfgTitle2: "pas par tri en bout de chaîne.",
-    mfgDesc: "Notre site de Bao'an à Shenzhen regroupe bobinage, rainurage, soudage, revêtement ignifuge et cambrage, appuyés par 10 catégories d'instruments de contrôle internes.",
+    mfgDesc: "Notre site de Shunde à Foshan regroupe bobinage, rainurage, soudage, revêtement ignifuge et cambrage, appuyés par 10 catégories d'instruments de contrôle internes.",
     mfgTargets: [
       ["< 0,5%", "Objectif mensuel de rebut de lot"],
       ["> 98%", "Objectif de livraison à l'heure"],
@@ -148,13 +148,13 @@ export default {
     addressText: "Bâtiment 1, 4e étage, Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Chine"
   },
   seriesRows: [
-    { cat: "film", id: "series-cf", code: "CF / RT", name: "Couche Carbone", construction: "Couche carbone, axiale", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J) ; +350 à −1000 ppm/°C", pack: "Bande T ; vrac B/P" },
-    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Couche Métallique", construction: "Couche métallique, bas bruit", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1% ; ±100 ppm/°C", pack: "Bande T ; B/P ; FBT radiale" },
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "Couche Carbone", construction: "Couche carbone, axiale", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J) ; +350 à −1000 ppm/°C", pack: "Bande T ; vrac B/P" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Couche Métallique", construction: "Couche métallique, bas bruit", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F) ; ±100 ppm/°C", pack: "Bande T ; B/P ; FBT radiale" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Oxyde Métallique", construction: "Couche oxyde, ignifuge", power: "1/4W–5W (dont WS)", resistance: "0,1Ω–560kΩ", tol: "±2% (G) / ±5% (J) ; ±350 ppm/°C", pack: "Bande T ; vrac B/P" },
-    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Bobinée Ignifuge", construction: "Fil alliage, vernis ignifuge", power: "1/4W–5W (dont WS)", resistance: "0,1Ω–2,2kΩ (selon W)", tol: "±5% (J) ; ±300 / ±500 ppm/°C", pack: "Vrac B/P ; bande T" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Bobinée Ignifuge", construction: "Fil alliage, vernis ignifuge", power: "1/4W–5W (dont WS)", resistance: "0,1Ω–2,2kΩ (selon W)", tol: "±2% (G) / ±5% (J) ; ±300 / ±500 ppm/°C", pack: "Vrac B/P ; bande T" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Bobinée Non Inductive", construction: "Bobinage non inductif", power: "1/2W–5W (dont 5WS)", resistance: "0,1Ω–43Ω (selon W)", tol: "±5% (J) ; selon fiche", pack: "Bande T ; vrac B/P" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "MELF Bobinée (UL1412)", construction: "MELF cylindrique double capuchon", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Ruban alvéolé en bobine" },
-    { cat: "power", id: "series-cr", code: "CR", name: "Cimentée de Puissance", construction: "Noyau bobiné ou couche, céramique", power: "CR-L 1–40W ; CR-M 2–10W", resistance: "0,1Ω–56kΩ (selon noyau)", tol: "J ±5% / K ±10% ; ±300/±700 ppm", pack: "Selon fiche technique" }
+    { cat: "power", id: "series-cr", code: "CR", name: "Cimentée de Puissance", construction: "Noyau bobiné ou couche, céramique", power: "CR-L 1–40W ; CR-M 2–10W", resistance: "0,1Ω–330kΩ (selon noyau)", tol: "J ±5% / K ±10% ; ±300/±700 ppm", pack: "Selon fiche technique" }
   ],
   form: {
     topline: "DEVIS / CONSULTATION TECHNIQUE",
@@ -227,14 +227,14 @@ export default {
   },
   technical: {
     title: "Données Techniques | Xianyang Huaxing",
-    description: "Spécifications des 7 familles de résistances Xianyang Huaxing, tableau d'isolement KNP, courbes de déclassement CF/MF et RXM, règles CR et guide de cambrage.",
+    description: "Spécifications des 8 familles de résistances Xianyang Huaxing, tableau d'isolement KNP, courbes de déclassement CF/MF et RXM, règles CR et guide de cambrage.",
     eyebrow: "RÉFÉRENCE TECHNIQUE",
-    h1a: "Sept familles de résistances,",
+    h1a: "Huit familles de résistances,",
     h1b: "un seul repère.",
     lede: "Plages nominales, tensions d'isolement, courbes de déclassement vérifiées, cambrage et parc machines à disposition des bureaux d'études.",
     intro1: "De la couche carbone à la bobinée non inductive et au MELF double capuchon, chaque famille suit la même démarche de validation technique.",
     intro2: "Ces tableaux regroupent les caractéristiques de famille issues de nos documents d'usine. Puissance exacte, TCR, dimensions et quantités d'emballage dépendent de la référence exacte confirmée sur fiche d'approbation.",
-    mainTableH2: "Synthèse des 7 familles",
+    mainTableH2: "Synthèse des 8 familles",
     mainTableCaption: "Caractéristiques principales par famille — documentation usine",
     knpEyebrow: "BOBINÉES & CIMENTÉES",
     knpTitle: "Paliers KNP et règles thermiques CR",
@@ -301,7 +301,7 @@ export default {
     ],
     equipEyebrow: "PARC INDUSTRIEL",
     equipTitle: "Les moyens derrière la fiabilité des livraisons",
-    equipDesc: "Répartition par calibre de puissance des machines en service sur notre site de Bao'an, Shenzhen.",
+    equipDesc: "Répartition par calibre de puissance des machines en service sur notre site de Shunde, Foshan.",
     equipCaption: "Répartition des équipements par classe de puissance (profil usine)",
     equipHeads: ["Équipement", "Total", "Répartition par Puissance / Type", "Instrumentation & Utilités"],
     equipRows: [
@@ -336,7 +336,7 @@ export default {
     certTitle: "Qualité et conformité environnementale",
     certDesc: "Le périmètre exact et la validité sont confirmés par série et référence avant commande.",
     certCards: [
-      ["ISO 9001", "Management de la Qualité", "Certification ISO 9000 obtenue en décembre 2008, avec amélioration continue des contrôles de fabrication."],
+      ["ISO 9001", "Management de la Qualité", "Système de management de la qualité ISO 9001 depuis 2006, avec amélioration continue des contrôles de fabrication."],
       ["UL", "Sécurité Résistances Bobinées", "Résistances bobinées certifiées selon la norme de sécurité UL en février 2013."],
       ["CQC", "Certification Produit CQC", "Références publiques CQC23001411224, 11226 et 11228 disponibles sur demande projet."],
       ["SGS", "RoHS / SVHC", "Analyses environnementales régulières RoHS et SVHC couvrant les quatre grandes familles."]
@@ -353,10 +353,10 @@ export default {
     eyebrow: "À PROPOS DE HUAXING",
     h1a: "Vingt ans dédiés",
     h1b: "à la précision résistive.",
-    lede: "Fondée en 2006 à Bao'an, Shenzhen, Shenzhen Xianyang Huaxing conçoit, fabrique et met en forme des résistances pour l'électronique industrielle et grand public.",
+    lede: "Fondée en 2006 à Shenzhen, Shenzhen Xianyang Huaxing conçoit, fabrique et met en forme des résistances pour l'électronique industrielle et grand public.",
     storyTitle: "La confiance bâtie sur une fabrication régulière.",
-    storyP1: "Créée en 2006 à Bao'an (Shenzhen), Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. est un fabricant spécialisé dans le développement, la production en série et le cambrage de résistances.",
-    storyP2: "Notre usine exploite 8 lignes automatisées, 110 bobineuses (dont 8 mono-tête sans broches), 40 rainureuses, 37 soudeuses, 8 lignes de vernissage et 24 machines de cambrage sur sept séries : couche carbone, couche métallique, oxyde métallique, bobinée ignifuge, non inductive, MELF RXM et cimentée CR.",
+    storyP1: "Créée en 2006 à Shenzhen, Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. est un fabricant spécialisé dans le développement, la production en série et le cambrage de résistances.",
+    storyP2: "Notre usine exploite 8 lignes automatisées, 110 bobineuses (dont 8 mono-tête sans broches), 40 rainureuses, 37 soudeuses, 8 lignes de vernissage et 24 machines de cambrage sur huit séries : couche carbone, couche métallique, oxyde métallique, verre métallique haute tension (RI40), bobinée ignifuge, non inductive, MELF RXM et cimentée CR.",
     storyP3: "Vérifier structure, matériaux, déclassement thermique et conditionnement face aux contraintes réelles de votre carte — avec 10 catégories internes d'instruments — est notre façon d'accompagner chaque projet du prototype à la grande série.",
     tenets: [
       ["VOCATION", "Qualité Fiable · Service Sincère"],
@@ -366,9 +366,9 @@ export default {
     factsEyebrow: "CHIFFRES CLÉS",
     factsTitle: "L'usine en bref",
     facts: [
-      ["2006", "", "Création", "Site industriel implanté à Bao'an, Shenzhen."],
+      ["2006", "", "Création", "Site industriel implanté à Shunde, Foshan."],
       ["8", "lignes", "Lignes automatisées", "Production continue bobinées et couches."],
-      ["7", "séries", "Familles de résistances", "CF, MF, MOF, KNP, NKNP, RXM et CR."],
+      ["8", "séries", "Familles de résistances", "CF, MF, MOF, RI40, KNP, NKNP, RXM et CR."],
       ["20", "ans", "Savoir-faire industriel", "Du standard au cambrage sur plan."],
       ["110", "mach.", "Bobineuses", "8 sans broches + 102 avec broches."],
       ["ISO · UL · CQC", "", "Qualité & conformité", "ISO 9001, UL, CQC et RoHS/SVHC par dossier."]
@@ -376,8 +376,8 @@ export default {
     milestonesEyebrow: "PARCOURS",
     milestonesTitle: "Dates repères",
     milestones: [
-      ["2006", "Création du site", "Implantation de l'unité d'ingénierie et de fabrication de résistances à Bao'an, Shenzhen."],
-      ["2008.12", "Système qualité", "Obtention de la certification ISO 9000 en décembre 2008 et structuration des contrôles de lot."],
+      ["2006", "Création du site", "Implantation de l'unité d'ingénierie et de fabrication de résistances à Shenzhen."],
+      ["Since 2006", "Système qualité", "Système de management de la qualité ISO 9001 depuis 2006 et structuration des contrôles de lot."],
       ["2013.02", "Certification UL", "Homologation sécurité UL des résistances bobinées en février 2013, avec suivi RoHS/SVHC."],
       ["2021–2026", "Dossiers techniques & cambrage", "Standardisation des dossiers RXM (2021) et CR cimentées (2023 A0) et renforcement du cambrage OEM."]
     ],
@@ -409,7 +409,7 @@ export default {
     h1b: "l'équipe technique.",
     lede: "Transmettez vos conditions de fonctionnement, quantités prévues et plans ou références. Nous revenons avec la construction adaptée et les étapes suivantes.",
     cards: [
-      { label: "Téléphone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Aussi 81785562 / 81785563 · Fax 0755-81785565" },
+      { label: "Téléphone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Ventes et export : +86-757-27783601" },
       { label: "E-mail", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "Fiches techniques, plans et devis" },
       { label: "Contact Direct · WhatsApp / WeChat", main: "Joindre l'ingénierie commerciale →", href: "#inquiry", sub: "Indiquez votre WhatsApp ou WeChat dans le formulaire ci-dessous pour un retour sous 1 jour ouvré." },
       { label: "Site de Production", main: "Bâtiment 1, 4e étage", href: "", sub: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Chine" }

@@ -65,7 +65,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan",
-        "addressLocality": "Shenzhen",
+        "addressLocality": "Foshan",
         "addressRegion": "Guangdong",
         "addressCountry": "CN"
       },
@@ -264,7 +264,7 @@
             <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Abrir submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
           <div class="fx-nav-drop">
-          <a href="/pt/technical/spec-matrix.html"><strong>Tabela das 7 Séries</strong><span>Potência, resistência, TCR e embalagem</span></a>
+          <a href="/pt/technical/spec-matrix.html"><strong>Tabela das 8 Séries</strong><span>Potência, resistência, TCR e embalagem</span></a>
           <a href="/pt/technical/knp-cr-rules.html"><strong>Isolação KNP e Regras CR</strong><span>Faixas KNP e regime térmico CR</span></a>
           <a href="/pt/technical/derating-curves.html"><strong>Curvas de Derating</strong><span>Curvas verificadas CF/MF e RXM</span></a>
           <a href="/pt/products/forming.html"><strong>Guia de Conformação</strong><span>24 máquinas de dobra, tubo e fita</span></a>
@@ -429,42 +429,32 @@
             <div class="fx-pn-field">
               <label>Power / Size</label>
               <select data-pn="power">
-                <option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option>
-              </select>
+                <option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option></select>
             </div>
             <div class="fx-pn-field">
               <label>Resistance</label>
-              <input type="text" data-pn="value" value="10K" placeholder="e.g. 10R, 4K7, 10M">
+              <input type="text" data-pn="value" value="10R" placeholder="e.g. 10R, 4K7, 10M">
             </div>
             <div class="fx-pn-field">
               <label>Tolerance</label>
               <select data-pn="tol">
-                <option value="F">F (±1%)</option>
-                <option value="G">G (±2%)</option>
-                <option value="J" selected>J (±5%)</option>
-                <option value="K">K (±10%)</option>
-              </select>
+                <option value="G">G (±2%)</option><option value="J" selected>J (±5%)</option></select>
             </div>
             <div class="fx-pn-field">
               <label>Packaging / Forming</label>
               <select data-pn="pack">
-                <option value="T52" selected>T52 Axial Ammo</option>
-                <option value="T63">T63 Axial Ammo</option>
-                <option value="FBT">FBT 5.0mm Radial</option>
-                <option value="M15">M15 Horizontal Form</option>
-                <option value="FK">FK Vertical Standoff</option>
-                <option value="B">B / P Bulk Box</option>
-              </select>
+                <option value="T52" selected>T52 Axial Ammo</option><option value="T63">T63 Axial Ammo</option><option value="FBT">FBT 5.0mm Radial</option><option value="M15">M15 Horizontal Form</option><option value="FK">FK Vertical Standoff</option><option value="B">B / P Bulk Box</option></select>
             </div>
           </div>
           <div class="fx-pn-output-bar">
-            <span class="fx-pn-code">KNP-1W-10K-J-T52</span>
+            <span class="fx-pn-code">KNP-1W-10R-J-T52</span>
             <div class="fx-pn-actions">
               <button type="button" class="fx-pn-btn" data-pn-copy>Copy P/N</button>
               <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="/pt/contact.html" href="/pt/contact.html">Request Quote →</a>
             </div>
           </div>
         </div>
+
         </div>
       </div>
     </section>

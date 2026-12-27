@@ -44,10 +44,10 @@ function hx_company(): array {
         'legalName' => 'Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.',
         'chineseName' => '深圳市咸阳华星机电有限公司',
         'founded' => '2006',
-        'location' => "Bao'an District, Shenzhen, Guangdong, China",
-        'productionAddress' => "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China",
+        'location' => "Shenzhen, Guangdong, China",
+        'productionAddress' => "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
         'website' => HX_SITE,
-        'capabilities' => ['8 automated resistor lines', '4 core resistor families', 'Custom lead forming, taping and packaging', 'Engineering selection support', 'Quality documentation on request'],
+        'capabilities' => ['8 automated resistor lines', '8 core resistor series (CF, MF, MOF, RI40, KNP, NKNP, RXM, CR)', 'Custom lead forming, taping and packaging', 'Engineering selection support', 'Quality documentation on request'],
         'quality' => 'Published quality information lists ISO 9001, UL, CQC and RoHS/SVHC compliance. Certificate scope and validity are confirmed per product and model before ordering.',
         'workflow' => ['Specify the application', 'Confirm the construction', 'Move from sample to volume'],
     ];
@@ -56,9 +56,9 @@ function hx_company(): array {
 function hx_contact(): array {
     return [
         'company' => 'Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.',
-        'phone' => '+86 755 8178 5561',
+        'phone' => '+86-757-27783601',
         'email' => HX_EMAIL,
-        'address' => "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China",
+        'address' => "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
         'rfqUrl' => HX_SITE . '#rfq',
         'contactPage' => HX_SITE . 'contact-us.html',
         'aboutPage' => HX_SITE . 'about-us.html',

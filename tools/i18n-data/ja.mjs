@@ -37,7 +37,7 @@ export default {
     cta2: "技術相談・お見積り",
     stats: [
       ["1/8W — 40W", "幅広い定格電力ラインアップ"],
-      ["7 Series", "CF / MF / MOF / KNP / NKNP / RXM / CR"],
+      ["8 Series", "CF / MF / MOF / RI40 / KNP / NKNP / RXM / CR"],
       ["8 Lines · 20 Yrs", "自動ライン8本 · 製造実績20年"],
       ["ISO · UL · CQC", "ISO 9001 / UL1412 / CQC / RoHS"]
     ],
@@ -78,9 +78,9 @@ export default {
     ],
     pillarsAction: "全製品ラインアップを見る",
     selectorEyebrow: "パラメトリック選定表",
-    selectorTitle: "7シリーズ 設計者向けクイック選定表",
+    selectorTitle: "8シリーズ 設計者向けクイック選定表",
     selectorDesc: "自社技術資料に基づくシリーズ別の代表仕様です。各行の「見積り」を押すと、下部フォームにシリーズが自動選択されます。",
-    filters: { all: "全シリーズ (7)", film: "皮膜系", wirewound: "巻線系", power: "MELF・大電力" },
+    filters: { all: "全シリーズ (8)", film: "皮膜系", wirewound: "巻線系", power: "MELF・大電力" },
     searchPlaceholder: "シリーズ・抵抗値・定格電力を検索...",
     tableHeads: ["シリーズ / 形式", "構造", "定格電力 / 形状", "抵抗値範囲", "許容差・TCR", "荷姿", "操作"],
     quoteBtn: "見積り",
@@ -101,7 +101,7 @@ export default {
     mfgEyebrow: "製造能力・品質管理",
     mfgTitle1: "ばらつきのない品質は、",
     mfgTitle2: "選別ではなく工程でつくる。",
-    mfgDesc: "深圳宝安の自社工場に巻線・溝切り・溶接・難燃塗装・フォーミングラインと10種の社内検査装置を集約し、ロット間の安定性を確保しています。",
+    mfgDesc: "佛山順徳の自社工場に巻線・溝切り・溶接・難燃塗装・フォーミングラインと10種の社内検査装置を集約し、ロット間の安定性を確保しています。",
     mfgTargets: [
       ["< 0.5%", "月間完成品ロット不良管理目標"],
       ["> 98%", "納期遵守管理目標"],
@@ -145,16 +145,16 @@ export default {
     rfqTitle: "製造現場の技術担当へ直接ご相談ください",
     rfqDesc: "シリーズ、抵抗値、定格電力、許容差、フォーミング要件および予定数量をお知らせいただければ、工場技術担当が直接確認・回答します。",
     contactLabels: { phone: "電話", email: "メール", factory: "製造拠点" },
-    addressText: "中国広東省深圳市宝安区燕羅街道燕川社区紅湖路168号 1棟4階"
+    addressText: "中国広東省佛山市順徳区杏壇鎮高賛村二環路8号順徳智富園36棟601"
   },
   seriesRows: [
-    { cat: "film", id: "series-cf", code: "CF / RT", name: "炭素皮膜抵抗器", construction: "炭素皮膜・アキシャル", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J)；+350〜−1000 ppm/°C", pack: "Tテーピング；B/Pバルク" },
-    { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属皮膜抵抗器", construction: "精密金属皮膜・低雑音", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%；±100 ppm/°C", pack: "Tテーピング；バルク；FBT垂直" },
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "炭素皮膜抵抗器", construction: "炭素皮膜・アキシャル", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J)；+350〜−1000 ppm/°C", pack: "Tテーピング；B/Pバルク" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属皮膜抵抗器", construction: "精密金属皮膜・低雑音", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F)；±100 ppm/°C", pack: "Tテーピング；バルク；FBT垂直" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "酸化金属皮膜抵抗器", construction: "耐熱酸化皮膜・難燃塗装", power: "1/4W–5W（WS含む）", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J)；±350 ppm/°C", pack: "Tテーピング；B/Pバルク" },
-    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "難燃塗装巻線抵抗器", construction: "合金線巻線・難燃塗装", power: "1/4W–5W（WS含む）", resistance: "0.1Ω–2.2kΩ（電力別）", tol: "±5% (J)；±300 / ±500 ppm/°C", pack: "B/Pバルク；Tテーピング" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "難燃塗装巻線抵抗器", construction: "合金線巻線・難燃塗装", power: "1/4W–5W（WS含む）", resistance: "0.1Ω–2.2kΩ（電力別）", tol: "±2% (G) / ±5% (J)；±300 / ±500 ppm/°C", pack: "B/Pバルク；Tテーピング" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "無誘導巻線抵抗器", construction: "無誘導巻線・高周波パルス", power: "1/2W–5W（5WS含む）", resistance: "0.1Ω–43Ω（電力別）", tol: "±5% (J)；納入仕様書確認", pack: "Tテーピング；B/Pバルク" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "巻線MELF抵抗器（UL1412）", construction: "両端キャップ円筒MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "エンボスキャリアリール" },
-    { cat: "power", id: "series-cr", code: "CR", name: "セメント抵抗器", construction: "巻線/皮膜素子・セラミックケース", power: "CR-L 1–40W；CR-M 2–10W", resistance: "0.1Ω–56kΩ（素子別）", tol: "J ±5% / K ±10%；±300/±700 ppm", pack: "納入仕様書確認" }
+    { cat: "power", id: "series-cr", code: "CR", name: "セメント抵抗器", construction: "巻線/皮膜素子・セラミックケース", power: "CR-L 1–40W；CR-M 2–10W", resistance: "0.1Ω–330kΩ（素子別）", tol: "J ±5% / K ±10%；±300/±700 ppm", pack: "納入仕様書確認" }
   ],
   form: {
     topline: "お見積り・技術相談フォーム",
@@ -227,14 +227,14 @@ export default {
   },
   technical: {
     title: "技術資料｜咸陽華星（Xianyang Huaxing）",
-    description: "7シリーズの代表仕様、KNP電力別絶縁耐圧表、CF/MF・RXMディレーティング曲線、CR周囲温度基準およびリードフォーミング・荷姿仕様。",
+    description: "8シリーズの代表仕様、KNP電力別絶縁耐圧表、CF/MF・RXMディレーティング曲線、CR周囲温度基準およびリードフォーミング・荷姿仕様。",
     eyebrow: "技術リファレンス",
-    h1a: "7つの抵抗器シリーズ、",
+    h1a: "8つの抵抗器シリーズ、",
     h1b: "ひとつの技術基準で。",
     lede: "お見積り前の設計検討に役立つ、シリーズ別定格・絶縁耐圧・検証済み負荷軽減曲線・二次加工および工場設備データです。",
     intro1: "炭素皮膜から無誘導巻線、両端キャップMELFまで、すべてのシリーズを共通の技術確認基準で管理しています。",
     intro2: "記載数値は自社製品資料に基づくシリーズ代表値です。個別品番の寸法、TCR、各種試験規格および入数は正式納入仕様書にてご確認ください。",
-    mainTableH2: "7シリーズ 主仕様一覧",
+    mainTableH2: "8シリーズ 主仕様一覧",
     mainTableCaption: "シリーズ別代表仕様 — 自社製品資料より整理",
     knpEyebrow: "巻線・セメント詳細",
     knpTitle: "KNP電力別仕様とCRセメント熱設計基準",
@@ -301,7 +301,7 @@ export default {
     ],
     equipEyebrow: "設備体制",
     equipTitle: "安定供給を支える工場設備",
-    equipDesc: "深圳宝安工場における電力区分別の主要設備構成です。",
+    equipDesc: "佛山順徳工場における電力区分別の主要設備構成です。",
     equipCaption: "電力区分別の主要生産設備一覧（会社案内資料より）",
     equipHeads: ["設備名", "保有数", "電力・機種別の内訳", "付帯計測・ユーティリティ"],
     equipRows: [
@@ -336,7 +336,7 @@ export default {
     certTitle: "品質認証と環境負荷物質対応",
     certDesc: "対象範囲と有効期限は、ご発注前に個別品番単位で確認資料をご提示します。",
     certCards: [
-      ["ISO 9001", "品質マネジメント体制", "2008年12月にISO 9000認証を取得して以来、工程管理と品質体制の継続的な改善を進めています。"],
+      ["ISO 9001", "品質マネジメント体制", "2006年からISO 9001品質マネジメントシステムを運用し、工程管理と品質体制の継続的な改善を進めています。"],
       ["UL", "巻線抵抗器 安全認証", "2013年2月に巻線抵抗器製品で米国UL安全認証を取得しています。"],
       ["CQC", "CQC 製品認証", "CQC23001411224・11226・11228等の公開登録シリーズを案件ごとにご確認いただけます。"],
       ["SGS", "RoHS / SVHC", "主要4系統の抵抗器について、RoHSおよびSVHCの環境分析を継続的に実施しています。"]
@@ -353,10 +353,10 @@ export default {
     eyebrow: "会社概要",
     h1a: "二十年一筋、",
     h1b: "抵抗器づくりに向き合う。",
-    lede: "2006年に深圳宝安で創業した深圳市咸陽華星機電有限公司は、抵抗器の研究開発・量産・リード二次加工に特化した専門メーカーです。",
+    lede: "2006年に深圳で創業した深圳市咸陽華星機電有限公司は、抵抗器の研究開発・量産・リード二次加工に特化した専門メーカーです。",
     storyTitle: "安定したものづくりで、長期の信頼を築く。",
-    storyP1: "深圳市咸陽華星機電有限公司は2006年に深圳市宝安区で設立され、電子機器向け抵抗器の製造・販売および二次フォーミング加工を一貫して手がけています。",
-    storyP2: "自動ライン8本、巻線機110台（リードなし単頭8台含む）、溝切り機40台、溶接機37台、塗装ライン8本、フォーミング機24台を稼働させ、CF・MF・MOF・KNP・NKNP・RXM MELF・CRセメントの7シリーズを供給しています。",
+    storyP1: "深圳市咸陽華星機電有限公司は2006年に深圳で設立され、電子機器向け抵抗器の製造・販売および二次フォーミング加工を一貫して手がけています。",
+    storyP2: "自動ライン8本、巻線機110台（リードなし単頭8台含む）、溝切り機40台、溶接機37台、塗装ライン8本、フォーミング機24台を稼働させ、CF・MF・MOF・高電圧メタルグレーズ（RI40）・KNP・NKNP・RXM MELF・CRセメントの8シリーズを供給しています。",
     storyP3: "実際の回路条件に照らして構造・材料・熱ディレーティング・荷姿を確認し、10種の社内検査装置でロット品質を守り抜くこと——これが試作から長期量産まで伴走する当社の姿勢です。",
     tenets: [
       ["企業宗旨", "卓越した品質 · 誠実なサービス"],
@@ -366,9 +366,9 @@ export default {
     factsEyebrow: "工場データ",
     factsTitle: "数字で見る咸陽華星",
     facts: [
-      ["2006", "", "創業年", "深圳市宝安区の自社製造拠点。"],
+      ["2006", "", "創業年", "佛山順徳の自社製造拠点。"],
       ["8", "ライン", "自動生産ライン", "巻線・皮膜コアシリーズの連続量産。"],
-      ["7", "シリーズ", "主力製品群", "CF / MF / MOF / KNP / NKNP / RXM / CR。"],
+      ["8", "シリーズ", "主力製品群", "CF / MF / MOF / RI40 / KNP / NKNP / RXM / CR。"],
       ["20", "年", "製造実績", "標準品から図面フォーミングまで対応。"],
       ["110", "台", "巻線設備", "リードなし8台＋リード付102台。"],
       ["ISO · UL · CQC", "", "品質・環境対応", "ISO 9001・UL・CQC・RoHS/SVHC確認可。"]
@@ -376,8 +376,8 @@ export default {
     milestonesEyebrow: "沿革",
     milestonesTitle: "歩みと節目",
     milestones: [
-      ["2006", "会社設立", "深圳市宝安区にて抵抗器の研究開発・製造拠点を設立。"],
-      ["2008.12", "品質体制の確立", "2008年12月にISO 9000認証を取得し、受入から出荷までの工程管理を体系化。"],
+      ["2006", "会社設立", "佛山順徳にて抵抗器の研究開発・製造拠点を設立。"],
+      ["Since 2006", "品質体制の確立", "2006年からISO 9001品質マネジメントシステムを運用し、受入から出荷までの工程管理を体系化。"],
       ["2013.02", "巻線抵抗UL認証", "2013年2月に巻線抵抗器で米国UL安全認証を取得、RoHS/SVHC検証を継続。"],
       ["2021–2026", "技術資料・OEM深化", "RXM（2021年）・CRセメント（2023年A0版）仕様書を整備し、二次加工体制を拡充。"]
     ],
@@ -409,10 +409,10 @@ export default {
     h1b: "直接ご相談ください。",
     lede: "回路条件、予定数量、図面や参考品番をお送りいただければ、適した構造と技術確認事項を整理してご回答します。",
     cards: [
-      { label: "電話", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "他 81785562 / 81785563 · FAX 0755-81785565" },
+      { label: "電話", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "営業・輸出：+86-757-27783601" },
       { label: "メール", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "仕様書・図面送付・お見積り" },
       { label: "迅速窓口 · WhatsApp / WeChat", main: "技術営業へ直接連絡 →", href: "#inquiry", sub: "下部フォームにWhatsAppまたはWeChat IDをご記入いただければ1営業日以内にご連絡します。" },
-      { label: "製造拠点", main: "1棟4階", href: "", sub: "中国広東省深圳市宝安区燕羅街道燕川紅湖路168号" }
+      { label: "製造拠点", main: "1棟4階", href: "", sub: "中国広東省佛山市順徳区杏壇鎮高賛村二環路8号順徳智富園36棟601" }
     ],
     checklistEyebrow: "お見積りチェックリスト",
     checklistTitle: "お見積り時にご共有いただきたい項目",

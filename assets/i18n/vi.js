@@ -135,7 +135,7 @@ window.HX_I18N["vi"] = {
     "rfq.phone": "Điện thoại",
     "rfq.email": "Email",
     "rfq.factory": "Địa chỉ sản xuất",
-    "rfq.address": "168 Honghu Road, Yanluo, Bao'an, Thâm Quyến, Trung Quốc",
+    "rfq.address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     "rfq.directLabel": "LIÊN HỆ TRỰC TIẾP NHÀ MÁY",
     "rfq.directText": "Biểu mẫu giúp soạn email trực tiếp. Gửi bằng ứng dụng email hoặc liên hệ với chúng tôi qua email.",
     "form.name": "Họ tên *",
@@ -163,7 +163,7 @@ window.HX_I18N["vi"] = {
     "footer.company": "Công ty",
     "footer.chinese": "Trang tiếng Trung",
     "footer.contact": "Liên hệ",
-    "footer.address": "168 Honghu Road, Yanluo, Bao'an, Thâm Quyến, Trung Quốc",
+    "footer.address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     "footer.rights": "Bảo lưu mọi quyền.",
     "nav.about": "Giới thiệu",
     "footer.about": "Về chúng tôi",
@@ -212,7 +212,7 @@ window.HX_I18N["vi"].messages = Object.assign(window.HX_I18N["vi"].messages, {
   "fx.searchPlaceholder": "Tìm dòng, ohm hoặc công suất...",
   "fx.mfg.title1": "Tính nhất quán được thiết kế,",
   "fx.mfg.title2": "không phải chọn lọc cuối cùng.",
-  "fx.mfg.desc": "Nhà máy Shenzhen Bao'an vận hành các dây chuyền quấn dây, phủ, rãnh, hàn và tạo hình riêng, cùng 10 loại thiết bị kiểm tra nội bộ, gồm quá tải 2,5x, chịu điện môi, hàn thiếc, TCR và kiểm tra xung.",
+  "fx.mfg.desc": "Nhà máy Shunde, Foshan vận hành các dây chuyền quấn dây, phủ, rãnh, hàn và tạo hình riêng, cùng 10 loại thiết bị kiểm tra nội bộ, gồm quá tải 2,5x, chịu điện môi, hàn thiếc, TCR và kiểm tra xung.",
   "fx.mfg.target1": "Mục tiêu hàng lỗi tháng",
   "fx.mfg.target2": "Mục tiêu giao đúng hạn",
   "fx.mfg.target3": "Thử quá áp định mức",
@@ -232,7 +232,7 @@ window.HX_I18N["vi"].messages = Object.assign(window.HX_I18N["vi"].messages, {
   "fx.rfq.title": "Trao đổi trực tiếp với kỹ sư",
   "fx.rfq.desc": "Chia sẻ dòng, điện trở, công suất, dung sai, yêu cầu tạo hình và sản lượng dự kiến để nhận báo giá trực tiếp từ nhà máy."
 });
-window.HX_I18N["vi"].messages["fx.filter.all"] = "Tất cả dòng (7)";
+window.HX_I18N["vi"].messages["fx.filter.all"] = "Tất cả dòng (8)";
 window.HX_I18N["vi"].messages["form.sending"] = "Đang gửi yêu cầu của bạn…";
 window.HX_I18N["vi"].messages["form.success"] = "Đã nhận yêu cầu. Đội ngũ kỹ thuật sẽ phản hồi trong vòng 24 giờ.";
 window.HX_I18N["vi"].messages["form.fallback"] = "Biểu mẫu trực tuyến tạm thời không khả dụng. Chúng tôi đã chuẩn bị email và sao chép tóm tắt yêu cầu; vui lòng gửi qua ứng dụng email.";

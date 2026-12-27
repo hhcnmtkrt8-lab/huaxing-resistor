@@ -306,13 +306,13 @@ export const CASE_STUDIES = [
 export const BUYER_GUIDE_CARDS = {
   zh: [
     ["01 · 原厂产能与设备核验", "查专机台数与制程闭环", "优先选择具备自有绕线、刻槽、涂装、成型全制程的原厂（如华星 110 台绕线机 + 40 台刻槽机 + 24 台成型机），避免贸易商转包导致的交期失控与混料风险。"],
-    ["02 · 计量溯源与 AQL 抽检", "确认 CNAS 校准与 100% 机选", "审厂重点核对数字电桥是否定期送审第三方 CNAS 校准、编带线是否具备 100% 四线制自动阻值分选，以及出货是否随附批次 CoA 实测报告。"],
+    ["02 · 计量溯源与 AQL 抽检", "确认第三方 CNAS 认可实验室测试报告与 100% 机选", "审厂重点核对能否提供第三方 CNAS 认可实验室测试报告、编带线是否具备 100% 四线制自动阻值分选，以及出货是否随附批次 CoA 实测报告。"],
     ["03 · 综合降本而不牺牲安全", "用标准编带与现成模具免 NRE", "在选型阶段优先采用 T52/FBT 标准编带及 M10–M22.5 / FK 现成成型模具（免开模费），同时针对 Yageo/Vishay 通用料号做平替评估，可降本 20%–40%。"],
     ["04 · 出口合规与防潮物流", "RoHS 2.0 / SVHC 与贸易条款", "出口欧美日韩市场务必索取年度 SGS RoHS 2.0（十项）与 REACH SVHC 报告，明确 EXW / FOB 深圳 / CIF / DDP 条款及 12 个月防潮可焊性包装标准。"]
   ],
   en: [
     ["01 · Verify True Factory Equipment", "In-House Winding & Forming", "Audit core machine counts (Huaxing operates 110 winders, 40 trimmers, 37 welders, and 24 formers in-house) to eliminate broker markups and lot mix-ups."],
-    ["02 · Metrology & 100% Inline Sorting", "CNAS Calibration & AQL 0.4", "Confirm annual CNAS-traceable bridge calibration, 100% inline 4-wire Ω sorting before taping, and batch Certificates of Analysis (CoA) with every shipment."],
+    ["02 · Metrology & 100% Inline Sorting", "Third-Party CNAS-Accredited Lab Reports & AQL 0.4", "Confirm that third-party CNAS-accredited lab test reports are available, plus 100% inline 4-wire Ω sorting before taping and batch Certificates of Analysis (CoA) with every shipment."],
     ["03 · Smart BOM Cost Reduction", "Standard Tooling & Cross-Ref", "Use existing M/F/FK forming dies (zero NRE), standard T52/FBT ammo tape, and Yageo/Vishay cross-reference equivalents to cut total installed cost by 20–40%."],
     ["04 · Global Export & Compliance Pack", "RoHS 2.0, REACH & Incoterms", "Verify annual third-party SGS RoHS 2.0 (10 substances) and REACH SVHC 211+ reports, moisture-barrier packing (12-month solderability), and EXW/FOB Shenzhen/CIF/DDP terms."]
   ]

@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 /**
- * Local verification for hx-ohm.com (9 languages, 57 static HTML pages).
+ * Local verification for hx-ohm.com (9 languages, 477 static HTML pages).
  * - Static checks: 9-language switcher & link isolation, RTL checks, anchors, missing targets, single CSS.
- * - Browser checks: 1440px / 390px overflow, header fit, 404s, console errors across all 57 pages.
+ * - Batch 0 guards: legacy address / 7-Series scan, JSON-LD factory locality, 477-page truth sync,
+ *   and all 147 part-number builder defaults within the parametric catalog.
+ * - Browser checks: 1440px / 390px overflow, header fit, 404s, console errors across all pages.
  *
  * Usage: node tools/check-site.mjs
  * Requires Node 22+ (uses built-in WebSocket/fetch) and a local Chrome/Chromium.
@@ -230,6 +232,202 @@ function checkStatic() {
   console.log(`Static checks completed across ${pages.size} pages.`);
 }
 
+// ---------------------------------------------------------------------------
+// Batch 0 truth-sync guards. These are intentionally local, deterministic,
+// dependency-free checks so content regressions fail the existing CI command.
+// ---------------------------------------------------------------------------
+
+const BATCH0_EXTS = new Set([".html", ".js", ".mjs", ".json", ".txt", ".md", ".php"]);
+const BATCH0_LEGACY_ADDRESS = /(?:Bao(?:&#x27;|&#39;|&apos;|’|')?an|宝安|寶安|Yanluo|燕罗|燕羅|Honghu\s*Road|洪湖路|紅湖路|燕川|باوآن|Баоан|바오안)/i;
+const BATCH0_LEGACY_PHONE = /(?:0755-8178556[235]|8178556[23]|\+86-755-81785561|\+86 755 8178 5561)/;
+const BATCH0_SEVEN_SERIES = [
+  /(?<!\d)7\s*[-–]?\s*series\b/i,
+  /(?<!\d)7\s*[-–]?\s*s[eé]ries\b/i,
+  /(?<!\d)7\s*[-–]?\s*сери(?:й|я|ям)\b/i,
+  /(?<!\d)7\s*つ(?:の)?(?:抵抗器)?シリーズ/,
+  /(?<!\d)7\s*대[^<\n]{0,15}시리즈/,
+  /(?<!\d)7\s*(?:大)?(?:固定电阻|电阻)?系列/,
+  /七\s*大(?:电阻|系列)/,
+  /السلاسل\s+السبع/,
+  /\bseven\s+(?:core\s+)?(?:resistor\s+)?(?:families|series)\b/i,
+  /\b(?:siete|sete|sept)\s+(?:familias|famílias|familles|séries|series)\b/i,
+  /(?<![А-Яа-яЁё])(?:семь|семи)\s+сери(?:й|я|ям)/i
+];
+
+function batch0SiteFiles() {
+  const out = [];
+  const walk = (dir) => {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (ent.name === ".git" || ent.name === "reports" || ent.name === "node_modules") continue;
+      const full = path.join(dir, ent.name);
+      if (ent.isDirectory()) {
+        // tools/ contains source generators and this test file itself; it is not public site content.
+        if (path.relative(ROOT, full).split(path.sep)[0] === "tools") continue;
+        walk(full);
+      } else if (BATCH0_EXTS.has(path.extname(ent.name).toLowerCase())) {
+        out.push(full);
+      }
+    }
+  };
+  walk(ROOT);
+  return out;
+}
+
+function batch0HtmlFiles() {
+  const out = [];
+  const walk = (dir) => {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (ent.name === ".git" || ent.name === "reports" || ent.name === "node_modules" || ent.name === "tools") continue;
+      const full = path.join(dir, ent.name);
+      if (ent.isDirectory()) walk(full);
+      else if (ent.name.endsWith(".html")) out.push(full);
+    }
+  };
+  walk(ROOT);
+  return out;
+}
+
+function batch0BuilderBlocks(html) {
+  const blocks = [];
+  const open = /<div class="fx-pn-builder" data-series="([^"]+)">/g;
+  let m;
+  while ((m = open.exec(html))) {
+    let depth = 1;
+    const tag = /<\/?div\b[^>]*>/gi;
+    tag.lastIndex = m.index + m[0].length;
+    let t;
+    while ((t = tag.exec(html))) {
+      if (t[0].startsWith("</")) depth -= 1;
+      else depth += 1;
+      if (depth === 0) {
+        blocks.push({ series: m[1], html: html.slice(m.index, t.index + t[0].length) });
+        open.lastIndex = t.index + t[0].length;
+        break;
+      }
+    }
+  }
+  return blocks;
+}
+
+function batch0Select(block, name) {
+  const m = block.match(new RegExp(`<select[^>]*data-pn="${name}"[^>]*>([\\s\\S]*?)</select>`, "i"));
+  if (!m) return null;
+  const values = [];
+  let selected = null;
+  for (const om of m[1].matchAll(/<option\b[^>]*>/gi)) {
+    const tag = om[0];
+    const v = (tag.match(/\bvalue="([^"]*)"/i) || [])[1] || "";
+    values.push(v);
+    if (/\bselected\b/i.test(tag)) selected = v;
+  }
+  return { values, value: selected || values[0] || "" };
+}
+
+function batch0Ohms(raw) {
+  const v = String(raw || "").toUpperCase().replace(/\s+/g, "");
+  let m = v.match(/^(\d+(?:\.\d+)?)([KMR]?)$/);
+  if (m) return parseFloat(m[1]) * ({ "": 1, K: 1e3, M: 1e6, R: 1 }[m[2]]);
+  m = v.match(/^(\d*)R(\d+)$/);
+  if (m) return parseFloat((m[1] || "0") + "." + m[2]);
+  return null;
+}
+
+function checkBatch0Guards() {
+  const htmlFiles = batch0HtmlFiles();
+  assert(htmlFiles.length === 477, `Batch 0 guard: expected 477 HTML files, found ${htmlFiles.length}`);
+
+  // Rule 1: no legacy Bao'an/Yanluo address, old 0755 numbers, or 7-Series naming in public content.
+  const legacyHits = [];
+  const phoneHits = [];
+  const sevenHits = [];
+  for (const file of batch0SiteFiles()) {
+    const rel = path.relative(ROOT, file).split(path.sep).join("/");
+    let txt;
+    try { txt = fs.readFileSync(file, "utf8"); } catch { continue; }
+    if (BATCH0_LEGACY_ADDRESS.test(txt)) legacyHits.push(rel);
+    if (BATCH0_LEGACY_PHONE.test(txt)) phoneHits.push(rel);
+    if (BATCH0_SEVEN_SERIES.some((re) => re.test(txt))) sevenHits.push(rel);
+  }
+  assert(legacyHits.length === 0, `Batch 0 guard: legacy Bao'an/Yanluo address found in ${legacyHits.slice(0, 15).join(", ")}${legacyHits.length > 15 ? " …" : ""}`);
+  assert(phoneHits.length === 0, `Batch 0 guard: legacy 0755 phone found in ${phoneHits.slice(0, 15).join(", ")}${phoneHits.length > 15 ? " …" : ""}`);
+  assert(sevenHits.length === 0, `Batch 0 guard: 7-Series naming found in ${sevenHits.slice(0, 15).join(", ")}${sevenHits.length > 15 ? " …" : ""}`);
+
+  // Rule 2: any JSON-LD PostalAddress with a Shunde factory street must use a Foshan locality.
+  const badLocality = [];
+  for (const file of htmlFiles) {
+    const rel = path.relative(ROOT, file).split(path.sep).join("/");
+    const raw = fs.readFileSync(file, "utf8");
+    for (const sm of raw.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
+      let obj;
+      try { obj = JSON.parse(sm[1]); } catch { badLocality.push(`${rel}: invalid JSON-LD`); continue; }
+      const stack = [obj];
+      while (stack.length) {
+        const cur = stack.pop();
+        if (Array.isArray(cur)) { for (const v of cur) stack.push(v); continue; }
+        if (!cur || typeof cur !== "object") continue;
+        if (cur["@type"] === "PostalAddress") {
+          const street = String(cur.streetAddress || "");
+          const locality = String(cur.addressLocality || "");
+          if (/Shunde Zhifu Park|顺德智富园/.test(street) && !/^(?:Foshan|Shunde District, Foshan|佛山市)$/.test(locality)) {
+            badLocality.push(`${rel}: ${locality || "(empty)"}`);
+          }
+        }
+        for (const v of Object.values(cur)) stack.push(v);
+      }
+    }
+  }
+  assert(badLocality.length === 0, `Batch 0 guard: Shunde factory PostalAddress has wrong addressLocality: ${badLocality.slice(0, 15).join(", ")}${badLocality.length > 15 ? " …" : ""}`);
+
+  // Rule 3: llms.txt and ai/summary.json must carry the 8-series / 477-page truth.
+  const llms = fs.readFileSync(path.join(ROOT, "llms.txt"), "utf8");
+  const summary = JSON.parse(fs.readFileSync(path.join(ROOT, "ai", "summary.json"), "utf8"));
+  const eight = ["CF", "MF", "MOF", "RI40", "KNP", "NKNP", "RXM", "CR"];
+  assert(/477\s+HTML\s+pages/i.test(llms) && /476\s+sitemap\s+URLs/i.test(llms), "Batch 0 guard: llms.txt page count is not 477 HTML / 476 sitemap URLs");
+  assert(eight.every((s) => llms.includes(s)), "Batch 0 guard: llms.txt is missing one of the 8 core series (including RI40)");
+  assert(summary.totalPages === 477 && summary.sitemapUrls === 476, "Batch 0 guard: ai/summary.json page counts are not 477/476");
+  const famCodes = (summary.productFamilies || []).map((x) => x.code || "").join(" | ");
+  assert((summary.productFamilies || []).length === 8 && /RI40/.test(famCodes) &&
+    eight.every((s) => (summary.productFamilies || []).some((x) => String(x.code || "").includes(s))),
+    `Batch 0 guard: ai/summary.json does not contain exactly the 8 core series: ${famCodes}`);
+
+  // Rule 4: every builder's options and static default must obey ai/parametric-catalog.json.
+  const rules = JSON.parse(fs.readFileSync(path.join(ROOT, "ai", "parametric-catalog.json"), "utf8")).builder_rules;
+  let builderCount = 0;
+  const builderErrors = [];
+  for (const file of htmlFiles) {
+    const rel = path.relative(ROOT, file).split(path.sep).join("/");
+    const html = fs.readFileSync(file, "utf8");
+    for (const b of batch0BuilderBlocks(html)) {
+      builderCount += 1;
+      const sp = rules[b.series];
+      const power = batch0Select(b.html, "power");
+      const tol = batch0Select(b.html, "tol");
+      const pack = batch0Select(b.html, "pack");
+      const inputTag = (b.html.match(/<input\b[^>]*\bdata-pn="value"[^>]*>/i) || [])[0] || "";
+      const value = (inputTag.match(/\bvalue="([^"]*)"/i) || [])[1] || "";
+      const code = ((b.html.match(/<span class="fx-pn-code">([^<]*)<\/span>/i) || [])[1] || "").trim();
+      if (!sp || !power || !tol || !pack) { builderErrors.push(`${rel}: missing spec/controls for ${b.series}`); continue; }
+      const ohms = batch0Ohms(value);
+      const range = sp.power_ohm_ranges && sp.power_ohm_ranges[power.value];
+      const lo = range ? range[0] : sp.min_ohm;
+      const hi = range ? range[1] : sp.max_ohm;
+      const valid = power.value && sp.power.includes(power.value) &&
+        tol.value && sp.tolerance.includes(tol.value) &&
+        pack.value && sp.packaging.includes(pack.value) &&
+        ohms !== null && ohms >= lo && ohms <= hi &&
+        code === `${b.series}-${power.value}-${value}-${tol.value}-${pack.value}` &&
+        power.values.every((v) => sp.power.includes(v)) &&
+        tol.values.every((v) => sp.tolerance.includes(v)) &&
+        pack.values.every((v) => sp.packaging.includes(v));
+      if (!valid) builderErrors.push(`${rel}: ${b.series} default ${code} (${power.value}/${value}/${tol.value}/${pack.value})`);
+    }
+  }
+  assert(builderCount === 147, `Batch 0 guard: expected 147 part-number builders, found ${builderCount}`);
+  assert(builderErrors.length === 0, `Batch 0 guard: builder defaults/options out of catalog: ${builderErrors.slice(0, 15).join(" | ")}${builderErrors.length > 15 ? " …" : ""}`);
+
+  console.log(`Batch 0 guards completed: 477 HTML, ${builderCount} builders, ${legacyHits.length} legacy-address hits, ${sevenHits.length} 7-Series hits, ${badLocality.length} locality errors.`);
+}
+
 function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 
 function getFreePort() {
@@ -439,6 +637,7 @@ async function checkBrowser() {
 }
 
 checkStatic();
+checkBatch0Guards();
 await checkBrowser();
 console.log(`\n${checks} checks, ${failures} failure${failures === 1 ? "" : "s"}.`);
 process.exit(failures ? 1 : 0);

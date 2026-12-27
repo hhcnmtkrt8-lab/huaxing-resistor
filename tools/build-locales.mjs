@@ -10,7 +10,7 @@
  *       /{pt,es,fr,ar,ru,ko,ja}/products/{cf,mf,mof,knp,nknp,rxm,cr,forming}.html
  * Updates:
  *   - All 15 root ZH/EN HTML pages with multi-level dropdown navigation, 9-language switcher,
- *     de-cluttered Product Hub (7 studio series + dedicated OEM feature banner), and clickable homepage series links.
+ *     de-cluttered Product Hub (8 studio series + dedicated OEM feature banner), and clickable homepage series links.
  *   - sitemap.xml with all 128 multilingual indexable URLs.
  *
  * Usage: node tools/build-locales.mjs
@@ -83,8 +83,8 @@ for (const slug of PRODUCT_SLUGS) {
 
 const SUBPAGE_LEDES = {
   "tech-matrix": {
-    zh: "系统对照华星 7 大固定电阻系列（CF、MF、MOF、KNP、NKNP、RXM、CR）的功率分档、阻值范围、精度温漂与 IEC 60062 色环编码规范。",
-    en: "Complete engineering comparison across all 7 Huaxing resistor families (CF, MF, MOF, KNP, NKNP, RXM, CR), series selection decision matrix, and IEC 60062 color code chart."
+    zh: "系统对照华星 8 大固定电阻系列（CF、MF、MOF、KNP、NKNP、RXM、CR）的功率分档、阻值范围、精度温漂与 IEC 60062 色环编码规范。",
+    en: "Complete engineering comparison across all 8 Huaxing resistor families (CF, MF, MOF, KNP, NKNP, RXM, CR), series selection decision matrix, and IEC 60062 color code chart."
   },
   "tech-knp-cr": {
     zh: "详解 KNP 阻燃绕线、NKNP 无感绕线与 CR 水泥电阻的功率分档、三段式 TCR、电容预充浪涌能量计算公式与 UL 1412 安全熔断规则。",
@@ -111,8 +111,8 @@ const SUBPAGE_LEDES = {
     en: "Transparent 8-step resistor manufacturing workflow from incoming wire and core IQC through automated winding, flameproof coating, 100% inline sorting, and AQL outgoing control."
   },
   "qual-equipment": {
-    zh: "公示华星自有 110 台绕线机、40 台刻槽机、37 台碰焊机、8 条涂装线与 24 台成型套管机配置，以及打样/量产交期 SLA 与 CNAS 计量体系。",
-    en: "Full factory equipment inventory (110 winders, 40 trimmers, 37 welders, 8 coating lines, 24 forming units), sampling and mass-production lead-time SLAs, and CNAS metrology."
+    zh: "公示华星自有 110 台绕线机、40 台刻槽机、37 台碰焊机、8 条涂装线与 24 台成型套管机配置，以及打样/量产交期 SLA 与 第三方 CNAS 认可实验室测试报告。",
+    en: "Full factory equipment inventory (110 winders, 40 trimmers, 37 welders, 8 coating lines, 24 forming units), sampling and mass-production lead-time SLAs, and third-party CNAS-accredited lab test reports available."
   },
   "qual-lab": {
     zh: "依托 10 类专业实验室检测装备（含恒流熔断仪、雷击浪涌发生器与高低温箱），执行 10 项 IEC 60115-1 型式试验并提供 24h/72h 8D 闭环响应。",
@@ -166,8 +166,8 @@ const SUBPAGE_LEDES = {
 
 const SUBPAGE_SEO_TITLES = {
   "tech-matrix": {
-    zh: "7大电阻系列参数矩阵与IEC 60062色环对照表",
-    en: "7-Series Resistor Spec Matrix & IEC 60062 Color Code Chart"
+    zh: "8大电阻系列参数矩阵与IEC 60062色环对照表",
+    en: "8-Series Resistor Spec Matrix & IEC 60062 Color Code Chart"
   },
   "tech-knp-cr": {
     zh: "KNP绕线・NKNP无感与CR水泥电阻选型规则及浪涌计算",
@@ -323,13 +323,13 @@ const ZH_META = {
   nav: { home: "首页", products: "产品中心", technical: "技术资料", quality: "制造与品质", about: "关于华星", contact: "联系我们", cta: "获取报价" },
   footer: { company: "深圳市咸阳华星机电有限公司 · Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.", icp: "粤ICP备07500667号", terms: "条款与隐私", privacy: "隐私政策" },
   seriesRows: [
-    { cat: "film", id: "series-cf", code: "CF / RT", name: "碳膜电阻器", construction: "碳膜，轴向引线", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J)；+350 至 −1000 ppm/°C", pack: "T 编带；B/P 散装" },
-    { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属膜电阻器", construction: "金属膜，低噪声", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%；±100 ppm/°C", pack: "T 编带；B/P 散装；FBT 立式" },
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "碳膜电阻器", construction: "碳膜，轴向引线", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J)；+350 至 −1000 ppm/°C", pack: "T 编带；B/P 散装" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属膜电阻器", construction: "金属膜，低噪声", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F)；±100 ppm/°C", pack: "T 编带；B/P 散装；FBT 立式" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "金属氧化膜电阻器", construction: "金属氧化膜，阻燃涂装", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J)；±350 ppm/°C", pack: "T 编带；B/P 散装" },
-    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "阻燃涂装绕线电阻器", construction: "合金丝绕制，阻燃绝缘漆", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–2.2kΩ (按功率分档)", tol: "±5% (J)；±300 / ±500 ppm/°C", pack: "B/P 散装；T 编带" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "阻燃涂装绕线电阻器", construction: "合金丝绕制，阻燃绝缘漆", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–2.2kΩ (按功率分档)", tol: "±2% (G) / ±5% (J)；±300 / ±500 ppm/°C", pack: "B/P 散装；T 编带" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "无感绕线电阻器", construction: "反向无感绕制，低寄生电感", power: "1/2W–5W (含 5WS)", resistance: "0.1Ω–43Ω (按功率分档)", tol: "±5% (J)；以承认书为准", pack: "T 编带；B/P 散装" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "双端帽晶圆 MELF (UL1412)", construction: "双金属端帽圆柱贴片", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "压纹载带卷盘包装" },
-    { cat: "power", id: "series-cr", code: "CR", name: "水泥大功率电阻器", construction: "绕线芯或膜芯，陶瓷水泥壳", power: "CR-L 1–40W；CR-M 2–10W", resistance: "0.1Ω–56kΩ (按芯体)", tol: "J ±5% / K ±10%；±300/±700 ppm", pack: "按承认书确认" }
+    { cat: "power", id: "series-cr", code: "CR", name: "水泥大功率电阻器", construction: "绕线芯或膜芯，陶瓷水泥壳", power: "CR-L 1–40W；CR-M 2–10W", resistance: "0.1Ω–330kΩ (按芯体)", tol: "J ±5% / K ±10%；±300/±700 ppm", pack: "按承认书确认" }
   ],
   knpHeads: ["额定功率", "阻值范围", "绝缘耐压", "精度与温漂"],
   knpRows: [
@@ -390,7 +390,7 @@ const ZH_META = {
     ["10", "工业显微镜", "涂装、刻槽与焊点外观检视"]
   ],
   certCards: [
-    ["ISO 9001", "质量管理体系", "2008 年 12 月通过 ISO 9000 认证，持续完善来料至出厂的过程控制与批次记录。"],
+    ["ISO 9001", "质量管理体系", "自 2006 年起实行 ISO 9001 质量管理体系，持续完善来料至出厂的过程控制与批次记录。"],
     ["UL", "绕线电阻安规认证", "绕线电阻器于 2013 年 2 月通过美国 UL 安全认证，RXM 系列通过 UL1412 不燃性测试。"],
     ["CQC", "中国质量认证中心", "官网公开列出 CQC23001411224、11226、11228 系列产品认证信息，可按项目核验。"],
     ["SGS", "RoHS / SVHC 环保合规", "碳膜、金属膜、金属氧化膜及绕线电阻器持续开展 RoHS 与 SVHC 环保检测。"]
@@ -407,13 +407,13 @@ const EN_META = {
   nav: { home: "Home", products: "Products", technical: "Technical Data", quality: "Quality", about: "About", contact: "Contact", cta: "Request a Quote" },
   footer: { company: "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.", icp: "ICP 07500667", terms: "Terms & privacy", privacy: "Privacy Policy" },
   seriesRows: [
-    { cat: "film", id: "series-cf", code: "CF / RT", name: "Carbon Film Resistor", construction: "Carbon film, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J); +350 to −1000 ppm/°C", pack: "T taped; B/P bulk" },
-    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Metal Film Resistor", construction: "Metal film, low noise", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%; ±100 ppm/°C", pack: "T taped; B/P bulk; FBT radial" },
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "Carbon Film Resistor", construction: "Carbon film, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 to −1000 ppm/°C", pack: "T taped; B/P bulk" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "Metal Film Resistor", construction: "Metal film, low noise", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "T taped; B/P bulk; FBT radial" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Metal Oxide Film Resistor", construction: "Metal oxide film, flame-retardant", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "T taped; B/P bulk" },
-    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Flame-Retardant Wirewound", construction: "Alloy wire, flame-retardant lacquer", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–2.2kΩ (by power)", tol: "±5% (J); ±300 / ±500 ppm/°C", pack: "B/P bulk; T taped" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Flame-Retardant Wirewound", construction: "Alloy wire, flame-retardant lacquer", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–2.2kΩ (by power)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "B/P bulk; T taped" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Non-Inductive Wirewound", construction: "Non-inductive winding, lacquer", power: "1/2W–5W (incl. 5WS)", resistance: "0.1Ω–43Ω (by power)", tol: "±5% (J); per acknowledgement", pack: "T taped; B/P bulk" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "Wirewound MELF (UL1412)", construction: "Dual end-cap cylindrical MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Embossed carrier tape; reel" },
-    { cat: "power", id: "series-cr", code: "CR", name: "Cement Power Resistor", construction: "Wirewound or film core, cement", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0.1Ω–56kΩ (by core)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "Per acknowledgement" }
+    { cat: "power", id: "series-cr", code: "CR", name: "Cement Power Resistor", construction: "Wirewound or film core, cement", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0.1Ω–330kΩ (by core)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "Per acknowledgement" }
   ],
   knpHeads: ["Power", "Resistance Range", "Insulation", "Tolerance & TCR"],
   knpRows: [
@@ -474,7 +474,7 @@ const EN_META = {
     ["10", "Inspection Microscope", "Coating, groove & weld visual checks"]
   ],
   certCards: [
-    ["ISO 9001", "Quality Management System", "Passed ISO 9000 certification in December 2008 with ongoing process control and lot traceability."],
+    ["ISO 9001", "Quality Management System", "ISO 9001 quality management system since 2006 with ongoing process control and lot traceability."],
     ["UL", "Wirewound Resistor Safety", "Wirewound resistors passed US UL safety certification in February 2013; RXM tested to UL1412."],
     ["CQC", "CQC Product Certification", "Published CQC23001411224, 11226 and 11228 series certification records confirmed per project."],
     ["SGS", "RoHS / SVHC Compliance", "Ongoing RoHS and SVHC environmental compliance testing across all four core resistor families."]
@@ -1379,7 +1379,7 @@ ${certsHtml}
           <div class="fx-kpi-box"><div class="fx-kpi-val">12 Months</div><div class="fx-kpi-lbl">Solderability storage (15–35°C, ≤70% RH); vacuum + HIC for SMT</div></div>
         </div>
         <div class="fx-badge-wall">
-          <div class="fx-badge-item"><img src="../assets/images/badge-iso9001.svg" alt="ISO 9001" loading="lazy"><div><strong>ISO 9001 Quality System</strong><span>Certified since 2008 with full lot traceability</span></div></div>
+          <div class="fx-badge-item"><img src="../assets/images/badge-iso9001.svg" alt="ISO 9001" loading="lazy"><div><strong>ISO 9001 Quality System</strong><span>Since 2006 with full lot traceability</span></div></div>
           <div class="fx-badge-item"><img src="../assets/images/badge-ul1412.svg" alt="UL 1412" loading="lazy"><div><strong>UL / UL 1412 Flameproof</strong><span>Wirewound safety &amp; MELF flameproof verified</span></div></div>
           <div class="fx-badge-item"><img src="../assets/images/badge-cqc.svg" alt="CQC" loading="lazy"><div><strong>CQC Product Safety</strong><span>Certs CQC23001411224 / 26 / 28</span></div></div>
           <div class="fx-badge-item"><img src="../assets/images/badge-rohs.svg" alt="RoHS 2.0" loading="lazy"><div><strong>SGS RoHS 2.0 &amp; REACH</strong><span>Annual audit; SVHC 211+ &lt;0.1% w/w</span></div></div>
@@ -1417,7 +1417,7 @@ ${stepsHtml}
         </div>
         <div class="fx-home-faq">
           <details open><summary>What is the sample lead time and tooling fee for lead forming?</summary><p>Standard values and M12.5/M15/M20/M22.5 horizontal molds carry zero tooling fee with 3–5 business day sample turnaround, shipped with bilingual approval sheets.</p></details>
-          <details><summary>What quality and compliance documents ship with orders?</summary><p>We provide lot-specific CoA reports (100% 4-wire sorted, CNAS-calibrated bridges), ISO 9001 / UL / CQC certificates, and annual SGS RoHS 2.0 &amp; REACH SVHC 211+ declarations.</p></details>
+          <details><summary>What quality and compliance documents ship with orders?</summary><p>We provide lot-specific CoA reports (100% 4-wire sorted, third-party CNAS-accredited lab test reports available), ISO 9001 / UL / CQC certificates, and annual SGS RoHS 2.0 &amp; REACH SVHC 211+ declarations.</p></details>
           <details><summary>How do I verify a drop-in replacement for Yageo, Vishay, or KOA?</summary><p>Send your BOM or reference part numbers to sales@hx-ohm.com or via the RFQ form below. Our factory engineers reply within 24 weekday hours with a parameter match and sample plan.</p></details>
           <details><summary>What packaging and export Incoterms are supported?</summary><p>B/P bulk, T52/T63 axial ammo (EIA-296-E), FBT 5.0mm radial ammo (IEC 60286-2), and RXM SMT carrier reels (EIA-481-D vacuum + HIC). Export terms include EXW, FOB Shenzhen, CIF, and DDP.</p></details>
         </div>
@@ -1523,7 +1523,7 @@ ${renderHeader(L, "products", "index.html")}
             <input id="fx-product-search" type="text" placeholder="${esc(p.searchPh)}" aria-label="${esc(p.searchPh)}">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">7</span> ${esc(p.countSuffix)}</p>
+        <p class="fx-product-count"><span id="fx-product-count">8</span> ${esc(p.countSuffix)}</p>
         <div class="fx-product-grid" id="fx-product-grid">
 ${cardsHtml}
         </div>
@@ -3968,7 +3968,7 @@ function renderRootProductHubSection(langKey) {
             <input id="fx-product-search" type="text" placeholder="${isZh ? "搜索系列、阻值或功率..." : "Search series, ohms, wattage..."}">
           </div>
         </div>
-        <p class="fx-product-count"><span id="fx-product-count">7</span> ${isZh ? "大核心系列" : "core series"}</p>
+        <p class="fx-product-count"><span id="fx-product-count">8</span> ${isZh ? "大核心系列" : "core series"}</p>
         <div class="fx-product-grid" id="fx-product-grid">
 ${cardsHtml}
         </div>
@@ -4039,7 +4039,7 @@ function patchRootPages() {
       }
     }
 
-    // 5. De-clutter root products.html & products-en.html into 7 studio series + dedicated OEM banner
+    // 5. De-clutter root products.html & products-en.html into 8 studio series + dedicated OEM banner
     if (cfg.file === "products.html" || cfg.file === "products-en.html") {
       const prodSecRe = /[ \t]*<section class="fx-section fx-section--white" id="products">[\s\S]*?<\/section>/;
       if (prodSecRe.test(html)) {
@@ -4047,7 +4047,7 @@ function patchRootPages() {
       }
     }
 
-    // 6. Link homepage 7-series selector rows directly to dedicated product pages
+    // 6. Link homepage 8-series selector rows directly to dedicated product pages
     if (cfg.file === "zh.html" || cfg.file === "index.html") {
       const codeMap = [
         ["CF / RT", "cf"],

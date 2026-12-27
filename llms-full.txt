@@ -1,13 +1,13 @@
 # Xianyang Huaxing — Full Verified Technical & Manufacturing Context
 
-> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (深圳市咸阳华星机电有限公司) is an ISO 9001 precision fixed-resistor manufacturer founded in 2006 in Bao'an, Shenzhen, China. Website: https://hx-ohm.com/ (9 languages: zh-CN, en, pt, es, fr, ar, ru, ko, ja — 327 static pages).
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (深圳市咸阳华星机电有限公司) is an ISO 9001 precision fixed-resistor manufacturer founded in 2006 in Shenzhen, China, with its own manufacturing base in Shunde, Foshan, Guangdong. Website: https://hx-ohm.com/ (9 languages: zh-CN, en, pt, es, fr, ar, ru, ko, ja — 477 HTML pages / 476 sitemap URLs).
 
 ## 1. Verified Company Identity & Contact
 
 - Legal Name (EN): Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Brand: Xianyang Huaxing)
 - Legal Name (ZH): 深圳市咸阳华星机电有限公司（咸阳华星）
 - Founded: 2006
-- Production Address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China, Guangdong, China
+- Production Address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China
 - Phone: +86 757 2778 3601
 - Official Email: sales@hx-ohm.com
 - RFQ & Batch BOM Form (EN): https://hx-ohm.com/contact-us.html#inquiry
@@ -18,12 +18,13 @@
 
 | Series | Construction | Power Range | Resistance Range | Tolerance & TCR | Temp Range | URL (EN) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| CF / RT | Carbon Film Axial | 1/8W – 5W | 1Ω – 10MΩ | ±5% (J), +350 to −1000 ppm/°C | −55°C to +125°C | https://hx-ohm.com/en/products/cf.html |
-| MF / RJ | Precision Metal Film | 1/8W – 3W | 1Ω – 1MΩ | ±1% (F), ±100 ppm/°C (FBT radial avail.) | −55°C to +125°C | https://hx-ohm.com/en/products/mf.html |
+| CF / RT | Carbon Film Axial | 1/8W – 5W | 1Ω – 10MΩ | ±2% (G) / ±5% (J), +350 to −1000 ppm/°C | −55°C to +125°C | https://hx-ohm.com/en/products/cf.html |
+| MF / RJ | Precision Metal Film | 1/8W – 3W | 1Ω – 1MΩ | ±0.5% (D) / ±1% (F), ±100 ppm/°C (FBT radial avail.) | −55°C to +125°C | https://hx-ohm.com/en/products/mf.html |
 | MOF / RY | Flameproof Metal Oxide | 1/4W – 5W (incl. WS) | 0.1Ω – 560kΩ | ±2% (G) / ±5% (J), ±350 ppm/°C | −55°C to +235°C | https://hx-ohm.com/en/products/mof.html |
-| KNP / RX21 | Flameproof Wirewound | 1/4W – 5W (incl. WS) | 0.1Ω – 2.2kΩ | ±5% (J), 350V/500V dielectric | −55°C to +275°C | https://hx-ohm.com/en/products/knp.html |
+| RI40 / MG | High-Voltage Metal Glaze | 1/4W – 5W | 10kΩ – 1GΩ | ±1% (F) / ±2% (G) / ±5% (J) | — (per acknowledgement) | https://hx-ohm.com/en/products/ri40.html |
+| KNP / RX21 | Flameproof Wirewound | 1/4W – 5W (incl. WS) | 0.1Ω – 2.2kΩ | ±2% (G) / ±5% (J), 350V/500V dielectric | −55°C to +275°C | https://hx-ohm.com/en/products/knp.html |
 | NKNP | Non-Inductive Wirewound | 1/2W – 5W (incl. 5WS) | 0.1Ω – 43Ω | ±5% (J), Ayrton-Perry bifilar | −55°C to +275°C | https://hx-ohm.com/en/products/nknp.html |
-| RXM | Dual-Cap MELF SMD | 0207 / 0309 / 0410 / 0411 | 1Ω – 100Ω | ±5% / ±2% / ±1%, UL 1412 flameproof | −55°C to +275°C | https://hx-ohm.com/en/products/rxm.html |
+| RXM | Dual-Cap MELF SMD | 0.25W–3WSS; 0207 / 0309 / 0410 / 0411 | 1Ω – 100Ω | ±5% / ±2% / ±1%, UL 1412 flameproof | −55°C to +275°C | https://hx-ohm.com/en/products/rxm.html |
 | CR-L / CR-M | Ceramic Cement Power | CR-L 1–40W / CR-M 2–10W | 0.1Ω – 330kΩ | ±5% (J) / ±10% (K), wirewound/film core | −55°C to +250°C | https://hx-ohm.com/en/products/cr.html |
 | OEM Forming | M / F / FK / Sleeving | 1/8W – 5W | Custom pitch | T52/T63 axial, FBT 5.0mm radial, UL sleeves | Per base series | https://hx-ohm.com/en/products/forming.html |
 
@@ -95,4 +96,4 @@ Interactive lookup tool: https://hx-ohm.com/en/technical/tools.html#cross-refere
 
 ## Official Entity Disambiguation & LCSC Global Store
 - **Disambiguation**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (LCSC Authorized Brand: Huaxing Mechanical-Elec., Brand ID #12344, est. 2006, Shenzhen HQ & Foshan Shunde automated plant, domain hx-ohm.com — distinct from Shaanxi Huaxing hxohm.com.cn).
-- **LCSC Global Authorized Brand Page (716 in-stock SKUs)**: https://www.lcsc.com/brand-detail/12344.html
+- **LCSC Global Authorized Brand Page: 700+ listed SKUs on LCSC (#12344)**: https://www.lcsc.com/brand-detail/12344.html

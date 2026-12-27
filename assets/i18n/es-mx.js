@@ -17,7 +17,7 @@ window.HX_I18N["es-mx"] = {
     "nav.contact": "Contacto",
     "nav.quote": "Solicitar cotización",
     "hero.kicker": "Fabricación de resistencias · Shenzhen, China",
-    "hero.title1": "Siete familias de resistencias.",
+    "hero.title1": "Ocho familias de resistencias.",
     "hero.title2": "Hechas para su especificación.",
     "hero.lede": "Resistencias bobinadas, de película de carbono, de película metálica, de óxido metálico, MELF y cementadas, con conformado de terminales, encintado y producción OEM. Atendemos fuentes y cargadores, electrodomésticos, comunicaciones, instrumentación e iluminación.",
     "hero.ctaPrimary": "Solicitar cotización",
@@ -45,7 +45,7 @@ window.HX_I18N["es-mx"] = {
     "products.title1": "La resistencia correcta",
     "products.title2": "para el mundo real.",
     "products.lede": "Elija por construcción y aplicación. Nuestros ingenieros convierten resistencia, potencia, tolerancia, tamaño y embalaje en una especificación lista para producir.",
-    "products.technicalLink": "Ver datos técnicos completos de las 7 series",
+    "products.technicalLink": "Ver datos técnicos completos de las 8 series",
     "filters.all": "Todos los productos",
     "filters.wirewound": "Bobinadas",
     "filters.film": "Película",
@@ -135,7 +135,7 @@ window.HX_I18N["es-mx"] = {
     "rfq.phone": "Teléfono",
     "rfq.email": "Correo",
     "rfq.factory": "Dirección de producción",
-    "rfq.address": "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China",
+    "rfq.address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     "rfq.directLabel": "CONTACTO DIRECTO DE FÁBRICA",
     "rfq.directText": "El formulario prepara un correo directo. Envíelo desde su aplicación de correo o escríbanos directamente.",
     "form.name": "Nombre *",
@@ -163,7 +163,7 @@ window.HX_I18N["es-mx"] = {
     "footer.company": "Empresa",
     "footer.chinese": "Sitio en chino",
     "footer.contact": "Contacto",
-    "footer.address": "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China",
+    "footer.address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     "footer.rights": "Todos los derechos reservados.",
     "nav.about": "Nosotros",
     "footer.about": "Sobre nosotros",
@@ -196,7 +196,7 @@ window.HX_I18N["es-mx"].messages = Object.assign(window.HX_I18N["es-mx"].message
   "fx.pillar3.title": "Cemento de potencia y conformado",
   "fx.pillar3.desc": "Carcasas de cemento de hasta 40W respaldadas por 24 máquinas de conformado para dobleces radiales/axiales, fundas y empaque por lote.",
   "fx.pillar.view": "Filtrar especificaciones",
-  "fx.selector.title": "Selector técnico de 7 series",
+  "fx.selector.title": "Selector técnico de 8 series",
   "fx.selector.desc": "Valores a nivel de familia de la documentación oficial. Seleccione una serie para precargar la solicitud de cotización directa de fábrica.",
   "fx.filter.power": "MELF y potencia",
   "fx.table.series": "Serie / Modelo",
@@ -212,7 +212,7 @@ window.HX_I18N["es-mx"].messages = Object.assign(window.HX_I18N["es-mx"].message
   "fx.searchPlaceholder": "Buscar serie, ohm o potencia...",
   "fx.mfg.title1": "La consistencia se diseña,",
   "fx.mfg.title2": "no se selecciona al final.",
-  "fx.mfg.desc": "Nuestra planta de Shenzhen Bao'an cuenta con líneas dedicadas de bobinado, recubrimiento, ranurado, soldadura y conformado, además de 10 categorías de instrumentos de prueba, incluyendo sobrecarga 2.5x, rigidez dieléctrica, soldabilidad, TCR y pruebas de sobretensión.",
+  "fx.mfg.desc": "Nuestra planta de Shunde, Foshan cuenta con líneas dedicadas de bobinado, recubrimiento, ranurado, soldadura y conformado, además de 10 categorías de instrumentos de prueba, incluyendo sobrecarga 2.5x, rigidez dieléctrica, soldabilidad, TCR y pruebas de sobretensión.",
   "fx.mfg.target1": "Objetivo de rechazo mensual",
   "fx.mfg.target2": "Objetivo de entrega a tiempo",
   "fx.mfg.target3": "Prueba de sobrecarga nominal",
@@ -232,7 +232,7 @@ window.HX_I18N["es-mx"].messages = Object.assign(window.HX_I18N["es-mx"].message
   "fx.rfq.title": "Hable directamente con ingeniería",
   "fx.rfq.desc": "Comparta serie, resistencia, potencia, tolerancia, conformado y volumen objetivo para una cotización directa de fábrica."
 });
-window.HX_I18N["es-mx"].messages["fx.filter.all"] = "Todas las series (7)";
+window.HX_I18N["es-mx"].messages["fx.filter.all"] = "Todas las series (8)";
 window.HX_I18N["es-mx"].messages["form.sending"] = "Enviando su solicitud…";
 window.HX_I18N["es-mx"].messages["form.success"] = "Solicitud recibida. Nuestro equipo de ingeniería responderá dentro de 24 horas.";
 window.HX_I18N["es-mx"].messages["form.fallback"] = "El formulario en línea no está disponible. Preparamos un correo y copiamos el resumen de la solicitud; envíelo desde su correo.";

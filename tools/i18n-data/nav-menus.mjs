@@ -19,7 +19,7 @@ export const NAV_MENUS = {
       cr: ["CR 水泥大功率电阻", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "七大系列选型总表", "全系列阻值、功率、精度与包装对照"],
+      ["tech-matrix", "八大系列选型总表", "全系列阻值、功率、精度与包装对照"],
       ["tech-knp-cr", "KNP 绝缘与 CR 环温规则", "绕线分档表与水泥大功率降额边界"],
       ["tech-derating", "功率降额曲线与公差", "CF/MF 与 RXM 实测温度降额曲线"],
       ["product-forming", "成型与包装工艺规范", "24 台成型专机与料带编带参数"]
@@ -46,7 +46,7 @@ export const NAV_MENUS = {
       oemTitle: "引脚成型、绝缘套管与自动插件编带加工",
       oemDesc: "配备 24 台专业成型机（卧式 5、立式散装 5、立式编带 3、手摇 3、套管成型 8），按 PCB 孔距与产线工艺定制 M/F/FK 成型、青蛙腿、T52/F 型绝缘套管与 T/FBT 编带。",
       oemCta: "进入 OEM 加工专页",
-      filterAll: "全部系列 (7)"
+      filterAll: "全部系列 (8)"
     }
   },
   en: {
@@ -66,7 +66,7 @@ export const NAV_MENUS = {
       cr: ["CR Cement Power", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "7-Series Spec Matrix", "Side-by-side ratings, TCR & packaging"],
+      ["tech-matrix", "8-Series Spec Matrix", "Side-by-side ratings, TCR & packaging"],
       ["tech-knp-cr", "KNP Insulation & CR Rules", "Wirewound tiers & 70°C/25°C ambient split"],
       ["tech-derating", "Power Derating Curves", "Verified CF/MF and RXM thermal curves"],
       ["product-forming", "Forming & Packaging Guide", "24 forming units, sleeving & tape specs"]
@@ -93,7 +93,7 @@ export const NAV_MENUS = {
       oemTitle: "Lead Forming, Insulated Sleeving & Auto-Insertion Taping",
       oemDesc: "Backed by 24 dedicated forming machines (5 horizontal, 5 vertical bulk, 3 vertical taped, 3 manual, 8 sleeving) for M/F/FK bends, frog-leg radial profiles, T52/F sleeving and T/FBT taping.",
       oemCta: "Explore OEM Forming Page",
-      filterAll: "All Series (7)"
+      filterAll: "All Series (8)"
     }
   },
   pt: {
@@ -113,7 +113,7 @@ export const NAV_MENUS = {
       cr: ["CR Cimento de Potência", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "Tabela das 7 Séries", "Potência, resistência, TCR e embalagem"],
+      ["tech-matrix", "Tabela das 8 Séries", "Potência, resistência, TCR e embalagem"],
       ["tech-knp-cr", "Isolação KNP e Regras CR", "Faixas KNP e regime térmico CR"],
       ["tech-derating", "Curvas de Derating", "Curvas verificadas CF/MF e RXM"],
       ["product-forming", "Guia de Conformação", "24 máquinas de dobra, tubo e fita"]
@@ -140,7 +140,7 @@ export const NAV_MENUS = {
       oemTitle: "Conformação de Terminais, Tubo Isolante e Embalagem em Fita",
       oemDesc: "24 máquinas dedicadas (5 horizontais, 5 verticais a granel, 3 verticais em fita, 3 manuais e 8 de tubo) para dobras M/F/FK, perna de rã, isolação T52/F e fita axial/radial.",
       oemCta: "Ver Página de Conformação OEM",
-      filterAll: "Todas (7)"
+      filterAll: "Todas (8)"
     }
   },
   es: {
@@ -160,7 +160,7 @@ export const NAV_MENUS = {
       cr: ["CR Cementada Potencia", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "Tabla de 7 Series", "Potencia, rango óhmico, TCR y empaque"],
+      ["tech-matrix", "Tabla de 8 Series", "Potencia, rango óhmico, TCR y empaque"],
       ["tech-knp-cr", "Aislamiento KNP y Reglas CR", "Niveles KNP y temperatura ambiente CR"],
       ["tech-derating", "Curvas de Derating", "Curvas verificadas CF/MF y RXM"],
       ["product-forming", "Guía de Conformado", "24 conformadoras, fundas y encintado"]
@@ -187,7 +187,7 @@ export const NAV_MENUS = {
       oemTitle: "Conformado de Terminales, Fundas Aislantes y Encintado",
       oemDesc: "24 conformadoras dedicadas (5 horizontales, 5 verticales a granel, 3 verticales en cinta, 3 manuales y 8 de funda) para doblado M/F/FK, fundas T52/F y cinta T/FBT.",
       oemCta: "Ver Página de Conformado OEM",
-      filterAll: "Todas (7)"
+      filterAll: "Todas (8)"
     }
   },
   fr: {
@@ -207,7 +207,7 @@ export const NAV_MENUS = {
       cr: ["CR Ciment Puissance", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "Tableau des 7 Séries", "Puissance, valeur, TCR et conditionnement"],
+      ["tech-matrix", "Tableau des 8 Séries", "Puissance, valeur, TCR et conditionnement"],
       ["tech-knp-cr", "Isolement KNP & Règles CR", "Paliers KNP et déclassement CR"],
       ["tech-derating", "Courbes de Déclassement", "Courbes vérifiées CF/MF et RXM"],
       ["product-forming", "Guide Cambrage & Bande", "24 machines de cambrage et gainage"]
@@ -234,7 +234,7 @@ export const NAV_MENUS = {
       oemTitle: "Cambrage des Sorties, Gainage Isolant et Mise en Bande",
       oemDesc: "24 machines dédiées (5 horizontales, 5 verticales vrac, 3 verticales bande, 3 manuelles, 8 gainage) pour pliages M/F/FK, gaines T52/F et bandes T/FBT.",
       oemCta: "Voir la Page Cambrage OEM",
-      filterAll: "Toutes (7)"
+      filterAll: "Toutes (8)"
     }
   },
   ar: {
@@ -254,7 +254,7 @@ export const NAV_MENUS = {
       cr: ["CR مقاومة إسمنتية", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "جدول السلاسل السبع", "مقارنة القدرة والمقاومة والتفاوت"],
+      ["tech-matrix", "جدول السلاسل الثماني", "مقارنة القدرة والمقاومة والتفاوت"],
       ["tech-knp-cr", "عزل KNP وقواعد CR", "شرائح القدرة وحرارة المحيط"],
       ["tech-derating", "منحنيات خفض القدرة", "منحنيات CF/MF وRXM الموثقة"],
       ["product-forming", "دليل التشكيل والتغليف", "24 ماكينة تشكيل وأنابيب وأشرطة"]
@@ -281,7 +281,7 @@ export const NAV_MENUS = {
       oemTitle: "ثني الأطراف، الأنابيب العازلة والتغليف لخطوط الإدخال الآلي",
       oemDesc: "24 ماكينة تشكيل متخصصة (5 أفقية، 5 عمودية سائبة، 3 شريط عمودي، 3 يدوية، 8 أنابيب عازلة) لثني M/F/FK وتغليف T52/F وأشرطة T/FBT.",
       oemCta: "صفحة التشكيل والتغليف OEM",
-      filterAll: "الكل (7)"
+      filterAll: "الكل (8)"
     }
   },
   ru: {
@@ -301,7 +301,7 @@ export const NAV_MENUS = {
       cr: ["CR Цементные мощные", "CR-L 1–40 Вт · CR-M 2–10 Вт"]
     },
     techItems: [
-      ["tech-matrix", "Сводная таблица 7 серий", "Мощность, номиналы, допуск и упаковка"],
+      ["tech-matrix", "Сводная таблица 8 серий", "Мощность, номиналы, допуск и упаковка"],
       ["tech-knp-cr", "Изоляция KNP и нормы CR", "Ступени KNP и правила 70°C / 25°C"],
       ["tech-derating", "Кривые снижения мощности", "Подтверждённые кривые CF/MF и RXM"],
       ["product-forming", "Формовка и упаковка", "24 станка формовки, трубки и ленты"]
@@ -328,7 +328,7 @@ export const NAV_MENUS = {
       oemTitle: "Формовка выводов, изоляционные трубки и лентирование",
       oemDesc: "24 станка формовки (5 горизонтальных, 5 вертикальных россыпью, 3 в ленту, 3 ручных, 8 для трубок): гибка M/F/FK, трубки T52/F и ленты T/FBT.",
       oemCta: "Страница OEM-формовки",
-      filterAll: "Все серии (7)"
+      filterAll: "Все серии (8)"
     }
   },
   ko: {
@@ -348,7 +348,7 @@ export const NAV_MENUS = {
       cr: ["CR 시멘트 대용량", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "7대 시리즈 사양표", "전력, 저항 범위, 허용오차 및 포장"],
+      ["tech-matrix", "8대 시리즈 사양표", "전력, 저항 범위, 허용오차 및 포장"],
       ["tech-knp-cr", "KNP 절연 · CR 온도 기준", "권선 절연 등급 및 시멘트 주위온도"],
       ["tech-derating", "전력 디레이팅 곡선", "검증된 CF/MF 및 RXM 열 디레이팅"],
       ["product-forming", "포밍 및 포장 가이드", "포밍기 24대, 슬리브 및 테이핑 규격"]
@@ -375,7 +375,7 @@ export const NAV_MENUS = {
       oemTitle: "리드 포밍, 절연 슬리브 및 자동삽입 테이핑 가공",
       oemDesc: "포밍 전용기 24대(수평 5, 수직 벌크 5, 수직 테이핑 3, 수동 3, 슬리브 8)로 M/F/FK 벤딩, 개구리다리, T52/F 절연 슬리브 및 T/FBT 테이핑을 맞춤 공급합니다.",
       oemCta: "OEM 포밍 가공 전용 페이지",
-      filterAll: "전체 (7)"
+      filterAll: "전체 (8)"
     }
   },
   ja: {
@@ -395,7 +395,7 @@ export const NAV_MENUS = {
       cr: ["CR セメント大電力抵抗器", "CR-L 1–40W · CR-M 2–10W"]
     },
     techItems: [
-      ["tech-matrix", "7シリーズ一覧仕様表", "電力・抵抗範囲・精度・荷姿の比較"],
+      ["tech-matrix", "8シリーズ一覧仕様表", "電力・抵抗範囲・精度・荷姿の比較"],
       ["tech-knp-cr", "KNP 耐圧・CR 周囲温度規定", "巻線区分とセメント抵抗の温度条件"],
       ["tech-derating", "負荷軽減曲線・寸法公差", "CF/MF・RXM 検証済みディレーティング"],
       ["product-forming", "フォーミング・荷姿ガイド", "加工機24台・チューブ・テーピング仕様"]
@@ -422,7 +422,7 @@ export const NAV_MENUS = {
       oemTitle: "リードフォーミング・絶縁チューブ・自動挿入テーピング",
       oemDesc: "フォーミング専用機24台（横型5・縦型バルク5・縦型テーピング3・手動3・チューブ8）により、M/F/FK曲げ、FBTラジアル、T52/F絶縁チューブまで一貫対応します。",
       oemCta: "OEM 加工専用ページを見る",
-      filterAll: "すべて (7)"
+      filterAll: "すべて (8)"
     }
   }
 };

@@ -37,7 +37,7 @@ export default {
     cta2: "엔지니어링 견적 문의",
     stats: [
       ["1/8W — 40W", "전 구간 정격전력 대응"],
-      ["7 Series", "CF / MF / MOF / KNP / NKNP / RXM / CR"],
+      ["8 Series", "CF / MF / MOF / RI40 / KNP / NKNP / RXM / CR"],
       ["8 Lines · 20 Yrs", "자동화 8개 라인 · 20년 제조 업력"],
       ["ISO · UL · CQC", "ISO 9001 / UL1412 / CQC / RoHS"]
     ],
@@ -78,9 +78,9 @@ export default {
     ],
     pillarsAction: "전체 제품 카탈로그 보기",
     selectorEyebrow: "엔지니어링 사양 매트릭스",
-    selectorTitle: "7대 주요 시리즈 빠른 선정표",
+    selectorTitle: "8대 주요 시리즈 빠른 선정표",
     selectorDesc: "당사 공식 기술 자료를 기준으로 정리했습니다. 각 행의 ‘견적’ 버튼을 누르면 하단 문의 양식에 해당 시리즈가 자동 입력됩니다.",
-    filters: { all: "전체 (7)", film: "피막 저항", wirewound: "권선 저항", power: "MELF · 대용량" },
+    filters: { all: "전체 (8)", film: "피막 저항", wirewound: "권선 저항", power: "MELF · 대용량" },
     searchPlaceholder: "시리즈, 저항값, 정격전력 검색...",
     tableHeads: ["시리즈 / 모델", "구조 및 공정", "정격전력 / 규격", "저항 범위", "허용오차 및 TCR", "포장 형태", "문의"],
     quoteBtn: "견적",
@@ -101,7 +101,7 @@ export default {
     mfgEyebrow: "제조 역량 · 품질 관리",
     mfgTitle1: "균일한 품질은 선별이 아니라",
     mfgTitle2: "공정과 설비에서 만들어집니다.",
-    mfgDesc: "선전 바오안 자체 공장에 권선·커팅·용접·난연 도장·포밍 라인과 10종 내부 품질 시험 장비를 갖추고 배치 일관성을 관리합니다.",
+    mfgDesc: "포산 순더 자체 공장에 권선·커팅·용접·난연 도장·포밍 라인과 10종 내부 품질 시험 장비를 갖추고 배치 일관성을 관리합니다.",
     mfgTargets: [
       ["< 0.5%", "월간 완제품 로트 불량 관리 목표"],
       ["> 98%", "납기 준수 관리 목표"],
@@ -145,16 +145,16 @@ export default {
     rfqTitle: "공장 엔지니어링 팀과 바로 상담하세요",
     rfqDesc: "시리즈, 저항값, 정격전력, 허용오차, 포밍 요구사항 및 예상 수량을 남겨 주시면 제조사 엔지니어가 직접 검토 후 회신합니다.",
     contactLabels: { phone: "전화", email: "이메일", factory: "생산 공장" },
-    addressText: "중국 선전시 바오안구 옌뤄가도 옌촨커뮤니티 홍후로 168호 1동 4층"
+    addressText: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China"
   },
   seriesRows: [
-    { cat: "film", id: "series-cf", code: "CF / RT", name: "탄소피막 저항기", construction: "탄소피막, 축방향 리드", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J); +350 ~ −1000 ppm/°C", pack: "T 테이핑; B/P 벌크" },
-    { cat: "film", id: "series-mf", code: "MF / RJ", name: "금속피막 저항기", construction: "정밀 금속피막, 저잡음", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±1%; ±100 ppm/°C", pack: "T 테이핑; 벌크; FBT 수직" },
+    { cat: "film", id: "series-cf", code: "CF / RT", name: "탄소피막 저항기", construction: "탄소피막, 축방향 리드", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 ~ −1000 ppm/°C", pack: "T 테이핑; B/P 벌크" },
+    { cat: "film", id: "series-mf", code: "MF / RJ", name: "금속피막 저항기", construction: "정밀 금속피막, 저잡음", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "T 테이핑; 벌크; FBT 수직" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "금속산화피막 저항기", construction: "내열 산화피막, 난연 도장", power: "1/4W–5W (WS 포함)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "T 테이핑; B/P 벌크" },
-    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "난연 권선 저항기", construction: "합금선 권선, 난연 도장", power: "1/4W–5W (WS 포함)", resistance: "0.1Ω–2.2kΩ (전력별)", tol: "±5% (J); ±300 / ±500 ppm/°C", pack: "B/P 벌크; T 테이핑" },
+    { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "난연 권선 저항기", construction: "합금선 권선, 난연 도장", power: "1/4W–5W (WS 포함)", resistance: "0.1Ω–2.2kΩ (전력별)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "B/P 벌크; T 테이핑" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "무유도 권선 저항기", construction: "무유도 권선, 고주파 펄스", power: "1/2W–5W (5WS 포함)", resistance: "0.1Ω–43Ω (전력별)", tol: "±5% (J); 승인원 기준", pack: "T 테이핑; B/P 벌크" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "권선형 MELF (UL1412)", construction: "이중 캡 원통형 MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "엠보스 캐리어 릴" },
-    { cat: "power", id: "series-cr", code: "CR", name: "시멘트 대용량 저항기", construction: "권선/피막 심재, 세라믹 케이스", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0.1Ω–56kΩ (심재별)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "승인원 협의" }
+    { cat: "power", id: "series-cr", code: "CR", name: "시멘트 대용량 저항기", construction: "권선/피막 심재, 세라믹 케이스", power: "CR-L 1–40W; CR-M 2–10W", resistance: "0.1Ω–330kΩ (심재별)", tol: "J ±5% / K ±10%; ±300/±700 ppm", pack: "승인원 협의" }
   ],
   form: {
     topline: "견적 문의 / 기술 상담",
@@ -227,14 +227,14 @@ export default {
   },
   technical: {
     title: "기술자료 | Xianyang Huaxing",
-    description: "Xianyang Huaxing 7대 저항기 시리즈 주요 사양, KNP 전력별 절연내압표, CF/MF·RXM 디레이팅 곡선, CR 열기준 및 포밍·포장 안내.",
+    description: "Xianyang Huaxing 8대 저항기 시리즈 주요 사양, KNP 전력별 절연내압표, CF/MF·RXM 디레이팅 곡선, CR 열기준 및 포밍·포장 안내.",
     eyebrow: "기술 레퍼런스",
-    h1a: "7대 저항기 시리즈,",
+    h1a: "8대 저항기 시리즈,",
     h1b: "한눈에 보는 기술 기준.",
     lede: "견적 전 엔지니어가 바로 확인할 수 있도록 시리즈별 정격, 절연내압, 검증된 디레이팅 곡선, 포밍 및 설비 현황을 정리했습니다.",
     intro1: "탄소피막에서 무유도 권선, 이중 캡 MELF에 이르기까지 모든 시리즈는 동일한 엔지니어링 검증 절차를 따릅니다.",
     intro2: "본 페이지의 수치는 공식 제품 자료를 요약한 시리즈 기준입니다. 개별 품번의 세부 치수, TCR, 시험 한계 및 포장 수량은 정식 승인원으로 확정합니다.",
-    mainTableH2: "7대 시리즈 주요 사양표",
+    mainTableH2: "8대 시리즈 주요 사양표",
     mainTableCaption: "시리즈별 요약 사양 — 당사 공식 기술 자료 기준",
     knpEyebrow: "권선 · 시멘트 상세",
     knpTitle: "KNP 전력별 분급표 및 CR 열 설계 기준",
@@ -301,7 +301,7 @@ export default {
     ],
     equipEyebrow: "설비 인프라",
     equipTitle: "안정적 납기를 뒷받침하는 생산 설비",
-    equipDesc: "선전 바오안 공장의 전력대별 주요 생산 설비 배치 현황입니다.",
+    equipDesc: "포산 순더 공장의 전력대별 주요 생산 설비 배치 현황입니다.",
     equipCaption: "전력별 주요 생산 설비 구성 (회사 소개 자료 기준)",
     equipHeads: ["설비 구분", "보유 대수", "전력 / 기종별 세부 구성", "연계 계측 · 유틸리티"],
     equipRows: [
@@ -336,7 +336,7 @@ export default {
     certTitle: "품질 인증 및 친환경 대응",
     certDesc: "인증 적용 범위와 유효 기간은 발주 전 개별 품번 기준으로 확인해 드립니다.",
     certCards: [
-      ["ISO 9001", "품질경영시스템", "2008년 12월 ISO 9000 인증 획득 이후 공정 관리와 품질 체계를 지속적으로 고도화하고 있습니다."],
+      ["ISO 9001", "품질경영시스템", "2006년부터 ISO 9001 품질경영시스템을 운영하며 공정 관리와 품질 체계를 지속적으로 고도화하고 있습니다."],
       ["UL", "권선 저항기 안전 인증", "2013년 2월 권선 저항기 제품군에 대해 미국 UL 안전 인증을 취득했습니다."],
       ["CQC", "CQC 제품 인증", "CQC23001411224, 11226, 11228 등 등록 시리즈 정보를 프로젝트별로 확인할 수 있습니다."],
       ["SGS", "RoHS / SVHC", "4대 주력 저항기 제품군에 대해 RoHS 및 SVHC 친환경 시험을 정기적으로 수행합니다."]
@@ -349,14 +349,14 @@ export default {
   },
   about: {
     title: "회사소개 | Xianyang Huaxing 저항기 제조사",
-    description: "2006년 설립된 선전 바오안 저항기 전문 제조사 Xianyang Huaxing의 연혁, 경영 이념, 설비 규모 및 5대 적용 산업을 소개합니다.",
+    description: "2006년 설립된 선전 저항기 전문 제조사 Xianyang Huaxing의 연혁, 경영 이념, 설비 규모 및 5대 적용 산업을 소개합니다.",
     eyebrow: "회사소개",
     h1a: "20년간 한 길,",
     h1b: "정밀 저항기 제조.",
-    lede: "2006년 선전 바오안에 설립된 Shenzhen Xianyang Huaxing은 저항기 연구·생산 및 2차 리드 포밍 가공에 집중해 온 전문 제조사입니다.",
+    lede: "2006년 선전에 설립된 Shenzhen Xianyang Huaxing은 저항기 연구·생산 및 2차 리드 포밍 가공에 집중해 온 전문 제조사입니다.",
     storyTitle: "흔들림 없는 제조로 쌓아 온 신뢰.",
-    storyP1: "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.는 2006년 중국 선전 바오안구에 설립되어 전자부품용 저항기 연구·양산 및 포밍 가공을 수행하고 있습니다.",
-    storyP2: "자동화 8개 라인, 권선기 110대(무단자 8대 포함), 커팅기 40대, 용접기 37대, 도장 라인 8개, 포밍기 24대를 기반으로 탄소피막·금속피막·금속산화피막·난연 권선·무유도 권선·RXM MELF·CR 시멘트 7대 시리즈를 공급합니다.",
+    storyP1: "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.는 2006년 중국 선전에 설립되어 전자부품용 저항기 연구·양산 및 포밍 가공을 수행하고 있습니다.",
+    storyP2: "자동화 8개 라인, 권선기 110대(무단자 8대 포함), 커팅기 40대, 용접기 37대, 도장 라인 8개, 포밍기 24대를 기반으로 탄소피막·금속피막·금속산화피막·고전압 메탈 글레이즈(RI40)·난연 권선·무유도 권선·RXM MELF·CR 시멘트 8대 시리즈를 공급합니다.",
     storyP3: "실제 회로 부하에 맞춰 구조, 소재, 열 디레이팅, 자동화 포장 방식을 검증하고 10종 내부 계측 장비로 배치 일관성을 지키는 것이 샘플부터 장기 양산까지 고객과 함께하는 화성의 방식입니다.",
     tenets: [
       ["경영 취지", "탁월한 품질 · 성실한 서비스"],
@@ -366,9 +366,9 @@ export default {
     factsEyebrow: "공장 현황",
     factsTitle: "한눈에 보는 화성",
     facts: [
-      ["2006", "", "설립 연도", "선전 바오안 자체 제조 거점."],
+      ["2006", "", "설립 연도", "포산 순더 자체 제조 거점."],
       ["8", "라인", "자동 생산라인", "권선·피막 핵심 시리즈 연속 생산."],
-      ["7", "시리즈", "주력 제품군", "CF, MF, MOF, KNP, NKNP, RXM, CR."],
+      ["8", "시리즈", "주력 제품군", "CF, MF, MOF, RI40, KNP, NKNP, RXM, CR."],
       ["20", "년", "제조 업력", "표준품부터 도면 기반 포밍 가공까지."],
       ["110", "대", "권선 설비", "무단자 8대 + 리드형 102대."],
       ["ISO · UL · CQC", "", "품질·환경 대응", "ISO 9001, UL, CQC, RoHS/SVHC 지원."]
@@ -376,8 +376,8 @@ export default {
     milestonesEyebrow: "연혁",
     milestonesTitle: "주요 발자취",
     milestones: [
-      ["2006", "회사 설립", "선전 바오안에 저항기 연구·제조 생산기지 구축."],
-      ["2008.12", "품질체계 구축", "2008년 12월 ISO 9000 인증 획득 및 로트 공정 관리 체계화."],
+      ["2006", "회사 설립", "선전에 저항기 연구·제조 생산기지 구축."],
+      ["Since 2006", "품질체계 구축", "2006년부터 ISO 9001 품질경영시스템을 운영하며 로트 공정 관리를 체계화했습니다."],
       ["2013.02", "권선 UL 인증", "2013년 2월 권선 저항기 미국 UL 안전 인증 통과 및 RoHS/SVHC 지속 검증."],
       ["2021–2026", "기술표준·OEM 고도화", "RXM(2021)·CR 시멘트(2023 A0) 기술 사양 정립 및 맞춤 포밍·테이핑 확대."]
     ],
@@ -409,10 +409,10 @@ export default {
     h1b: "직접 문의하세요.",
     lede: "회로 조건, 예상 물량, 도면 또는 참고 품번을 보내주시면 적합한 구조와 기술 검토 결과를 빠르게 안내해 드립니다.",
     cards: [
-      { label: "전화", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "직통 81785562 / 81785563 · 팩스 0755-81785565" },
+      { label: "전화", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "영업·수출: +86-757-27783601" },
       { label: "이메일", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "승인원, 도면 및 견적 요청" },
       { label: "실시간 상담 · WhatsApp / 위챗", main: "담당 기술영업 연결 →", href: "#inquiry", sub: "아래 양식에 WhatsApp 또는 위챗 ID를 남겨주시면 영업일 1일 이내 연락드립니다." },
-      { label: "생산 공장", main: "1동 4층", href: "", sub: "중국 선전시 바오안구 옌뤄가도 옌촨 홍후로 168호" }
+      { label: "생산 공장", main: "1동 4층", href: "", sub: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China" }
     ],
     checklistEyebrow: "견적 체크리스트",
     checklistTitle: "빠른 견적을 위해 함께 보내주시면 좋은 정보",

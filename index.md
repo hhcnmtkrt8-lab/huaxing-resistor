@@ -1,18 +1,19 @@
 # Xianyang Huaxing — Precision Resistor Manufacturer (Since 2006)
 
-Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (深圳市咸阳华星机电有限公司) designs and manufactures precision fixed resistors from **1/8W to 40W** in Bao'an, Shenzhen, China.
+Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (深圳市咸阳华星机电有限公司) designs and manufactures precision fixed resistors from **1/8W to 40W** in Shenzhen, China, with its own manufacturing base in Shunde, Foshan, Guangdong.
 
-- Website: https://hx-ohm.com/ (9 languages · 327 pages)
+- Website: https://hx-ohm.com/ (9 languages · 477 pages / 476 sitemap URLs)
 - Official Email: sales@hx-ohm.com
 - Phone: +86 757 2778 3601
-- Address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China, China
+- Address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China
 
 ## Core Product Series
 
-- **CF / RT Carbon Film** (1/8W–5W, 1Ω–10MΩ, ±5%): https://hx-ohm.com/en/products/cf.html
-- **MF / RJ Precision Metal Film** (1/8W–3W, ±1%, ±100 ppm/°C, FBT radial): https://hx-ohm.com/en/products/mf.html
+- **CF / RT Carbon Film** (1/8W–5W, 1Ω–10MΩ, ±2%/±5%): https://hx-ohm.com/en/products/cf.html
+- **MF / RJ Precision Metal Film** (1/8W–3W, ±0.5%/±1%, ±100 ppm/°C, FBT radial): https://hx-ohm.com/en/products/mf.html
 - **MOF / RY Flameproof Metal Oxide** (1/4W–5W WS, 0.1Ω–560kΩ): https://hx-ohm.com/en/products/mof.html
-- **KNP / RX21 Flameproof Wirewound** (1/4W–5W, 0.1Ω–2.2kΩ, 350V/500V): https://hx-ohm.com/en/products/knp.html
+- **RI40 / MG High-Voltage Metal Glaze** (1/4W–5W, 10kΩ–1000MΩ, 5000V, 10 kV surge): https://hx-ohm.com/en/products/ri40.html
+- **KNP / RX21 Flameproof Wirewound** (1/4W–5W, 0.1Ω–2.2kΩ, 350V/500V, ±2%/±5%): https://hx-ohm.com/en/products/knp.html
 - **NKNP Non-Inductive Wirewound** (1/2W–5W, 0.1Ω–43Ω, Ayrton-Perry): https://hx-ohm.com/en/products/nknp.html
 - **RXM Dual-Cap MELF SMD** (0207–0411, UL 1412, −55°C to +275°C): https://hx-ohm.com/en/products/rxm.html
 - **CR-L / CR-M Ceramic Cement** (1W–40W power & pre-charge): https://hx-ohm.com/en/products/cr.html

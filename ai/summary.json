@@ -4,20 +4,78 @@
   "chineseName": "深圳市咸阳华星机电有限公司",
   "founded": 2006,
   "website": "https://hx-ohm.com/",
-  "languages": ["zh-CN", "en", "pt", "es", "fr", "ar", "ru", "ko", "ja"],
-  "totalPages": 363,
+  "languages": [
+    "zh-CN",
+    "en",
+    "pt",
+    "es",
+    "fr",
+    "ar",
+    "ru",
+    "ko",
+    "ja"
+  ],
+  "totalPages": 477,
   "email": "sales@hx-ohm.com",
-  "phone": "+86-755-81785561",
-  "address": "Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District, Shenzhen, Guangdong, China",
+  "phone": "+86-757-27783601",
+  "address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
   "productFamilies": [
-    { "code": "CF / RT", "name": "Carbon Film Resistor", "power": "1/8W–5W", "resistance": "1Ω–10MΩ", "url": "https://hx-ohm.com/en/products/cf.html" },
-    { "code": "MF / RJ", "name": "Precision Metal Film Resistor", "power": "1/8W–3W", "resistance": "1Ω–1MΩ", "url": "https://hx-ohm.com/en/products/mf.html" },
-    { "code": "MOF / RY", "name": "Flameproof Metal Oxide Resistor", "power": "1/4W–5W (WS)", "resistance": "0.1Ω–560kΩ", "url": "https://hx-ohm.com/en/products/mof.html" },
-    { "code": "KNP / RX21", "name": "Flameproof Wirewound Resistor", "power": "1/4W–5W (WS)", "resistance": "0.1Ω–2.2kΩ", "url": "https://hx-ohm.com/en/products/knp.html" },
-    { "code": "NKNP", "name": "Non-Inductive Wirewound Resistor", "power": "1/2W–5W (5WS)", "resistance": "0.1Ω–43Ω", "url": "https://hx-ohm.com/en/products/nknp.html" },
-    { "code": "RXM", "name": "Dual-Cap MELF SMD Resistor (UL 1412)", "power": "0207–0411", "resistance": "1Ω–100Ω", "url": "https://hx-ohm.com/en/products/rxm.html" },
-    { "code": "CR-L / CR-M", "name": "Ceramic Cement Power Resistor", "power": "1W–40W", "resistance": "0.1Ω–330kΩ", "url": "https://hx-ohm.com/en/products/cr.html" },
-    { "code": "OEM Forming", "name": "Lead Forming, Taping & Sleeving", "power": "1/8W–5W", "resistance": "Custom Pitch", "url": "https://hx-ohm.com/en/products/forming.html" }
+    {
+      "code": "CF / RT",
+      "name": "Carbon Film Resistor",
+      "power": "1/8W–5W",
+      "resistance": "1Ω–10MΩ",
+      "url": "https://hx-ohm.com/en/products/cf.html"
+    },
+    {
+      "code": "MF / RJ",
+      "name": "Precision Metal Film Resistor",
+      "power": "1/8W–3W",
+      "resistance": "1Ω–1MΩ",
+      "url": "https://hx-ohm.com/en/products/mf.html"
+    },
+    {
+      "code": "MOF / RY",
+      "name": "Flameproof Metal Oxide Resistor",
+      "power": "1/4W–5W (WS)",
+      "resistance": "0.1Ω–560kΩ",
+      "url": "https://hx-ohm.com/en/products/mof.html"
+    },
+    {
+      "code": "RI40 / MG",
+      "name": "High-Voltage Metal Glaze Resistor",
+      "power": "1/4W–5W",
+      "resistance": "10kΩ–1000MΩ",
+      "url": "https://hx-ohm.com/en/products/ri40.html"
+    },
+    {
+      "code": "KNP / RX21",
+      "name": "Flameproof Wirewound Resistor",
+      "power": "1/4W–5W (WS)",
+      "resistance": "0.1Ω–2.2kΩ",
+      "url": "https://hx-ohm.com/en/products/knp.html"
+    },
+    {
+      "code": "NKNP",
+      "name": "Non-Inductive Wirewound Resistor",
+      "power": "1/2W–5W (5WS)",
+      "resistance": "0.1Ω–43Ω",
+      "url": "https://hx-ohm.com/en/products/nknp.html"
+    },
+    {
+      "code": "RXM",
+      "name": "Dual-Cap MELF SMD Resistor (UL 1412)",
+      "power": "0207–0411",
+      "resistance": "1Ω–100Ω",
+      "url": "https://hx-ohm.com/en/products/rxm.html"
+    },
+    {
+      "code": "CR-L / CR-M",
+      "name": "Ceramic Cement Power Resistor",
+      "power": "1W–40W",
+      "resistance": "0.1Ω–330kΩ",
+      "url": "https://hx-ohm.com/en/products/cr.html"
+    }
   ],
   "resources": {
     "sitemap": "https://hx-ohm.com/sitemap.xml",
@@ -28,5 +86,13 @@
     "crossReferenceJson": "https://hx-ohm.com/ai/cross-reference.json",
     "interactiveTools": "https://hx-ohm.com/en/technical/tools.html",
     "rfqForm": "https://hx-ohm.com/contact-us.html#inquiry"
+  },
+  "sitemapUrls": 476,
+  "version": "v45",
+  "formingCapability": {
+    "name": "OEM Lead Forming, Taping & Sleeving",
+    "power": "1/8W–5W",
+    "url": "https://hx-ohm.com/en/products/forming.html",
+    "molds": "24 forming & sleeving machines; M/F/FK/FBT 5.0mm; zero tooling fee on listed ready molds"
   }
 }

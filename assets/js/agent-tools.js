@@ -23,8 +23,8 @@
     legalName: "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd.",
     chineseName: "深圳市咸阳华星机电有限公司",
     founded: "2006",
-    location: "Bao'an District, Shenzhen, Guangdong, China",
-    productionAddress: "168 Honghu Road, Yanluo, Bao'an, Shenzhen, China",
+    location: "Shenzhen, Guangdong, China",
+    productionAddress: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     website: SITE,
     capabilities: ["8 automated resistor lines", "4 core resistor families", "Custom lead forming, taping and packaging", "Engineering selection support", "Quality documentation on request"],
     quality: "Published quality information lists ISO 9001, UL, CQC and RoHS/SVHC compliance. Certificate scope and validity are confirmed per product and model before ordering.",
@@ -33,7 +33,7 @@
 
   var contact = {
     company: company.legalName,
-    phone: "+86 755 8178 5561",
+    phone: "+86-757-27783601",
     email: "szxyhx@163.com",
     address: company.productionAddress,
     rfqUrl: SITE + "#rfq",

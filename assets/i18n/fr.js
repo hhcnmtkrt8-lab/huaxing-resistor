@@ -17,7 +17,7 @@ window.HX_I18N["fr"] = {
     "nav.contact": "Contact",
     "nav.quote": "Demander un devis",
     "hero.kicker": "Fabrication de résistances · Shenzhen, Chine",
-    "hero.title1": "Sept familles de résistances.",
+    "hero.title1": "Huit familles de résistances.",
     "hero.title2": "À votre spécification.",
     "hero.lede": "Résistances bobinées, à film de carbone, à film métallique, à oxyde métallique, MELF et cimentées, avec mise en forme des pattes, encartonnage et production OEM. Nous servons les alimentations et chargeurs, l'électroménager, les télécommunications, l'instrumentation et l'éclairage.",
     "hero.ctaPrimary": "Demander un devis",
@@ -45,7 +45,7 @@ window.HX_I18N["fr"] = {
     "products.title1": "La bonne résistance",
     "products.title2": "pour le monde réel.",
     "products.lede": "Choisissez selon la construction et l'application. Nos ingénieurs transforment résistance, puissance, tolérance, encombrement et conditionnement en une spécification prête à produire.",
-    "products.technicalLink": "Voir les données techniques des 7 séries",
+    "products.technicalLink": "Voir les données techniques des 8 séries",
     "filters.all": "Tous les produits",
     "filters.wirewound": "Bobinées",
     "filters.film": "Couche",
@@ -135,7 +135,7 @@ window.HX_I18N["fr"] = {
     "rfq.phone": "Téléphone",
     "rfq.email": "E-mail",
     "rfq.factory": "Adresse de production",
-    "rfq.address": "168 Honghu Road, Yanluo, Bao'an, Shenzhen, Chine",
+    "rfq.address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     "rfq.directLabel": "CONTACT DIRECT USINE",
     "rfq.directText": "Le formulaire prépare un e-mail direct. Envoyez-le depuis votre messagerie ou écrivez-nous directement.",
     "form.name": "Nom *",
@@ -163,7 +163,7 @@ window.HX_I18N["fr"] = {
     "footer.company": "Société",
     "footer.chinese": "Site en chinois",
     "footer.contact": "Contact",
-    "footer.address": "168 Honghu Road, Yanluo, Bao'an, Shenzhen, Chine",
+    "footer.address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     "footer.rights": "Tous droits réservés.",
     "nav.about": "À propos",
     "footer.about": "À propos",
@@ -196,7 +196,7 @@ window.HX_I18N["fr"].messages = Object.assign(window.HX_I18N["fr"].messages, {
   "fx.pillar3.title": "Ciment de puissance et mise en forme",
   "fx.pillar3.desc": "Boîtiers ciment jusqu'à 40W, soutenus par 24 machines de mise en forme pour les coudes radiaux/axiaux, gainage et emballage par lot.",
   "fx.pillar.view": "Filtrer les spécifications",
-  "fx.selector.title": "Sélecteur technique 7 séries",
+  "fx.selector.title": "Sélecteur technique 8 séries",
   "fx.selector.desc": "Notes au niveau famille issues de la documentation officielle. Sélectionnez une série pour préremplir la demande de devis usine.",
   "fx.filter.power": "MELF et puissance",
   "fx.table.series": "Série / Modèle",
@@ -212,7 +212,7 @@ window.HX_I18N["fr"].messages = Object.assign(window.HX_I18N["fr"].messages, {
   "fx.searchPlaceholder": "Rechercher série, ohm ou watts...",
   "fx.mfg.title1": "La cohérence se conçoit,",
   "fx.mfg.title2": "elle ne se trie pas à la fin.",
-  "fx.mfg.desc": "Notre usine de Shenzhen Bao'an dispose de lignes dédiées de bobinage, vernissage, rainurage, soudage et mise en forme, avec 10 catégories d'instruments de test intégrés, dont surcharge 2,5x, tenue diélectrique, brasabilité, TCR et tests de surtension.",
+  "fx.mfg.desc": "Notre usine de Shunde, Foshan dispose de lignes dédiées de bobinage, vernissage, rainurage, soudage et mise en forme, avec 10 catégories d'instruments de test intégrés, dont surcharge 2,5x, tenue diélectrique, brasabilité, TCR et tests de surtension.",
   "fx.mfg.target1": "Objectif de rebut mensuel",
   "fx.mfg.target2": "Objectif de livraison à l'heure",
   "fx.mfg.target3": "Test de surtension nominale",
@@ -232,7 +232,7 @@ window.HX_I18N["fr"].messages = Object.assign(window.HX_I18N["fr"].messages, {
   "fx.rfq.title": "Parlez directement à l'ingénierie",
   "fx.rfq.desc": "Partagez votre série, résistance, puissance, tolérance, mise en forme et volume cible pour un devis direct d'usine."
 });
-window.HX_I18N["fr"].messages["fx.filter.all"] = "Toutes séries (7)";
+window.HX_I18N["fr"].messages["fx.filter.all"] = "Toutes séries (8)";
 window.HX_I18N["fr"].messages["form.sending"] = "Envoi de votre demande…";
 window.HX_I18N["fr"].messages["form.success"] = "Demande reçue. Notre équipe technique répondra sous 24 heures.";
 window.HX_I18N["fr"].messages["form.fallback"] = "Le formulaire en ligne est indisponible. Un e-mail a été préparé et le résumé de la demande a été copié ; envoyez-le depuis votre messagerie.";

@@ -65,7 +65,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan",
-        "addressLocality": "Shenzhen",
+        "addressLocality": "Foshan",
         "addressRegion": "Guangdong",
         "addressCountry": "CN"
       },
@@ -264,7 +264,7 @@
             <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة الفرعية"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
           <div class="fx-nav-drop">
-          <a href="/ar/technical/spec-matrix.html"><strong>جدول السلاسل السبع</strong><span>مقارنة القدرة والمقاومة والتفاوت</span></a>
+          <a href="/ar/technical/spec-matrix.html"><strong>جدول السلاسل الثماني</strong><span>مقارنة القدرة والمقاومة والتفاوت</span></a>
           <a href="/ar/technical/knp-cr-rules.html"><strong>عزل KNP وقواعد CR</strong><span>شرائح القدرة وحرارة المحيط</span></a>
           <a href="/ar/technical/derating-curves.html"><strong>منحنيات خفض القدرة</strong><span>منحنيات CF/MF وRXM الموثقة</span></a>
           <a href="/ar/products/forming.html"><strong>دليل التشكيل والتغليف</strong><span>24 ماكينة تشكيل وأنابيب وأشرطة</span></a>
@@ -323,7 +323,7 @@
         <div class="fx-pd-grid">
           <div class="fx-pd-stage fx-pd-stage--photo">
             <img src="../../assets/images/pillar-film-melf.webp" alt="MF / RJ فيلم معدني" width="1152" height="864" fetchpriority="high" decoding="async">
-            <div class="fx-pd-badges"><span>1/8W–3W</span><span>±1%</span><span>±100 ppm/°C</span><span>FBT Radial</span></div>
+            <div class="fx-pd-badges"><span>1/8W–3W</span><span>±0.5% (D) / ±1% (F)</span><span>±100 ppm/°C</span><span>FBT Radial</span></div>
           </div>
           <div class="fx-pd-info">
             <p class="fx-eyebrow">MF / RJ</p>
@@ -332,7 +332,7 @@
             <div class="fx-pd-kpis">
             <div class="fx-pd-kpi"><span>القدرة / المقاس</span><strong>1/8W–3W</strong></div>
             <div class="fx-pd-kpi"><span>مدى المقاومة</span><strong>1Ω–1MΩ</strong></div>
-            <div class="fx-pd-kpi"><span>التفاوت / TCR</span><strong>±1%؛ ‎±100 ppm/°C</strong></div>
+            <div class="fx-pd-kpi"><span>التفاوت / TCR</span><strong>±0.5% (D) / ±1% (F)؛ ‎±100 ppm/°C</strong></div>
             <div class="fx-pd-kpi"><span>التغليف</span><strong>شريط T؛ B/P؛ شريط عمودي FBT</strong></div>
             </div>
             <div class="fx-pd-actions">
@@ -360,7 +360,7 @@
                 <tr>
                   <td class="fx-mono" data-label="القدرة / المقاس">1/8W–3W</td>
                   <td class="fx-mono" data-label="مدى المقاومة">1Ω–1MΩ</td>
-                  <td class="fx-mono-muted" data-label="التفاوت / TCR">±1%؛ ‎±100 ppm/°C</td>
+                  <td class="fx-mono-muted" data-label="التفاوت / TCR">±0.5% (D) / ±1% (F)؛ ‎±100 ppm/°C</td>
                   <td data-label="التغليف">شريط T؛ B/P؛ شريط عمودي FBT</td>
                 </tr>
               </tbody>
@@ -439,8 +439,7 @@
             <div class="fx-pn-field">
               <label>Power / Size</label>
               <select data-pn="power">
-                <option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option>
-              </select>
+                <option value="1/8W">1/8W</option><option value="1/4W">1/4W</option><option value="1/2W">1/2W</option><option value="1W" selected>1W</option><option value="2W">2W</option><option value="3W">3W</option></select>
             </div>
             <div class="fx-pn-field">
               <label>Resistance</label>
@@ -449,32 +448,23 @@
             <div class="fx-pn-field">
               <label>Tolerance</label>
               <select data-pn="tol">
-                <option value="F">F (±1%)</option>
-                <option value="G">G (±2%)</option>
-                <option value="J" selected>J (±5%)</option>
-                <option value="K">K (±10%)</option>
-              </select>
+                <option value="D">D (±0.5%)</option><option value="F" selected>F (±1%)</option></select>
             </div>
             <div class="fx-pn-field">
               <label>Packaging / Forming</label>
               <select data-pn="pack">
-                <option value="T52" selected>T52 Axial Ammo</option>
-                <option value="T63">T63 Axial Ammo</option>
-                <option value="FBT">FBT 5.0mm Radial</option>
-                <option value="M15">M15 Horizontal Form</option>
-                <option value="FK">FK Vertical Standoff</option>
-                <option value="B">B / P Bulk Box</option>
-              </select>
+                <option value="T52" selected>T52 Axial Ammo</option><option value="T63">T63 Axial Ammo</option><option value="FBT">FBT 5.0mm Radial</option><option value="M15">M15 Horizontal Form</option><option value="FK">FK Vertical Standoff</option><option value="B">B / P Bulk Box</option></select>
             </div>
           </div>
           <div class="fx-pn-output-bar">
-            <span class="fx-pn-code">MF-1W-10K-J-T52</span>
+            <span class="fx-pn-code">MF-1W-10K-F-T52</span>
             <div class="fx-pn-actions">
               <button type="button" class="fx-pn-btn" data-pn-copy>Copy P/N</button>
               <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="/ar/contact.html" href="/ar/contact.html">Request Quote →</a>
             </div>
           </div>
         </div>
+
         </div>
       </div>
     </section>

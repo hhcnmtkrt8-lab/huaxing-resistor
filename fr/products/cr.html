@@ -65,7 +65,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan",
-        "addressLocality": "Shenzhen",
+        "addressLocality": "Foshan",
         "addressRegion": "Guangdong",
         "addressCountry": "CN"
       },
@@ -264,7 +264,7 @@
             <button class="fx-sub-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le sous-menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
           <div class="fx-nav-drop">
-          <a href="/fr/technical/spec-matrix.html"><strong>Tableau des 7 Séries</strong><span>Puissance, valeur, TCR et conditionnement</span></a>
+          <a href="/fr/technical/spec-matrix.html"><strong>Tableau des 8 Séries</strong><span>Puissance, valeur, TCR et conditionnement</span></a>
           <a href="/fr/technical/knp-cr-rules.html"><strong>Isolement KNP &amp; Règles CR</strong><span>Paliers KNP et déclassement CR</span></a>
           <a href="/fr/technical/derating-curves.html"><strong>Courbes de Déclassement</strong><span>Courbes vérifiées CF/MF et RXM</span></a>
           <a href="/fr/products/forming.html"><strong>Guide Cambrage &amp; Bande</strong><span>24 machines de cambrage et gainage</span></a>
@@ -331,7 +331,7 @@
             <p class="fx-pd-lead">CR-L axiale (1–40W) et CR-M verticale (2–10W) en boîtier céramique, noyau bobiné (±300 ppm/°C) ou couche (±700 ppm/°C).</p>
             <div class="fx-pd-kpis">
             <div class="fx-pd-kpi"><span>Puissance / Format</span><strong>CR-L 1–40W ; CR-M 2–10W</strong></div>
-            <div class="fx-pd-kpi"><span>Plage Ohmique</span><strong>0,1Ω–56kΩ (selon noyau)</strong></div>
+            <div class="fx-pd-kpi"><span>Plage Ohmique</span><strong>0,1Ω–330kΩ (selon noyau)</strong></div>
             <div class="fx-pd-kpi"><span>Tolérance / TCR</span><strong>J ±5% / K ±10% ; ±300/±700 ppm</strong></div>
             <div class="fx-pd-kpi"><span>Conditionnement</span><strong>Selon fiche technique</strong></div>
             </div>
@@ -425,7 +425,7 @@
           <div class="fx-pn-seg"><div class="fx-pn-code">J</div><div class="fx-pn-label">Tolerance</div><div class="fx-pn-desc">J (±5%) / K (±10%)</div></div>
           <div class="fx-pn-seg"><div class="fx-pn-code">10R</div><div class="fx-pn-label">Resistance</div><div class="fx-pn-desc">Wirewound / Film Core</div></div>
           <div class="fx-pn-seg"><div class="fx-pn-code">B</div><div class="fx-pn-label">Packaging</div><div class="fx-pn-desc">Protective Partition Box</div></div>
-        <div class="fx-pn-builder" data-series="CR">
+        <div class="fx-pn-builder" data-series="CR-L">
           <div class="fx-pn-builder-head">
             <h3>Interactive Orderable Part Number Builder</h3>
             <button type="button" class="fx-print-btn fx-print-btn--light" data-fx-print>🖨 Export / Print PDF Datasheet</button>
@@ -434,8 +434,7 @@
             <div class="fx-pn-field">
               <label>Power / Size</label>
               <select data-pn="power">
-                <option value="5W">5W</option><option value="10W" selected>10W</option><option value="15W">15W</option><option value="20W">20W</option><option value="30W">30W</option><option value="40W">40W</option>
-              </select>
+                <option value="1W">1W</option><option value="2W">2W</option><option value="3W">3W</option><option value="5W">5W</option><option value="7W">7W</option><option value="10W" selected>10W</option><option value="15W">15W</option><option value="20W">20W</option><option value="30W">30W</option><option value="40W">40W</option></select>
             </div>
             <div class="fx-pn-field">
               <label>Resistance</label>
@@ -444,32 +443,23 @@
             <div class="fx-pn-field">
               <label>Tolerance</label>
               <select data-pn="tol">
-                <option value="F">F (±1%)</option>
-                <option value="G">G (±2%)</option>
-                <option value="J" selected>J (±5%)</option>
-                <option value="K">K (±10%)</option>
-              </select>
+                <option value="J" selected>J (±5%)</option><option value="K">K (±10%)</option></select>
             </div>
             <div class="fx-pn-field">
               <label>Packaging / Forming</label>
               <select data-pn="pack">
-                <option value="T52" selected>T52 Axial Ammo</option>
-                <option value="T63">T63 Axial Ammo</option>
-                <option value="FBT">FBT 5.0mm Radial</option>
-                <option value="M15">M15 Horizontal Form</option>
-                <option value="FK">FK Vertical Standoff</option>
-                <option value="B">B / P Bulk Box</option>
-              </select>
+                <option value="T52" selected>T52 Axial Ammo</option><option value="T63">T63 Axial Ammo</option><option value="FBT">FBT 5.0mm Radial</option><option value="M15">M15 Horizontal Form</option><option value="FK">FK Vertical Standoff</option><option value="B">B / P Bulk Box</option></select>
             </div>
           </div>
           <div class="fx-pn-output-bar">
-            <span class="fx-pn-code">CR-1W-10K-J-T52</span>
+            <span class="fx-pn-code">CR-L-10W-10K-J-T52</span>
             <div class="fx-pn-actions">
               <button type="button" class="fx-pn-btn" data-pn-copy>Copy P/N</button>
               <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="/fr/contact.html" href="/fr/contact.html">Request Quote →</a>
             </div>
           </div>
         </div>
+
         </div>
       </div>
     </section>

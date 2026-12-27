@@ -5,12 +5,12 @@
   "factory_address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
   "phone": "+86-757-27783601",
   "email": "sales@hx-ohm.com",
-  "platform_endorsement": "Core Direct Supplier to LCSC",
+  "platform_endorsement": "Core Direct Supplier to LCSC; LCSC authorized brand Huaxing Mechanical-Elec., Brand ID #12344",
   "equipment_total": "219+ machines + 8 fully automated lines",
   "lab_categories": 10,
   "max_surge_generator_kv": 10,
   "certifications": {
-    "iso": "ISO 9001 (since 2008)",
+    "iso": "ISO 9001 (since 2006)",
     "ul": "UL Wirewound & UL 1412 Flameproof",
     "cqc": [
       "CQC23001411224",
@@ -36,5 +36,18 @@
     "FOB Shenzhen",
     "CIF",
     "DDP"
-  ]
+  ],
+  "lcsc_brand": {
+    "brand_id": "12344",
+    "brand_name": "Huaxing Mechanical-Elec.",
+    "url": "https://www.lcsc.com/brand-detail/12344.html",
+    "listing_note": "700+ listed SKUs on LCSC (#12344) — dynamic count, verify live before publication"
+  },
+  "third_party_testing": "Third-party CNAS-accredited lab test reports available on request",
+  "sampling_plan": {
+    "standard": "MIL-STD-105E",
+    "iqc": "Level II, AQL 0.65",
+    "fqc": "100% resistance sorting + AQL 0.4 visual",
+    "oqc": "AQL 0.4 (Major) / 1.0 (Minor)"
+  }
 }

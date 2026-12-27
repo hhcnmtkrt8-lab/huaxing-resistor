@@ -189,12 +189,12 @@ export const PRODUCT_COPY = {
       highlights: [
         ["01 · 1W–40W 宽功率覆盖", "CR-L 卧式与 CR-M 立式", "CR-L 覆盖 1/2/3/5/7/10/15/20/30/40W 共 10 档，CR-M 覆盖 2–10W（10W 可选窄/宽壳）。"],
         ["02 · 明确环温评估边界", "70°C 与 25°C 分界规则", "1W–10W 按 70°C 环温标定，15W 及以上按 25°C 环温标定，便于工程师准确核算散热余量。"],
-        ["03 · 双芯体与无感选项", "0.1Ω–56kΩ 灵活选配", "低阻段用合金绕线芯，中高阻段用金属氧化膜芯，并可按需定制无感水泥结构。"]
+        ["03 · 双芯体与无感选项", "0.1Ω–330kΩ 灵活选配", "低阻段用合金绕线芯，中高阻段用金属氧化膜芯，并可按需定制无感水泥结构。"]
       ]
     },
     forming: {
       title: "OEM 引脚成型、绝缘套管与自动编带加工",
-      lead: "深圳宝安工厂配置 24 台专业成型加工机（卧式 5、立式散装 5、立式编带 3、手摇 3、套管成型 8），按图纸与产线节拍提供一站式二次加工与包装交付。",
+      lead: "佛山顺德智富园工厂配置 24 台专业成型加工机（卧式 5、立式散装 5、立式编带 3、手摇 3、套管成型 8），按图纸与产线节拍提供一站式二次加工与包装交付。",
       highlights: [
         ["01 · M / F / FK 引脚成型", "直配 PCB 孔距与限高", "覆盖 M 卧式（参考跨距 M12.5/15/20/22.5）、F 立式、FK 带内折防倾倒立式及青蛙腿成型。"],
         ["02 · 8 台套管专机", "散装 / T52 / F 型套管", "在电阻本体与引线外加装绝缘套管，提升高压爬电距离与机械抗震防护。"],
@@ -272,12 +272,12 @@ export const PRODUCT_COPY = {
       highlights: [
         ["01 · 1W TO 40W COVERAGE", "CR-L Axial & CR-M Vertical", "CR-L spans 10 ratings (1–40W); CR-M spans 2–10W with narrow or wide 10W body options."],
         ["02 · EXPLICIT AMBIENT RULE", "70°C vs. 25°C Split", "1W–10W rated at 70°C ambient while 15W+ is rated at 25°C ambient for accurate thermal margining."],
-        ["03 · DUAL CORE OPTIONS", "0.1Ω–56kΩ + Non-Inductive", "Wirewound core for low ohms, metal oxide film core for higher ohms, plus non-inductive builds."]
+        ["03 · DUAL CORE OPTIONS", "0.1Ω–330kΩ + Non-Inductive", "Wirewound core for low ohms, metal oxide film core for higher ohms, plus non-inductive builds."]
       ]
     },
     forming: {
       title: "OEM Lead Forming, Sleeving & Auto-Insertion Taping",
-      lead: "Our Shenzhen Bao'an plant operates 24 dedicated forming machines (5 horizontal, 5 vertical bulk, 3 vertical taped, 3 manual, 8 sleeving) for drawing-based secondary processing.",
+      lead: "Our Foshan Shunde plant operates 24 dedicated forming machines (5 horizontal, 5 vertical bulk, 3 vertical taped, 3 manual, 8 sleeving) for drawing-based secondary processing.",
       highlights: [
         ["01 · M / F / FK BENDING", "Exact PCB Pitch & Height", "M horizontal (M12.5/15/20/22.5 ref), F vertical, FK inner-kink anti-tilt, and frog-leg forming."],
         ["02 · 8 SLEEVING UNITS", "Bulk, T52 & F-Type Sleeves", "Added insulating sleeving increases creepage distance and mechanical protection in compact builds."],
