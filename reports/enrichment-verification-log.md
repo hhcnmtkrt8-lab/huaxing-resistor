@@ -194,3 +194,15 @@ Post-fix structure counts: 9/9 home selectors = 8 rows; 9/9 technical-data = 8 I
 ### F1.4 Boundary
 
 The broad scan still finds 60 pages whose copy mentions at least six of the old seven series codes but not RI40. Those were checked and are selective contexts, not "all eight series" lists: solution BOM subsets, chosen comparison topics, the derating calculator/table (families with published validated derating endpoints only), a counter cross-reference table, local product FAQ comparisons. I did not force RI40 into those metric-driven selective tables; that would need source-backed RI40 data and a separate editorial decision. The remaining legacy `55%` / `99.94%` FBT text outside Batch 1 is still recorded in §1.5 and not part of this correction.
+
+### F1.5 Final hidden dictionary + live deployment
+
+A second re-check after the user still saw seven-series copy found why the website appeared unchanged:
+
+- `assets/i18n/vi.js` (dynamic client-side dictionary, not visible in the static HTML) still contained three Vietnamese seven-line strings: `hero.title1: "Bảy dòng điện trở."`, `products.technicalLink: "... cho 7 dòng sản phẩm"`, and `fx.selector.title: "Bộ chọn kỹ thuật 7 dòng"`. Changed to `Tám dòng điện trở.`, `8 dòng sản phẩm`, and `Bộ chọn kỹ thuật 8 dòng`. Added `bảy dòng` and `7 dòng` patterns to the seven-series guard.
+- The local repo was **3 commits ahead of `origin/main`** (`origin/main` was `9acd19f`; local had Batch 0, Batch 1 and the eight-series correction). The live `https://hx-ohm.com/ar/index.html` still returned `7 سلاسل رئيسية` and live `assets/i18n/vi.js` still had the old strings. Hostinger had not received the changes; the earlier local fixes had not been pushed.
+- After committing the Vietnamese fix as `5e4430e`, `git push origin main` succeeded (`9acd19f..5e4430e`). Hostinger auto-pulled the commit. A fresh live check confirmed:
+  - `https://hx-ohm.com/ar/index.html` → `8 سلاسل رئيسية`, selector rows = 8, RI40 present;
+  - `https://hx-ohm.com/assets/i18n/vi.js` → `Tám dòng điện trở.`, `8 dòng sản phẩm`, `Bộ chọn kỹ thuật 8 dòng`;
+  - live `index.html` selector rows = 8; live `ar/technical-data.html` series IDs = 8; live `ar/technical/spec-matrix.html` family links = 8; live `ar/products.html` product cards = 8; live `ar/contact.html` has `highVoltage`.
+- The local check after the Vietnamese edit remains **8221 checks, 0 failures**; `reports/eight-series-completeness-check.log` was refreshed.

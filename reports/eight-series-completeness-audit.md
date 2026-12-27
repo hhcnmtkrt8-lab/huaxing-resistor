@@ -33,6 +33,7 @@ The follow-up below fixes the eight-series structural surfaces. The current full
 - Scope totals remain: **477 HTML / 476 sitemap URLs / 9 languages**, no new pages, no new URLs.
 - The legacy `55%` / `99.94%` FBT claims remain outside this follow-up in the homepage/case-study layers (20 files). They were not part of this series-count correction.
 - A live check of `https://hx-ohm.com/ar/index.html` still returned the old `7 سلاسل رئيسية`, and the live `assets/i18n/vi.js` still had the three seven-line strings. The local repo was **ahead of `origin/main` by three commits**, so Hostinger had not received the Batch 0/1/1-fix changes. This was the main reason the website still looked wrong after the local edits.
+- **Deployment completed:** after the Vietnamese fix was committed as `5e4430e`, `git push origin main` succeeded. Hostinger auto-pulled it. A fresh live check confirmed `/ar/index.html` now returns `8 سلاسل رئيسية` and 8 selector rows; live `/en/technical/spec-matrix.html`, `/ar/technical-data.html`, `/ar/products.html`, `index.html` all contain RI40 in the structural positions; `assets/i18n/vi.js` now has `Tám dòng điện trở.`, `8 dòng sản phẩm`, and `Bộ chọn kỹ thuật 8 dòng`.
 
 ## Verification
 
