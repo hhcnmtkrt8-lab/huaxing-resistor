@@ -64,7 +64,7 @@ AddCharset UTF-8 .json
 
   # Observe first; do not enforce. Upgrade-insecure-requests is intentionally omitted
   # from Report-Only (the browser ignores it there and logs a console warning).
-  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self' mailto:"
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src https://maps.google.com https://www.google.com; frame-ancestors 'none'; form-action 'self' mailto:"
 
   # Long-lived static assets. CSS/JS/JSON references use explicit ?v= versions.
   <FilesMatch "\.(css|js|woff2|webp|jpg|jpeg|png|svg|ico)$">
