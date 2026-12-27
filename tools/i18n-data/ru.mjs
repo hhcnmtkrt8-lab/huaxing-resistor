@@ -145,7 +145,7 @@ export default {
     rfqTitle: "Свяжитесь напрямую с инженерами",
     rfqDesc: "Пришлите серию, номинал, мощность, допуск, требования к формовке и ориентировочный объём для расчёта напрямую с завода.",
     contactLabels: { phone: "Телефон", email: "E-mail", factory: "Производство" },
-    addressText: "Корпус 1, 4 этаж, 168 Honghu Road, р-н Яньло, Баоань, Шэньчжэнь, Китай"
+    addressText: "Корпус 1, 4 этаж, 168 Erhuan Rd, Shunde Zhifu Park, Foshan, р-н Яньло, Баоань, Шэньчжэнь, Китай"
   },
   seriesRows: [
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Углеродистый плёночный", construction: "Углеродистая плёнка, аксиал", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J); +350 ~ −1000 ppm/°C", pack: "Лента T; россыпь B/P" },

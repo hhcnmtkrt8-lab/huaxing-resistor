@@ -145,7 +145,7 @@ export default {
     rfqTitle: "Échangez directement avec nos ingénieurs",
     rfqDesc: "Transmettez série, valeur ohmique, puissance, tolérance, cambrage et volume prévu pour obtenir un chiffrage direct usine.",
     contactLabels: { phone: "Téléphone", email: "E-mail", factory: "Site de Production" },
-    addressText: "Bâtiment 1, 4e étage, 168 Honghu Road, Yanluo, Bao'an, Shenzhen, Chine"
+    addressText: "Bâtiment 1, 4e étage, Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Chine"
   },
   seriesRows: [
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Couche Carbone", construction: "Couche carbone, axiale", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±5% (J) ; +350 à −1000 ppm/°C", pack: "Bande T ; vrac B/P" },
@@ -412,7 +412,7 @@ export default {
       { label: "Téléphone", main: "+86 757 2778 3601", href: "tel:+8675727783601", sub: "Aussi 81785562 / 81785563 · Fax 0755-81785565" },
       { label: "E-mail", main: "sales@hx-ohm.com", href: "mailto:sales@hx-ohm.com", sub: "Fiches techniques, plans et devis" },
       { label: "Contact Direct · WhatsApp / WeChat", main: "Joindre l'ingénierie commerciale →", href: "#inquiry", sub: "Indiquez votre WhatsApp ou WeChat dans le formulaire ci-dessous pour un retour sous 1 jour ouvré." },
-      { label: "Site de Production", main: "Bâtiment 1, 4e étage", href: "", sub: "168 Honghu Road, Yanluo, Bao'an, Shenzhen, Chine" }
+      { label: "Site de Production", main: "Bâtiment 1, 4e étage", href: "", sub: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Chine" }
     ],
     checklistEyebrow: "CHECKLIST DEVIS",
     checklistTitle: "Éléments utiles pour un chiffrage rapide",
