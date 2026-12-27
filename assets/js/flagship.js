@@ -782,13 +782,15 @@
 (function () {
   function prefillRfqFromUrl() {
     var params = new URLSearchParams(window.location.search);
+    var ref = params.get('ref');
     var part = params.get('part');
     var forming = params.get('forming');
-    if (!part && !forming) return;
+    if (!ref && !part && !forming) return;
     var msg = document.querySelector('textarea[name="requirements"], textarea[name="message"], textarea');
     if (msg && !msg.value.trim()) {
       var lines = [];
-      if (part) lines.push('Orderable Part Number / Free Sample Request: ' + part);
+      if (ref) lines.push('Competitor Reference MPN: ' + ref);
+      if (part) lines.push('Huaxing Equivalent P/N: ' + part);
       if (forming) lines.push('Lead Forming Specification: ' + forming);
       lines.push('Target Quantity / Application: ');
       msg.value = lines.join('\n');
