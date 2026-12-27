@@ -19,6 +19,8 @@
   <link rel="alternate" hreflang="zh-CN" href="https://hx-ohm.com/solutions/iec-62368-1-bleeder-resistors.html">
   <link rel="alternate" hreflang="en" href="https://hx-ohm.com/en/solutions/iec-62368-1-bleeder-resistors.html">
   <link rel="alternate" hreflang="x-default" href="https://hx-ohm.com/solutions/iec-62368-1-bleeder-resistors.html">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://hx-ohm.com/solutions/iec-62368-1-bleeder-resistors.html#faq","mainEntity":[{"@type":"Question","name":"有了 5000 V 的 RI40，我的设计就符合 IEC 62368-1 吗？","acceptedAnswer":{"@type":"Answer","text":"不是。5000 V 是特定 RI40/MG 功率等级的最大工作电压，不是整机批准。IEC 62368-1 是产品级要求：要评估 2 s 后可触及电压、单一故障、绝缘与间隙。"}},{"@type":"Question","name":"按 2 s 规则，泄放电阻怎么算？","acceptedAnswer":{"@type":"Answer","text":"从 V(t) = V0 × exp(−t/(R·C)) 出发，纳入最坏电容、电阻允差、老化与漏电。例如 325 V 峰值、330 nF，若目标是 60 V/2 s，则 R ≤ 3.6 MΩ。具体限值须以适用版本表 5 及其分级为准。"}},{"@type":"Question","name":"泄放回路的“单一故障”指什么？","acceptedAnswer":{"@type":"Answer","text":"包括泄放路径本身的故障，例如电阻开路。2 s 后可触及电压仍须满足相应 ES2 限值。串联第二只电阻是常见做法之一，但机械/热的共因失效与实际间隙仍需评估。"}},{"@type":"Question","name":"能用 RXM MELF 做 5000 V 泄放吗？","acceptedAnswer":{"@type":"Answer","text":"不能作为通用替代。RXM 是 0207–0411、1–100 Ω 的低阻系列，并承担 UL 1412 熔断角色；RI40/MG 是高压高阻系列。应先按电压、阻值和故障要求匹配。"}},{"@type":"Question","name":"IEC 62368-1 与 IEC 61000-4-5 是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"不是。IEC 62368-1 是产品安全标准，2 s 放电条款是其中一项防护；IEC 61000-4-5 是采用 1.2/50 µs–8/20 µs 组合波进行的设备抗扰度试验。一个设计可能需要两者，但证据必须分开。"}},{"@type":"Question","name":"高压泄放需要索取哪些数据？","acceptedAnswer":{"@type":"Answer","text":"请索取实际功率等级的电压表、阻值范围、功率降额、TCR/电压系数，以及目标电压与环境下的批次数据。整机侧要提供 C 值与最坏条件，便于复核 2 s 计算。"}}]}</script>
 </head>
 <body>
   <header class="fx-header">
@@ -54,7 +56,7 @@
         <p style="max-width:820px;font-size:16px;line-height:1.68;color:rgba(255,255,255,0.84);margin:0;">High-voltage metal glaze resistors rated up to 5000V DC and 10kΩ–1000MΩ for X-capacitor discharge, HV bus balancing, and medical/industrial isolation compliance.</p>
       </div>
     </section>
-    
+
     <section class="fx-section fx-section--white">
       <div class="fx-shell">
         <div class="hx-takeaway-box">
@@ -74,41 +76,124 @@
         </aside>
       </div>
     </section>
-  
-    <section class="fx-section fx-section--subtle">
-      <div class="fx-shell">
-        <div class="fx-section-head">
-          <div>
-            <p class="fx-eyebrow">ENGINEERING SELECTION &amp; BUYER GUIDE</p>
-            <h2 class="fx-h2">工程选型要点、避坑清单与批量交付保障</h2>
-          </div>
-          <p class="fx-section-desc">结合佛山顺德自有工厂 21 年精密电阻制造经验，帮助硬件工程师与海外采购买手一次选对型号、规避安规整改与长交期风险。</p>
+
+      <!-- batch1-start:iec-62368-1-bleeder-resistors -->
+
+  <section class="fx-section fx-section--subtle">
+    <div class="fx-shell">
+      <div class="fx-section-head">
+        <div>
+          <p class="fx-eyebrow">IEC 62368-1:2023 · 5.5.2.2 连接器断开后的电容放电</p>
+          <h2 class="fx-h2">2 s 电容放电规则是整机试验，不是电阻器的额定值</h2>
         </div>
-        <div class="fx-case-grid">
-          <article class="fx-case-card">
-            <span class="fx-case-kpi">STEP 01 · 电气与浪涌裕量</span>
-            <h3>按真实环温与脉冲波形留足降额</h3>
-            <p>开关电源与户外驱动腔体温度常达 85–105℃，选型时需按规格书降额曲线留足 40%–50% 功率裕量；面临 1.2/50μs 雷击浪涌时，优先选用合金绕线（KNP/RXM）或高压玻璃釉（RI40）而非普通碳膜。</p>
-          </article>
-          <article class="fx-case-card">
-            <span class="fx-case-kpi">STEP 02 · 成型与装配防错</span>
-            <h3>利用现成模具实现 0 开模费快速导入</h3>
-            <p>佛山工厂配备 24 台专业成型与套管机，M12.5/M15/M20/M22.5 卧式、F/FK 立式支架与 FBT 5.0mm 立式编带均有现成模具，0 开模费、3–5 天出样，大幅缩短研发试产周期。</p>
-          </article>
-          <article class="fx-case-card">
-            <span class="fx-case-kpi">STEP 03 · 品质追溯与合规交付</span>
-            <h3>全流程批次追溯 + 8D 快速响应</h3>
-            <p>每批出货均经 100% 四线法自动分选，可随货提供 CoA 批次报告、UL / CQC / ISO 9001 证书及最新年度 SGS RoHS 2.0 / REACH SVHC 211+ 环保报告，批量准时交付率 &gt;98%。</p>
-          </article>
-        </div>
-        <div class="fx-home-faq" style="margin-top:28px;">
-          <details open><summary>常规打样和现成模具成型需要几天？</summary><p>常规阻值与 M12.5–M22.5 / F / FK / FBT 5.0mm 现成模具 0 开模费，3–5 个工作日即可发出样品并附中英文受控《产品承认书》。</p></details>
-          <details><summary>如何确认能否点对点替代 Vishay / Yageo / KOA / Ohmite？</summary><p>发送竞品完整料号或 BOM 清单至 sales@hx-ohm.com，原厂工程师在 24 小时内（工作日）出具一对一参数核对表与替代样品方案。</p></details>
-          <details><summary>支持多阻值混拼出货和出口贸易条款吗？</summary><p>支持 50–100+ 常用 E24 阻值多 SKU 混拼出货与中性/白牌定制标签，外贸支持 EXW、FOB Shenzhen、CIF 及 DDP 条款。</p></details>
-          <details><summary>长期库存存储会不会导致引线氧化？</summary><p>我司严格执行 12 个月可焊性存储标准（15–35℃ / ≤70% RH），SMT 卷盘标配防静电真空袋与 HIC 湿度指示卡，保障波峰焊与回流焊良率。</p></details>
-        </div>
+        <p class="fx-section-desc">如果断开连接器后电容电压变为可触及，条款 5.5.2.2 要求断开 2 s 后测得的可触及电压满足相应的 ES1 或 ES2 限值。要合格的是整机；泄放电阻只是达到这一结果的一种手段。</p>
       </div>
-    </section>
+      <p>本页按 IEC 62368-1:2023（2025 年更正版）梳理。5.5.2.2 是产品级试验；附录 G.10 另含元件级电阻试验——预处理、电阻试验、电压浪涌试验、冲击试验和过载试验。两者都不是一张“5000 V 电阻证书”。</p>
+      <div class="fx-table-wrap"><div class="fx-table-scroll">
+        <table class="fx-table fx-table--responsive">
+          <caption>IEC 62368-1 相关条款分别覆盖什么（条款号请核对你的版本）</caption>
+          <thead><tr><th>要求 / 附录</th><th>标准关注什么</th><th>对泄放设计的含义</th></tr></thead>
+          <tbody>
+                <tr><td data-label="要求 / 附录">5.5.2.2 · 断开连接器后的电容放电</td><td data-label="标准关注什么">断开连接器（如电源插头）后，如电容电压变为可触及，则在断开后 2 s 测得的可触及电压应在正常条件下满足 ES1，在单一故障条件下满足 ES2；具体数值见该版本表 5。</td><td data-label="对泄放设计的含义">应按真实故障测可触及电压；单个电阻开路是一种必须分析的故障，不能忽略。</td></tr>
+                <tr><td data-label="要求 / 附录">G.10 · 电阻器</td><td data-label="标准关注什么">附录 G 的电阻器条款含预处理、电阻试验、电压浪涌试验、冲击试验和过载试验。</td><td data-label="对泄放设计的含义">这些是元件级安全试验，不能替代整机的 2 s 放电检查。</td></tr>
+                <tr><td data-label="要求 / 附录">绝缘配合 / 防护措施</td><td data-label="标准关注什么">电气间隙和爬电距离取决于工作电压、瞬态过电压、污染等级、材料组别与海拔；电气强度另行评估。</td><td data-label="对泄放设计的含义">电阻器功率或电压标题不能决定 PCB 间隙或所需爬电距离。</td></tr>
+          </tbody>
+        </table>
+      </div></div><div class="fx-callout"><strong>行业常见示例，不替代表 5：</strong> 对 300 nF 及以上的 X 电容，电源应用资料常引用“2 s 后正常条件 60 V 峰值、单一故障 120 V 峰值”。实际限值与能量源分类必须以你的产品所适用版本的表 5 为准。</div><p><strong>示例计算：</strong> V(t) = V<sub>0</sub> × e<sup>−t/(R·C)</sup>。230 V AC（峰值 325 V）、C = 330 nF 时，2 s 降到 60 V 需要 R·C ≤ 1.18 s，即 R ≤ 3.6 MΩ；按单一故障 120 V 的示例则 R ≤ 6.0 MΩ。计算还应按最坏电容、电阻允差、老化与漏电流留裕量。这是 RC 计算，不是合规判定。</p>
+      <div class="fx-table-wrap"><div class="fx-table-scroll">
+        <table class="fx-table fx-table--responsive">
+          <caption>RI40/MG 按功率等级的最大工作电压——华星参数目录（不是 IEC 限值）</caption>
+          <thead><tr><th>功率等级</th><th>最大工作电压（V DC）</th></tr></thead>
+          <tbody>
+                <tr><td data-label="功率等级">1/4 W</td><td data-label="最大工作电压（V DC）">1600</td></tr>
+                <tr><td data-label="功率等级">1/2 W</td><td data-label="最大工作电压（V DC）">2500</td></tr>
+                <tr><td data-label="功率等级">1 W</td><td data-label="最大工作电压（V DC）">3500</td></tr>
+                <tr><td data-label="功率等级">2 W</td><td data-label="最大工作电压（V DC）">4000</td></tr>
+                <tr><td data-label="功率等级">3 W</td><td data-label="最大工作电压（V DC）">5000</td></tr>
+                <tr><td data-label="功率等级">5 W</td><td data-label="最大工作电压（V DC）">5000</td></tr>
+          </tbody>
+        </table>
+      </div></div><div class="fx-callout"><strong>5000 V 不是全系列额定值。</strong> RI40/MG 表中只有 3 W 和 5 W 达到 5000 V DC；1/4 W 是 1600 V。应按实际功率等级与连续电压选型。10 kV 冲击数字是另一项峰值浪涌能力，不是连续直流额定值。</div>
+    </div>
+  </section>
+  <section class="fx-section fx-section--subtle">
+    <div class="fx-shell">
+      <div class="fx-section-head">
+        <div>
+          <p class="fx-eyebrow">选型矩阵 · 电压、功率与故障模式</p>
+          <h2 class="fx-h2">泄放角色 → 电阻系列：先看连续电压，再看故障路径</h2>
+        </div>
+        <p class="fx-section-desc">泄放电阻既是连续功率元件，也是安规功能。先选系列，再按最坏条件核对 2 s 结果与单一故障。</p>
+      </div>
+
+      <div class="fx-table-wrap"><div class="fx-table-scroll">
+        <table class="fx-table fx-table--responsive">
+          <caption>泄放职责 → 系列起点</caption>
+          <thead><tr><th>职责 / 位置</th><th>华星起点</th><th>匹配与边界</th><th>先核对</th></tr></thead>
+          <tbody>
+                <tr><td data-label="职责 / 位置">230 V AC 输入端的 X 电容泄放</td><td data-label="华星起点"><a href="/products/ri40.html">RI40/MG</a> 1/4 W–1 W，10 kΩ–1000 MΩ；阻值由 RC 计算</td><td data-label="匹配与边界">该功率段最大工作电压 1600–3500 V DC；高阻膜层适合泄放角色</td><td data-label="先核对">最坏 C、R 下的 RC 时间；230 Vrms 连续功耗；电压系数；单一故障开路</td></tr>
+                <tr><td data-label="职责 / 位置">400–800 V DC 母线泄放或分压</td><td data-label="华星起点">RI40/MG 1 W–5 W；若需均压或爬电，可考虑串联</td><td data-label="匹配与边界">2 W 为 4000 V，3–5 W 为 5000 V，1 W 为 3500 V</td><td data-label="先核对">连续功率、串联均压、爬电/间隙与开路故障</td></tr>
+                <tr><td data-label="职责 / 位置">低压大电容放电或脉冲能量吸收</td><td data-label="华星起点"><a href="/products/cr.html">CR-L/CR-M</a> 水泥；CR-L 1–40 W，CR-M 2–10 W</td><td data-label="匹配与边界">适合吸收能量的热容量；不是高阻高压泄放器</td><td data-label="先核对">单次能量、重复频率、热循环与阻值漂移</td></tr>
+                <tr><td data-label="职责 / 位置">带开关的主动放电</td><td data-label="华星起点">在脉冲能量明确后再选脉冲型电阻；RXM 与 KNP 是低阻系列，不是高阻泄放答案</td><td data-label="匹配与边界">开关与电阻共担应力；整机单一故障分析仍适用</td><td data-label="先核对">开关失效模式、脉冲波形、电阻漂移与隔离</td></tr>
+                <tr><td data-label="职责 / 位置">低压轨上的固定低阻泄放或贴片泄放</td><td data-label="华星起点"><a href="/products/rxm.html">RXM</a> 0207–0411，1–100 Ω；轴向脉冲可用 <a href="/products/knp.html">KNP/RX21</a></td><td data-label="匹配与边界">低阻路径有用，不能直接当 5000 V 连续泄放</td><td data-label="先核对">使用前核对数据页的实际工作/浪涌限值，不要只看 5000 V 标题</td></tr>
+          </tbody>
+        </table>
+      </div></div>
+    </div>
+  </section>
+  <section class="fx-section fx-section--subtle">
+    <div class="fx-shell">
+      <div class="fx-section-head">
+        <div>
+          <p class="fx-eyebrow">失效模式 · 安规评审</p>
+          <h2 class="fx-h2">台架 RC 测试会漏掉的四种泄放故障</h2>
+        </div>
+        <p class="fx-section-desc">快速测一次 RC 只能证明标称放电时间。标准关心的是可触及电压、正常/单一故障条件，以及实际结构。</p>
+      </div>
+
+      <div class="fx-case-grid">
+        <article class="fx-case-card"><span class="fx-case-kpi">01 · 泄放开路</span><h3>台架上没有测试单一故障</h3><p>电阻开路会让电容保持带电。5.5.2.2 的评估覆盖单一故障条件；只依赖一只电阻的设计，必须给出故障后的可触及电压及其分级。</p></article>
+        <article class="fx-case-card"><span class="fx-case-kpi">02 · 忽略连续功率</span><h3>2 s 检查容易，24/7 电压应力不容易</h3><p>泄放电阻持续承受电压。应按实际机壳温度核对 V²/R、环境降额、热点温升和阻值漂移。10 kV 冲击等级不能验证连续功率。</p></article>
+        <article class="fx-case-card"><span class="fx-case-kpi">03 · 把系列标题当成料号</span><h3>“5000 V”不属于所有功率等级</h3><p>RI40/MG 在 1/4 W 为 1600 V、1/2 W 为 2500 V、1 W 为 3500 V、2 W 为 4000 V、3 W/5 W 为 5000 V。必须明确功率等级，不能只按系列名称下单。</p></article>
+        <article class="fx-case-card"><span class="fx-case-kpi">04 · 用电阻额定值代替爬电</span><h3>元件耐压不是板级间隙</h3><p>被污染的板面、湿气、过孔和邻近导体都会影响产品安全标准要求的爬电距离/电气间隙。涂层或套管可以改变局部表面路径，但不会自动满足整机间距。</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="fx-section fx-section--subtle">
+    <div class="fx-shell">
+      <div class="fx-section-head">
+        <div>
+          <p class="fx-eyebrow">工程与采购 FAQ</p>
+          <h2 class="fx-h2">第一轮设计评审中最常被追问的泄放问题</h2>
+        </div>
+        <p class="fx-section-desc">以下回答围绕 IEC 62368-1 的整机 2 s 检查以及影响它的电阻参数。</p>
+      </div>
+
+      <div class="fx-faq-list">
+        <details class="fx-faq-item" open><summary>有了 5000 V 的 RI40，我的设计就符合 IEC 62368-1 吗？</summary><div class="fx-faq-body"><p>不是。5000 V 是特定 RI40/MG 功率等级的最大工作电压，不是整机批准。IEC 62368-1 是产品级要求：要评估 2 s 后可触及电压、单一故障、绝缘与间隙。</p></div></details>
+        <details class="fx-faq-item"><summary>按 2 s 规则，泄放电阻怎么算？</summary><div class="fx-faq-body"><p>从 V(t) = V0 × exp(−t/(R·C)) 出发，纳入最坏电容、电阻允差、老化与漏电。例如 325 V 峰值、330 nF，若目标是 60 V/2 s，则 R ≤ 3.6 MΩ。具体限值须以适用版本表 5 及其分级为准。</p></div></details>
+        <details class="fx-faq-item"><summary>泄放回路的“单一故障”指什么？</summary><div class="fx-faq-body"><p>包括泄放路径本身的故障，例如电阻开路。2 s 后可触及电压仍须满足相应 ES2 限值。串联第二只电阻是常见做法之一，但机械/热的共因失效与实际间隙仍需评估。</p></div></details>
+        <details class="fx-faq-item"><summary>能用 RXM MELF 做 5000 V 泄放吗？</summary><div class="fx-faq-body"><p>不能作为通用替代。RXM 是 0207–0411、1–100 Ω 的低阻系列，并承担 UL 1412 熔断角色；RI40/MG 是高压高阻系列。应先按电压、阻值和故障要求匹配。</p></div></details>
+        <details class="fx-faq-item"><summary>IEC 62368-1 与 IEC 61000-4-5 是一回事吗？</summary><div class="fx-faq-body"><p>不是。IEC 62368-1 是产品安全标准，2 s 放电条款是其中一项防护；IEC 61000-4-5 是采用 1.2/50 µs–8/20 µs 组合波进行的设备抗扰度试验。一个设计可能需要两者，但证据必须分开。</p></div></details>
+        <details class="fx-faq-item"><summary>高压泄放需要索取哪些数据？</summary><div class="fx-faq-body"><p>请索取实际功率等级的电压表、阻值范围、功率降额、TCR/电压系数，以及目标电压与环境下的批次数据。整机侧要提供 C 值与最坏条件，便于复核 2 s 计算。</p></div></details>
+      </div>
+      <p class="fx-section-desc" style="margin-top:18px;">把 X 电容容量、直流母线电压、环境温度与目标 2 s 限值发到 <a href="mailto:sales@hx-ohm.com">sales@hx-ohm.com</a>，可做泄放计算复核。</p>
+    </div>
+  </section>
+  <section class="fx-section fx-section--subtle">
+    <div class="fx-shell">
+      <div class="fx-section-head">
+        <div>
+          <p class="fx-eyebrow">参考来源 · 2026-12-27 核验</p>
+          <h2 class="fx-h2">来源与适用范围</h2>
+        </div>
+        <p class="fx-section-desc">IEC 62368-1:2023 及适用的产品标准仍是权威依据。</p>
+      </div>
+
+      <div class="fx-callout"><strong>Reference set checked 2026-12-27</strong><ul><li><a href="https://webstore.iec.ch/en/publication/69308" target="_blank" rel="noopener noreferrer">IEC 62368-1:2023 — IEC 官方商城版本页（含 2025 年更正版）</a></li><li><a href="https://ilnas.services-publics.lu/ecnor/downloadPreview.action?documentReference=297192" target="_blank" rel="noopener noreferrer">IEC 62368-1 预览目录 — 含附录 G.10 电阻器</a></li><li><a href="https://webstore.iec.ch/en/publication/4223" target="_blank" rel="noopener noreferrer">IEC 61000-4-5:2014 — IEC 官方商城版本页</a></li><li><a href="https://webstore.iec.ch/en/publication/28476" target="_blank" rel="noopener noreferrer">IEC 60115-1:2020 — 固定电阻器通用规范</a></li></ul><p>2 s 的措辞转述自公开可查的 IEC 相关材料；表 5 的具体数值随版本而异。60 V / 120 V 是行业应用示例，不能替代表 5。本页是工程指引，不是合规证书。</p></div>
+    </div>
+  </section>
+  <!-- batch1-end:iec-62368-1-bleeder-resistors -->
   </main>
   <footer class="fx-footer" style="background:#090b0e;color:rgba(255,255,255,0.72);padding:36px 0;font-size:13px;">
     <div class="fx-shell" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;">

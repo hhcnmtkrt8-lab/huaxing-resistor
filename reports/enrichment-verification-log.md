@@ -7,7 +7,7 @@ Scope locked: 477 HTML / 476 sitemap URLs / 9 languages / **0 new pages, 0 new U
 | Batch | Scope | Status |
 |---|---|---|
 | 0 | 真源统一 + 阻断项清零（仅内部参数/数据一致性，不扩写正文） | **DONE — awaiting user review** |
-| 1 | 12 安规/成型护城河页 | Not started (awaiting instruction) |
+| 1 | 12 安规/成型护城河页 | **DONE — awaiting user review** |
 | 2 | 9 组大牌替代页 | Not started |
 | 3 | 产品页内容充实 | Not started |
 | 4 | 指南 / SQE / 批发 / About | Not started |
@@ -78,5 +78,75 @@ Additional verification performed:
 ### 0.5 Batch 0 status
 
 - **Completed:** truth sync, RXM conflict, KNP conflict, 0755 + old address + 7-series cleanup, JSON-LD locality, builder/JS constraints, evidence wording, guard rules.
-- **Not started / waiting for user:** Batch 1 content expansion (12 safety/forming moat pages). No thesis-level content module was added in Batch 0.
-- **Pending before any external claim is added:** use the source list in `reports/thin-content-audit.md` §6 and record actual URLs in the next batch rows of this log.
+- **At Batch 0 close:** Batch 1 content expansion (12 safety/forming moat pages) had not started; it is now recorded as complete in the Batch 1 section below.
+- **External-claim log:** the source URLs actually used for Batch 1 are recorded in §1.4 below.
+
+## Batch 1 — 12 safety / forming moat pages
+
+### 1.1 Scope executed
+
+- Exactly the six existing bilingual routes: `ul-1412-fusible-resistors`, `iec-61000-4-5-surge-resistors`, `iec-62368-1-bleeder-resistors`, `preformed-axial-resistors`, `fbt-5mm-vertical-taped-resistors`, `insulated-sleeve-resistors` — each in `solutions/` (ZH) and `en/solutions/` (EN), **12 HTML files total**.
+- No new page, sitemap URL, locale page or canonical/hreflang change. The remaining seven locales still stop at the existing 13 zh/en-only routes; no small-language pages were created for these six.
+- No Batch 0 truth, builder, address, telephone, locality or quality wording was reverted.
+
+### 1.2 Changes made
+
+| # | Change | Result |
+|---|---|---|
+| 1 | Replaced the old shared module on all 12 pages | Removed the repeated 1-H2 "Key Selection Rules, Pitfalls to Avoid & Factory Delivery SLA" block, its three generic factory/thermal cards and its four generic procurement FAQ items. No old copies remain on these 12 pages. |
+| 2 | Added page-specific **standard-clause / test-condition breakdown** | UL 1412 clauses 15–17; IEC 61000-4-5 waveforms, coupling, pulse sequence and level table; IEC 62368-1 5.5.2.2 and Annex G.10; IEC 60115-1 4.16 / IEC 60286-2 / J-STD-002 for forming; IEC 60286-2 for FBT; IEC 60684-1/-2 and IEC 62368-1 for sleeving. |
+| 3 | Added a native **decision matrix** table on every page | One table per page maps circuit/fault or board/line conditions to the actual series or form, boundaries and the first verification. All cells carry `data-label` and the mobile 390px check passes. |
+| 4 | Added **failure-mode / design-check cards** | Four page-specific failure modes per page (e.g. UL 1412 DC fault model, missing cheesecloth spacing, lost single-fault, wrong power-grade voltage, insertion-head/cut-clinch mismatch, sleeve-end creepage path). |
+| 5 | Added **5–6 page-specific engineering FAQ items** | FAQ markup is `fx-faq-list` / `fx-faq-item` / `fx-faq-body`; all answers are specific to the route. |
+| 6 | Added a separate **FAQPage JSON-LD** to all 12 pages | One `FAQPage` per page, question count = visible FAQ count, `@id` = canonical + `#faq`. Existing WebPage/BreadcrumbList JSON-LD retained. |
+| 7 | Added source notes and internal links | Each page ends with a source block linking only to the relevant official IEC/UL pages and independent technical notes; product-family links go to the same-language pages (ZH → `/products/...`, EN → `/en/products/...`). |
+| 8 | FBT legacy numeric cleanup | Removed the unsupported `55%` PCB-footprint and `99.94%` auto-insertion-yield claims from this page's meta description, og description, JSON-LD description, hero lead and body. Replaced with a boundary statement: board-area and first-pass yield depend on the actual body/board/line and must be validated with a pre-production run. |
+| 9 | Citation hygiene | The ANSI Webstore URL returned 403 to the automated check and was removed from the preformed/FBT source lists; J-STD-002 is still named in the prose. |
+
+### 1.3 Measured content uplift (same `reports/audit_scan.py` measurement)
+
+All rows now have **5 H2**, are no longer the 1-H2 shared template, and have a FAQ schema. EN EWU is the audit's English word-unit metric; ZH EWU includes the same mixed-script measurement.
+
+| Route | EN EWU before → after | ZH EWU before → after | Tables | Visible FAQ | FAQ schema |
+|---|---:|---:|---:|---:|---:|
+| `ul-1412-fusible-resistors` | 458 → 1397 | 684 → 2154 | 2 | 5 | 5 |
+| `iec-61000-4-5-surge-resistors` | 471 → 1605 | 698 → 2391 | 3 | 6 | 6 |
+| `iec-62368-1-bleeder-resistors` | 462 → 1623 | 688 → 2371 | 3 | 6 | 6 |
+| `preformed-axial-resistors` | 462 → 1443 | 697 → 2153 | 2 | 6 | 6 |
+| `fbt-5mm-vertical-taped-resistors` | 454 → 1432 | 687 → 2202 | 2 | 6 | 6 |
+| `insulated-sleeve-resistors` | 457 → 1497 | 691 → 2262 | 2 | 6 | 6 |
+
+The six ZH pages also went from the shared 1-H2 block to 5 route-specific H2s; all 12 pages gained 2–3 real HTML tables (zero before) and 5–6 page-specific FAQ items (zero before). No page repeats another page's FAQ set.
+
+### 1.4 External cross-check record
+
+| Source (URL) | Used to verify |
+|---|---|
+| [UL 1412 official store page](https://shopulstandards.com/ProductDetail.aspx?UniqueKey=13678) — 5th ed., last revision 2022-02-07 | Scope and edition wording. |
+| UL 1412 5th-edition text (1999; revisions through 2004), secondary copy at `http://u.dianyuan.com/upload/space/2012/01/09/1326071872-588485.pdf` | Clause 15 overload/cheesecloth sequence, clause 16 positive opening (≤1% residual current, 3–5 min) and clause 17 opening-time curve (4 points, 5 samples, 25 ± 3°C). Treated as a secondary copy, not an official UL publication. |
+| [IEC 61000-4-5:2014 official page](https://webstore.iec.ch/en/publication/4223) | Edition existence/scope; cross-check anchor for the test description. |
+| [TI SLYY152 — Demystifying surge protection](https://www.ti.com/lit/wp/slyy152/slyy152.pdf) | 1.2/50 µs open-circuit voltage + 8/20 µs short-circuit current combination-wave description. |
+| [NoiseKen 2026–2027 EMC catalogue, IEC 61000-4-5 Ed.3 overview](https://www.noiseken.com/home/wp-content/uploads/2026/08/NoiseKen-EMC-general-catalog2026-2027-en.pdf) | 2 Ω effective generator impedance, Ed.3 line-to-line 18 µF / line-to-ground 9 µF + 10 Ω coupling, 5 positive + 5 negative pulses at 0°/90°/180°/270°, ≤1 min interval, 10/700 µs telecom-only scope and level table (level 4: 2 kV normal / 4 kV common mode). |
+| [IEC 62368-1:2023 official page](https://webstore.iec.ch/en/publication/69308) (corrected version 2025) | Edition and 5.5.2.2 capacitor-discharge scope. |
+| [IEC 62368-1:2023 preview](https://ilnas.services-publics.lu/ecnor/downloadPreview.action?documentReference=297192) | Clause 5.5.2.2 wording and Annex G.10 resistor test list from the preview contents. |
+| [IEEE ESW 2025 — public electrical-safety paper](https://electricalsafetyworkshop.org/wp-content/uploads/sites/255/IEEE-ESW-Book-2025.pdf) | Independent confirmation of the UL/IEC 62368-1 2 s wording (accessible voltage measured 2 s after disconnection; Table 5 limits referenced). |
+| TDK-Lambda application article, `https://www.us.lambda.tdk.com/resources/blogs/20180627.html` | Cross-check of the commonly quoted X-cap ≥300 nF / 60 V peak normal / 120 V peak single-fault example. Search-result text only; direct automated fetch returned 403. The page therefore labels it an industry example, not a replacement for Table 5. |
+| [IEC 60115-1:2020 official page](https://webstore.iec.ch/en/publication/28476) | Fixed-resistor generic specification; used for the 4.13 short-time overload contrast and 4.16 termination-robustness scope. |
+| [IEC 60286-2:2022 official page](https://webstore.iec.ch/en/publication/64486) | Tape packaging of components with two or more unidirectional leads for automatic handling, pre-forming and insertion. |
+| [IEC 60684-1:2003 official page](https://webstore.iec.ch/en/publication/2872) and [IEC 60684-2:2025 official page](https://webstore.iec.ch/en/publication/67077) | Definitions/general requirements and test methods for flexible insulating sleeving. |
+| [IEC 60684-3-100 Ed.2 preview](https://webstore.iec.ch/preview/info_iec60684-3-100%7Bed2.0%7Db.pdf) | Extruded PVC sleeving context (not quoted as a numeric product rating). |
+| J-STD-002 via ANSI Webstore, `https://webstore.ansi.org/standards/ipc/ipcstd002f2026` | Solderability scope confirmed via search result. Automated GET returned 403; the link was therefore removed from the page source blocks. |
+
+All outbound citations left in the 12 pages returned HTTP 200, except the removed ANSI link. The UL 1412 full-text copy and the TDK-Lambda example remain explicitly secondary and are not presented as official certificates or standard-language reproductions.
+
+### 1.5 Verification and boundary notes
+
+| Check | Result |
+|---|---|
+| `node tools/check-site.mjs` → `reports/batch1-check-site.log` | Static: 477 pages. Batch 0 guards: 477 HTML, 147 builders, 0 legacy-address hits, 0 7-Series hits, 0 locality errors. Browser 1440px and 390px both 477 pages. **8220 checks, 0 failures.** |
+| Page counts | 477 HTML / 476 sitemap URLs unchanged. No new URL; no small-language pages. |
+| FAQ/schema consistency | Visible FAQ count = FAQPage mainEntity count on all 12 pages (5 for UL, 6 for the other 11 pages). |
+| Banner/typo clean-up | ZERO ``55%``/``99.94%`` in the 2 FBT files; no old generic H2 on any of the 12 pages. The words ``55%``/``99.94%`` still exist elsewhere (homepage/index layers and case-study pages/sources, 20 files reachable by the full-site grep for ``99.94``) — outside Batch 1 scope, flagged for the later guide/case-study cleanup rather than silently leaving new Batch 1 copy inconsistent. |
+| New evidence IDs | No UL File No., certificate number, ISO number, SGS/report number or new measured result was invented. The only numeric additions are quoted standard/test conditions, existing Huaxing catalog limits (RI40 power/voltage table, internal ranges, tolerances) or clearly labelled illustrative RC arithmetic. |
+
+**Batch 1 status:** DONE — awaiting user review of the 12 pages and the source notes before starting Batch 2 (brand-alternative pages).
