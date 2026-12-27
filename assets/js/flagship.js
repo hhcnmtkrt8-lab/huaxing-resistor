@@ -777,3 +777,26 @@
     initV36Tools();
   }
 })();
+
+// v41 Zero-Friction URL Parameter Auto-Prefill for Contact / RFQ Forms (?part=...&forming=...)
+(function () {
+  function prefillRfqFromUrl() {
+    var params = new URLSearchParams(window.location.search);
+    var part = params.get('part');
+    var forming = params.get('forming');
+    if (!part && !forming) return;
+    var msg = document.querySelector('textarea[name="requirements"], textarea[name="message"], textarea');
+    if (msg && !msg.value.trim()) {
+      var lines = [];
+      if (part) lines.push('Orderable Part Number / Free Sample Request: ' + part);
+      if (forming) lines.push('Lead Forming Specification: ' + forming);
+      lines.push('Target Quantity / Application: ');
+      msg.value = lines.join('\n');
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', prefillRfqFromUrl);
+  } else {
+    prefillRfqFromUrl();
+  }
+})();
