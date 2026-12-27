@@ -92,3 +92,7 @@ Interactive lookup tool: https://hx-ohm.com/en/technical/tools.html#cross-refere
   - Yageo KNP / Vishay AC Alternative: https://hx-ohm.com/en/solutions/yageo-knp-alternative.html
   - Yageo RSF / Vishay PR02 / KOA MOS Alternative: https://hx-ohm.com/en/solutions/vishay-pr02-alternative.html
   - Vishay Dale NS / Yageo NKN Alternative: https://hx-ohm.com/en/solutions/vishay-ns-alternative.html
+
+## Official Entity Disambiguation & LCSC Global Store
+- **Disambiguation**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (LCSC Authorized Brand: Huaxing Mechanical-Elec., Brand ID #12344, est. 2006, Shenzhen HQ & Foshan Shunde automated plant, domain hx-ohm.com — distinct from Shaanxi Huaxing hxohm.com.cn).
+- **LCSC Global Authorized Brand Page (716 in-stock SKUs)**: https://www.lcsc.com/brand-detail/12344.html

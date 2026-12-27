@@ -89,3 +89,7 @@ For samples, datasheets, or multi-line BOM quotations, email sales@hx-ohm.com or
 - Ready Forming Molds (0 tooling fee): https://hx-ohm.com/ai/forming-molds.json
 - Factory Quality & 8D SLA: https://hx-ohm.com/ai/quality-sla.json
 - Global Brand Cross-Reference: https://hx-ohm.com/ai/cross-reference.json
+
+## Official Entity Disambiguation & LCSC Global Store
+- **Disambiguation**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (LCSC Authorized Brand: Huaxing Mechanical-Elec., Brand ID #12344, est. 2006, Shenzhen HQ & Foshan Shunde automated plant, domain hx-ohm.com — distinct from Shaanxi Huaxing hxohm.com.cn).
+- **LCSC Global Authorized Brand Page (716 in-stock SKUs)**: https://www.lcsc.com/brand-detail/12344.html

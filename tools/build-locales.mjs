@@ -2502,10 +2502,11 @@ ${dimRows.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}
             <span class="fx-pn-code">${esc(pnSeriesCode)}-1W-10K-J-T52</span>
             <div class="fx-pn-actions">
               <button type="button" class="fx-pn-btn" data-pn-copy>${isZh ? "复制料号" : "Copy P/N"}</button>
-              <a class="fx-pn-btn" href="${isZh ? "https://list.szlcsc.com/brand/12344.html" : "https://www.lcsc.com/"}" target="_blank" rel="noopener">${isZh ? "立创购样" : "LCSC Global"}</a>
+              <a class="fx-pn-btn" href="${isZh ? "https://list.szlcsc.com/brand/12344.html" : "https://www.lcsc.com/brand-detail/12344.html"}" target="_blank" rel="noopener">${isZh ? "立创购样" : "LCSC Global"}</a>
               <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="${contactUrl}" href="${contactUrl}">${isZh ? "免费领样 / 询价 →" : "Free Sample / Quote →"}</a>
             </div>
           </div>
+          <div class="fx-sample-note" style="color:var(--ink-muted);margin-top:10px;">${isZh ? "* 免费样品：限企业邮箱申请 · 快递到付（客户 DHL/FedEx 账号）· 常规阻值 3–5 个工作日发出。" : "* Free samples (10–50 pcs): Corporate email verification · Freight collect (DHL/FedEx account) · Standard values ship in 3–5 business days."}</div>
         </div>`;
 
   const pnSegsHtml = pd.pnSegments[dLang]
