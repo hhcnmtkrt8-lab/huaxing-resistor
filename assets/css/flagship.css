@@ -4764,3 +4764,17 @@ html[dir="rtl"] .fx-page-lede {
   border-color: var(--copper);
   color: #fff;
 }
+
+/* v42 Mobile compact dual-bar + Free Sample B2B guardrails */
+.fx-sample-note {
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.62);
+  margin-top: 6px;
+  line-height: 1.45;
+}
+@media (max-width: 760px) {
+  .fx-dual-bar { padding: 12px 0; }
+  .fx-dual-card { padding: 12px 14px; gap: 6px; }
+  .fx-dual-card p { display: none; }
+  .fx-dual-links a:not(.is-primary) { display: none; }
+}

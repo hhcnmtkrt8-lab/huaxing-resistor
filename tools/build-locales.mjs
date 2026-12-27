@@ -35,7 +35,7 @@ import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_S
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "31";
+const CSS_VER = "32";
 const JS_VER = "14";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
@@ -2502,7 +2502,7 @@ ${dimRows.map((r) => `                <tr><td><span class="fx-code">${esc(r[0])}
             <span class="fx-pn-code">${esc(pnSeriesCode)}-1W-10K-J-T52</span>
             <div class="fx-pn-actions">
               <button type="button" class="fx-pn-btn" data-pn-copy>${isZh ? "复制料号" : "Copy P/N"}</button>
-              <a class="fx-pn-btn" href="https://list.szlcsc.com/brand/12344.html" target="_blank" rel="noopener">${isZh ? "立创购样" : "Buy on LCSC"}</a>
+              <a class="fx-pn-btn" href="${isZh ? "https://list.szlcsc.com/brand/12344.html" : "https://www.lcsc.com/"}" target="_blank" rel="noopener">${isZh ? "立创购样" : "LCSC Global"}</a>
               <a class="fx-pn-btn fx-pn-btn--primary" data-pn-rfq data-base-href="${contactUrl}" href="${contactUrl}">${isZh ? "免费领样 / 询价 →" : "Free Sample / Quote →"}</a>
             </div>
           </div>
