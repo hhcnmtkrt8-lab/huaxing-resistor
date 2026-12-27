@@ -35,7 +35,7 @@
   var contact = {
     company: company.legalName,
     phone: "+86-757-27783601",
-    email: "szxyhx@163.com",
+    email: "sales@hx-ohm.com",
     address: company.productionAddress,
     rfqUrl: SITE + "#rfq",
     contactPage: SITE + "contact-us.html",
@@ -127,7 +127,7 @@
           a.message || ""
         ];
         var subject = "Website RFQ — " + (a.company || a.name || "RFQ");
-        var mailto = "mailto:szxyhx@163.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+        var mailto = "mailto:sales@hx-ohm.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
 
         var form = document.querySelector("#global-inquiry-form");
         var filled = false;

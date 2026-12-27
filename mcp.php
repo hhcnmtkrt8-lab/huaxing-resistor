@@ -13,7 +13,7 @@ const HX_SERVER_NAME = 'hx-ohm';
 const HX_SERVER_VERSION = '1.0.0';
 const HX_PROTOCOL_VERSION = '2025-06-18';
 const HX_SITE = 'https://hx-ohm.com/';
-const HX_EMAIL = 'szxyhx@163.com';
+const HX_EMAIL = 'sales@hx-ohm.com';
 
 header('Access-Control-Allow-Origin: *');
 header('Access-Control-Allow-Methods: GET, POST, OPTIONS');

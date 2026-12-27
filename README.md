@@ -63,7 +63,7 @@ DNS 保持在 Hostinger（`ns1/ns2.dns-parking.com`）；不要改 A 记录指�
 - **严格双语镜像**：首页、产品中心、技术资料、制造与品质、关于我们、联系询价、条款与隐私页均为中英文 1:1 镜像页。中文页只链接中文页，英文页只链接英文页，右上角语言按钮只切换到当前页对应的镜像页。
 - **默认首页**：`/` 由 `.htaccess` 的 `DirectoryIndex zh.html index.html` 提供中文站；英文首页为 `/index.html`。站点 UI 当前聚焦中英双语，`hreflang` 与 `sitemap.xml` 也只列这两套语言。
 - **字体**：`Space Grotesk`、`Instrument Serif`、`IBM Plex Mono`、`Inter` 已自托管到 `assets/fonts/`，由 `flagship.css` 的 `@font-face` 加载；中文使用系统黑体/宋体回退，不再请求 Google Fonts。
-- **在线询价**：表单优先 POST 到 `rfq.php`，由 Hostinger PHP `mail()` 发往 `szxyhx@163.com`；异常时自动降级为复制摘要 + 打开邮件客户端。表单含 Honeypot、邮箱校验、长度限制与头注入过滤。
+- **在线询价**：表单优先 POST 到 `rfq.php`，由 Hostinger PHP `mail()` 发往 `sales@hx-ohm.com`；异常时自动降级为复制摘要 + 打开邮件客户端。表单含 Honeypot、邮箱校验、长度限制与头注入过滤。
 - **分享与缓存**：`og-cover.jpg` 已更新为 1200×630 暗调首屏图；所有 `og:image` / `twitter:image` 带版本参数；`.htaccess` 配置了 HSTS 与长周期静态缓存。
 - **检查脚本**：运行 `node tools/check-site.mjs`，自动检查双语链接隔离、失效锚点、缺失资源、单 CSS 引用，以及 1440px / 390px 下的横向溢出与 console/404 错误。
 
@@ -86,5 +86,5 @@ node tools/check-site.mjs
 
 - 认证适用范围与当前有效性应以正式证书为准。
 - 产品阻值、功率、尺寸、包装与交付条件应以双方确认的规格书为准。
-- 询价表单通过根目录 `rfq.php` 由 Hostinger PHP 的 `mail()` 发往 `szxyhx@163.com`，并设置客户邮箱为 Reply-To；接口异常时前端自动降级为邮件客户端 + 复制询价摘要。上线前请确认 `no-reply@hx-ohm.com` 发信权限与 Hostinger 邮件配置。
+- 询价表单通过根目录 `rfq.php` 由 Hostinger PHP 的 `mail()` 发往 `sales@hx-ohm.com`，并设置客户邮箱为 Reply-To；接口异常时前端自动降级为邮件客户端 + 复制询价摘要。上线前请确认 `no-reply@hx-ohm.com` 发信权限与 Hostinger 邮件配置。
 - 生产经营地址采用 2025 年公开产品规格书信息；正式发布前建议由公司再次确认到访接待地址。

@@ -214,3 +214,11 @@ The user reported a huge empty area in the "型号命名与订购编码规则 / 
 Fix: added `.fx-pn-decoder > .fx-pn-builder { grid-column: 1 / -1; }` in `assets/css/flagship.css`. The builder now occupies a full-width row under the five segment cards. Because CSS and `flagship.js` changed in the earlier fixes, cache-busting versions were also unified and bumped across all 477 HTML files: CSS to `v=33`, JS to `v=15`; `tools/build-locales.mjs` `CSS_VER`/`JS_VER` updated to 33/15.
 
 Evidence: before/after 1440px headless screenshots of `products/knp.html`; after the fix the five cards are normal height and the builder is a compact full-width panel below. `node tools/check-site.mjs` passes **8221 checks, 0 failures**. Details: `reports/knp-builder-layout-fix.md`.
+
+### F1.7 RFQ mailbox correction (2026-12-27)
+
+User clarified that RFQ messages should go to the hx-ohm enterprise mailbox, not the old 163 address. `rfq.php` was still sending to `szxyhx@163.com`, and the same old address was present in mailto fallbacks, agent tools, terms, README and 6 client i18n dictionaries.
+
+Changed all 25 occurrences across 13 files to the site's published enterprise address **`sales@hx-ohm.com`**. `dig MX hx-ohm.com` returns `mx1.hostinger.com` / `mx2.hostinger.com`, so the domain has Hostinger mail routing. No database or message archive exists: old submissions (if any were delivered) remain only in the old 163 mailbox; new submissions after Hostinger deploys this change go to `sales@hx-ohm.com`.
+
+Verification: no `szxyhx@163.com` remains in the repo (outside `.git`); JS syntax checks pass; `node tools/check-site.mjs` remains **8221 checks, 0 failures**. PHP CLI is not installed locally, so `php -l` could not be run; the PHP edits were string-only recipient/comment changes. Check log: `reports/rfq-mailbox-check.log`.

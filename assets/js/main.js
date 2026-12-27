@@ -237,7 +237,7 @@
             </dl>
             <div class="dialog-actions">
               <a class="button button-primary" href="contact.html?product=${encodeURIComponent(product.id)}#inquiry">获取样品与报价${arrowIcon}</a>
-              <a class="button button-quiet" href="mailto:szxyhx@163.com?subject=${encodeURIComponent(`产品咨询：${product.name}`)}">咨询工程师</a>
+              <a class="button button-quiet" href="mailto:sales@hx-ohm.com?subject=${encodeURIComponent(`产品咨询：${product.name}`)}">咨询工程师</a>
             </div>
             <p class="fine-print">页面参数为常用信息示例；量产规格、认证范围及交付条件请以双方确认文件为准。</p>
           </div>
@@ -335,7 +335,7 @@
       } catch (error) {
         // The mailto link still works if clipboard access is denied.
       }
-      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:sales@hx-ohm.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
 
     form.addEventListener("submit", async (event) => {

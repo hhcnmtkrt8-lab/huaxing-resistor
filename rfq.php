@@ -4,7 +4,7 @@ declare(strict_types=1);
 /**
  * Xianyang Huaxing — lightweight website RFQ endpoint.
  * Accepts JSON POST from the homepage/contact forms, validates it, and sends
- * a plain-text quotation request to szxyhx@163.com with the buyer as Reply-To.
+ * a plain-text quotation request to sales@hx-ohm.com with the buyer as Reply-To.
  */
 
 header('Content-Type: application/json; charset=utf-8');
@@ -113,7 +113,7 @@ $headers = [
 ];
 
 $sent = @mail(
-    'szxyhx@163.com',
+    'sales@hx-ohm.com',
     $subject,
     $body,
     implode("\r\n", $headers),

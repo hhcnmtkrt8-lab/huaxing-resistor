@@ -317,7 +317,7 @@
       } catch (error) {
         // The mailto link remains available if clipboard access is denied.
       }
-      window.location.href = `mailto:szxyhx@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:sales@hx-ohm.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
 
     form.addEventListener("submit", async (event) => {
