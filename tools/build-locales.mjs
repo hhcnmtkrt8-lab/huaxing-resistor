@@ -35,8 +35,8 @@ import { V25_NAV, COMPARISONS, GLOSSARY_TERMS, E24_VALUES, E96_VALUES, WATTAGE_S
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://hx-ohm.com";
-const CSS_VER = "32";
-const JS_VER = "14";
+const CSS_VER = "33";
+const JS_VER = "15";
 const MAIN_JS_VER = "10";
 const OG_VER = "20261223";
 const DATE_MODIFIED = "2026-12-26";

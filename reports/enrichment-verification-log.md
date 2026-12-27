@@ -206,3 +206,11 @@ A second re-check after the user still saw seven-series copy found why the websi
   - `https://hx-ohm.com/assets/i18n/vi.js` → `Tám dòng điện trở.`, `8 dòng sản phẩm`, `Bộ chọn kỹ thuật 8 dòng`;
   - live `index.html` selector rows = 8; live `ar/technical-data.html` series IDs = 8; live `ar/technical/spec-matrix.html` family links = 8; live `ar/products.html` product cards = 8; live `ar/contact.html` has `highVoltage`.
 - The local check after the Vietnamese edit remains **8221 checks, 0 failures**; `reports/eight-series-completeness-check.log` was refreshed.
+
+### F1.6 KNP part-number builder layout fix (2026-12-27)
+
+The user reported a huge empty area in the "型号命名与订购编码规则 / 交互式标准料号生成器" block on `products/knp.html`. Cause: `.fx-pn-builder` is generated **inside** `.fx-pn-decoder`, which is a CSS grid with `repeat(auto-fit, minmax(168px, 1fr))`. The builder became a sixth grid item in one narrow column; its controls collapsed vertically, making the whole grid row very tall and stretching the five decoder cards. It was not missing text or a JS failure. The same structure affects all 81 product-detail builder blocks (9 series × 9 languages).
+
+Fix: added `.fx-pn-decoder > .fx-pn-builder { grid-column: 1 / -1; }` in `assets/css/flagship.css`. The builder now occupies a full-width row under the five segment cards. Because CSS and `flagship.js` changed in the earlier fixes, cache-busting versions were also unified and bumped across all 477 HTML files: CSS to `v=33`, JS to `v=15`; `tools/build-locales.mjs` `CSS_VER`/`JS_VER` updated to 33/15.
+
+Evidence: before/after 1440px headless screenshots of `products/knp.html`; after the fix the five cards are normal height and the builder is a compact full-width panel below. `node tools/check-site.mjs` passes **8221 checks, 0 failures**. Details: `reports/knp-builder-layout-fix.md`.

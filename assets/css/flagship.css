@@ -4310,6 +4310,11 @@ html[dir="rtl"] .fx-page-lede {
   border-color: var(--copper);
   color: #fff;
 }
+/* The builder is generated inside the decoder grid; span the full row so it
+   neither squeezes into the last column nor stretches the five segment cards. */
+.fx-pn-decoder > .fx-pn-builder {
+  grid-column: 1 / -1;
+}
 .fx-pn-builder {
   margin: 28px 0;
   padding: 22px 24px;
