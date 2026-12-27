@@ -695,3 +695,85 @@
     initV34Editorial();
   }
 })();
+
+// v36 Interactive Lead-Forming Mold Checker + TCO & Lead-Time Savings Calculator (CSP-compliant)
+(function () {
+  function initV36Tools() {
+    // 1. Lead-Forming Mold Checker
+    var moldBox = document.getElementById('hx-mold-checker');
+    if (moldBox) {
+      var selType = moldBox.querySelector('[data-mc="type"]');
+      var selPitch = moldBox.querySelector('[data-mc="pitch"]');
+      var selSeries = moldBox.querySelector('[data-mc="series"]');
+      var badge = moldBox.querySelector('[data-mc-badge]');
+      var specOut = moldBox.querySelector('[data-mc-spec]');
+      var rfqLink = moldBox.querySelector('[data-mc-rfq]');
+
+      function updateMold() {
+        var t = selType ? selType.value : 'M';
+        var p = selPitch ? selPitch.value : '15.0';
+        var s = selSeries ? selSeries.value : 'KNP';
+        var readyPitches = { M: ['12.5', '15.0', '20.0', '22.5'], F: ['5.0', '7.5'], FK: ['5.0', '7.5'], FBT: ['5.0'], SLEEVE: ['12.5', '15.0', '20.0', '22.5', '5.0', '7.5'] };
+        var isReady = (readyPitches[t] || []).indexOf(p) !== -1;
+        if (badge) {
+          badge.textContent = isReady
+            ? '✓ Ready Mold In Stock — USD 0 Tooling Fee · 3–5 Days Sample'
+            : '⚡ Custom Pitch — Fast In-House Jig Adjustment (5–7 Days Sample)';
+          badge.style.background = isReady ? '#059669' : '#d97706';
+        }
+        var summary = s + ' · ' + t + '-Form · Pitch ' + p + 'mm (±0.5mm)';
+        if (specOut) specOut.textContent = summary;
+        if (rfqLink) {
+          var base = rfqLink.getAttribute('data-base-href') || '../contact-us.html';
+          rfqLink.setAttribute('href', base + '?forming=' + encodeURIComponent(summary));
+        }
+      }
+      [selType, selPitch, selSeries].forEach(function (el) { if (el) el.addEventListener('change', updateMold); });
+      updateMold();
+    }
+
+    // 2. TCO & Lead-Time Savings Calculator
+    var tcoBox = document.getElementById('hx-tco-calc');
+    if (tcoBox) {
+      var selRef = tcoBox.querySelector('[data-tco="ref"]');
+      var inpQty = tcoBox.querySelector('[data-tco="qty"]');
+      var inpPrice = tcoBox.querySelector('[data-tco="price"]');
+      var outSave = tcoBox.querySelector('[data-tco-save]');
+      var outPct = tcoBox.querySelector('[data-tco-pct]');
+      var outWeeks = tcoBox.querySelector('[data-tco-weeks]');
+      var outEq = tcoBox.querySelector('[data-tco-eq]');
+
+      var PRESETS = {
+        vr37: { eq: 'Huaxing RI40 / MG (5000V / 10kV)', disc: 0.42, weeks: '14–22 Wks Faster', defPrice: 0.28 },
+        mox: { eq: 'Huaxing RI40 / MG (10kV Surge)', disc: 0.48, weeks: '14–20 Wks Faster', defPrice: 0.85 },
+        sqp: { eq: 'Huaxing CR-L / CR-M (1W–40W)', disc: 0.35, weeks: '8–14 Wks Faster', defPrice: 0.32 },
+        swm: { eq: 'Huaxing RXM UL 1412 MELF', disc: 0.38, weeks: '8–12 Wks Faster', defPrice: 0.18 },
+        knp: { eq: 'Huaxing KNP / RX21 (UL Wirewound)', disc: 0.32, weeks: '8–14 Wks Faster', defPrice: 0.12 },
+        ns: { eq: 'Huaxing NKNP (Ayrton-Perry)', disc: 0.45, weeks: '12–18 Wks Faster', defPrice: 0.55 }
+      };
+
+      function updateTCO(resetPrice) {
+        var key = selRef ? selRef.value : 'vr37';
+        var p = PRESETS[key] || PRESETS.vr37;
+        if (resetPrice && inpPrice) inpPrice.value = p.defPrice.toFixed(2);
+        var qty = Math.max(1000, parseFloat(inpQty ? inpQty.value : '100000') || 100000);
+        var unit = Math.max(0.01, parseFloat(inpPrice ? inpPrice.value : p.defPrice) || p.defPrice);
+        var annualSave = Math.round(qty * unit * p.disc);
+        if (outSave) outSave.textContent = '$' + annualSave.toLocaleString('en-US') + ' / yr';
+        if (outPct) outPct.textContent = Math.round(p.disc * 100) + '% Est. Savings';
+        if (outWeeks) outWeeks.textContent = p.weeks;
+        if (outEq) outEq.textContent = p.eq;
+      }
+
+      if (selRef) selRef.addEventListener('change', function () { updateTCO(true); });
+      if (inpQty) inpQty.addEventListener('input', function () { updateTCO(false); });
+      if (inpPrice) inpPrice.addEventListener('input', function () { updateTCO(false); });
+      updateTCO(true);
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initV36Tools);
+  } else {
+    initV36Tools();
+  }
+})();

@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-27",
+  "founded": 2006,
+  "years_experience": 21,
+  "factory_address": "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
+  "phone": "+86-757-27783601",
+  "email": "sales@hx-ohm.com",
+  "platform_endorsement": "Core Direct Supplier to LCSC",
+  "equipment_total": "219+ machines + 8 fully automated lines",
+  "lab_categories": 10,
+  "max_surge_generator_kv": 10,
+  "certifications": {
+    "iso": "ISO 9001 (since 2008)",
+    "ul": "UL Wirewound & UL 1412 Flameproof",
+    "cqc": [
+      "CQC23001411224",
+      "CQC23001411226",
+      "CQC23001411228"
+    ],
+    "rohs": "SGS RoHS 2.0 (2011/65/EU & 2015/863)",
+    "reach": "REACH SVHC 211+ (<0.1% w/w)"
+  },
+  "quality_kpis": {
+    "monthly_lot_rejection": "<0.5%",
+    "on_time_delivery": ">98%",
+    "solderability_storage_months": 12,
+    "coa_sorting": "100% 4-wire auto-sorted"
+  },
+  "sla_8d": {
+    "d1_d3_containment": "24 hours",
+    "d4_d5_lab_root_cause": "72 hours",
+    "d6_d8_closure": "7 working days"
+  },
+  "incoterms": [
+    "EXW",
+    "FOB Shenzhen",
+    "CIF",
+    "DDP"
+  ]
+}

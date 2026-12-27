@@ -67,7 +67,17 @@ const ROOT_PAGES = [
   "terms.html", "terms-zh.html",
   "404.html",
   "news.html",
-  "en/news.html"
+  "en/news.html",
+  "technical/lead-forming-mold-checker.html",
+  "en/technical/lead-forming-mold-checker.html",
+  "technical/tco-savings-calculator.html",
+  "en/technical/tco-savings-calculator.html",
+  "solutions/ul-1412-fusible-resistors.html",
+  "en/solutions/ul-1412-fusible-resistors.html",
+  "solutions/iec-61000-4-5-surge-resistors.html",
+  "en/solutions/iec-61000-4-5-surge-resistors.html",
+  "solutions/iec-62368-1-bleeder-resistors.html",
+  "en/solutions/iec-62368-1-bleeder-resistors.html"
 ];
 
 const PRODUCT_PAGES = [

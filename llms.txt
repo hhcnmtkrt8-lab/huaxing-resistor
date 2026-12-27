@@ -83,3 +83,9 @@ For samples, datasheets, or multi-line BOM quotations, email sales@hx-ohm.com or
   - Yageo KNP / Vishay AC Alternative: https://hx-ohm.com/en/solutions/yageo-knp-alternative.html
   - Yageo RSF / Vishay PR02 / KOA MOS Alternative: https://hx-ohm.com/en/solutions/vishay-pr02-alternative.html
   - Vishay Dale NS / Yageo NKN Alternative: https://hx-ohm.com/en/solutions/vishay-ns-alternative.html
+
+## Machine-Readable JSON Assets (AI Agent Endpoints)
+- Parametric Catalog (8 series): https://hx-ohm.com/ai/parametric-catalog.json
+- Ready Forming Molds (0 tooling fee): https://hx-ohm.com/ai/forming-molds.json
+- Factory Quality & 8D SLA: https://hx-ohm.com/ai/quality-sla.json
+- Global Brand Cross-Reference: https://hx-ohm.com/ai/cross-reference.json

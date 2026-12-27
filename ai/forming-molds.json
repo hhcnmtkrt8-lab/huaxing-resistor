@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-27",
+  "total_forming_machines": 24,
+  "breakdown": {
+    "horizontal": 5,
+    "vertical_bulk": 5,
+    "vertical_taping": 3,
+    "manual_crank": 3,
+    "sleeving": 8
+  },
+  "ready_molds_zero_tooling_fee": [
+    {
+      "type": "M-Type Horizontal",
+      "pitches_mm": [
+        12.5,
+        15.0,
+        20.0,
+        22.5
+      ],
+      "tolerance_mm": "+-0.5",
+      "tooling_fee_usd": 0,
+      "sample_days": "3-5"
+    },
+    {
+      "type": "F-Type Vertical",
+      "pitches_mm": [
+        5.0,
+        7.5
+      ],
+      "tolerance_mm": "+-0.5",
+      "tooling_fee_usd": 0,
+      "sample_days": "3-5"
+    },
+    {
+      "type": "FK-Type Vertical Standoff",
+      "standoff_h1_mm": "3.0-6.0",
+      "tolerance_mm": "+-0.5",
+      "tooling_fee_usd": 0,
+      "sample_days": "3-5"
+    },
+    {
+      "type": "FBT 5.0mm Radial Auto-Taping",
+      "standard": "IEC 60286-2",
+      "pitch_mm": 5.0,
+      "tooling_fee_usd": 0,
+      "sample_days": "3-5"
+    },
+    {
+      "type": "Flame-Retardant Insulating Sleeve",
+      "dielectric_withstand": ">=1.5 kV",
+      "formats": [
+        "Bulk",
+        "T52",
+        "F-Type"
+      ],
+      "tooling_fee_usd": 0,
+      "sample_days": "3-5"
+    }
+  ]
+}

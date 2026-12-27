@@ -1,0 +1,142 @@
+{
+  "updated": "2026-12-27",
+  "manufacturer": "Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. / Foshan Huaxin Electronics Co., Ltd.",
+  "series": [
+    {
+      "code": "CF/RT",
+      "type": "Carbon Film",
+      "power_w": "0.125-5",
+      "resistance": "1ohm-10Mohm",
+      "tolerance": "+-2%/+-5%",
+      "max_working_v": "200V-750V",
+      "temp_c": "-55 to +125",
+      "certs": [
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "1-2"
+    },
+    {
+      "code": "MF/RJ",
+      "type": "Metal Film",
+      "power_w": "0.125-3",
+      "resistance": "1ohm-1Mohm",
+      "tolerance": "+-0.5%/+-1%",
+      "tcr_ppm": "+-100",
+      "max_working_v": "200V-500V",
+      "temp_c": "-55 to +125",
+      "packaging": [
+        "T52",
+        "T63",
+        "FBT 5.0mm",
+        "Bulk"
+      ],
+      "certs": [
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "1-2"
+    },
+    {
+      "code": "MOF/RY",
+      "type": "Metal Oxide Film",
+      "power_w": "0.25-5 (WS)",
+      "resistance": "0.1ohm-560kohm",
+      "tolerance": "+-2%/+-5%",
+      "tcr_ppm": "+-350",
+      "max_working_v": "250V-750V",
+      "temp_c": "-55 to +235",
+      "flameproof": true,
+      "certs": [
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "2-3"
+    },
+    {
+      "code": "RI40/MG",
+      "type": "High-Voltage Metal Glaze",
+      "power_w": "0.25-5",
+      "resistance": "10kohm-1000Mohm",
+      "tolerance": "+-1%/+-2%/+-5%",
+      "max_working_v": "1600V-5000V",
+      "max_surge_kv": "10 kV (1.2/50us)",
+      "certs": [
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "2-3"
+    },
+    {
+      "code": "KNP/RX21",
+      "type": "Flameproof Wirewound",
+      "power_w": "0.25-5 (WS)",
+      "resistance": "0.1ohm-2.2kohm",
+      "tolerance": "+-2%/+-5%",
+      "dielectric_v": "350V-500V",
+      "temp_c": "-55 to +275",
+      "fusing_option": true,
+      "certs": [
+        "UL",
+        "CQC",
+        "ISO 9001",
+        "RoHS 2.0"
+      ],
+      "lead_time_weeks": "2-3"
+    },
+    {
+      "code": "NKNP",
+      "type": "Non-Inductive Wirewound (Ayrton-Perry)",
+      "power_w": "0.5-5 (5WS)",
+      "resistance": "0.1ohm-43ohm",
+      "tolerance": "+-5%",
+      "dielectric_v": "350V-500V",
+      "certs": [
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "2-3"
+    },
+    {
+      "code": "RXM",
+      "type": "Dual-Cap SMD Wirewound MELF",
+      "packages": [
+        "0207",
+        "0309",
+        "0410",
+        "0411"
+      ],
+      "power_w": "0.25-3WSS",
+      "resistance": "1ohm-100ohm",
+      "tolerance": "+-1%/+-2%/+-5%",
+      "temp_c": "-55 to +275",
+      "surge_kv": "1kV-2kV+ (1.2/50us)",
+      "certs": [
+        "UL 1412",
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "2-3"
+    },
+    {
+      "code": "CR-L/CR-M",
+      "type": "Ceramic Cement Power",
+      "power_w": "Axial 1-40W / Vertical 2-10W",
+      "resistance": "0.1ohm-56kohm+",
+      "tolerance": "+-5%/+-10%",
+      "derating_ambient_c": "70C (1-10W) / 25C (15W+)",
+      "certs": [
+        "ISO 9001",
+        "RoHS 2.0",
+        "REACH"
+      ],
+      "lead_time_weeks": "2-3"
+    }
+  ]
+}
