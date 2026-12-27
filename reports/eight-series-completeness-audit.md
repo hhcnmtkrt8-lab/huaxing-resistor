@@ -25,12 +25,14 @@ The follow-up below fixes the eight-series structural surfaces. The current full
 | 8 | Arabic homepage H2 and technical-data H1 still said **7** (`7 سلاسل رئيسية`, `سبع عائلات`). The old regex only caught `السلاسل السبع`. | Replaced with `8 سلاسل رئيسية` / `ثماني عائلات` in pages and `tools/i18n-data/ar.mjs`; added guard patterns for both Arabic forms. |
 | 9 | The old guard's regex only checked for a few "7 series" spellings and never counted rows. It reported "0 7-Series hits" while the selector tables still had seven rows. | Added **Rule 5** to `tools/check-site.mjs`: 9 home selectors must have 8 rows and RI40; 9 technical-data tables must have 8 series IDs; 9 spec matrices must have 8 family links; 9 product hubs must have 8 cards; all 18 forms must have `value="highVoltage"`. |
 | 10 | Incidental address-consistency leftovers: English technical-data called the production equipment "our Shenzhen facility", the English homepage image alt said "Shenzhen factory floor", and the zh/en technical-data production paragraph spoke of "four families". | Corrected to Shunde/Foshan production base wording and the eight-family list. |
+| 11 | Hidden dynamic Vietnamese strings in `assets/i18n/vi.js` still said seven: `Bảy dòng điện trở.`, `7 dòng sản phẩm`, and `Bộ chọn kỹ thuật 7 dòng`. These were not in HTML and the prior language-word scan did not include Vietnamese. | Changed to `Tám dòng điện trở.`, `8 dòng sản phẩm`, and `Bộ chọn kỹ thuật 8 dòng`; added `bảy dòng` and `7 dòng` patterns to the guard. |
 
 ## Additional corrections recorded
 
 - The quality/certification and About phrasing changes did not create new certificate numbers or coverage claims; they reuse the existing `ai/faq.json` statement that all series comply with RoHS 2.0 and REACH SVHC.
 - Scope totals remain: **477 HTML / 476 sitemap URLs / 9 languages**, no new pages, no new URLs.
 - The legacy `55%` / `99.94%` FBT claims remain outside this follow-up in the homepage/case-study layers (20 files). They were not part of this series-count correction.
+- A live check of `https://hx-ohm.com/ar/index.html` still returned the old `7 سلاسل رئيسية`, and the live `assets/i18n/vi.js` still had the three seven-line strings. The local repo was **ahead of `origin/main` by three commits**, so Hostinger had not received the Batch 0/1/1-fix changes. This was the main reason the website still looked wrong after the local edits.
 
 ## Verification
 

@@ -253,7 +253,9 @@ const BATCH0_SEVEN_SERIES = [
   /(?<!\d)7\s*سلاسل/,
   /\bseven\s+(?:core\s+)?(?:resistor\s+)?(?:families|series)\b/i,
   /\b(?:siete|sete|sept)\s+(?:familias|famílias|familles|séries|series)\b/i,
-  /(?<![А-Яа-яЁё])(?:семь|семи)\s+сери(?:й|я|ям)/i
+  /(?<![А-Яа-яЁё])(?:семь|семи)\s+сери(?:й|я|ям)/i,
+  /\bbảy\s+dòng/i,
+  /(?<![0-9])7\s+dòng(?:\s+sản phẩm)?/i
 ];
 
 function batch0SiteFiles() {
