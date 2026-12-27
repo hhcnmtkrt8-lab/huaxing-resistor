@@ -50,7 +50,11 @@ const EXTRA_SUBPAGES = [
   "solutions/wholesale-distributors.html",
   "solutions/vishay-vr-alternative.html",
   "solutions/yageo-sqp-alternative.html",
-  "solutions/firstohm-swm-alternative.html"
+  "solutions/firstohm-swm-alternative.html",
+  "solutions/yageo-knp-alternative.html",
+  "solutions/vishay-pr02-alternative.html",
+  "solutions/vishay-ns-alternative.html",
+  "solutions/cross-reference.html"
 ];
 
 const ROOT_PAGES = [

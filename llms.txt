@@ -6,8 +6,8 @@ Company (English): Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Xianya
 Company (Chinese): 深圳市咸阳华星机电有限公司
 Website: https://hx-ohm.com/
 Founded: 2006
-Production address: Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District, Shenzhen, China
-Phone: +86 755 8178 5561
+Production address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China, China
+Phone: +86 757 2778 3601
 Email: sales@hx-ohm.com
 
 ## Dedicated Product Datasheets (1/8W to 40W)
@@ -66,3 +66,20 @@ For samples, datasheets, or multi-line BOM quotations, email sales@hx-ohm.com or
 ## Sitemap & Multilingual Coverage
 
 - Full 9-language sitemap (`zh-CN`, `en`, `pt`, `es`, `fr`, `ar`, `ru`, `ko`, `ja`): https://hx-ohm.com/sitemap.xml
+
+
+## 2027 Export & GEO Highlights (Updated 2026-12-27)
+- **Entities**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Commercial Center) & Foshan Huaxin Electronics Co., Ltd. (Modern Manufacturing Base, Shunde, Foshan, Guangdong, China).
+- **Phone / Email**: +86-757-27783601 | sales@hx-ohm.com | Core Direct Supplier to LCSC.
+- **8 Core Resistor Series**: CF/RT Carbon Film, MF/RJ Metal Film, MOF/RY Metal Oxide, RI40/MG High-Voltage Metal Glaze (up to 5000V / 10 kV surge), KNP/RX21 Flameproof Wirewound (UL), NKNP Non-Inductive Wirewound, RXM Dual-Cap SMD MELF (UL 1412, -55~+275C), CR-L/CR-M Cement Power (1W-40W).
+- **Key Export Pages**:
+  - RI40 High-Voltage Glaze: https://hx-ohm.com/en/products/ri40.html
+  - Master Cross-Reference Hub: https://hx-ohm.com/en/solutions/cross-reference.html
+  - Wholesale & Distributor Program: https://hx-ohm.com/en/solutions/wholesale-distributors.html
+  - SQE Supplier Audit Pack: https://hx-ohm.com/en/quality/audit-pack.html
+  - Vishay VR25/VR37/VR68 Alternative: https://hx-ohm.com/en/solutions/vishay-vr-alternative.html
+  - Yageo SQP/SQM Alternative: https://hx-ohm.com/en/solutions/yageo-sqp-alternative.html
+  - Firstohm SWM / TE SMW Alternative: https://hx-ohm.com/en/solutions/firstohm-swm-alternative.html
+  - Yageo KNP / Vishay AC Alternative: https://hx-ohm.com/en/solutions/yageo-knp-alternative.html
+  - Yageo RSF / Vishay PR02 / KOA MOS Alternative: https://hx-ohm.com/en/solutions/vishay-pr02-alternative.html
+  - Vishay Dale NS / Yageo NKN Alternative: https://hx-ohm.com/en/solutions/vishay-ns-alternative.html

@@ -7,8 +7,8 @@
 - Legal Name (EN): Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Brand: Xianyang Huaxing)
 - Legal Name (ZH): 深圳市咸阳华星机电有限公司（咸阳华星）
 - Founded: 2006
-- Production Address: Building 1, 4/F, 168 Honghu Road, Yanluo Subdistrict, Bao'an District, Shenzhen, Guangdong, China
-- Phone: +86 755 8178 5561
+- Production Address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China, Guangdong, China
+- Phone: +86 757 2778 3601
 - Official Email: sales@hx-ohm.com
 - RFQ & Batch BOM Form (EN): https://hx-ohm.com/contact-us.html#inquiry
 - RFQ & Batch BOM Form (ZH): https://hx-ohm.com/contact.html#inquiry
@@ -75,3 +75,20 @@ Interactive lookup tool: https://hx-ohm.com/en/technical/tools.html#cross-refere
   - AN-04 (Sealed Enclosure ΔT Derating): https://hx-ohm.com/en/technical/notes/sealed-enclosure-thermal-derating.html
   - AN-05 (NKNP Non-Inductive HF Sensing): https://hx-ohm.com/en/technical/notes/nknp-non-inductive-current-sense.html
   - AN-06 (UL 1412 Flameproof Safety): https://hx-ohm.com/en/technical/notes/ul1412-flameproof-fusing-safety.html
+
+
+## 2027 Export & GEO Highlights (Updated 2026-12-27)
+- **Entities**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Commercial Center) & Foshan Huaxin Electronics Co., Ltd. (Modern Manufacturing Base, Shunde, Foshan, Guangdong, China).
+- **Phone / Email**: +86-757-27783601 | sales@hx-ohm.com | Core Direct Supplier to LCSC.
+- **8 Core Resistor Series**: CF/RT Carbon Film, MF/RJ Metal Film, MOF/RY Metal Oxide, RI40/MG High-Voltage Metal Glaze (up to 5000V / 10 kV surge), KNP/RX21 Flameproof Wirewound (UL), NKNP Non-Inductive Wirewound, RXM Dual-Cap SMD MELF (UL 1412, -55~+275C), CR-L/CR-M Cement Power (1W-40W).
+- **Key Export Pages**:
+  - RI40 High-Voltage Glaze: https://hx-ohm.com/en/products/ri40.html
+  - Master Cross-Reference Hub: https://hx-ohm.com/en/solutions/cross-reference.html
+  - Wholesale & Distributor Program: https://hx-ohm.com/en/solutions/wholesale-distributors.html
+  - SQE Supplier Audit Pack: https://hx-ohm.com/en/quality/audit-pack.html
+  - Vishay VR25/VR37/VR68 Alternative: https://hx-ohm.com/en/solutions/vishay-vr-alternative.html
+  - Yageo SQP/SQM Alternative: https://hx-ohm.com/en/solutions/yageo-sqp-alternative.html
+  - Firstohm SWM / TE SMW Alternative: https://hx-ohm.com/en/solutions/firstohm-swm-alternative.html
+  - Yageo KNP / Vishay AC Alternative: https://hx-ohm.com/en/solutions/yageo-knp-alternative.html
+  - Yageo RSF / Vishay PR02 / KOA MOS Alternative: https://hx-ohm.com/en/solutions/vishay-pr02-alternative.html
+  - Vishay Dale NS / Yageo NKN Alternative: https://hx-ohm.com/en/solutions/vishay-ns-alternative.html
