@@ -617,3 +617,81 @@
     initV30Tools();
   }
 })();
+
+// v34 News Hub Filter + Reading Progress Bar + Interactive Animated Charts (CSP-compliant)
+(function () {
+  function initV34Editorial() {
+    // 1. News Hub category filter
+    var btns = document.querySelectorAll('.hx-news-filter-btn');
+    var cards = document.querySelectorAll('.hx-news-grid .hx-post-card');
+    if (btns.length && cards.length) {
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = b.getAttribute('data-filter');
+          btns.forEach(function (x) { x.classList.toggle('is-active', x === b); });
+          cards.forEach(function (c) {
+            c.style.display = (f === 'all' || c.getAttribute('data-cat') === f) ? '' : 'none';
+          });
+        });
+      });
+    }
+
+    // 2. Reading progress bar
+    if (document.querySelector('.hx-takeaway-box') || document.querySelector('.hx-chart-card')) {
+      var bar = document.createElement('div');
+      bar.className = 'hx-progress-bar';
+      document.body.appendChild(bar);
+      window.addEventListener('scroll', function () {
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+        bar.style.width = pct.toFixed(1) + '%';
+      }, { passive: true });
+    }
+
+    // 3. Interactive animated charts
+    var charts = document.querySelectorAll('.hx-chart-card');
+    if (!charts.length) return;
+    function anim(c) {
+      c.querySelectorAll('.hx-bar-fill').forEach(function (el) {
+        el.style.width = (el.getAttribute('data-pct') || '0') + '%';
+      });
+    }
+    charts.forEach(function (chart) {
+      var tabs = chart.querySelectorAll('.hx-chart-tab');
+      var panels = chart.querySelectorAll('.hx-bar-list[data-panel]');
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          var key = t.getAttribute('data-tab');
+          tabs.forEach(function (x) { x.classList.toggle('is-active', x === t); });
+          panels.forEach(function (p) {
+            var show = p.getAttribute('data-panel') === key;
+            p.style.display = show ? '' : 'none';
+            if (show) {
+              p.querySelectorAll('.hx-bar-fill').forEach(function (el) {
+                el.style.width = '0%';
+                requestAnimationFrame(function () {
+                  requestAnimationFrame(function () {
+                    el.style.width = (el.getAttribute('data-pct') || '0') + '%';
+                  });
+                });
+              });
+            }
+          });
+        });
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { anim(e.target); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      charts.forEach(function (c) { io.observe(c); });
+    } else {
+      charts.forEach(anim);
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initV34Editorial);
+  } else {
+    initV34Editorial();
+  }
+})();

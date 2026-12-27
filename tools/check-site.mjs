@@ -65,7 +65,9 @@ const ROOT_PAGES = [
   "about.html", "about-us.html",
   "contact.html", "contact-us.html",
   "terms.html", "terms-zh.html",
-  "404.html"
+  "404.html",
+  "news.html",
+  "en/news.html"
 ];
 
 const PRODUCT_PAGES = [
