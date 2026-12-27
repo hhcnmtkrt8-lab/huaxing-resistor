@@ -59,10 +59,10 @@ export default {
         filter: "film",
         img: "pillar-film-melf.webp",
         alt: "金属皮膜抵抗器およびMELF抵抗器",
-        metaL: "CF · MF · MOF · RXM",
+        metaL: "CF · MF · MOF · RI40 · RXM",
         metaR: "±1% — ±5%",
         title: "精密皮膜・円筒型MELF",
-        desc: "炭素皮膜、低雑音金属皮膜、耐熱酸化金属皮膜に加え、UL1412対応の両端キャップRXM MELFまで自動実装ラインに適合します。",
+        desc: "炭素皮膜、低雑音金属皮膜、耐熱酸化金属皮膜、高圧メタルグレーズに加え、UL1412対応の両端キャップRXM MELFまで自動実装ラインに適合します。",
         link: "該当シリーズを絞り込む"
       },
       {
@@ -151,6 +151,7 @@ export default {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "炭素皮膜抵抗器", construction: "炭素皮膜・アキシャル", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J)；+350〜−1000 ppm/°C", pack: "Tテーピング；B/Pバルク" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属皮膜抵抗器", construction: "精密金属皮膜・低雑音", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F)；±100 ppm/°C", pack: "Tテーピング；バルク；FBT垂直" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "酸化金属皮膜抵抗器", construction: "耐熱酸化皮膜・難燃塗装", power: "1/4W–5W（WS含む）", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J)；±350 ppm/°C", pack: "Tテーピング；B/Pバルク" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "高圧メタルグレーズ抵抗器", construction: "ピンク/グレーの高圧メタルグレーズ", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "T52/T63テーピング；B/Pバルク" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "難燃塗装巻線抵抗器", construction: "合金線巻線・難燃塗装", power: "1/4W–5W（WS含む）", resistance: "0.1Ω–2.2kΩ（電力別）", tol: "±2% (G) / ±5% (J)；±300 / ±500 ppm/°C", pack: "B/Pバルク；Tテーピング" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "無誘導巻線抵抗器", construction: "無誘導巻線・高周波パルス", power: "1/2W–5W（5WS含む）", resistance: "0.1Ω–43Ω（電力別）", tol: "±5% (J)；納入仕様書確認", pack: "Tテーピング；B/Pバルク" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "巻線MELF抵抗器（UL1412）", construction: "両端キャップ円筒MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "エンボスキャリアリール" },
@@ -174,6 +175,7 @@ export default {
       carbon: "炭素皮膜抵抗器（CF / RT）",
       metal: "金属皮膜抵抗器（MF / RJ）",
       oxide: "酸化金属皮膜抵抗器（MOF / RY）",
+      highVoltage: "高圧メタルグレーズ抵抗器 (RI40 / MG)",
       forming: "リードフォーミング・テーピング加工",
       highPower: "セメント・大電力抵抗器（CR）"
     },
@@ -339,7 +341,7 @@ export default {
       ["ISO 9001", "品質マネジメント体制", "2006年からISO 9001品質マネジメントシステムを運用し、工程管理と品質体制の継続的な改善を進めています。"],
       ["UL", "巻線抵抗器 安全認証", "2013年2月に巻線抵抗器製品で米国UL安全認証を取得しています。"],
       ["CQC", "CQC 製品認証", "CQC23001411224・11226・11228等の公開登録シリーズを案件ごとにご確認いただけます。"],
-      ["SGS", "RoHS / SVHC", "主要4系統の抵抗器について、RoHSおよびSVHCの環境分析を継続的に実施しています。"]
+      ["SGS", "RoHS / SVHC", "主要8シリーズの抵抗器について、RoHSおよびSVHCの環境分析を継続的に実施しています。"]
     ],
     rxmEyebrow: "RXM 外形寸法",
     rxmTitle: "RXMシリーズ 主要寸法・荷姿",

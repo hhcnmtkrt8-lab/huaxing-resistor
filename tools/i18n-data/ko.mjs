@@ -59,10 +59,10 @@ export default {
         filter: "film",
         img: "pillar-film-melf.webp",
         alt: "금속피막 및 MELF 저항기",
-        metaL: "CF · MF · MOF · RXM",
+        metaL: "CF · MF · MOF · RI40 · RXM",
         metaR: "±1% — ±5%",
         title: "정밀 피막 · 원통형 MELF",
-        desc: "탄소피막, 저잡음 금속피막, 내열 산화피막 및 UL1412 이중 캡 RXM MELF까지 자동 삽입·실장 라인에 폭넓게 대응합니다.",
+        desc: "탄소피막, 저잡음 금속피막, 내열 산화피막, 고압 메탈글레이즈 및 UL1412 이중 캡 RXM MELF까지 자동 삽입·실장 라인에 폭넓게 대응합니다.",
         link: "해당 사양 필터링"
       },
       {
@@ -151,6 +151,7 @@ export default {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "탄소피막 저항기", construction: "탄소피막, 축방향 리드", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 ~ −1000 ppm/°C", pack: "T 테이핑; B/P 벌크" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "금속피막 저항기", construction: "정밀 금속피막, 저잡음", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "T 테이핑; 벌크; FBT 수직" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "금속산화피막 저항기", construction: "내열 산화피막, 난연 도장", power: "1/4W–5W (WS 포함)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "T 테이핑; B/P 벌크" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "고압 메탈글레이즈 저항기", construction: "핑크/그레이 고압 메탈글레이즈", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "T52/T63 테이핑; B/P 벌크" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "난연 권선 저항기", construction: "합금선 권선, 난연 도장", power: "1/4W–5W (WS 포함)", resistance: "0.1Ω–2.2kΩ (전력별)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "B/P 벌크; T 테이핑" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "무유도 권선 저항기", construction: "무유도 권선, 고주파 펄스", power: "1/2W–5W (5WS 포함)", resistance: "0.1Ω–43Ω (전력별)", tol: "±5% (J); 승인원 기준", pack: "T 테이핑; B/P 벌크" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "권선형 MELF (UL1412)", construction: "이중 캡 원통형 MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "엠보스 캐리어 릴" },
@@ -174,6 +175,7 @@ export default {
       carbon: "탄소피막 저항기 (CF / RT)",
       metal: "금속피막 저항기 (MF / RJ)",
       oxide: "금속산화피막 저항기 (MOF / RY)",
+      highVoltage: "고압 메탈글레이즈 저항기 (RI40 / MG)",
       forming: "리드 포밍 및 테이핑 가공",
       highPower: "시멘트 · 대용량 저항기 (CR)"
     },
@@ -339,7 +341,7 @@ export default {
       ["ISO 9001", "품질경영시스템", "2006년부터 ISO 9001 품질경영시스템을 운영하며 공정 관리와 품질 체계를 지속적으로 고도화하고 있습니다."],
       ["UL", "권선 저항기 안전 인증", "2013년 2월 권선 저항기 제품군에 대해 미국 UL 안전 인증을 취득했습니다."],
       ["CQC", "CQC 제품 인증", "CQC23001411224, 11226, 11228 등 등록 시리즈 정보를 프로젝트별로 확인할 수 있습니다."],
-      ["SGS", "RoHS / SVHC", "4대 주력 저항기 제품군에 대해 RoHS 및 SVHC 친환경 시험을 정기적으로 수행합니다."]
+      ["SGS", "RoHS / SVHC", "8대 주력 저항기 제품군에 대해 RoHS 및 SVHC 친환경 시험을 정기적으로 수행합니다."]
     ],
     rxmEyebrow: "RXM 치수 기준",
     rxmTitle: "RXM 시리즈 주요 규격",

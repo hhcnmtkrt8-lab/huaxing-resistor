@@ -44,11 +44,11 @@ export const PRODUCT_META = {
   ri40: {
     code: "RI40 / MG",
     cat: "film",
-    img: "studio-smps-board.webp",
+    img: "studio-lab.webp",
     render: false,
     w: 1280,
     h: 720,
-    prodQuery: "oxide",
+    prodQuery: "highVoltage",
     diagram: null,
     badges: ["Max 5000V", "10 kV Surge", "10kΩ–1000MΩ", "Vishay VR37 Eq."],
     related: ["mof", "knp", "cr"]

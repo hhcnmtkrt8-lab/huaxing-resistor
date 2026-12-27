@@ -5,6 +5,7 @@
     "CF / RT": "carbon",
     "MF / RJ": "metal",
     "MOF / RY": "oxide",
+    "RI40 / MG": "highVoltage",
     "KNP / RX21": "wirewound",
     "NKNP": "nonInductive",
     "RXM": "rxm",

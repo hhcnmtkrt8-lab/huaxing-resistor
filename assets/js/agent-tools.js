@@ -15,6 +15,7 @@
     { id: "carbon", name: "Carbon film resistor", category: "film", summary: "Cost-efficient general-purpose resistor for volume production. Tape and reel." },
     { id: "metal", name: "Metal film resistor", category: "film", summary: "Stable temperature behavior and low noise for precision control, sensing and signal circuits." },
     { id: "oxide", name: "Metal oxide film resistor", category: "film", summary: "Heat-resistant, pulse-capable resistor for power, appliance and industrial electronics." },
+    { id: "highVoltage", name: "High-voltage metal glaze resistor", category: "film", summary: "High-voltage metal glaze resistor for bleeders, dividers and surge duty; RI40 / MG, 10kΩ–1000MΩ." },
     { id: "forming", name: "Lead forming and assembly", category: "custom", summary: "Project-specific lead bends, forming and taping for automated production lines." },
     { id: "highPower", name: "High-power resistor", category: "custom", summary: "Multiple body styles for power applications with demanding thermal loads." }
   ];
@@ -26,7 +27,7 @@
     location: "Shenzhen, Guangdong, China",
     productionAddress: "Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China",
     website: SITE,
-    capabilities: ["8 automated resistor lines", "4 core resistor families", "Custom lead forming, taping and packaging", "Engineering selection support", "Quality documentation on request"],
+    capabilities: ["8 automated resistor lines", "8 resistor series", "Custom lead forming, taping and packaging", "Engineering selection support", "Quality documentation on request"],
     quality: "Published quality information lists ISO 9001, UL, CQC and RoHS/SVHC compliance. Certificate scope and validity are confirmed per product and model before ordering.",
     workflow: ["Specify the application", "Confirm the construction", "Move from sample to volume"]
   };
@@ -100,7 +101,7 @@
           company: { type: "string", description: "Company name (optional)." },
           email: { type: "string", description: "Work email address." },
           country: { type: "string", description: "Country or region (optional)." },
-          product: { type: "string", enum: ["", "nonInductive", "wirewound", "rxm", "carbon", "metal", "oxide", "forming", "highPower"], description: "Product interest option value (optional)." },
+          product: { type: "string", enum: ["", "nonInductive", "wirewound", "rxm", "carbon", "metal", "oxide", "highVoltage", "forming", "highPower"], description: "Product interest option value (optional)." },
           quantity: { type: "string", description: "Estimated quantity (optional)." },
           message: { type: "string", description: "RFQ requirement: resistance, power, tolerance, dimensions, quantity and target date." }
         },

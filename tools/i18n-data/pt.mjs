@@ -59,10 +59,10 @@ export default {
         filter: "film",
         img: "pillar-film-melf.webp",
         alt: "Resistores de filme metálico e MELF",
-        metaL: "CF · MF · MOF · RXM",
+        metaL: "CF · MF · MOF · RI40 · RXM",
         metaR: "±1% — ±5%",
         title: "Filme de Precisão e MELF",
-        desc: "Filme de carbono, filme metálico de baixo ruído, óxido metálico resistente ao calor e RXM MELF de duas tampas (UL1412) para inserção automática.",
+        desc: "Filme de carbono, filme metálico de baixo ruído, óxido metálico resistente ao calor, vidro metálico de alta tensão e RXM MELF de duas tampas (UL1412) para inserção automática.",
         link: "Filtrar especificações"
       },
       {
@@ -151,6 +151,7 @@ export default {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Filme de Carbono", construction: "Filme de carbono, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 a −1000 ppm/°C", pack: "Fita T; caixa B/P" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "Filme Metálico", construction: "Filme metálico, baixo ruído", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "Fita T; B/P; FBT vertical" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Filme de Óxido Metálico", construction: "Óxido metálico, antichama", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "Fita T; caixa B/P" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "Resistência de vidro metálico de alta tensão", construction: "Vidro metálico de alta tensão, rosa/cinza", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "Fita T52/T63; B/P" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Fio Enrolado Antichama", construction: "Liga enrolada, verniz antichama", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–2,2kΩ (por potência)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "Caixa B/P; fita T" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Fio Enrolado Não Indutivo", construction: "Enrolamento não indutivo", power: "1/2W–5W (incl. 5WS)", resistance: "0,1Ω–43Ω (por potência)", tol: "±5% (J); conforme ficha", pack: "Fita T; caixa B/P" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "MELF de Fio (UL1412)", construction: "Cilíndrico MELF dupla tampa", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Fita embossada em carretel" },
@@ -174,6 +175,7 @@ export default {
       carbon: "Resistor de filme de carbono (CF / RT)",
       metal: "Resistor de filme metálico (MF / RJ)",
       oxide: "Resistor de óxido metálico (MOF / RY)",
+      highVoltage: "Resistência de vidro metálico de alta tensão (RI40 / MG)",
       forming: "Conformação de terminais e fita",
       highPower: "Resistor de cimento / alta potência (CR)"
     },
@@ -339,7 +341,7 @@ export default {
       ["ISO 9001", "Sistema de Gestão da Qualidade", "Sistema de gestão da qualidade ISO 9001 desde 2006, com aprimoramento contínuo dos controles de processo."],
       ["UL", "Segurança para Fio Enrolado", "Resistores de fio enrolado aprovados em certificação de segurança UL em fevereiro de 2013."],
       ["CQC", "Certificação de Produto CQC", "Registros públicos das séries CQC23001411224, 11226 e 11228 disponíveis para verificação por projeto."],
-      ["SGS", "RoHS / SVHC", "Ensaios ambientais periódicos de RoHS e SVHC para as quatro famílias principais de resistores."]
+      ["SGS", "RoHS / SVHC", "Ensaios ambientais periódicos de RoHS e SVHC para as oito famílias principais de resistores."]
     ],
     rxmEyebrow: "REFERÊNCIA DIMENSIONAL",
     rxmTitle: "Parâmetros principais da série RXM",

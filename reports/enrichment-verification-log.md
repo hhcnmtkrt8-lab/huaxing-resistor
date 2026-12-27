@@ -8,6 +8,7 @@ Scope locked: 477 HTML / 476 sitemap URLs / 9 languages / **0 new pages, 0 new U
 |---|---|---|
 | 0 | 真源统一 + 阻断项清零（仅内部参数/数据一致性，不扩写正文） | **DONE — awaiting user review** |
 | 1 | 12 安规/成型护城河页 | **DONE — awaiting user review** |
+| 1-fix | 八大系列口径复核与补齐（用户追问） | **DONE — awaiting user review** |
 | 2 | 9 组大牌替代页 | Not started |
 | 3 | 产品页内容充实 | Not started |
 | 4 | 指南 / SQE / 批发 / About | Not started |
@@ -150,3 +151,46 @@ All outbound citations left in the 12 pages returned HTTP 200, except the remove
 | New evidence IDs | No UL File No., certificate number, ISO number, SGS/report number or new measured result was invented. The only numeric additions are quoted standard/test conditions, existing Huaxing catalog limits (RI40 power/voltage table, internal ranges, tolerances) or clearly labelled illustrative RC arithmetic. |
 
 **Batch 1 status:** DONE — awaiting user review of the 12 pages and the source notes before starting Batch 2 (brand-alternative pages).
+
+## Batch 1 follow-up — 八大系列口径复核（2026-12-27）
+
+The user asked why the site still mixed "seven" and "eight" series wording. A full re-scan confirmed the canonical truth is still **8 fixed-resistor series**: CF/RT, MF/RJ, MOF/RY, RI40/MG, KNP/RX21, NKNP, RXM and CR-L/CR-M. `ai/summary.json` has exactly these eight `productFamilies`; `ai/parametric-catalog.json` has eight `series`. The old check did not prove this: it matched only some localized "7-series" phrases and never verified that eight-series tables actually contained eight rows. See the standalone audit at `reports/eight-series-completeness-audit.md`.
+
+### F1.1 Findings and fixes
+
+| Finding | Fix |
+|---|---|
+| All 9 homepages had a `#series-tbody` with **7 rows** while the filter said "All (8)"; RI40 was absent. | Added RI40 to all 9 selector tables and to `seriesRows` in `tools/build-locales.mjs` + all 7 locale data files. |
+| 7 locale technical-data tables had 7 rows. The zh/en RI40 rows were manual, without a detail link, `data-label`s or `fx-row-name`. | Rebuilt RI40 in all 9 technical-data tables in the same row structure as the other series. |
+| All 9 `technical/spec-matrix.html` main tables had **7 rows** under an 8-series title; metadata lists had only 7 codes. | Added RI40 to all 9 matrix tables; added RI40 to all 8-family metadata enumerations (49 occurrences across pages/source). |
+| 7 locale product hubs had **7 product cards** (zh/en hubs had 8). | Added the RI40 card to each of the 7 hubs; all 9 hubs now have 8 cards. Fixed both `seriesSlugs` arrays in `build-locales.mjs`. |
+| 18 inquiry forms had no RI40 option; the new RI40 quote buttons had no JS mapping; all 9 RI40 product pages sent `?product=oxide` (metal oxide) for their own quote links. | Added `highVoltage` to all 18 forms; changed the 9 quote links; added `RI40 / MG → highVoltage` to `assets/js/flagship.js`; added `highVoltage` to `assets/js/agent-tools.js` product/enum data. |
+| The homepage three-platform card listed `CF · MF · MOF · RXM` and its description omitted high-voltage glaze in all 9 languages. | Added RI40 to the film-platform token list and high-voltage glaze to the descriptions; added the missing dynamic `product.ri40.name` key and dynamic `fx.pillar2.desc` updates in `assets/i18n`. |
+| Old "four core families" phrasing remained in all quality/certification pages, `agent-tools.js`, and the zh/en technical-data production copy. The English About paragraph listed only 7 families. | Changed to eight-series wording or the complete eight-family list. The RoHS/SVHC claim is backed by the existing `ai/faq.json` statement that all series comply. Corrected "Shenzhen facility" / "Shenzhen factory floor" to the Shunde, Foshan production base in the two affected text/alt occurrences. |
+| Arabic homepage H2 and technical-data H1 still said **7** (`7 سلاسل رئيسية`, `سبع عائلات`). | Changed to `8 سلاسل رئيسية` / `ثماني عائلات` in both pages and `tools/i18n-data/ar.mjs`; added guard patterns for both Arabic forms. |
+
+### F1.2 Guard added
+
+`tools/check-site.mjs` now has **Rule 5** (in addition to the expanded seven-series regexes):
+
+- 9 home selectors: exactly 8 `<tr>` rows in `#series-tbody` and RI40 present;
+- 9 technical-data pages: 8 distinct `id="series-*"` rows;
+- 9 spec matrices: 8 `fx-series-link` family links and RI40 present;
+- 9 product hubs: 8 product cards and an RI40 product link;
+- all pages with `#global-product`: a `value="highVoltage"` option.
+
+The previous guard reported 0 seven-series hits while the selector tables still had seven rows; this structural check closes that blind spot. The new Rule 5 adds one assertion, so the pass count moves from 8220 to **8221**.
+
+### F1.3 Verification
+
+Command: `node tools/check-site.mjs` → `reports/eight-series-completeness-check.log`:
+
+- Static: 477 pages; Batch 0 guards: 477 HTML, 147 builders, 0 legacy-address hits, 0 7-Series hits, 0 locality errors.
+- Browser 1440px and 390px: 477 pages each.
+- **8221 checks, 0 failures.**
+
+Post-fix structure counts: 9/9 home selectors = 8 rows; 9/9 technical-data = 8 IDs; 9/9 spec matrices = 8 family links; 9/9 product hubs = 8 cards; 18/18 forms = `highVoltage`. Page counts remain 477 HTML / 476 sitemap URLs; no new page/URL.
+
+### F1.4 Boundary
+
+The broad scan still finds 60 pages whose copy mentions at least six of the old seven series codes but not RI40. Those were checked and are selective contexts, not "all eight series" lists: solution BOM subsets, chosen comparison topics, the derating calculator/table (families with published validated derating endpoints only), a counter cross-reference table, local product FAQ comparisons. I did not force RI40 into those metric-driven selective tables; that would need source-backed RI40 data and a separate editorial decision. The remaining legacy `55%` / `99.94%` FBT text outside Batch 1 is still recorded in §1.5 and not part of this correction.

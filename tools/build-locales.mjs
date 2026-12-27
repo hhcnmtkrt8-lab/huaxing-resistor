@@ -83,8 +83,8 @@ for (const slug of PRODUCT_SLUGS) {
 
 const SUBPAGE_LEDES = {
   "tech-matrix": {
-    zh: "系统对照华星 8 大固定电阻系列（CF、MF、MOF、KNP、NKNP、RXM、CR）的功率分档、阻值范围、精度温漂与 IEC 60062 色环编码规范。",
-    en: "Complete engineering comparison across all 8 Huaxing resistor families (CF, MF, MOF, KNP, NKNP, RXM, CR), series selection decision matrix, and IEC 60062 color code chart."
+    zh: "系统对照华星 8 大固定电阻系列（CF、MF、MOF、RI40、KNP、NKNP、RXM、CR）的功率分档、阻值范围、精度温漂与 IEC 60062 色环编码规范。",
+    en: "Complete engineering comparison across all 8 Huaxing resistor families (CF, MF, MOF, RI40, KNP, NKNP, RXM, CR), series selection decision matrix, and IEC 60062 color code chart."
   },
   "tech-knp-cr": {
     zh: "详解 KNP 阻燃绕线、NKNP 无感绕线与 CR 水泥电阻的功率分档、三段式 TCR、电容预充浪涌能量计算公式与 UL 1412 安全熔断规则。",
@@ -326,6 +326,7 @@ const ZH_META = {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "碳膜电阻器", construction: "碳膜，轴向引线", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J)；+350 至 −1000 ppm/°C", pack: "T 编带；B/P 散装" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "金属膜电阻器", construction: "金属膜，低噪声", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F)；±100 ppm/°C", pack: "T 编带；B/P 散装；FBT 立式" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "金属氧化膜电阻器", construction: "金属氧化膜，阻燃涂装", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J)；±350 ppm/°C", pack: "T 编带；B/P 散装" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "高压玻璃釉电阻器", construction: "粉漆/灰漆高压金属玻璃釉", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "T52/T63 编带；B/P 散装" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "阻燃涂装绕线电阻器", construction: "合金丝绕制，阻燃绝缘漆", power: "1/4W–5W (含 WS)", resistance: "0.1Ω–2.2kΩ (按功率分档)", tol: "±2% (G) / ±5% (J)；±300 / ±500 ppm/°C", pack: "B/P 散装；T 编带" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "无感绕线电阻器", construction: "反向无感绕制，低寄生电感", power: "1/2W–5W (含 5WS)", resistance: "0.1Ω–43Ω (按功率分档)", tol: "±5% (J)；以承认书为准", pack: "T 编带；B/P 散装" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "双端帽晶圆 MELF (UL1412)", construction: "双金属端帽圆柱贴片", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "压纹载带卷盘包装" },
@@ -393,7 +394,7 @@ const ZH_META = {
     ["ISO 9001", "质量管理体系", "自 2006 年起实行 ISO 9001 质量管理体系，持续完善来料至出厂的过程控制与批次记录。"],
     ["UL", "绕线电阻安规认证", "绕线电阻器于 2013 年 2 月通过美国 UL 安全认证，RXM 系列通过 UL1412 不燃性测试。"],
     ["CQC", "中国质量认证中心", "官网公开列出 CQC23001411224、11226、11228 系列产品认证信息，可按项目核验。"],
-    ["SGS", "RoHS / SVHC 环保合规", "碳膜、金属膜、金属氧化膜及绕线电阻器持续开展 RoHS 与 SVHC 环保检测。"]
+    ["SGS", "RoHS / SVHC 环保合规", "八大电阻系列持续开展 RoHS、SVHC 等环保检测。"]
   ],
   nknpCalloutTitle: "NKNP 无感绕线说明：",
   nknpCalloutBody: "涵盖 6 档经核实规格（1/2W、1W、2W、3W、5WS、5W），阻值由 0.1Ω–6.8Ω（1/2W）递进至 0.1Ω–43Ω（5W）；其中 3W 与 5WS 共用 Φ6.5×18 mm 紧凑机身，标称精度 ±5% (J)。",
@@ -410,6 +411,7 @@ const EN_META = {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Carbon Film Resistor", construction: "Carbon film, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 to −1000 ppm/°C", pack: "T taped; B/P bulk" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "Metal Film Resistor", construction: "Metal film, low noise", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "T taped; B/P bulk; FBT radial" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Metal Oxide Film Resistor", construction: "Metal oxide film, flame-retardant", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "T taped; B/P bulk" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "High-Voltage Metal Glaze Resistor", construction: "Pink/Grey high-voltage metal glaze", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "T52/T63 tape; B/P bulk" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Flame-Retardant Wirewound", construction: "Alloy wire, flame-retardant lacquer", power: "1/4W–5W (incl. WS)", resistance: "0.1Ω–2.2kΩ (by power)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "B/P bulk; T taped" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Non-Inductive Wirewound", construction: "Non-inductive winding, lacquer", power: "1/2W–5W (incl. 5WS)", resistance: "0.1Ω–43Ω (by power)", tol: "±5% (J); per acknowledgement", pack: "T taped; B/P bulk" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "Wirewound MELF (UL1412)", construction: "Dual end-cap cylindrical MELF", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Embossed carrier tape; reel" },
@@ -477,7 +479,7 @@ const EN_META = {
     ["ISO 9001", "Quality Management System", "ISO 9001 quality management system since 2006 with ongoing process control and lot traceability."],
     ["UL", "Wirewound Resistor Safety", "Wirewound resistors passed US UL safety certification in February 2013; RXM tested to UL1412."],
     ["CQC", "CQC Product Certification", "Published CQC23001411224, 11226 and 11228 series certification records confirmed per project."],
-    ["SGS", "RoHS / SVHC Compliance", "Ongoing RoHS and SVHC environmental compliance testing across all four core resistor families."]
+    ["SGS", "RoHS / SVHC Compliance", "Ongoing RoHS and SVHC environmental compliance testing across all eight resistor series."]
   ],
   nknpCalloutTitle: "NKNP Non-Inductive Note:",
   nknpCalloutBody: "Covers 6 verified sizes (1/2W, 1W, 2W, 3W, 5WS, 5W) from 0.1Ω–6.8Ω (1/2W) up to 0.1Ω–43Ω (5W). Both 3W and 5WS share a compact Φ6.5×18 mm body; nominal tolerance ±5% (J).",
@@ -536,7 +538,7 @@ function renderMultiLevelNav(langKey, navLabels, navAria) {
   const contactUrl = ROUTE_MAP.contact[langKey];
   const formingUrl = ROUTE_MAP["product-forming"][langKey];
 
-  const filmLinks = ["cf", "mf", "mof"]
+  const filmLinks = ["cf", "mf", "mof", "ri40"]
     .map((s) => `            <a href="${ROUTE_MAP[`product-${s}`][langKey]}"><strong>${esc(m.productsItems[s][0])}</strong><span>${esc(m.productsItems[s][1])}</span></a>`)
     .join("\n");
   const powerLinks = ["knp", "nknp", "rxm", "cr"]
@@ -856,6 +858,7 @@ function renderForm(L, isPageForm = false) {
     ["carbon", f.options.carbon],
     ["metal", f.options.metal],
     ["oxide", f.options.oxide],
+    ["highVoltage", f.options.highVoltage],
     ["forming", f.options.forming],
     ["highPower", f.options.highPower]
   ]
@@ -1455,7 +1458,7 @@ function renderProducts(L) {
   const p = L.products;
   const ui = NAV_MENUS[L.slug].ui;
   const arrow = L.dir === "rtl" ? "←" : "→";
-  const seriesSlugs = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr"];
+  const seriesSlugs = ["cf", "mf", "mof", "ri40", "knp", "nknp", "rxm", "cr"];
 
   const cardsHtml = seriesSlugs
     .map((slug) => {
@@ -3930,7 +3933,7 @@ function renderRootProductHubSection(langKey) {
   const L = langKey === "zh" ? ZH_META : EN_META;
   const ui = NAV_MENUS[langKey].ui;
   const isZh = langKey === "zh";
-  const seriesSlugs = ["cf", "mf", "mof", "knp", "nknp", "rxm", "cr"];
+  const seriesSlugs = ["cf", "mf", "mof", "ri40", "knp", "nknp", "rxm", "cr"];
   const cardsHtml = seriesSlugs
     .map((slug) => {
       const meta = PRODUCT_META[slug];

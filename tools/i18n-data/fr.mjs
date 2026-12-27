@@ -59,10 +59,10 @@ export default {
         filter: "film",
         img: "pillar-film-melf.webp",
         alt: "Résistances à couche métallique et MELF",
-        metaL: "CF · MF · MOF · RXM",
+        metaL: "CF · MF · MOF · RI40 · RXM",
         metaR: "±1% — ±5%",
         title: "Couches de Précision et MELF",
-        desc: "Couche carbone, couche métallique bas bruit, oxyde métallique haute température et RXM MELF à double capuchon (UL1412) pour pose automatique.",
+        desc: "Couche carbone, couche métallique bas bruit, oxyde métallique haute température, verre métallique haute tension et RXM MELF à double capuchon (UL1412) pour pose automatique.",
         link: "Filtrer les séries"
       },
       {
@@ -151,6 +151,7 @@ export default {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Couche Carbone", construction: "Couche carbone, axiale", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J) ; +350 à −1000 ppm/°C", pack: "Bande T ; vrac B/P" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "Couche Métallique", construction: "Couche métallique, bas bruit", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F) ; ±100 ppm/°C", pack: "Bande T ; B/P ; FBT radiale" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Oxyde Métallique", construction: "Couche oxyde, ignifuge", power: "1/4W–5W (dont WS)", resistance: "0,1Ω–560kΩ", tol: "±2% (G) / ±5% (J) ; ±350 ppm/°C", pack: "Bande T ; vrac B/P" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "Résistance en verre métallique haute tension", construction: "Verre métallique haute tension, rose/gris", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "Bande T52/T63 ; B/P" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Bobinée Ignifuge", construction: "Fil alliage, vernis ignifuge", power: "1/4W–5W (dont WS)", resistance: "0,1Ω–2,2kΩ (selon W)", tol: "±2% (G) / ±5% (J) ; ±300 / ±500 ppm/°C", pack: "Vrac B/P ; bande T" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Bobinée Non Inductive", construction: "Bobinage non inductif", power: "1/2W–5W (dont 5WS)", resistance: "0,1Ω–43Ω (selon W)", tol: "±5% (J) ; selon fiche", pack: "Bande T ; vrac B/P" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "MELF Bobinée (UL1412)", construction: "MELF cylindrique double capuchon", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Ruban alvéolé en bobine" },
@@ -174,6 +175,7 @@ export default {
       carbon: "Résistance à couche carbone (CF / RT)",
       metal: "Résistance à couche métallique (MF / RJ)",
       oxide: "Résistance à oxyde métallique (MOF / RY)",
+      highVoltage: "Résistance en verre métallique haute tension (RI40 / MG)",
       forming: "Cambrage des broches et mise en bande",
       highPower: "Résistance cimentée / forte puissance (CR)"
     },
@@ -339,7 +341,7 @@ export default {
       ["ISO 9001", "Management de la Qualité", "Système de management de la qualité ISO 9001 depuis 2006, avec amélioration continue des contrôles de fabrication."],
       ["UL", "Sécurité Résistances Bobinées", "Résistances bobinées certifiées selon la norme de sécurité UL en février 2013."],
       ["CQC", "Certification Produit CQC", "Références publiques CQC23001411224, 11226 et 11228 disponibles sur demande projet."],
-      ["SGS", "RoHS / SVHC", "Analyses environnementales régulières RoHS et SVHC couvrant les quatre grandes familles."]
+      ["SGS", "RoHS / SVHC", "Analyses environnementales régulières RoHS et SVHC couvrant les huit grandes familles."]
     ],
     rxmEyebrow: "CÔTES DE RÉFÉRENCE",
     rxmTitle: "Dimensions clés de la série RXM",

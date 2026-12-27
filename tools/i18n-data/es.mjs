@@ -59,10 +59,10 @@ export default {
         filter: "film",
         img: "pillar-film-melf.webp",
         alt: "Resistencias de película metálica y MELF",
-        metaL: "CF · MF · MOF · RXM",
+        metaL: "CF · MF · MOF · RI40 · RXM",
         metaR: "±1% — ±5%",
         title: "Película de Precisión y MELF",
-        desc: "Película de carbón, película metálica de bajo ruido, óxido metálico resistente al calor y RXM MELF de doble casquillo (UL1412) para montaje automático.",
+        desc: "Película de carbón, película metálica de bajo ruido, óxido metálico resistente al calor, vidrio metálico de alta tensión y RXM MELF de doble casquillo (UL1412) para montaje automático.",
         link: "Filtrar parámetros"
       },
       {
@@ -151,6 +151,7 @@ export default {
     { cat: "film", id: "series-cf", code: "CF / RT", name: "Película de Carbón", construction: "Película de carbón, axial", power: "1/8W–5W", resistance: "1Ω–10MΩ", tol: "±2% (G) / ±5% (J); +350 a −1000 ppm/°C", pack: "Cinta T; caja B/P" },
     { cat: "film", id: "series-mf", code: "MF / RJ", name: "Película Metálica", construction: "Película metálica, bajo ruido", power: "1/8W–3W", resistance: "1Ω–1MΩ", tol: "±0.5% (D) / ±1% (F); ±100 ppm/°C", pack: "Cinta T; B/P; FBT vertical" },
     { cat: "film", id: "series-mof", code: "MOF / RY", name: "Óxido Metálico", construction: "Película de óxido, ignífuga", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–560kΩ", tol: "±2% (G) / ±5% (J); ±350 ppm/°C", pack: "Cinta T; caja B/P" },
+    { cat: "film", id: "series-ri40", code: "RI40 / MG", name: "Resistencia de vidrio metálico de alta tensión", construction: "Vidrio metálico de alta tensión, rosa/gris", power: "1/4W–5W", resistance: "10kΩ–1000MΩ", tol: "±1% / ±2% / ±5%", pack: "Cinta T52/T63; B/P" },
     { cat: "wirewound", id: "series-knp", code: "KNP / RX21", name: "Bobinada Ignífuga", construction: "Hilo de aleación, barniz ignífugo", power: "1/4W–5W (incl. WS)", resistance: "0,1Ω–2,2kΩ (por potencia)", tol: "±2% (G) / ±5% (J); ±300 / ±500 ppm/°C", pack: "Caja B/P; cinta T" },
     { cat: "wirewound", id: "series-nknp", code: "NKNP", name: "Bobinada No Inductiva", construction: "Devanado no inductivo", power: "1/2W–5W (incl. 5WS)", resistance: "0,1Ω–43Ω (por potencia)", tol: "±5% (J); según hoja", pack: "Cinta T; caja B/P" },
     { cat: "power", id: "series-rxm", code: "RXM", name: "MELF Bobinada (UL1412)", construction: "MELF cilíndrica doble casquillo", power: "0207 / 0309 / 0410 / 0411", resistance: "1Ω–100Ω", tol: "F ±1% / G ±2% / J ±5%", pack: "Cinta gofrada en carrete" },
@@ -174,6 +175,7 @@ export default {
       carbon: "Resistencia de película de carbón (CF / RT)",
       metal: "Resistencia de película metálica (MF / RJ)",
       oxide: "Resistencia de óxido metálico (MOF / RY)",
+      highVoltage: "Resistencia de vidrio metálico de alta tensión (RI40 / MG)",
       forming: "Conformado de terminales y encintado",
       highPower: "Resistencia cementada / alta potencia (CR)"
     },
@@ -339,7 +341,7 @@ export default {
       ["ISO 9001", "Sistema de Gestión de Calidad", "Sistema de gestión de la calidad ISO 9001 desde 2006, con mejora continua en el control de procesos."],
       ["UL", "Seguridad para Bobinadas", "Resistores bobinados aprobados en certificación de seguridad UL en febrero de 2013."],
       ["CQC", "Certificación de Producto CQC", "Registros públicos de las series CQC23001411224, 11226 y 11228 disponibles para verificación."],
-      ["SGS", "RoHS / SVHC", "Ensayos ambientales periódicos RoHS y SVHC para las cuatro familias principales de resistencias."]
+      ["SGS", "RoHS / SVHC", "Ensayos ambientales periódicos RoHS y SVHC para las ocho familias principales de resistencias."]
     ],
     rxmEyebrow: "REFERENCIA DIMENSIONAL",
     rxmTitle: "Parámetros clave de la serie RXM",

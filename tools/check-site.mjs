@@ -249,6 +249,8 @@ const BATCH0_SEVEN_SERIES = [
   /(?<!\d)7\s*(?:大)?(?:固定电阻|电阻)?系列/,
   /七\s*大(?:电阻|系列)/,
   /السلاسل\s+السبع/,
+  /(?:سبع|سبعة)\s+عائلات/,
+  /(?<!\d)7\s*سلاسل/,
   /\bseven\s+(?:core\s+)?(?:resistor\s+)?(?:families|series)\b/i,
   /\b(?:siete|sete|sept)\s+(?:familias|famílias|familles|séries|series)\b/i,
   /(?<![А-Яа-яЁё])(?:семь|семи)\s+сери(?:й|я|ям)/i
@@ -424,6 +426,48 @@ function checkBatch0Guards() {
   }
   assert(builderCount === 147, `Batch 0 guard: expected 147 part-number builders, found ${builderCount}`);
   assert(builderErrors.length === 0, `Batch 0 guard: builder defaults/options out of catalog: ${builderErrors.slice(0, 15).join(" | ")}${builderErrors.length > 15 ? " …" : ""}`);
+
+  // Rule 5: every eight-family surface must actually contain RI40, not just the word "eight".
+  const homeSelectorPages = ["index.html", "zh.html", ...SUB_LOCALES.map((l) => `${l}/index.html`)];
+  const technicalDataPages = ["technical-data-zh.html", "technical-data.html", ...SUB_LOCALES.map((l) => `${l}/technical-data.html`)];
+  const specMatrixPages = ["technical/spec-matrix.html", "en/technical/spec-matrix.html", ...SUB_LOCALES.map((l) => `${l}/technical/spec-matrix.html`)];
+  const productHubPages = ["products.html", "products-en.html", ...SUB_LOCALES.map((l) => `${l}/products.html`)];
+  const eightSlugs = ["cf", "mf", "mof", "ri40", "knp", "nknp", "rxm", "cr"];
+  const eightSurfaceErrors = [];
+  for (const rel of homeSelectorPages) {
+    const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    const m = html.match(/<tbody[^>]*id="series-tbody"[^>]*>([\s\S]*?)<\/tbody>/i);
+    const rows = m ? (m[1].match(/<tr\b/gi) || []).length : 0;
+    if (!m || rows !== 8 || !/RI40\s*\/\s*MG/.test(m[1])) {
+      eightSurfaceErrors.push(`${rel}: selector has ${rows} rows${m && /RI40\s*\/\s*MG/.test(m[1]) ? "" : ", RI40 missing"}`);
+    }
+  }
+  for (const rel of technicalDataPages) {
+    const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    const found = [...html.matchAll(/<tr id="series-(cf|mf|mof|ri40|knp|nknp|rxm|cr)">/g)].map((m) => m[1]);
+    if (new Set(found).size !== 8) eightSurfaceErrors.push(`${rel}: ${new Set(found).size}/8 series IDs`);
+  }
+  for (const rel of specMatrixPages) {
+    const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    const links = (html.match(/<a class="fx-series-link"[^>]+href="[^"]*\/(?:cf|mf|mof|ri40|knp|nknp|rxm|cr)\.html"/g) || []).length;
+    if (links !== 8 || !/RI40\s*\/\s*MG/.test(html)) eightSurfaceErrors.push(`${rel}: ${links} family rows, RI40 evidence missing`);
+  }
+  for (const rel of productHubPages) {
+    const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    const cards = (html.match(/<article class="fx-product-card"/g) || []).length;
+    if (cards !== 8 || !/\/products\/ri40\.html/.test(html)) eightSurfaceErrors.push(`${rel}: ${cards} product cards, RI40 missing`);
+  }
+  const formPages = htmlFiles
+    .map((file) => path.relative(ROOT, file).split(path.sep).join("/"))
+    .filter((rel) => {
+      const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+      return /id="global-product"/.test(html);
+    });
+  for (const rel of formPages) {
+    const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    if (!/value="highVoltage"/.test(html)) eightSurfaceErrors.push(`${rel}: inquiry select missing highVoltage option`);
+  }
+  assert(eightSurfaceErrors.length === 0, `Batch 0 guard: an eight-series surface is missing RI40: ${eightSurfaceErrors.slice(0, 15).join(" | ")}${eightSurfaceErrors.length > 15 ? " …" : ""}`);
 
   console.log(`Batch 0 guards completed: 477 HTML, ${builderCount} builders, ${legacyHits.length} legacy-address hits, ${sevenHits.length} 7-Series hits, ${badLocality.length} locality errors.`);
 }
