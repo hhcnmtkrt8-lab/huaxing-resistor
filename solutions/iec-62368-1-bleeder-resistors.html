@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PNQXXQTW');</script>
+<!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IEC 62368-1 5000V 高压泄放电阻器（RI40 / MG） | Huaxing Resistors</title>
@@ -23,6 +30,10 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://hx-ohm.com/solutions/iec-62368-1-bleeder-resistors.html#faq","mainEntity":[{"@type":"Question","name":"有了 5000 V 的 RI40，我的设计就符合 IEC 62368-1 吗？","acceptedAnswer":{"@type":"Answer","text":"不是。5000 V 是特定 RI40/MG 功率等级的最大工作电压，不是整机批准。IEC 62368-1 是产品级要求：要评估 2 s 后可触及电压、单一故障、绝缘与间隙。"}},{"@type":"Question","name":"按 2 s 规则，泄放电阻怎么算？","acceptedAnswer":{"@type":"Answer","text":"从 V(t) = V0 × exp(−t/(R·C)) 出发，纳入最坏电容、电阻允差、老化与漏电。例如 325 V 峰值、330 nF，若目标是 60 V/2 s，则 R ≤ 3.6 MΩ。具体限值须以适用版本表 5 及其分级为准。"}},{"@type":"Question","name":"泄放回路的“单一故障”指什么？","acceptedAnswer":{"@type":"Answer","text":"包括泄放路径本身的故障，例如电阻开路。2 s 后可触及电压仍须满足相应 ES2 限值。串联第二只电阻是常见做法之一，但机械/热的共因失效与实际间隙仍需评估。"}},{"@type":"Question","name":"能用 RXM MELF 做 5000 V 泄放吗？","acceptedAnswer":{"@type":"Answer","text":"不能作为通用替代。RXM 是 0207–0411、1–100 Ω 的低阻系列，并承担 UL 1412 熔断角色；RI40/MG 是高压高阻系列。应先按电压、阻值和故障要求匹配。"}},{"@type":"Question","name":"IEC 62368-1 与 IEC 61000-4-5 是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"不是。IEC 62368-1 是产品安全标准，2 s 放电条款是其中一项防护；IEC 61000-4-5 是采用 1.2/50 µs–8/20 µs 组合波进行的设备抗扰度试验。一个设计可能需要两者，但证据必须分开。"}},{"@type":"Question","name":"高压泄放需要索取哪些数据？","acceptedAnswer":{"@type":"Answer","text":"请索取实际功率等级的电压表、阻值范围、功率降额、TCR/电压系数，以及目标电压与环境下的批次数据。整机侧要提供 C 值与最坏条件，便于复核 2 s 计算。"}}]}</script>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNQXXQTW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
   <header class="fx-header">
     <div class="fx-shell fx-header-inner">
       <a class="fx-brand" href="/">
