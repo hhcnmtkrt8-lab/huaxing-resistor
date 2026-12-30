@@ -507,6 +507,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </section>
+        <!-- seo-nknp-ayrton-perry -->
+    <section class="fx-section fx-section--white" id="non-inductive-winding">
+      <div class="fx-shell">
+        <div class="fx-section-head">
+          <div>
+            <p class="fx-eyebrow">AYRTON-PERRY / BIFILAR WINDING ARCHITECTURE</p>
+            <h2 class="fx-h2">Non-Inductive NKNP vs. Standard Helical KNP in High-Frequency &amp; Pulse Circuits</h2>
+          </div>
+          <p class="fx-section-desc">Counter-wound Ayrton-Perry / bifilar wire geometry cancels opposing magnetic fields, minimizing parasitic L·di/dt voltage spikes during fast MOSFET/IGBT switching and repetitive pulse clamping.</p>
+        </div>
+        <!-- TODO: 待补真实数据 — 请填入 NKNP 各阻值段（0.1Ω–43Ω）在 100kHz / 1MHz 下的实测残余电感 (µH) 及脉冲能量曲线数据 -->
+        <div class="fx-table-wrap">
+          <div class="fx-table-scroll">
+            <table class="fx-table fx-table--responsive">
+              <caption>NKNP Non-Inductive vs. Standard KNP Helical Wirewound — Application Comparison</caption>
+              <thead><tr><th>Circuit Scenario</th><th>NKNP (Ayrton-Perry / Bifilar)</th><th>Standard KNP (Single Helix)</th><th>Engineering Note</th></tr></thead>
+              <tbody>
+                <tr><td><strong>HF MOSFET / IGBT Current Sense (50–500 kHz)</strong></td><td class="fx-mono">Recommended (Low parasitic L)</td><td>Inductive ringing distorts V<sub>sense</sub></td><td>Cancels magnetic flux to keep gate-drive sense waveform clean</td></tr>
+                <tr><td><strong>RCD Snubber &amp; Pulse Damping</strong></td><td class="fx-mono">High di/dt pulse clamping</td><td>Standard low-frequency surge</td><td>Reduces overshoot spike across switching drain-source</td></tr>
+                <tr><td><strong>Hi-Fi Audio Crossover &amp; Output Stage</strong></td><td class="fx-mono">Flat impedance across 20 Hz–20 kHz</td><td>Phase shift at upper treble</td><td>Zero inductance-induced roll-off in tweeter networks</td></tr>
+                <tr><td><strong>AC Mains Surge / UL 1412 Fusing</strong></td><td>Use KNP / RXM where specified</td><td class="fx-mono"><a href="/en/products/knp.html">KNP / RX21</a> or <a href="/en/products/rxm.html">RXM MELF</a></td><td>Cross-reference <a href="/en/solutions/yageo-knp-alternative.html">Yageo KNP / Vishay AC alternative</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="fx-section fx-section--subtle" id="applications">
       <div class="fx-shell">
         <div class="fx-section-head">

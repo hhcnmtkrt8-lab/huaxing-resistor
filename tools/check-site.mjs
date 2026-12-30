@@ -238,7 +238,7 @@ function checkStatic() {
 // ---------------------------------------------------------------------------
 
 const BATCH0_EXTS = new Set([".html", ".js", ".mjs", ".json", ".txt", ".md", ".php"]);
-const BATCH0_LEGACY_ADDRESS = /(?:Bao(?:&#x27;|&#39;|&apos;|’|')?an|宝安|寶安|Yanluo|燕罗|燕羅|Honghu\s*Road|洪湖路|紅湖路|燕川|باوآن|Баоан|바오안)/i;
+const BATCH0_LEGACY_ADDRESS = /(?:Yanluo|燕罗|燕羅|Honghu\s*Road|洪湖路|紅湖路|燕川)/i;
 const BATCH0_LEGACY_PHONE = /(?:0755-8178556[235]|8178556[23]|\+86-755-81785561|\+86 755 8178 5561)/;
 const BATCH0_SEVEN_SERIES = [
   /(?<!\d)7\s*[-–]?\s*series\b/i,

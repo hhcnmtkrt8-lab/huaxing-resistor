@@ -1,12 +1,13 @@
 # Xianyang Huaxing (咸阳华星)
 
-> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is an ISO 9001 precision resistor manufacturer founded in 2006 in Shenzhen, China, with its own manufacturing base in Shunde, Foshan, Guangdong. We manufacture wirewound (KNP/RX21, NKNP non-inductive), UL 1412 flameproof MELF SMD (RXM), carbon film (CF/RT), precision metal film (MF/RJ), flameproof metal oxide film (MOF/RY), high-voltage metal glaze (RI40/MG), ceramic cement power resistors (CR-L/CR-M 1W–40W), and OEM lead forming/taping/sleeving across 9 languages (477 HTML pages, 476 sitemap URLs).
+> Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. is an ISO 9001 precision resistor manufacturer founded in 2006. Our dual-site architecture combines our Shenzhen Bao'an Headquarters (R&D, sales, and engineering support) with our Foshan Shunde Manufacturing Base (own-factory direct mass production and shipment). We manufacture wirewound (KNP/RX21, NKNP non-inductive), UL 1412 flameproof MELF SMD (RXM), carbon film (CF/RT), precision metal film (MF/RJ), flameproof metal oxide film (MOF/RY), high-voltage metal glaze (RI40/MG), ceramic cement power resistors (CR-L/CR-M 1W–40W), and OEM custom lead forming / preformed axial resistors across 9 languages (477 HTML pages, 476 sitemap URLs).
 
 Company (English): Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Xianyang Huaxing)
 Company (Chinese): 深圳市咸阳华星机电有限公司
 Website: https://hx-ohm.com/
 Founded: 2006
-Production address: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China
+Headquarters: Shenzhen Bao'an District, Guangdong, China (R&D, sales, and engineering support)
+Production base: Room 601, Bldg 36, Shunde Zhifu Park, No. 8 Erhuan Rd, Xingtan, Shunde, Foshan, Guangdong, China (own-factory direct mass production)
 Phone: +86 757 2778 3601
 Email: sales@hx-ohm.com
 
@@ -70,7 +71,7 @@ For samples, datasheets, or multi-line BOM quotations, email sales@hx-ohm.com or
 
 
 ## 2027 Export & GEO Highlights (Updated 2026-12-27)
-- **Entities**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. (Commercial Center) & Foshan Huaxin Electronics Co., Ltd. (Modern Manufacturing Base, Shunde, Foshan, Guangdong, China).
+- **Entities & Dual-Site Architecture**: Shenzhen Xianyang Huaxing Electromechanical Co., Ltd. — Shenzhen Bao'an Headquarters (R&D, sales & engineering support) + Foshan Shunde Manufacturing Base (Room 601, Bldg 36, Shunde Zhifu Park, Xingtan, Shunde, Foshan, Guangdong, China — own-factory direct mass production).
 - **Phone / Email**: +86-757-27783601 | sales@hx-ohm.com | Core Direct Supplier to LCSC.
 - **8 Core Resistor Series**: CF/RT Carbon Film, MF/RJ Metal Film, MOF/RY Metal Oxide, RI40/MG High-Voltage Metal Glaze (up to 5000V / 10 kV surge), KNP/RX21 Flameproof Wirewound (UL), NKNP Non-Inductive Wirewound, RXM Dual-Cap SMD MELF (UL 1412, -55~+275C), CR-L/CR-M Cement Power (1W-40W).
 - **Key Export Pages**:
