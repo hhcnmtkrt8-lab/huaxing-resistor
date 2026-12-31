@@ -1,5 +1,7 @@
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /contact.html?*
+Disallow: /*/contact.html?*
 
 Sitemap: https://hx-ohm.com/sitemap.xml

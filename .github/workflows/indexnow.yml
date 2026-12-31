@@ -1,0 +1,35 @@
+name: IndexNow Push
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - '**.html'
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Wait for deploy propagation
+        run: sleep 30
+      - name: Push sitemap URLs to IndexNow
+        run: |
+          node -e '
+          import { readFileSync } from "node:fs";
+          const host = "hx-ohm.com";
+          const key = "c4a9e2b17f3d4c8e9a1b6d5f0e2c3a4b";
+          const xml = readFileSync("sitemap.xml", "utf8");
+          const urlList = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+          const res = await fetch("https://api.indexnow.org/indexnow", {
+            method: "POST",
+            headers: { "Content-Type": "application/json; charset=utf-8" },
+            body: JSON.stringify({ host, key, keyLocation: `https://${host}/${key}.txt`, urlList })
+          });
+          console.log(`IndexNow ${host}: ${urlList.length} URLs -> HTTP ${res.status}`);
+          if (!res.ok) process.exit(1);
+          '
